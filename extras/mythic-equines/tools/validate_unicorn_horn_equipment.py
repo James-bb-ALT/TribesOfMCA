@@ -62,7 +62,7 @@ def main() -> None:
     # SmallArmorGeometry.addRod(p_head2, -6, -4, ...) yields these boxes.
     # Convert each ModelPart-local Y-down origin into model-space Y-up bounds.
     rod_specs = (("copper_rod_lower", (-2.0, -12.0, -3.0), (4.0, 4.0, 4.0)),
-                 ("copper_rod_tip", (-1.0, -4.0, -2.0), (2.0, 2.0, 2.0)))
+                 ("copper_rod_tip", (-1.0, -8.0, -2.0), (2.0, 2.0, 2.0)))
     rods = []
     for name, local_origin, size in rod_specs:
         origin = [head_pivot[0] + local_origin[0],
@@ -127,10 +127,9 @@ def main() -> None:
         gear = equipment[gear_name]
         transformed_gear = eq.transform_equipment(gear["bones"], gear["cubes"], rotations)
         transformed_model = bm.transform_cubes(model_bones, all_model_cubes, rotations)
-        if gear_name == "small_copper_armor_rod":
-            transformed_model = [(cube, [(p[0], p[1] + 8.0, p[2]) for p in verts]
-                                  if cube.bone == "horn_root" else verts)
-                                 for cube, verts in transformed_model]
+        rendered_horn = {cube.name: verts for cube, verts in transformed_horn}
+        transformed_model = [(cube, rendered_horn.get(cube.name, verts))
+                             for cube, verts in transformed_model]
         selected = []
         for cube, verts in transformed_model:
             source = "collision" if cube.name in contact_horns else "original"
@@ -181,8 +180,7 @@ def main() -> None:
             "boxes_java_down": [
                 {"name": name, "local_origin": list(origin), "size": list(size)}
                 for name, origin, size in rod_specs],
-            "custom_horn_up_offset_for_plates": 6.0,
-            "additional_custom_clearance_offset": max(0.0, args.armor_offset_px - 6.0),
+            "native_icy_horn_up_offset_for_plates": 6.0,
             "total_custom_horn_up_offset": args.armor_offset_px,
         },
         "results": {name: {"pair_frame_hits": row["pair_frame_hits"],

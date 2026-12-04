@@ -10,9 +10,13 @@ DEFAULT_OUTPUT = ROOT / "local_development/forge_harness/src/main/java/dev/arand
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--geo", type=Path, default=DEFAULT_GEO)
 parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+parser.add_argument("--package", default="dev.arandu.mythicequineharness")
+parser.add_argument("--class-name", default="IcyWingOverlayGeometry")
 args = parser.parse_args()
 GEO = args.geo.resolve()
 OUTPUT = args.output.resolve()
+PACKAGE = args.package
+CLASS_NAME = args.class_name
 
 
 def f(value):
@@ -34,7 +38,7 @@ if expected != {"wing_l_anchor", "wing_r_anchor"}:
     raise SystemExit(f"Unexpected top-level wing bones: {sorted(expected)}")
 
 lines = [
-    "package dev.arandu.mythicequineharness;",
+    f"package {PACKAGE};",
     "",
     "import net.minecraft.client.model.geom.ModelPart;",
     "import net.minecraft.client.model.geom.PartPose;",
@@ -45,8 +49,8 @@ lines = [
     "import net.minecraft.client.model.geom.builders.PartDefinition;",
     "",
     "/** Generated from the Pegasus GeckoLib geometry; offsets are converted to Minecraft's Y-down model space. */",
-    "public final class IcyWingOverlayGeometry {",
-    "    private IcyWingOverlayGeometry() {}",
+    f"public final class {CLASS_NAME} {{",
+    f"    private {CLASS_NAME}() {{}}",
     "",
     "    public static LayerDefinition createLayer() {",
     "        MeshDefinition mesh = new MeshDefinition();",

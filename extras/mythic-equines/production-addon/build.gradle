@@ -1,0 +1,71 @@
+plugins {
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+group = 'dev.arandu.mythicequines'
+version = '0.1.1-local'
+base { archivesName = 'mythic-equines-production-addon' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'mythicequineproduction.validationPose', project.findProperty('productionWingPose') ?: 'folded'
+            property 'mythicequineproduction.retargetOriginalPose', project.findProperty('retargetOriginalPose') ?: 'true'
+            mods { mythicequineproduction { source sourceSets.main } }
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
+    maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
+    flatDir { dirs providers.gradleProperty('equineModsDir')
+            .map { project.file(it) }.getOrElse(project.file('../local_development/forge_harness/libs')) }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
+    compileOnly fg.deobf('localmods:geckolib-forge-1.20.1:4.8.6')
+    compileOnly fg.deobf('localmods:icys-better-horses:2.1.8-forge-1.20.1')
+    compileOnly fg.deobf('maven.modrinth:blueprint:ZQKDh6gd')
+    compileOnly fg.deobf('curse.maven:caverns-and-chasms-438005:7935118')
+    runtimeOnly fg.deobf('localmods:geckolib-forge-1.20.1:4.8.6')
+    runtimeOnly fg.deobf('localmods:icys-better-horses:2.1.8-forge-1.20.1')
+    runtimeOnly fg.deobf('maven.modrinth:blueprint:ZQKDh6gd')
+    runtimeOnly fg.deobf('curse.maven:caverns-and-chasms-438005:7935118')
+}
+
+def generatedWingSource = layout.buildDirectory.file(
+        'generated/sources/wingGeometry/dev/arandu/mythicequines/production/ProductionWingGeometry.java')
+def wingGeometry = layout.projectDirectory.file('src/main/geometry/pegasus_wings.geo.json')
+sourceSets.main.java.srcDir(layout.buildDirectory.dir('generated/sources/wingGeometry'))
+tasks.register('generateProductionWingGeometry', Exec) {
+    commandLine 'python', project.file('../tools/build_icy_wing_overlay.py').absolutePath,
+            '--geo', wingGeometry.asFile.absolutePath,
+            '--output', generatedWingSource.get().asFile.absolutePath,
+            '--package', 'dev.arandu.mythicequines.production',
+            '--class-name', 'ProductionWingGeometry'
+    inputs.file(project.file('../tools/build_icy_wing_overlay.py'))
+    inputs.file(wingGeometry)
+    outputs.file(generatedWingSource)
+}
+tasks.named('compileJava').configure { dependsOn tasks.named('generateProductionWingGeometry') }
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+tasks.named('processResources').configure {
+    inputs.property('addonVersion', project.version)
+    filesMatching('META-INF/mods.toml') {
+        expand(addonVersion: project.version)
+    }
+}

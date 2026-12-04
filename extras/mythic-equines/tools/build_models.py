@@ -32,8 +32,8 @@ NUM = r"[-+]?(?:\d+(?:\.\d*)?|\.\d+)(?:[fF])?"
 TEXTURE_SIZE = 256
 ADDON_UV_X = 128
 UV_GUTTER = 2
-DEFAULT_WING_ROOT_SPREAD = 3.0
-DEFAULT_INNER_FEATHER_CLEARANCE_OFFSET = 4.5
+DEFAULT_WING_ROOT_SPREAD = 2.0
+DEFAULT_INNER_FEATHER_CLEARANCE_OFFSET = 2.0
 DEFAULT_COVERT_01_CLEARANCE_OFFSET = 0.5
 
 
@@ -146,15 +146,11 @@ def add_cube(bones: dict[str, Bone], name: str, bone: str, origin, size, pivot=N
 
 def add_horn(bones: dict[str, Bone], body_name: str) -> None:
     head = bones["head2"]
-    # Root follows the cranial midline; the -10° pitch and 2 px forward fit were
-    # selected against Small copper neck rods across all temporary head poses.
-    # In the imported body, the cranial crown is 6 units above head2's pivot;
-    # raise 1 px to clear the plate rod while preserving forehead contact.
-    # The forehead lies 32% of the cranial box length back from its front (-Z).
-    skull_front_z, skull_length = head.pivot[2] - 4.0, 7.0
-    horn_pivot = [head.pivot[0], head.pivot[1] + 7.0,
-                  skull_front_z + 0.32 * skull_length + 2.0]
-    root = add_bone(bones, "horn_root", "head2", horn_pivot, [-10.0, 0, 0])
+    # Seat a compact horn on the midline of the forehead, ahead of the mane.
+    skull_front_z = head.pivot[2] - 4.0
+    horn_pivot = [head.pivot[0], head.pivot[1] + 6.0,
+                  skull_front_z + 0.45]
+    root = add_bone(bones, "horn_root", "head2", horn_pivot, [-27.0, 0, 0])
     horn = [
         ("horn_00_root", (-1.5, -0.375, -1.5), (3, 2, 3)),
         ("horn_01", (-1.375, 1.5, -1.375), (2.75, 2.125, 2.75)),
@@ -165,8 +161,9 @@ def add_horn(bones: dict[str, Bone], body_name: str) -> None:
         ("horn_06_tip", (-0.25, 10, -0.25), (0.5, 1, 0.5)),
     ]
     for name, org, size in horn:
-        origin = [horn_pivot[0] + org[0], horn_pivot[1] + org[1], horn_pivot[2] + org[2]]
-        add_cube(bones, name, root.name, origin, size, horn_pivot, [0, 0, 0],
+        scale = (0.62, 0.64, 0.62)
+        origin = [horn_pivot[i] + org[i] * scale[i] for i in range(3)]
+        add_cube(bones, name, root.name, origin, [size[i] * scale[i] for i in range(3)], horn_pivot, [0, 0, 0],
                  uv=(0, 0), source="original_addition")
 
     # Low-relief cuboids follow the rotating square shell to form a continuous
@@ -193,10 +190,10 @@ def add_horn(bones: dict[str, Bone], body_name: str) -> None:
         # Place the cuboid's inner/outer halves across the shell surface.
         # The source horn's axial cubes occupy the -Z side of the local section.
         center = [0.0, y, -radial]
-        origin = [horn_pivot[0] + center[0] - width / 2,
-                  horn_pivot[1] + center[1] - height / 2,
-                  horn_pivot[2] + center[2] - depth / 2]
-        add_cube(bones, name, root.name, origin, (width, height, depth), horn_pivot,
+        origin = [horn_pivot[0] + (center[0] - width / 2) * scale[0],
+                  horn_pivot[1] + (center[1] - height / 2) * scale[1],
+                  horn_pivot[2] + (center[2] - depth / 2) * scale[2]]
+        add_cube(bones, name, root.name, origin, [width * scale[0], height * scale[1], depth * scale[2]], horn_pivot,
                  [0, azimuth, 0], uv=(0, 0), source="original_addition")
 
 
@@ -266,7 +263,7 @@ def add_wings(bones: dict[str, Bone], body_bone="body", structural_scale: float 
         # plate and upper-arm root away from the body at the bind pose.
         root_spread_delta = root_spread - 2.0
         structural = [
-            ("scapula_cap", shoulder, -0.75-root_spread_delta,-1.75,-1.5,4.25,3.5,4),
+            ("scapula_cap", shoulder, -3.0-root_spread_delta,-1.75,-1.5,6.5,3.5,4),
             ("upper_arm", shoulder, 3.375-root_spread_delta,-.75,-.5,6.125,2.5,3.5),
             ("elbow_cover", elbow, 8.25,-.25,1,2.5,2.5,3),
             ("forearm", elbow, 9.75,0,1.75,8.75,1.75,3),
@@ -510,21 +507,22 @@ def transform_cubes(bones: dict[str,Bone], cubes: list[Cube], pose: dict[str,lis
     result=[]
     chain_cache={}
     for c in cubes:
-        chain=[]; n=c.bone
-        while n:
-            chain.append(n); n=bones[n].parent
-        chain=chain[::-1]
-        def point(p, stop=len(chain)):
+        if c.bone not in chain_cache:
+            chain=[]; n=c.bone
+            while n:
+                b = bones[n]
+                rot = pose.get(n, b.rotation)
+                if any(rot):
+                    chain.append((b.pivot, rotation_matrix(rot)))
+                n = b.parent
+            chain_cache[c.bone] = chain
+        def point(p):
             out=list(p)
-            for index,bn in enumerate(chain[:stop]):
-                b=bones[bn]
-                # Child pivots are stored in bind-pose model space. Move each pivot
-                # through all ancestor transforms before rotating around it.
-                pivot=point(b.pivot,index)
-                rot=pose.get(bn,b.rotation)
-                if rot != [0,0,0]:
-                    r=rotation_matrix(rot); d=[out[i]-pivot[i] for i in range(3)]; q=mat_vec(r,d)
-                    out=[pivot[i]+q[i] for i in range(3)]
+            # Pivots are in bind space. Compose from the innermost local
+            # rotation outward, so each ancestor also carries the child axes.
+            for pivot, rotation in chain_cache[c.bone]:
+                q = mat_vec(rotation, [out[i]-pivot[i] for i in range(3)])
+                out = [pivot[i]+q[i] for i in range(3)]
             return out
         cr=rotation_matrix(c.rotation) if c.rotation != [0,0,0] else None
         def cube_point(p):
@@ -580,13 +578,14 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--icy-source",type=Path,required=True,help="Local source checkout at the verified Icy revision")
     ap.add_argument("--inner-feather-clearance-offset",type=float,default=DEFAULT_INNER_FEATHER_CLEARANCE_OFFSET,
-                    help="Move inner secondary/covert bones 01-04 outward symmetrically in model units (default: 4.5; use 0 to disable)")
+                    help="Move inner secondary/covert bones 01-04 outward symmetrically in model units")
     ap.add_argument("--wing-root-spread",type=float,default=DEFAULT_WING_ROOT_SPREAD,
-                    help="Move left/right wing roots outward symmetrically in model units (default: 3.0; use 0 to disable)")
+                    help="Move left/right wing roots outward symmetrically in model units")
     ap.add_argument("--covert-01-clearance-offset",type=float,default=DEFAULT_COVERT_01_CLEARANCE_OFFSET,
                     help="Additional symmetric outward shift of only the innermost covert feather (default: 0.5; use 0 to disable)")
     ap.add_argument("--wing-root-height-offset",type=float,default=0.0,
                     help="Move the complete wing rig vertically from the computed dorsal anchor in model units")
+    ap.add_argument("--models-only", action="store_true", help="Export models without replacing historical render manifests")
     args=ap.parse_args()
     src=args.icy_source
     cases={"unicorn_small":"SmallHorseGeometry.java","pegasus_medium":"MediumHorseGeometry.java"}
@@ -595,7 +594,7 @@ def main():
         bones,cubes=parse_icy_geometry(src/JAVA_DIR/file)
         if name.startswith("unicorn"): add_horn(bones,name)
         else:
-            add_wings(bones, structural_scale=0.25, root_spread=args.wing_root_spread,
+            add_wings(bones, structural_scale=0.55, root_spread=args.wing_root_spread,
                       root_height_offset=args.wing_root_height_offset)
             shift_inner_feathers_outward(bones, args.inner_feather_clearance_offset)
             shift_covert_01_outward(bones, args.covert_01_clearance_offset)
@@ -641,6 +640,23 @@ def main():
         "shared_geometry":{"unicorn_white":"unicorn_small","unicorn_black":"unicorn_small",
             "pegasus_white":"pegasus_medium","pegasus_black":"pegasus_medium"},
         "status":"local_only_non_redistributable_composites"},indent=2),encoding="utf-8")
+    production = ROOT/"production-addon"
+    wing_overlay = geo_document("pegasus_wings", built["pegasus_medium"][0], built["pegasus_medium"][1])
+    geometry = wing_overlay["minecraft:geometry"][0]
+    geometry["bones"] = [
+        {"name": row["name"], "pivot": row["pivot"]} if row["name"] == "body" else row
+        for row in geometry["bones"] if row["name"] == "body" or row["name"].startswith("wing_")
+    ]
+    authored = production/"src/main/geometry"
+    authored.mkdir(parents=True, exist_ok=True)
+    (authored/"pegasus_wings.geo.json").write_text(json.dumps(wing_overlay,indent=2)+"\n",encoding="utf-8")
+    resources = production/"src/main/resources/assets/mythicequineproduction"
+    (resources/"geo").mkdir(parents=True, exist_ok=True)
+    (resources/"textures").mkdir(parents=True, exist_ok=True)
+    (resources/"geo/mythic_horn.geo.json").write_text(json.dumps(horn_overlay,indent=2)+"\n",encoding="utf-8")
+    (resources/"textures/neutral_diagnostic.png").write_bytes((ROOT/"local_development/textures/neutral_diagnostic.png").read_bytes())
+    if args.models_only:
+        return
     render_root=ROOT/"renders"
     renders=[]
     blender_scenes=[]
