@@ -228,10 +228,22 @@ COVERTS = [
     (8.25,1,2,2.75,.625,5,13),(10.5,1.125,2.25,3,.625,5.5,16),(13,1,2.75,3,.625,5.5,20),
     (15.5,.875,3.25,2.875,.625,5.25,24),(18,.75,3.75,2.75,.5625,5,30),
     (21,.625,4.25,2.5,.5625,4.5,39),(24,.5,4.75,2.25,.5,4,48)]
+# Short overlapping scapular feathers cover the socket and upper arm.
+MANTLE_COVERTS = [
+    (-1.4, .65, -.8, 2.0, .75, 4.2, 8),
+    (.25, .78, -.55, 2.15, .75, 5.15, 12),
+    (1.9, .9, -.3, 2.3, .75, 5.65, 16),
+    (3.6, .92, 0, 2.45, .75, 5.9, 18),
+    (5.35, .98, .4, 2.55, .75, 5.9, 20),
+    (7.15, 1.0, .8, 2.55, .75, 5.65, 22),
+    (9.0, 1.12, 1.2, 2.55, .75, 5.25, 24),
+    (10.85, 1.15, 1.65, 2.45, .75, 4.8, 26),
+]
 
 
 def add_wings(bones: dict[str, Bone], body_bone="body", structural_scale: float = 1.0,
-              root_spread: float = 0.0, root_height_offset: float = 0.0) -> None:
+              root_spread: float = 0.0, root_height_offset: float = 0.0,
+              mantle_coverts: bool = False) -> None:
     if not 0 < structural_scale <= 1:
         raise ValueError("structural_scale must be in (0, 1]")
     if root_spread < 0:
@@ -273,30 +285,34 @@ def add_wings(bones: dict[str, Bone], body_bone="body", structural_scale: float 
             # Keep each segment's length, pivot, and center while reducing its
             # cross-section. Narrow support ribs expose the feather fan instead
             # of reading as five oversized cuboid bars.
-            scaled_h = round(h * structural_scale * 16) / 16
-            scaled_l = round(l * structural_scale * 16) / 16
+            rib_scale = max(structural_scale, .55) if mantle_coverts and name == "scapula_cap" else structural_scale
+            scaled_h = round(h * rib_scale * 16) / 16
+            scaled_l = round(l * rib_scale * 16) / 16
             y += (h - scaled_h) / 2
             z += (l - scaled_l) / 2
             h, l = scaled_h, scaled_l
             gx = anchor_x + x if sign > 0 else anchor_x - x - w
             add_cube(bones, f"wing_{side}_{name}", bone.name,
                      [gx, dorsal_y+y, anchor_z+z], [w,h,l], bone.pivot, source="original_addition")
-        categories = [("secondary", SECONDARIES, shoulder, "shoulder"),
-                      ("primary", PRIMARIES, wrist, "wrist"),
-                      ("covert", COVERTS, shoulder, "shoulder")]
-        for cat, rows, parent, _ in categories:
+        categories = [("secondary", SECONDARIES, shoulder),
+                      ("primary", PRIMARIES, wrist),
+                      ("covert", COVERTS, shoulder)]
+        if mantle_coverts:
+            categories.append(("mantle", MANTLE_COVERTS, shoulder))
+        for cat, rows, parent in categories:
             for i,(x,y,z,w,t,length,ry) in enumerate(rows,1):
                 # Secondaries/covers switch to the elbow or wrist at the anatomical joints.
                 bone_parent = parent
                 if cat == "secondary" and i >= 5: bone_parent = elbow
                 if cat == "covert" and 5 <= i <= 7: bone_parent = elbow
                 if cat == "covert" and i >= 8: bone_parent = wrist
+                if cat == "mantle" and i >= 7: bone_parent = elbow
                 gx = anchor_x + x if sign > 0 else anchor_x - x
                 pivot = [gx, dorsal_y+y, anchor_z+z]
                 bname = f"wing_{side}_{cat}_{i:02d}"
                 rot = [2, ry if sign > 0 else -ry, 0] if cat == "primary" else ([3, ry if sign > 0 else -ry, 0] if cat == "secondary" else [8, ry if sign > 0 else -ry, 0])
                 feather_bone = add_bone(bones, bname, bone_parent.name, pivot, rot)
-                feather_bone.cubes.extend(feather_segments(bname, bname, pivot, w,t,length,cat=="covert",ry if sign>0 else -ry,rot[0]))
+                feather_bone.cubes.extend(feather_segments(bname, bname, pivot, w,t,length,cat in {"covert", "mantle"},ry if sign>0 else -ry,rot[0]))
         # Optional tip locator makes the 27-unit span inspectable without visible geometry.
         add_bone(bones, f"wing_{side}_tip_locator", wrist.name,
                  [anchor_x+sign*27, dorsal_y+.5, anchor_z+6])
@@ -311,9 +327,7 @@ def shift_inner_feathers_outward(bones: dict[str, Bone], distance: float) -> int
 
     The wing roots remain anchored to the body. Only secondary/covert rows 01–04
     move; their pivots and cubes move together so their articulation is preserved.
-    The 4.5-unit default was selected from the 224-frame Icy Andalusian gear SAT
-    trial, where it removes every saddle contact and all armor contacts except the
-    two intentional wing-root/body attachments.
+    The scapular mantle stays in place over the attachment.
     """
     if distance < 0:
         raise ValueError("inner feather clearance offset must be non-negative")
@@ -406,24 +420,24 @@ def horn_overlay_document(bones: dict[str, Bone]) -> dict[str, Any]:
     head = bones["head2"]
     horn = bones["horn_root"]
     root = Bone("root", None, [0.0, 0.0, 0.0])
-    # GeckoLib geometry uses Bedrock's Y-up vertex convention while Icy's
-    # ModelPart head transform uses Minecraft's Y-down convention. Rebase into
-    # the attached head's local frame and mirror Y plus X/Z Euler handedness.
+    # Icy supplies the Y-down head matrix. GeckoLib 4's BakedModelFactory
+    # negates X positions and X/Y rotations when reading Geo JSON. Encode
+    # those inverses here so the baked horn matches the offline head-space fit.
     local_horn = Bone("horn_root", "root",
-                      [horn.pivot[0] - head.pivot[0],
+                      [head.pivot[0] - horn.pivot[0],
                        -(horn.pivot[1] - head.pivot[1]),
                        horn.pivot[2] - head.pivot[2]],
-                      [-horn.rotation[0], horn.rotation[1], -horn.rotation[2]])
+                      [horn.rotation[0], -horn.rotation[1], -horn.rotation[2]])
     root.children.append(local_horn.name)
     local_cubes = [Cube(c.name, local_horn.name,
-                        [c.origin[0] - head.pivot[0],
+                        [head.pivot[0] - c.origin[0] - c.size[0],
                          -(c.origin[1] - head.pivot[1]) - c.size[1],
                          c.origin[2] - head.pivot[2]],
                         list(c.size),
-                        [c.pivot[0] - head.pivot[0],
+                        [head.pivot[0] - c.pivot[0],
                          -(c.pivot[1] - head.pivot[1]),
                          c.pivot[2] - head.pivot[2]],
-                        [-c.rotation[0], c.rotation[1], -c.rotation[2]],
+                        [c.rotation[0], -c.rotation[1], -c.rotation[2]],
                         c.inflate, list(c.uv), c.source)
                    for c in horn.cubes]
     return geo_document("unicorn_horn", {root.name: root, local_horn.name: local_horn}, local_cubes)
@@ -594,8 +608,8 @@ def main():
         bones,cubes=parse_icy_geometry(src/JAVA_DIR/file)
         if name.startswith("unicorn"): add_horn(bones,name)
         else:
-            add_wings(bones, structural_scale=0.55, root_spread=args.wing_root_spread,
-                      root_height_offset=args.wing_root_height_offset)
+            add_wings(bones, structural_scale=0.35, root_spread=args.wing_root_spread,
+                      root_height_offset=args.wing_root_height_offset, mantle_coverts=True)
             shift_inner_feathers_outward(bones, args.inner_feather_clearance_offset)
             shift_covert_01_outward(bones, args.covert_01_clearance_offset)
         cubes=all_cubes(bones)

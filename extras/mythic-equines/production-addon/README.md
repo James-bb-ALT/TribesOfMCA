@@ -25,6 +25,15 @@ horse models and Icy source checkout are only needed to regenerate or audit
 the model. Keep combined Icy assets local as specified in
 [THIRD_PARTY_ASSETS.md](../THIRD_PARTY_ASSETS.md).
 
+## 0.1.2-local
+
+- Added eight short covert feathers on each wing, from the Andalusian's flank
+  to the elbow. Reduced the exposed support ribs beneath the coverts.
+- Keeps the compact unicorn shape and accounts for GeckoLib's rotation and
+  position conventions when exporting the horn for Icy's renderer.
+
+[Wing-root review and Optimized FPS validation](../reports/final/WING_ROOT_AND_OPTIMIZED_FPS_20261204.md).
+
 ## 0.1.1-local
 
 - Rebuilt the wing roots and reduced the gap at the inner feathers. The folded
