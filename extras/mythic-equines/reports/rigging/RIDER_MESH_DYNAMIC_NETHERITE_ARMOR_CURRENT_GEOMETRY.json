@@ -1,0 +1,329 @@
+{
+  "status": "PASS_ZERO_RIDER_MESH_OBB_CONTACTS",
+  "run": "netherite_mounted_flap_current_geometry",
+  "scenario": "Mounted rider wearing full netherite armor during the 21-frame temporary Pegasus flap sequence",
+  "engine": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "icy_better_horses": "2.1.8",
+    "geckolib": "4.8.6",
+    "java": "17"
+  },
+  "method": "Isolated Forge runClient harness applies each temporary sequence frame directly to the live wing ModelParts. RenderPlayerEvent.Post captures transformed rider ModelPart cube corners; the horse renderer transforms live wing cube corners; 15-axis OBB SAT runs during the same render tick.",
+  "sequence": {
+    "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\validation\\temporary_animations\\pegasus_flap.json",
+    "name": "pegasus_flap",
+    "sha256": "bd85ee6bdfa6024f17d199ecae7237ffa745388355a0303896d8fb81d1e20c67",
+    "duration_seconds": 1.0,
+    "sample_interval_seconds": 0.05,
+    "frame_count": 21,
+    "status": "TEMPORARY_APPROXIMATION_NOT_ENGINE_VALIDATED"
+  },
+  "geometry": {
+    "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+    "sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c"
+  },
+  "runclient_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\latest.log",
+  "runclient_log_sha256": "fa769a1eeb73652241aded31f82cbc3f35f8802a50634af10795db9fd466a930",
+  "audit": {
+    "expected_samples": 21,
+    "actual_samples": 21,
+    "pair_hits": 0,
+    "armor_pair_hits": 0,
+    "zero_hit_frames": 21,
+    "rider_cuboids_per_sample": [
+      12
+    ],
+    "armor_cuboids_per_sample": [
+      10
+    ],
+    "armor_present_in_every_frame": true,
+    "wing_cuboids_per_sample": [
+      146
+    ],
+    "sample_age_ticks": [
+      0
+    ],
+    "hit_count_definition": "Wing-cube/player-body-cube and wing-cube/visible-armor-cube OBB intersections; rider base and clothing cubes are independently counted."
+  },
+  "limitations": [
+    "This sequence is a temporary pose approximation driven through the validation overlay, not a production GeckoLib animation hookup.",
+    "Full netherite rider armor was present during all samples; other armor models/finishes were not tested.",
+    "The result applies to the geometry hash and Icy Andalusian mount/tack setup recorded above; this temporary sequence does not validate packaged production animation interpolation."
+  ],
+  "frames": [
+    {
+      "frame": 0,
+      "time_ms": 0,
+      "horse_id": 229,
+      "game_time": 24202,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 1,
+      "time_ms": 50,
+      "horse_id": 229,
+      "game_time": 24203,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 2,
+      "time_ms": 100,
+      "horse_id": 229,
+      "game_time": 24204,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 3,
+      "time_ms": 150,
+      "horse_id": 229,
+      "game_time": 24205,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 4,
+      "time_ms": 200,
+      "horse_id": 229,
+      "game_time": 24206,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 5,
+      "time_ms": 250,
+      "horse_id": 229,
+      "game_time": 24207,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 6,
+      "time_ms": 300,
+      "horse_id": 229,
+      "game_time": 24208,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 7,
+      "time_ms": 350,
+      "horse_id": 229,
+      "game_time": 24209,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 8,
+      "time_ms": 400,
+      "horse_id": 229,
+      "game_time": 24210,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 9,
+      "time_ms": 450,
+      "horse_id": 229,
+      "game_time": 24211,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 10,
+      "time_ms": 500,
+      "horse_id": 229,
+      "game_time": 24212,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 11,
+      "time_ms": 550,
+      "horse_id": 229,
+      "game_time": 24213,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 12,
+      "time_ms": 600,
+      "horse_id": 229,
+      "game_time": 24214,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 13,
+      "time_ms": 650,
+      "horse_id": 229,
+      "game_time": 24215,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 14,
+      "time_ms": 700,
+      "horse_id": 229,
+      "game_time": 24216,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 15,
+      "time_ms": 750,
+      "horse_id": 229,
+      "game_time": 24217,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 16,
+      "time_ms": 800,
+      "horse_id": 229,
+      "game_time": 24218,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 17,
+      "time_ms": 850,
+      "horse_id": 229,
+      "game_time": 24219,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 18,
+      "time_ms": 900,
+      "horse_id": 229,
+      "game_time": 24220,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 19,
+      "time_ms": 950,
+      "horse_id": 229,
+      "game_time": 24221,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    },
+    {
+      "frame": 20,
+      "time_ms": 1000,
+      "horse_id": 229,
+      "game_time": 24222,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "suite": "WorldgenReworkRegressionSuite",
+  "totalTests": 7,
+  "passedTests": 7,
+  "failedTests": 0,
+  "tests": [
+    {
+      "id": "REG-JAVA-01",
+      "name": "RegionalCulturePolicy 5x5 aggregation ignores river COAST bias and subterranean cave biomes",
+      "status": "PASS",
+      "passed": true,
+      "metrics": {
+        "caveExcludedClimate": "FOREST",
+        "riverRegionClimate": "TEMPERATE",
+        "coastalLandClimate": "COAST"
+      },
+      "notes": "Rivers inside temperate regions no longer trigger COAST piracy; cave samples are filtered."
+    },
+    {
+      "id": "REG-JAVA-02",
+      "name": "CompatCompositionPlanner strictly suppresses duplicate bounty/waystone/totem structures",
+      "status": "PASS",
+      "passed": true,
+      "metrics": {
+        "bountyDup": 0,
+        "waystoneDup": 0,
+        "totemDup": 0
+      },
+      "notes": "Passing real native structure flags eliminates duplicate bounty posts, waystones, and totems."
+    },
+    {
+      "id": "REG-JAVA-03",
+      "name": "66 cultural compat entries active with tightened MONUMENT/TOWER_FORT foundation caps",
+      "status": "PASS",
+      "passed": true,
+      "metrics": {
+        "totalCompatEntries": 66,
+        "monumentMaxFoundation": 3,
+        "towerFortMaxFoundation": 3
+      },
+      "notes": "Tightened foundation caps prevent 4-6 block pedestals on monuments and towers."
+    },
+    {
+      "id": "REG-JAVA-04",
+      "name": "Steep 5-block terrain pedestal is REJECTED by reworked MONUMENT validator",
+      "status": "PASS",
+      "passed": true,
+      "metrics": {
+        "validatorValid": false,
+        "monumentCap": 3,
+        "maxExposedFoundation": 4
+      },
+      "notes": "Cliff-edge placement producing a 5-block cobble pedestal is now rejected instead of accepted."
+    },
+    {
+      "id": "REG-JAVA-05",
+      "name": "Dynamic WalledVillageZone sizing encloses core buildings with margin",
+      "status": "PASS",
+      "passed": true,
+      "metrics": {
+        "coreCornerDist": 0.8867732287057165,
+        "dynamicRz": 58,
+        "dynamicRx": 60
+      },
+      "notes": "Core lots placed first expand (rx, rz) with +8 margin before wall construction."
+    },
+    {
+      "id": "REG-JAVA-06",
+      "name": "All 6 cultures produce feasible composition & population capacity plans",
+      "status": "PASS",
+      "passed": true,
+      "metrics": {
+        "allFeasible": true,
+        "culturesTested": 6
+      },
+      "notes": "Population and housing capacity stay balanced across all civilizations."
+    },
+    {
+      "id": "REG-JAVA-07",
+      "name": "Repeated planning passes produce identical cryptographic digests",
+      "status": "PASS",
+      "passed": true,
+      "metrics": {
+        "digestPass1": "a3c8a3864103cbd30fb184b60b524b97ab578462023e2bde2353343a8cc20c6f",
+        "digestPass2": "a3c8a3864103cbd30fb184b60b524b97ab578462023e2bde2353343a8cc20c6f"
+      },
+      "notes": "Planning pipeline arithmetic is 100% deterministic."
+    }
+  ]
+}

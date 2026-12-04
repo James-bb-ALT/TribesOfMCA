@@ -1,0 +1,80 @@
+{
+  "templateId": "tribesofmca:modular/maya/catalog_copper_golem_workshop",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/catalog_copper_golem_workshop.nbt",
+  "sha256": "26fa277f89cb90422838241d81ed697175a925a2fb0ccbf276430117d63ff5cd",
+  "culture": "maya",
+  "name": "catalog_copper_golem_workshop",
+  "origin": "compat_catalog_66",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 11,
+  "height": 9,
+  "depth": 11,
+  "nonAirBlocks": 357,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "tribesofmca:palm_thatch_roof(121); tribesofmca:limestone_bricks(91); tribesofmca:white_stucco(87); tribesofmca:limestone_block(30); tribesofmca:limestone_column(6); minecraft:oxidized_copper(5); minecraft:chain(4); minecraft:carved_pumpkin(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 2,
+    "lighting": 1,
+    "storage": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "friendsandfoes"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/catalog_copper_golem_workshop",
+    "dimensions": [
+      11,
+      9,
+      11
+    ],
+    "nonAirCount": 357,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 6,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "5 disconnected component(s): [{'size': 33, 'minY': 8, 'sample': [4, 8, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 25, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 1], 'block': 'minecraft:lantern'}, {'size': 11, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:palm_thatch_roof'}]",
+        "count": 5
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_copper_golem_workshop_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

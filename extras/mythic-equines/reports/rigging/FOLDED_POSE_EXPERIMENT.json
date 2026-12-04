@@ -1,0 +1,336 @@
+{
+  "geometry": "C:\\Users\\victo\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+  "sha256": "495a54234de0d1f67fadbf8659e893e57161056681767154b47c1f17ca30bdd5",
+  "scenes": [
+    "folded_previous_forward_sweep",
+    "folded_side_drape_current",
+    "folded_side_drape_tighter"
+  ],
+  "views_each": 7,
+  "poses": {
+    "folded_previous_forward_sweep": {
+      "wing_l_shoulder": [
+        -5,
+        72,
+        -45
+      ],
+      "wing_l_elbow": [
+        0,
+        18,
+        -20.25
+      ],
+      "wing_l_wrist": [
+        5,
+        -6,
+        15.75
+      ],
+      "wing_r_shoulder": [
+        -5,
+        -72,
+        45
+      ],
+      "wing_r_elbow": [
+        0,
+        -18,
+        20.25
+      ],
+      "wing_r_wrist": [
+        5,
+        6,
+        -15.75
+      ]
+    },
+    "folded_side_drape_current": {
+      "wing_l_shoulder": [
+        -5,
+        0,
+        -65
+      ],
+      "wing_l_elbow": [
+        0,
+        0,
+        -15
+      ],
+      "wing_l_wrist": [
+        5,
+        0,
+        -10
+      ],
+      "wing_r_shoulder": [
+        -5,
+        0,
+        65
+      ],
+      "wing_r_elbow": [
+        0,
+        0,
+        15
+      ],
+      "wing_r_wrist": [
+        5,
+        0,
+        10
+      ]
+    },
+    "folded_side_drape_tighter": {
+      "wing_l_shoulder": [
+        -5,
+        0,
+        -45
+      ],
+      "wing_l_elbow": [
+        0,
+        0,
+        -25
+      ],
+      "wing_l_wrist": [
+        5,
+        0,
+        -20
+      ],
+      "wing_r_shoulder": [
+        -5,
+        0,
+        45
+      ],
+      "wing_r_elbow": [
+        0,
+        0,
+        25
+      ],
+      "wing_r_wrist": [
+        5,
+        0,
+        20
+      ]
+    }
+  },
+  "collision_audit": {
+    "folded_previous_forward_sweep": {
+      "counts": {
+        "wing_vs_original": 2,
+        "cross_wing": 0,
+        "same_wing_review": 242,
+        "wing_internal": 0
+      },
+      "example_pairs": {
+        "wing_vs_original": [
+          [
+            "body_0",
+            "wing_l_shoulder_0"
+          ],
+          [
+            "body_0",
+            "wing_r_shoulder_0"
+          ]
+        ],
+        "cross_wing": [],
+        "same_wing_review": [
+          [
+            "wing_l_shoulder_0",
+            "wing_l_shoulder_1"
+          ],
+          [
+            "wing_l_shoulder_0",
+            "wing_l_covert_01_0"
+          ],
+          [
+            "wing_l_shoulder_1",
+            "wing_l_covert_02_0"
+          ],
+          [
+            "wing_l_shoulder_1",
+            "wing_l_covert_03_0"
+          ],
+          [
+            "wing_l_shoulder_1",
+            "wing_l_covert_04_0"
+          ],
+          [
+            "wing_l_elbow_0",
+            "wing_l_covert_04_0"
+          ],
+          [
+            "wing_l_elbow_0",
+            "wing_l_covert_05_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_05_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_06_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_07_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_08_0"
+          ],
+          [
+            "wing_l_wrist_0",
+            "wing_l_covert_07_0"
+          ]
+        ],
+        "wing_internal": []
+      }
+    },
+    "folded_side_drape_current": {
+      "counts": {
+        "wing_vs_original": 4,
+        "cross_wing": 0,
+        "same_wing_review": 216,
+        "wing_internal": 0
+      },
+      "example_pairs": {
+        "wing_vs_original": [
+          [
+            "body_0",
+            "wing_l_shoulder_0"
+          ],
+          [
+            "body_0",
+            "wing_l_secondary_01_0"
+          ],
+          [
+            "body_0",
+            "wing_r_shoulder_0"
+          ],
+          [
+            "body_0",
+            "wing_r_secondary_01_0"
+          ]
+        ],
+        "cross_wing": [],
+        "same_wing_review": [
+          [
+            "wing_l_shoulder_0",
+            "wing_l_shoulder_1"
+          ],
+          [
+            "wing_l_shoulder_0",
+            "wing_l_covert_01_0"
+          ],
+          [
+            "wing_l_shoulder_1",
+            "wing_l_covert_02_0"
+          ],
+          [
+            "wing_l_shoulder_1",
+            "wing_l_covert_03_0"
+          ],
+          [
+            "wing_l_elbow_0",
+            "wing_l_covert_03_0"
+          ],
+          [
+            "wing_l_elbow_0",
+            "wing_l_covert_04_0"
+          ],
+          [
+            "wing_l_elbow_0",
+            "wing_l_covert_05_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_04_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_05_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_06_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_07_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_08_0"
+          ]
+        ],
+        "wing_internal": []
+      }
+    },
+    "folded_side_drape_tighter": {
+      "counts": {
+        "wing_vs_original": 2,
+        "cross_wing": 0,
+        "same_wing_review": 218,
+        "wing_internal": 0
+      },
+      "example_pairs": {
+        "wing_vs_original": [
+          [
+            "body_0",
+            "wing_l_shoulder_0"
+          ],
+          [
+            "body_0",
+            "wing_r_shoulder_0"
+          ]
+        ],
+        "cross_wing": [],
+        "same_wing_review": [
+          [
+            "wing_l_shoulder_0",
+            "wing_l_shoulder_1"
+          ],
+          [
+            "wing_l_shoulder_0",
+            "wing_l_covert_01_0"
+          ],
+          [
+            "wing_l_shoulder_1",
+            "wing_l_covert_02_0"
+          ],
+          [
+            "wing_l_shoulder_1",
+            "wing_l_covert_03_0"
+          ],
+          [
+            "wing_l_shoulder_1",
+            "wing_l_covert_04_0"
+          ],
+          [
+            "wing_l_elbow_0",
+            "wing_l_covert_03_0"
+          ],
+          [
+            "wing_l_elbow_0",
+            "wing_l_covert_04_0"
+          ],
+          [
+            "wing_l_elbow_0",
+            "wing_l_covert_05_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_04_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_05_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_06_0"
+          ],
+          [
+            "wing_l_elbow_1",
+            "wing_l_covert_07_0"
+          ]
+        ],
+        "wing_internal": []
+      }
+    }
+  },
+  "spec": "C:\\Users\\victo\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\validation\\pose_experiment_render_spec.json",
+  "note": "Static diagnostic comparison; SAT detects cuboid contact candidates, not visual severity."
+}

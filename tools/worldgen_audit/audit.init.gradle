@@ -1,0 +1,45 @@
+allprojects {
+    afterEvaluate { p ->
+        if (p.path == ':') {
+            p.sourceSets.create('worldgenAuditSim') {
+                java.srcDir p.file('tools/worldgen_audit/sim/java')
+                compileClasspath += p.sourceSets.main.compileClasspath + p.sourceSets.main.output
+                runtimeClasspath += p.sourceSets.main.runtimeClasspath + p.sourceSets.main.output
+            }
+            p.tasks.register('runWorldgenMassSim', JavaExec) {
+                group = 'verification'
+                description = 'Runs Tribes Mass Worldgen Procedural Simulation Audit'
+                dependsOn p.tasks.named('worldgenAuditSimClasses')
+                classpath = p.sourceSets.worldgenAuditSim.runtimeClasspath
+                mainClass = 'audit.WorldgenMassSimAudit'
+                jvmArgs '-ea', '-Xmx2G'
+            }
+            p.tasks.register('runWorldgenAuditRegressions', JavaExec) {
+                group = 'verification'
+                description = 'Runs Tribes Worldgen Audit Diagnostic Regressions'
+                dependsOn p.tasks.named('worldgenAuditSimClasses')
+                classpath = p.sourceSets.worldgenAuditSim.runtimeClasspath
+                mainClass = 'audit.WorldgenAuditRegressionSuite'
+                jvmArgs '-ea', '-Xmx1G'
+            }
+            p.tasks.register('runWorldgenReworkMassSim', JavaExec) {
+                group = 'verification'
+                description = 'Runs Reworked Tribes Mass Worldgen Procedural Simulation'
+                dependsOn p.tasks.named('worldgenAuditSimClasses')
+                classpath = p.sourceSets.worldgenAuditSim.runtimeClasspath
+                mainClass = 'audit.WorldgenMassSimAudit'
+                systemProperty 'worldgen.audit.outDir', 'validation/worldgen_rework/simulation_runs'
+                systemProperty 'worldgen.rework.mode', 'true'
+                jvmArgs '-ea', '-Xmx2G'
+            }
+            p.tasks.register('runWorldgenReworkRegressions', JavaExec) {
+                group = 'verification'
+                description = 'Runs Post-Rework Tribes Worldgen Regression Suite'
+                dependsOn p.tasks.named('worldgenAuditSimClasses')
+                classpath = p.sourceSets.worldgenAuditSim.runtimeClasspath
+                mainClass = 'audit.WorldgenReworkRegressionSuite'
+                jvmArgs '-ea', '-Xmx1G'
+            }
+        }
+    }
+}

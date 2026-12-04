@@ -1,0 +1,15 @@
+allprojects {
+ afterEvaluate { p ->
+  p.sourceSets.create('qa2400') {
+   java.srcDir p.file('tools/qa2400/java')
+   resources.srcDir p.file('tools/qa2400/resources')
+   compileClasspath += p.sourceSets.main.compileClasspath + p.sourceSets.main.output
+  }
+  p.tasks.register('qa2400Jar', Jar) {
+   from p.sourceSets.qa2400.output
+   archiveBaseName = 'qa2400-village-probe'
+   archiveVersion = '1.0'
+  }
+  p.reobf { qa2400Jar {} }
+ }
+}

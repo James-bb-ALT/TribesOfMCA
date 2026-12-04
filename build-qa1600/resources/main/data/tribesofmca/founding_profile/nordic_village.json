@@ -1,0 +1,35 @@
+{
+  "schema": "townstead:founding_profile/v1",
+  "name": "Aldeia Nórdicos (Era Viking)",
+  "culture": "tribesofmca:nordic",
+  "weight": 1,
+  "spawn_bias": {
+    "default": 0.3,
+    "biomes": {
+      "minecraft:snowy_taiga": 28,
+      "minecraft:taiga": 21,
+      "minecraft:old_growth_pine_taiga": 18,
+      "minecraft:old_growth_spruce_taiga": 21,
+      "minecraft:snowy_plains": 25,
+      "minecraft:grove": 22,
+      "minecraft:snowy_slopes": 19,
+      "minecraft:ice_spikes": 12,
+      "minecraft:stony_peaks": 5,
+      "minecraft:windswept_forest": 7
+    },
+    "biome_tags": {
+      "#minecraft:is_taiga": 15,
+      "#minecraft:is_mountain": 7,
+      "#tribesofmca:climate_nordic": 18
+    },
+    "dimensions": {
+      "minecraft:the_nether": 0,
+      "minecraft:the_end": 0
+    }
+  },
+  "population": {
+    "strategy": "townstead:cultural_affinity",
+    "outsider_baseline": 0.12,
+    "adjustments": []
+  }
+}

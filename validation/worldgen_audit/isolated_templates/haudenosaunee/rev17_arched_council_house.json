@@ -1,0 +1,79 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/rev17_arched_council_house",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/rev17_arched_council_house.nbt",
+  "sha256": "d0b3ca9b9b29d5925ae8206aa674cb14c361cb112d9d0609a3255b045e62aa7a",
+  "culture": "haudenosaunee",
+  "name": "rev17_arched_council_house",
+  "origin": "hydrogen_rev17_active",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 15,
+  "height": 11,
+  "depth": 19,
+  "nonAirBlocks": 645,
+  "uniqueBlockTypes": 26,
+  "minNonAirY": 2,
+  "maxNonAirY": 10,
+  "topMaterials": "minecraft:packed_mud(155); tribesofmca:bark_wall(119); tribesofmca:bark_roof_slope_67(60); tribesofmca:bark_roof_slope_45(60); tribesofmca:bound_wooden_beam(41); tribesofmca:bent_wooden_beam(40); minecraft:coarse_dirt(39); tribesofmca:bark_roof(30)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1,
+    "workstations_or_markers": 2,
+    "lighting": 2
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "HaudenosauneeSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/rev17_arched_council_house",
+    "dimensions": [
+      15,
+      11,
+      19
+    ],
+    "nonAirCount": 645,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [7, 7, 1], 'block': 'tribesofmca:bark_roof_end'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_arched_council_house_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

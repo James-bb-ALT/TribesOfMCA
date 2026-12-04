@@ -1,0 +1,87 @@
+{
+  "templatesTotal": 337,
+  "templatesInspected": 337,
+  "templatesWithDefects": 155,
+  "templatesFlatWorldCrossChecked": 12,
+  "flatWorldScreenshots1920x1080": 24,
+  "worldgensIdentified": 22,
+  "worldgensTestedLive": 6,
+  "naturalMatrixRuns": 12,
+  "civilizations": [
+    "guarani",
+    "haudenosaunee",
+    "hausa",
+    "maya",
+    "nordic",
+    "pirates"
+  ],
+  "simulatedSettlements": 720,
+  "simulatedStageBoards": 12,
+  "simulated11ModeRenderedSettlements": 24,
+  "naturalSettlementsLocated": 40,
+  "naturalSettlementsDeepAudited": 15,
+  "naturalStructuresAudited": 142,
+  "liveNavigationTests": 98,
+  "liveNavigationReachable": 0,
+  "realNaturalScreenshots1920x1080": 81,
+  "hybridComparisonBoards": 9,
+  "realDefectCloseups": 10,
+  "functionalIntegrationsAudited": 7,
+  "regressionChecksReproduced": "14/14",
+  "defectsConfirmed": 16,
+  "rootCausesConfirmed": 6,
+  "blockedItems": [
+    {
+      "id": "biomesoplenty",
+      "reason": "Declared in climate_*.json tags and TerrainBiomeCompatTest; JAR not present in local modpack/QA stack -> live MC BLOCKED."
+    },
+    {
+      "id": "byg",
+      "reason": "Declared in climate_*.json tags and TerrainBiomeCompatTest; JAR not present -> live MC BLOCKED."
+    },
+    {
+      "id": "biomeswevegone",
+      "reason": "Declared in climate_*.json tags and TerrainBiomeCompatTest; JAR not present -> live MC BLOCKED."
+    },
+    {
+      "id": "wwoo",
+      "reason": "Not referenced in tags, code, or modpack; JAR absent."
+    },
+    {
+      "id": "natures_spirit",
+      "reason": "Declared in climate_*.json tags & TerrainBiomeCompatTest; JAR absent -> live MC BLOCKED."
+    },
+    {
+      "id": "atmospheric",
+      "reason": "Declared in climate_maya/hausa tags & TerrainBiomeCompatTest; JAR absent -> live MC BLOCKED."
+    },
+    {
+      "id": "autumnity",
+      "reason": "Declared in climate_haudenosaunee tag & TerrainBiomeCompatTest; JAR absent -> live MC BLOCKED."
+    },
+    {
+      "id": "environmental",
+      "reason": "Declared in climate_guarani tag & TerrainBiomeCompatTest; JAR absent -> live MC BLOCKED."
+    },
+    {
+      "id": "ecologics",
+      "reason": "Declared in climate_pirates tag & TerrainBiomeCompatTest; JAR absent -> live MC BLOCKED."
+    },
+    {
+      "id": "ctov",
+      "reason": "Referenced in qa2100/run.py pattern & docs; shares minecraft:villages exclusion zone."
+    },
+    {
+      "id": "towns_and_towers",
+      "reason": "Disabled in Optimized fps profile due to separate datapack crash noted in validation/village_generation/README.md."
+    },
+    {
+      "id": "vampirism",
+      "reason": "Vampirism-1.20.1-1.10.17.jar.disabled in Modrinth profile; static/isolated NBT audited only"
+    },
+    {
+      "id": "croptopia",
+      "reason": "No local Croptopia JAR installed; static/isolated NBT & simulated audited only"
+    }
+  ]
+}

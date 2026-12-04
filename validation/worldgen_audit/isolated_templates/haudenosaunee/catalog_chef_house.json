@@ -1,0 +1,74 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/catalog_chef_house",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/catalog_chef_house.nbt",
+  "sha256": "bf2dcbc8cd26abd46d6c7de72f13d6c40e95cdeb80815f1a7bf563d05f728ea0",
+  "culture": "haudenosaunee",
+  "name": "catalog_chef_house",
+  "origin": "compat_catalog_66",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 13,
+  "height": 10,
+  "depth": 15,
+  "nonAirBlocks": 582,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 7,
+  "topMaterials": "tribesofmca:bark_roof(195); minecraft:spruce_planks(165); tribesofmca:bark_panel(134); minecraft:stripped_dark_oak_log(30); minecraft:coarse_dirt(30); minecraft:dark_oak_planks(7); minecraft:chain(6); tribesofmca:seat(4)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 3,
+    "storage": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "chefsdelight",
+    "farmersdelight"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/catalog_chef_house",
+    "dimensions": [
+      13,
+      10,
+      15
+    ],
+    "nonAirCount": 582,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 6,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/catalog_chef_house_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

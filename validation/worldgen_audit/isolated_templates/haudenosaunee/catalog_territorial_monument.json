@@ -1,0 +1,71 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/catalog_territorial_monument",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/catalog_territorial_monument.nbt",
+  "sha256": "c25608e4d883a75efa9495dbbd6c09d56baa84addbe9e538758c93e4a3869ece",
+  "culture": "haudenosaunee",
+  "name": "catalog_territorial_monument",
+  "origin": "compat_catalog_66",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 7,
+  "height": 7,
+  "depth": 7,
+  "nonAirBlocks": 63,
+  "uniqueBlockTypes": 7,
+  "minNonAirY": 0,
+  "maxNonAirY": 3,
+  "topMaterials": "minecraft:coarse_dirt(25); minecraft:spruce_planks(24); minecraft:stripped_dark_oak_log(8); tribesofmca:seat(2); minecraft:lantern(2); minecraft:polished_andesite(1); minecraft:chiseled_stone_bricks(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "vampirism"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/catalog_territorial_monument",
+    "dimensions": [
+      7,
+      7,
+      7
+    ],
+    "nonAirCount": 63,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/catalog_territorial_monument_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X3",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

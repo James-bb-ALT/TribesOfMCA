@@ -1,0 +1,92 @@
+{
+  "templateId": "tribesofmca:modular/nordic/timber_longhouse_medium",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/timber_longhouse_medium.nbt",
+  "sha256": "5cae83c2bb32048813b0d30c6300d1677a40c212f2c604eba63d098029b430ea",
+  "culture": "nordic",
+  "name": "timber_longhouse_medium",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 19,
+  "height": 17,
+  "depth": 29,
+  "nonAirBlocks": 2501,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 16,
+  "topMaterials": "minecraft:coarse_dirt(1436); minecraft:spruce_planks(350); minecraft:dark_oak_planks(236); minecraft:mossy_cobblestone(193); minecraft:spruce_log(134); minecraft:stripped_spruce_log(93); minecraft:gravel(24); minecraft:spruce_fence(19)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 9,
+      "y": 3,
+      "z": 6,
+      "block": "minecraft:spruce_door"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 6,
+      "block": "minecraft:spruce_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/nordic/timber_longhouse_medium_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/timber_longhouse_medium",
+    "dimensions": [
+      19,
+      17,
+      29
+    ],
+    "nonAirCount": 2501,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 4,
+    "componentCount": 5,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "4 disconnected component(s): [{'size': 1, 'minY': 16, 'sample': [8, 16, 5], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [8, 16, 23], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [10, 16, 5], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [10, 16, 23], 'block': 'minecraft:spruce_log'}]",
+        "count": 4
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/timber_longhouse_medium_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

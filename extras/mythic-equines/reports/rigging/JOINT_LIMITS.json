@@ -1,0 +1,546 @@
+{
+  "initial_envelopes_degrees": {
+    "wing_shoulder": {
+      "x": [
+        -25,
+        25
+      ],
+      "y": [
+        -90,
+        20
+      ],
+      "z": [
+        -65,
+        80
+      ]
+    },
+    "wing_elbow": {
+      "x": [
+        -25,
+        25
+      ],
+      "y": [
+        -65,
+        45
+      ],
+      "z": [
+        -40,
+        45
+      ]
+    },
+    "wing_wrist": {
+      "x": [
+        -35,
+        35
+      ],
+      "y": [
+        -45,
+        45
+      ],
+      "z": [
+        -45,
+        45
+      ]
+    },
+    "primary_feather": {
+      "x": [
+        -20,
+        20
+      ],
+      "y": [
+        -90,
+        90
+      ],
+      "z": [
+        -12,
+        12
+      ]
+    },
+    "secondary_feather": {
+      "x": [
+        -15,
+        15
+      ],
+      "y": [
+        -100,
+        100
+      ],
+      "z": [
+        -8,
+        8
+      ]
+    },
+    "covert_feather": {
+      "x": [
+        -12,
+        12
+      ],
+      "y": [
+        -100,
+        100
+      ],
+      "z": [
+        -5,
+        5
+      ]
+    },
+    "reference": "User-specified initial limits; actual approved envelope awaits engine and collision validation"
+  },
+  "temporary_sequence_sampling": {
+    "manifest": "validation/temporary_animations/ANIMATION_SEQUENCE_MANIFEST.json",
+    "sequence_count": 14,
+    "frame_count": 301,
+    "sample_counts_by_sequence": {
+      "pegasus_flap": 21,
+      "pegasus_unfold": 18,
+      "pegasus_fold": 22,
+      "pegasus_takeoff": 31,
+      "pegasus_glide": 61,
+      "pegasus_dive": 13,
+      "pegasus_land": 33,
+      "pegasus_brake": 11,
+      "pegasus_bank_left": 7,
+      "pegasus_bank_right": 7,
+      "unicorn_alert": 25,
+      "unicorn_charge_prepare": 17,
+      "unicorn_charge_run": 21,
+      "unicorn_charge_recover": 14
+    },
+    "envelopes_by_bone_class_and_side": {
+      "covert_feather_l": {
+        "bone_names": [
+          "wing_l_covert_01",
+          "wing_l_covert_02",
+          "wing_l_covert_03",
+          "wing_l_covert_04",
+          "wing_l_covert_05",
+          "wing_l_covert_06",
+          "wing_l_covert_07",
+          "wing_l_covert_08",
+          "wing_l_covert_09",
+          "wing_l_covert_10"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -12,
+            12
+          ],
+          "y": [
+            -100,
+            100
+          ],
+          "z": [
+            -5,
+            5
+          ]
+        },
+        "sampled_min_xyz": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "sampled_max_xyz": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "covert_feather_r": {
+        "bone_names": [
+          "wing_r_covert_01",
+          "wing_r_covert_02",
+          "wing_r_covert_03",
+          "wing_r_covert_04",
+          "wing_r_covert_05",
+          "wing_r_covert_06",
+          "wing_r_covert_07",
+          "wing_r_covert_08",
+          "wing_r_covert_09",
+          "wing_r_covert_10"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -12,
+            12
+          ],
+          "y": [
+            -100,
+            100
+          ],
+          "z": [
+            -5,
+            5
+          ]
+        },
+        "sampled_min_xyz": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "sampled_max_xyz": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "primary_feather_l": {
+        "bone_names": [
+          "wing_l_primary_01",
+          "wing_l_primary_02",
+          "wing_l_primary_03",
+          "wing_l_primary_04",
+          "wing_l_primary_05",
+          "wing_l_primary_06",
+          "wing_l_primary_07",
+          "wing_l_primary_08"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -20,
+            20
+          ],
+          "y": [
+            -90,
+            90
+          ],
+          "z": [
+            -12,
+            12
+          ]
+        },
+        "sampled_min_xyz": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "sampled_max_xyz": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "primary_feather_r": {
+        "bone_names": [
+          "wing_r_primary_01",
+          "wing_r_primary_02",
+          "wing_r_primary_03",
+          "wing_r_primary_04",
+          "wing_r_primary_05",
+          "wing_r_primary_06",
+          "wing_r_primary_07",
+          "wing_r_primary_08"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -20,
+            20
+          ],
+          "y": [
+            -90,
+            90
+          ],
+          "z": [
+            -12,
+            12
+          ]
+        },
+        "sampled_min_xyz": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "sampled_max_xyz": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "secondary_feather_l": {
+        "bone_names": [
+          "wing_l_secondary_01",
+          "wing_l_secondary_02",
+          "wing_l_secondary_03",
+          "wing_l_secondary_04",
+          "wing_l_secondary_05",
+          "wing_l_secondary_06",
+          "wing_l_secondary_07",
+          "wing_l_secondary_08"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -15,
+            15
+          ],
+          "y": [
+            -100,
+            100
+          ],
+          "z": [
+            -8,
+            8
+          ]
+        },
+        "sampled_min_xyz": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "sampled_max_xyz": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "secondary_feather_r": {
+        "bone_names": [
+          "wing_r_secondary_01",
+          "wing_r_secondary_02",
+          "wing_r_secondary_03",
+          "wing_r_secondary_04",
+          "wing_r_secondary_05",
+          "wing_r_secondary_06",
+          "wing_r_secondary_07",
+          "wing_r_secondary_08"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -15,
+            15
+          ],
+          "y": [
+            -100,
+            100
+          ],
+          "z": [
+            -8,
+            8
+          ]
+        },
+        "sampled_min_xyz": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "sampled_max_xyz": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "wing_elbow_l": {
+        "bone_names": [
+          "wing_l_elbow"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -25,
+            25
+          ],
+          "y": [
+            -65,
+            45
+          ],
+          "z": [
+            -40,
+            45
+          ]
+        },
+        "sampled_min_xyz": [
+          -5.0,
+          -15.0,
+          -18.0
+        ],
+        "sampled_max_xyz": [
+          10.0,
+          10.0,
+          20.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "wing_elbow_r": {
+        "bone_names": [
+          "wing_r_elbow"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -25,
+            25
+          ],
+          "y": [
+            -45,
+            65
+          ],
+          "z": [
+            -45,
+            40
+          ]
+        },
+        "sampled_min_xyz": [
+          -5.0,
+          -10.0,
+          -20.0
+        ],
+        "sampled_max_xyz": [
+          10.0,
+          15.0,
+          18.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "wing_shoulder_l": {
+        "bone_names": [
+          "wing_l_shoulder"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -25,
+            25
+          ],
+          "y": [
+            -90,
+            20
+          ],
+          "z": [
+            -65,
+            80
+          ]
+        },
+        "sampled_min_xyz": [
+          -20.0,
+          -45.0,
+          -65.0
+        ],
+        "sampled_max_xyz": [
+          12.0,
+          12.0,
+          58.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "wing_shoulder_r": {
+        "bone_names": [
+          "wing_r_shoulder"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -25,
+            25
+          ],
+          "y": [
+            -20,
+            90
+          ],
+          "z": [
+            -80,
+            65
+          ]
+        },
+        "sampled_min_xyz": [
+          -20.0,
+          -12.0,
+          -58.0
+        ],
+        "sampled_max_xyz": [
+          12.0,
+          45.0,
+          65.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "wing_wrist_l": {
+        "bone_names": [
+          "wing_l_wrist"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -35,
+            35
+          ],
+          "y": [
+            -45,
+            45
+          ],
+          "z": [
+            -45,
+            45
+          ]
+        },
+        "sampled_min_xyz": [
+          -8.0,
+          -15.0,
+          -10.0
+        ],
+        "sampled_max_xyz": [
+          15.0,
+          8.0,
+          14.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      },
+      "wing_wrist_r": {
+        "bone_names": [
+          "wing_r_wrist"
+        ],
+        "effective_initial_envelope_degrees": {
+          "x": [
+            -35,
+            35
+          ],
+          "y": [
+            -45,
+            45
+          ],
+          "z": [
+            -45,
+            45
+          ]
+        },
+        "sampled_min_xyz": [
+          -8.0,
+          -8.0,
+          -14.0
+        ],
+        "sampled_max_xyz": [
+          15.0,
+          15.0,
+          10.0
+        ],
+        "within_initial_envelope": true,
+        "out_of_range_axes": [],
+        "sequences_exceeding_initial_envelope": []
+      }
+    },
+    "out_of_initial_limit_findings": [],
+    "status": "WITHIN_INITIAL_LIMITS",
+    "scope_note": "Sampled pose values are temporary design approximations at 50 ms. The right-side envelope mirrors Y and Z intervals to match the explicit right-wing pose mirroring. Passing the supplied initial envelope does not approve final anatomy or validate production GeckoLib local-axis composition."
+  },
+  "reference": "User-specified initial limits; final approved envelope awaits local-axis, anatomical, visual, engine, and collision review"
+}

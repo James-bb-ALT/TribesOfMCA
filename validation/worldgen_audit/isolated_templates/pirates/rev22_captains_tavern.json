@@ -1,0 +1,107 @@
+{
+  "templateId": "tribesofmca:modular/pirates/rev22_captains_tavern",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/rev22_captains_tavern.nbt",
+  "sha256": "01b8bfc27891a1f942b62ad1c1431ab702076cd312de774587f80759d30686dc",
+  "culture": "pirates",
+  "name": "rev22_captains_tavern",
+  "origin": "hydrogen_rev22_active",
+  "category": "COMMERCIAL_OR_STORAGE",
+  "width": 19,
+  "height": 18,
+  "depth": 17,
+  "nonAirBlocks": 1486,
+  "uniqueBlockTypes": 31,
+  "minNonAirY": 0,
+  "maxNonAirY": 17,
+  "topMaterials": "tribesofmca:colonial_stone_base(358); minecraft:oak_planks(256); tribesofmca:clay_roof_tile_stairs(150); tribesofmca:weathered_plaster_wall(136); tribesofmca:white_plaster_wall(131); minecraft:cobblestone(130); tribesofmca:colonial_cornice(92); tribesofmca:clay_roof_eave(58)",
+  "doorCount": 4,
+  "inferredEntranceSide": "SOUTH(z=D-1)",
+  "doorCoords": [
+    {
+      "x": 9,
+      "y": 3,
+      "z": 13,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 13,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "z": 13,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "z": 13,
+      "block": "minecraft:oak_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 2,
+    "doors_gates": 2,
+    "lighting": 2,
+    "beds_or_platforms": 1,
+    "jigsaw": 1,
+    "workstations_or_markers": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "PirateSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/rev22_captains_tavern",
+    "dimensions": [
+      19,
+      18,
+      17
+    ],
+    "nonAirCount": 1486,
+    "floorYInferred": 2,
+    "doorCount": 2,
+    "poiCount": 17,
+    "componentCount": 5,
+    "lowHeadroomCells": 4,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "4 disconnected component(s): [{'size': 51, 'minY': 9, 'sample': [9, 9, 9], 'block': 'minecraft:lantern'}, {'size': 42, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 34, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 10, 'minY': 17, 'sample': [7, 17, 7], 'block': 'tribesofmca:clay_roof_ridge'}]",
+        "count": 4
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_captains_tavern_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

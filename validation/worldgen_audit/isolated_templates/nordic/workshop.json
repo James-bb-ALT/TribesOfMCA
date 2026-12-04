@@ -1,0 +1,74 @@
+{
+  "templateId": "tribesofmca:civic/nordic/workshop",
+  "file": "src/main/resources/data/tribesofmca/structures/civic/nordic/workshop.nbt",
+  "sha256": "88c22f00a07ee710bb8218e6ba53934c936a9374127e2ec4fa58902fb346abfe",
+  "culture": "nordic",
+  "name": "workshop",
+  "origin": "civic_expansion_18",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 10,
+  "height": 6,
+  "depth": 8,
+  "nonAirBlocks": 112,
+  "uniqueBlockTypes": 4,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "minecraft:spruce_planks(48); minecraft:spruce_slab(47); minecraft:dark_oak_log(16); minecraft:lantern(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:civic/nordic/workshop",
+    "dimensions": [
+      10,
+      6,
+      8
+    ],
+    "nonAirCount": 112,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "EMPTY_INTERIOR_NO_POIS",
+        "severity": "P2_MEDIUM",
+        "detail": "Residential or workshop building has no detected beds, chests, or workstations",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/workshop_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

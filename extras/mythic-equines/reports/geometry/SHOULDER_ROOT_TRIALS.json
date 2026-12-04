@@ -1,0 +1,59 @@
+{
+  "review_date": "2026-12-03",
+  "scope": "Non-promoted visual comparison of narrower Pegasus scapula caps",
+  "method": "Rebuilt from the exact local Icy MediumHorseGeometry source with build_models.py, preserved the current shoulder pivots and wing endpoint, shortened the cap and extended the upper arm to keep a 0.125-unit joint overlap, then rendered matched Blender Workbench views.",
+  "production_geometry_modified": false,
+  "production_geo_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+  "source_java_sha256": "d3c02690e6bd3497a1457cf4a2281b02f243aa80876348c1512e9a565906d304",
+  "comparison_image": "renders/diagnostics/shoulder_root_width/shoulder_root_width_comparison.png",
+  "zoom_image": "renders/diagnostics/shoulder_root_width/shoulder_root_zoom.png",
+  "poses": [
+    "fully_open",
+    "half_open",
+    "downstroke"
+  ],
+  "views": [
+    "front",
+    "left",
+    "top",
+    "isometric_front_left"
+  ],
+  "renders_per_variant": 12,
+  "render_resolution_px": [
+    1920,
+    1080
+  ],
+  "variants": [
+    {
+      "name": "current",
+      "scapula_cap_width_units": 4.25,
+      "upper_arm_length_units": 6.125,
+      "result": "baseline",
+      "geometry_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513"
+    },
+    {
+      "name": "cap_3_75",
+      "scapula_cap_width_units": 3.75,
+      "upper_arm_length_units": 6.625,
+      "geometry_sha256": "4c67c6d20fdba9cd1709fc96d2379cbc963f7467347c73a06c10221a0ee31949",
+      "result": "rejected",
+      "candidate_geo_path": "validation/pegasus_medium_cap_3_75.geo.json"
+    },
+    {
+      "name": "cap_3_50",
+      "scapula_cap_width_units": 3.5,
+      "upper_arm_length_units": 6.875,
+      "geometry_sha256": "e3c880d0626b849d724764d493f8cecbb2b8d7d0fc048d72a6be81aca5570289",
+      "result": "rejected",
+      "candidate_geo_path": "validation/pegasus_medium_cap_3_50.geo.json"
+    }
+  ],
+  "visual_decision": "The two narrowed caps are nearly indistinguishable from the current geometry in the matched whole-horse and zoom comparisons. The exposed shoulder transition still reads as a bar. Neither trial demonstrates a defensible visual improvement, so neither is promoted.",
+  "limitations": [
+    "Diagnostic Blender renders only; no Forge runtime, equipment clearance, or OBB collision suite was run for the rejected variants.",
+    "The current production geometry remains the reference and is unchanged."
+  ],
+  "next_design_direction": "Redesign the covert-feather transition so feathers visibly bridge the scapula cap and the flight-feather fan; further shortening the rectangular cap alone is not a supported fix.",
+  "comparison_image_sha256": "7fea8ca3898f773714425335d97da33376be6efd071901f0efa134e8be53c91e",
+  "zoom_image_sha256": "4a714cb1ccbf2f8953ffa7c7a991b12c7740fef133d689740324577bf9d67278"
+}

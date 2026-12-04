@@ -1,0 +1,285 @@
+{
+  "status": "PARTIAL_REQUIRES_EXPLICIT_BRIDGE",
+  "icy_source": "Icy's Better Horses 2.1.8 Forge 1.20.1 local source checkout",
+  "stabilizer_animation": {
+    "path": "local_development\\icy-source\\src\\main\\resources\\assets\\icys-better-horses\\animations\\st.animation.json",
+    "sha256": "e37e19db295dc8b426957372881e4950c7d8542c08b8ce6d709c91a4fdb76241",
+    "format_version": "1.8.0",
+    "targets": {
+      "canister left": {
+        "animations": [
+          "animation"
+        ],
+        "channels": [
+          "scale"
+        ]
+      },
+      "canister right": {
+        "animations": [
+          "animation"
+        ],
+        "channels": [
+          "scale"
+        ]
+      },
+      "wingsL": {
+        "animations": [
+          "animation",
+          "wingflap"
+        ],
+        "channels": [
+          "position",
+          "rotation",
+          "scale"
+        ]
+      },
+      "wingsL2": {
+        "animations": [
+          "animation",
+          "wingflap"
+        ],
+        "channels": [
+          "position",
+          "rotation",
+          "scale"
+        ]
+      }
+    },
+    "result": "No Icy stabilizer animation target bone exists in either Mythic Equines species hierarchy. These clips cannot be applied directly; adapt only after deliberate retargeting because stabilizer bones are independent roots and differ in function from the articulated wing hierarchy."
+  },
+  "horse_body_animation": {
+    "source": "BhHorseModel.setupAnim and BhJumpRig in the Java ModelPart renderer",
+    "format": "procedural Java pose updates, not GeckoLib animation JSON",
+    "result": "Not directly executable by the GeckoLib GeoModel. Body and leg names originate from the Icy model layers, but a runtime pose bridge or production renderer layer must copy the live Java ModelPart pose into the GeckoLib hierarchy and prove ordering/interpolation in game.",
+    "phase_one_harness": "The isolated harness now captures live Icy Arabian/Andalusian AI gait and graze poses with the diagnostic ModelPart Pegasus overlay attached; it still does not retarget live Icy procedural poses into the standalone GeckoLib GeoModel.",
+    "verified_overlay_parenting": {
+      "status": "PASS_RUNTIME_GAIT_AND_GRAZE_OVERLAY",
+      "evidence": {
+        "icy_model_source": "local_development\\icy-source\\src\\main\\java\\icy\\betterhorses\\net\\client\\render\\BhHorseModel.java",
+        "icy_model_source_sha256": "1cc0eb3a4685565b6802ca7fce4daa86b2c619c933ca088a257027133514dd07",
+        "body_accessor_line": 245,
+        "procedural_body_transform_lines": [
+          511,
+          512,
+          513,
+          514,
+          517
+        ],
+        "harness_layer_source": "local_development\\forge_harness\\src\\main\\java\\dev\\arandu\\mythicequineharness\\IcyPegasusWingLayer.java",
+        "harness_layer_source_sha256": "6842a8e1e8115ab5b1b3194ee391e0ed727fa6e69377b634628b3582204496b2",
+        "live_model_parent_calls": [
+          "model.root().translateAndRotate(poseStack)",
+          "model.bh_getBody().translateAndRotate(poseStack)"
+        ],
+        "runtime_captures": [
+          {
+            "file": "C:\\Users\\victo\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_WALK_GRAZE_TICK_300_v15.png",
+            "relative_path": "renders/in_game/ICY_WALK_GRAZE_TICK_300_v15.png",
+            "tick": 300,
+            "resolution_px": "1100x720",
+            "sha256": "28f4e2c1c99a8818076c781d94b3fc75c7f9896dc50670f5f40c8089b4fd6eac",
+            "bytes": 211140,
+            "pose": "Arabian walking while Andalusian exhibits a lowered-head grazing pose; both Icy horses render the diagnostic Pegasus overlay.",
+            "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6 runClient with Icy 2.1.8; actual Icy entities with AI navigation; third-person-back view"
+          },
+          {
+            "file": "C:\\Users\\victo\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_WALK_GRAZE_TICK_500_v15.png",
+            "relative_path": "renders/in_game/ICY_WALK_GRAZE_TICK_500_v15.png",
+            "tick": 500,
+            "resolution_px": "1100x720",
+            "sha256": "78241ab1feb128205fcd0bac0a1daf5b53635bfab2a0a5bf862a26c4fab94447",
+            "bytes": 184607,
+            "pose": "Later third-person view during the same live Icy AI movement window; confirms changed horse positions and overlay placement.",
+            "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6 runClient with Icy 2.1.8; actual Icy entities with AI navigation; third-person-back view"
+          }
+        ],
+        "runtime_samples": [
+          {
+            "server_tick": 100,
+            "entity": "Arabian",
+            "position": [
+              -35.25,
+              128.0,
+              -38.5
+            ],
+            "limb_swing": 0.0
+          },
+          {
+            "server_tick": 300,
+            "entity": "Arabian",
+            "position": [
+              -29.114206178037243,
+              128.0,
+              -39.95727249217072
+            ],
+            "limb_swing": 26.468855
+          },
+          {
+            "server_tick": 400,
+            "entity": "Arabian",
+            "position": [
+              -31.37802110421333,
+              128.0,
+              -44.38583561403922
+            ],
+            "limb_swing": 56.829453
+          },
+          {
+            "server_tick": 100,
+            "entity": "Andalusian",
+            "position": [
+              -29.75,
+              128.0,
+              -38.5
+            ],
+            "limb_swing": 0.0
+          },
+          {
+            "server_tick": 300,
+            "entity": "Andalusian",
+            "position": [
+              -32.66198173999914,
+              128.0,
+              -40.735058987354435
+            ],
+            "limb_swing": 21.677296
+          },
+          {
+            "server_tick": 700,
+            "entity": "Andalusian",
+            "position": [
+              -32.01324938850222,
+              128.0,
+              -36.611376981936104
+            ],
+            "limb_swing": 38.270035
+          },
+          {
+            "server_tick": 780,
+            "entity": "Andalusian",
+            "position": [
+              -31.700810335910408,
+              128.0,
+              -31.760472333926224
+            ],
+            "limb_swing": 63.13967
+          }
+        ]
+      },
+      "meaning": "The diagnostic ModelPart wing overlay is rendered under Icy's live root and procedurally animated body transforms. Runtime screenshots and changing positions/limbSwing samples verify overlay placement during AI gait and a lowered-head graze pose. This does not retarget the standalone GeckoLib GeoModel or validate all leg, head, and equipment interactions."
+    }
+  },
+  "models": {
+    "unicorn_small": {
+      "geo_path": "local_development\\models\\unicorn_small\\unicorn_small.geo.json",
+      "geo_sha256": "b78478f5a0e0452a66eb572b2fefcec5875d545be6020ad7e79c29daf6bc13b1",
+      "bone_count": 27,
+      "legacy_geckolib_targets_present": [],
+      "legacy_geckolib_targets_missing": [
+        "canister left",
+        "canister right",
+        "wingsL",
+        "wingsL2"
+      ]
+    },
+    "pegasus_medium": {
+      "geo_path": "local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+      "geo_sha256": "8ba1251a541ed75a51a6f7e300d9b5a11725dd35ab94a972b3ff390343f253ef",
+      "bone_count": 88,
+      "legacy_geckolib_targets_present": [],
+      "legacy_geckolib_targets_missing": [
+        "canister left",
+        "canister right",
+        "wingsL",
+        "wingsL2"
+      ]
+    }
+  },
+  "runtime_equipment_rider_evidence": {
+    "status": "PASS_SERVER_AND_CLIENT_MOUNT_STATE; FOLDED_POSE_MULTIPLE_ANGLES_CAPTURED; GEOMETRIC_CLEARANCE_PARTIAL",
+    "server_mount_validation": {
+      "status": "PASS_SERVER_CONFIRMED_STABLE_PASSENGER",
+      "server_log_relative": "local_development/forge_harness/run/logs/latest.log",
+      "messages": [
+        "Icy clearance mount attempt=0 accepted=true vehicle=entity.icys-better-horses.andalusian_horse passengers=1 saddle=true",
+        "Mounted clearance state stable: rider=Dev vehicle=entity.icys-better-horses.andalusian_horse passengers=1"
+      ],
+      "mount_entity": "Icy Better Horses 2.1.8 Andalusian",
+      "horse_tamed_for_qa": true,
+      "real_saddle_inventory": true,
+      "real_barding": "diamond_horse_armor",
+      "client_capture_gate": "side/elevated/opposite-side captures are skipped unless client player has a vehicle"
+    },
+    "captures": [
+      {
+        "file": "renders/in_game/ICY_REAL_TACK_TICK_300_v21.png",
+        "tick": 300,
+        "resolution_px": "1100x720",
+        "sha256": "e0172c1eebf00dcb3f5b04ea1cfdf8185a8c39183b6d1df08aa026b79a1cf53c",
+        "bytes": 206166,
+        "pose": "Saddled Icy Arabian with iron barding.",
+        "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6/Icy Better Horses 2.1.8 runClient v21; server log confirms stable Andalusian passenger state. Folded pose is rendered from current Pegasus geometry."
+      },
+      {
+        "file": "renders/in_game/ICY_REAL_TACK_TICK_500_v21.png",
+        "tick": 500,
+        "resolution_px": "1100x720",
+        "sha256": "16fd63f697c2029d2160e842f586dcd0e48c576f11ab0fe860c7bbb89e0c062d",
+        "bytes": 179688,
+        "pose": "Saddled Icy Andalusian with diamond barding.",
+        "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6/Icy Better Horses 2.1.8 runClient v21; server log confirms stable Andalusian passenger state. Folded pose is rendered from current Pegasus geometry."
+      },
+      {
+        "file": "renders/in_game/ICY_MOUNTED_ANDALUSIAN_REAR_TICK_820_v21.png",
+        "tick": 820,
+        "resolution_px": "1100x720",
+        "sha256": "d5ea131298616e52c9da8924218db6127aa773b109dcc81e43c4060a77af694a",
+        "bytes": 200310,
+        "pose": "Rear view, mounted player on equipped Andalusian; folded wing overlay.",
+        "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6/Icy Better Horses 2.1.8 runClient v21; server log confirms stable Andalusian passenger state. Folded pose is rendered from current Pegasus geometry."
+      },
+      {
+        "file": "renders/in_game/ICY_MOUNTED_ANDALUSIAN_REAR_TICK_840_v21.png",
+        "tick": 840,
+        "resolution_px": "1100x720",
+        "sha256": "f6be0167054780ac67534282f489eccdf9e6b57b5fe2c8a014592c49e1726273",
+        "bytes": 197508,
+        "pose": "Later rear view, mounted player on equipped Andalusian; folded wing overlay.",
+        "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6/Icy Better Horses 2.1.8 runClient v21; server log confirms stable Andalusian passenger state. Folded pose is rendered from current Pegasus geometry."
+      },
+      {
+        "file": "renders/in_game/ICY_MOUNTED_ANDALUSIAN_SIDE_TICK_860_v21.png",
+        "tick": 860,
+        "resolution_px": "1100x720",
+        "sha256": "bd6740d6c99135d50c85fad1f5f83173c7b3b5546d1a7134c1df5593ec02b77e",
+        "bytes": 202501,
+        "pose": "Side profile, folded wing drapes along flank below rider boot.",
+        "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6/Icy Better Horses 2.1.8 runClient v21; server log confirms stable Andalusian passenger state. Folded pose is rendered from current Pegasus geometry."
+      },
+      {
+        "file": "renders/in_game/ICY_MOUNTED_ANDALUSIAN_ELEVATED_TICK_870_v21.png",
+        "tick": 870,
+        "resolution_px": "1100x720",
+        "sha256": "de0b0ba824a518c3e70c8a34b066bce01a89d14d85656eed8408b4d6f01eeee3",
+        "bytes": 292716,
+        "pose": "Elevated rear view, both folded wings along flanks.",
+        "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6/Icy Better Horses 2.1.8 runClient v21; server log confirms stable Andalusian passenger state. Folded pose is rendered from current Pegasus geometry."
+      },
+      {
+        "file": "renders/in_game/ICY_MOUNTED_ANDALUSIAN_OPPOSITE_SIDE_TICK_880_v21.png",
+        "tick": 880,
+        "resolution_px": "1100x720",
+        "sha256": "66b3f3f961bb68346742b3db55768d6ca85627b9b09b5d79492b267c25ab7b6d",
+        "bytes": 199115,
+        "pose": "Opposite side profile, folded wing overlay.",
+        "method": "Direct Minecraft Screenshot.grab in isolated Forge 47.4.28/GeckoLib 4.8.6/Icy Better Horses 2.1.8 runClient v21; server log confirms stable Andalusian passenger state. Folded pose is rendered from current Pegasus geometry."
+      }
+    ],
+    "limitation": "v21 screenshots apply the folded pose after Y-up to Y-down rotation conversion and provide rear, side, elevated and opposite-side rider views with real Icy tack. Wings drape along the flanks below the rider boot in the shown views; geometric clearance across multiple poses remains unverified."
+  },
+  "limitations": [
+    "Runtime covers Icy body-driven diagnostic overlay gait/graze only; it is not a runtime retargeting test for the standalone GeckoLib GeoModel.",
+    "The source checkout matches the installed JAR metadata/version, but byte-for-byte source equivalence is not established.",
+    "Original horse animation evaluation against the generated GeoModel remains unverified; the separate diagnostic ModelPart overlay inherits Icy root/body transforms and was captured during live gait/graze in the isolated harness."
+  ]
+}

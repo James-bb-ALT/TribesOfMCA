@@ -1,0 +1,70 @@
+{
+  "templateId": "tribesofmca:modular/nordic/street_2",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/street_2.nbt",
+  "sha256": "1c113364c026180888a6c80dbd1f7125450f05148177e4403ed3819d6fc42114",
+  "culture": "nordic",
+  "name": "street_2",
+  "origin": "base_or_legacy_modular",
+  "category": "INFRASTRUCTURE_OR_JIGSAW",
+  "width": 5,
+  "height": 6,
+  "depth": 35,
+  "nonAirBlocks": 537,
+  "uniqueBlockTypes": 5,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "minecraft:stone_bricks(420); minecraft:gravel(105); minecraft:stripped_spruce_log(6); minecraft:lantern(3); minecraft:jigsaw(3)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/nordic/street_2_pool.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/street_2",
+    "dimensions": [
+      5,
+      6,
+      35
+    ],
+    "nonAirCount": 537,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/street_2_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X2",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

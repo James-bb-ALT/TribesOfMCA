@@ -1,0 +1,140 @@
+{
+  "status": "PARTIAL_CURRENT_VARIANT_GECKOLIB_IMPORT_UNVERIFIED",
+  "blockbench_version": "5.2.4",
+  "profile": "Blockbench 5.2.4 isolated GeckoLib-enabled profile; current species projects opened directly from local_development/models",
+  "note": "On 2026-12-03, opened the current unicorn_small.bbmodel and pegasus_medium.bbmodel from the project in the GeckoLib-enabled Blockbench profile. Both UI sessions identified the format as GeckoLib Animated Model and exposed the current model hierarchies: unicorn 27 bones/34 cubes; Pegasus 88 bones/169 cubes. The SHA-256 values below match the current on-disk sources. The separate profile without the plugin still produces a Generic Model fallback; it was not used for this validation and no model was saved.",
+  "temporary_import_copy": null,
+  "limitations": [
+    "The current Blockbench session lacks an enabled GeckoLib plugin; the observed current variant import failed with Invalid Format.",
+    "The four named variant files have current serialized-format/hash checks but none has a current GeckoLib UI import confirmation.",
+    "The December 3 species UI observation refers to older file hashes and remains historical only."
+  ],
+  "historical_ui_import_observation": {
+    "observed_at_utc": "2026-12-03",
+    "editor_window": "isolated GeckoLib-enabled Blockbench session; unicorn_small and pegasus_medium tabs",
+    "blockbench_version": "5.2.4",
+    "visible_texture": "neutral_diagnostic.png (256x256)",
+    "visible_element_counts": {
+      "unicorn_small": 34,
+      "pegasus_medium": 169
+    },
+    "visible_wing_hierarchy": true,
+    "current_file_origin_confirmed": true,
+    "assessment": "Both current species .bbmodel files loaded in the GeckoLib Animated Model format with the expected full element hierarchies.",
+    "direct_open_paths": [
+      "local_development/models/unicorn_small/unicorn_small.bbmodel",
+      "local_development/models/pegasus_medium/pegasus_medium.bbmodel"
+    ],
+    "valid_geckolib_import_confirmed": true
+  },
+  "historical_ui_model_snapshot": {
+    "models": {
+      "unicorn_small": {
+        "path": "local_development/models/unicorn_small/unicorn_small.bbmodel",
+        "bytes": 40316,
+        "sha256": "85BB3C8A14C62FB53443BA265ECAE84F91B94DF5B92D2C4B963E6D12BA4B2FDE",
+        "bones": 27,
+        "cubes": 34
+      },
+      "pegasus_medium": {
+        "path": "local_development/models/pegasus_medium/pegasus_medium.bbmodel",
+        "bytes": 172881,
+        "sha256": "8CE2C41EBAF9FA15916E884F51397297D96933EA0EF35819C8A9D807B4393EB8",
+        "bones": 88,
+        "cubes": 169
+      }
+    },
+    "variants": {
+      "Ivory": {
+        "path": "local_development/composed_models/unicorn_white.bbmodel",
+        "sha256": "2C375C816B6C61D09A36CC4247CB498F4121002CB02231B9B3ED1AC48EEE79CB",
+        "shares_geometry_with": "Obsidian"
+      },
+      "Obsidian": {
+        "path": "local_development/composed_models/unicorn_black.bbmodel",
+        "sha256": "BB6DC6944ABC0FBFA222471EB13F5E01BFDFCDB48BC9F5539FCBAA5116ACD485",
+        "shares_geometry_with": "Ivory"
+      },
+      "Celestial": {
+        "path": "local_development/composed_models/pegasus_white.bbmodel",
+        "sha256": "0193E1FF168ABFE09EC69584BFBB7D3BB9EE01B175F5EF016551D32AE2FB3082",
+        "shares_geometry_with": "Eclipse"
+      },
+      "Eclipse": {
+        "path": "local_development/composed_models/pegasus_black.bbmodel",
+        "sha256": "D636249C2455E2CC2061601C2DF1E5C911483AAD704938D7D948CFE70566DDD0",
+        "shares_geometry_with": "Celestial"
+      }
+    },
+    "observed_hashes_are_current": false
+  },
+  "current_serialized_file_audit": {
+    "unicorn_small": {
+      "path": "local_development/models/unicorn_small/unicorn_small.bbmodel",
+      "bytes": 40312,
+      "sha256": "7E8A8EBAD65389F9330F9A78C9D0F06A551700B35516F2E2179B708F161B4D22",
+      "model_format": "geckolib_model",
+      "bones": 1,
+      "cuboids": 34,
+      "serialized_format_check": true
+    },
+    "pegasus_medium": {
+      "path": "local_development/models/pegasus_medium/pegasus_medium.bbmodel",
+      "bytes": 172947,
+      "sha256": "50E5CFEBABC1862CD9B88348976EE40EEA328439F88D48294C960FF1A875067A",
+      "model_format": "geckolib_model",
+      "bones": 1,
+      "cuboids": 169,
+      "serialized_format_check": true
+    },
+    "Ivory": {
+      "path": "local_development/composed_models/unicorn_white.bbmodel",
+      "bytes": 40306,
+      "sha256": "B67843B29E5958AE7E8DA4000C1A56AEDE77EDBE245B62F13AF0CAB04580C779",
+      "model_format": "geckolib_model",
+      "bones": 1,
+      "cuboids": 34,
+      "serialized_format_check": true
+    },
+    "Obsidian": {
+      "path": "local_development/composed_models/unicorn_black.bbmodel",
+      "bytes": 40306,
+      "sha256": "01B7DFAB22BBA4BFF1E62FFEAA9942E9B8D187A3F012C589C046CDFF5FCDF700",
+      "model_format": "geckolib_model",
+      "bones": 1,
+      "cuboids": 34,
+      "serialized_format_check": true
+    },
+    "Celestial": {
+      "path": "local_development/composed_models/pegasus_white.bbmodel",
+      "bytes": 172939,
+      "sha256": "E9D4699DF520058CAA52C18D7C15FA817ECCD846D57DB5530B4D424F8E9805B4",
+      "model_format": "geckolib_model",
+      "bones": 1,
+      "cuboids": 169,
+      "serialized_format_check": true
+    },
+    "Eclipse": {
+      "path": "local_development/composed_models/pegasus_black.bbmodel",
+      "bytes": 172939,
+      "sha256": "52AF2676EF1170393DF00A83DF9745E42BBB5C97FB7016836DDBF70CD91A3DA2",
+      "model_format": "geckolib_model",
+      "bones": 1,
+      "cuboids": 169,
+      "serialized_format_check": true
+    }
+  },
+  "current_model_files_hash_and_format_match": true,
+  "valid_geckolib_import_confirmed": false,
+  "historical_ui_import_observation_retained": true,
+  "current_file_origin_confirmed": false,
+  "current_ui_observation": {
+    "observed_at_local_date": "2026-12-04",
+    "blockbench_version": "5.2.4",
+    "editor_window": "default Blockbench profile; GeckoLib plugin unavailable",
+    "attempted_file": "local_development/composed_models/unicorn_white.bbmodel",
+    "result": "Invalid Format: geckolib_model is not available in this Blockbench installation; project identified as Generic Model with 0/34 elements visible.",
+    "valid_geckolib_import_confirmed": false,
+    "screenshot_saved": false
+  }
+}

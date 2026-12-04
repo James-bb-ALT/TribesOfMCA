@@ -1,0 +1,72 @@
+{
+  "templateId": "tribesofmca:modular/pirates/net_loft",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/net_loft.nbt",
+  "sha256": "e435ec3ac4f769cc718ce0467d248d8a7d1ba0026dc9bc182d9a3d92443f20ea",
+  "culture": "pirates",
+  "name": "net_loft",
+  "origin": "base_or_legacy_modular",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 13,
+  "height": 14,
+  "depth": 16,
+  "nonAirBlocks": 838,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:oak_planks(337); minecraft:cobblestone(278); minecraft:spruce_stairs(156); minecraft:spruce_log(36); minecraft:spruce_planks(16); minecraft:chain(6); minecraft:barrel(4); minecraft:glass_pane(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 1,
+    "lighting": 1,
+    "storage": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/net_loft_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/net_loft",
+    "dimensions": [
+      13,
+      14,
+      16
+    ],
+    "nonAirCount": 838,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 5,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/net_loft_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/nordic/hunter_lodge",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/hunter_lodge.nbt",
+  "sha256": "45e6edf43e49a0d267d86d4601d0c51b7d90856008933a98a2190b69cf4e33f1",
+  "culture": "nordic",
+  "name": "hunter_lodge",
+  "origin": "base_or_legacy_modular",
+  "category": "OTHER",
+  "width": 13,
+  "height": 14,
+  "depth": 16,
+  "nonAirBlocks": 818,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:spruce_planks(309); minecraft:stone_bricks(278); minecraft:dark_oak_stairs(160); minecraft:stripped_spruce_log(48); minecraft:dark_oak_planks(16); minecraft:glass_pane(2); minecraft:fletching_table(1); minecraft:crafting_table(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 2,
+    "lighting": 1,
+    "storage": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/nordic/hunter_lodge_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/hunter_lodge",
+    "dimensions": [
+      13,
+      14,
+      16
+    ],
+    "nonAirCount": 818,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+        "count": 1
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/hunter_lodge_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

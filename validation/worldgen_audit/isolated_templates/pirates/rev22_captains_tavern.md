@@ -1,0 +1,27 @@
+# Template Card: `tribesofmca:modular/pirates/rev22_captains_tavern`
+
+- **Culture:** `pirates`
+- **Origin:** `hydrogen_rev22_active`
+- **Category:** `COMMERCIAL_OR_STORAGE`
+- **File:** `src/main/resources/data/tribesofmca/structures/modular/pirates/rev22_captains_tavern.nbt`
+- **Dimensions (W×H×D):** `19×18×17`
+- **Non-Air Blocks:** `1486` (`31` unique)
+- **Doors:** `4` (Inferred entrance side: `SOUTH(z=D-1)`)
+- **POIs detected:** `{"storage": 2, "doors_gates": 2, "lighting": 2, "beds_or_platforms": 1, "jigsaw": 1, "workstations_or_markers": 1}`
+- **Dependencies:** `none`
+- **Active in Worldgen:** `True` (Used by: `CulturalBlueprintCatalog.java, PirateSettlement.java`)
+- **Validation Status:** `DEFECTS_IDENTIFIED`
+
+## Perspectives Rendered
+1_Fachada_Frontal, 2_Fachada_Traseira, 3_Lateral_Esquerda, 4_Lateral_Direita, 5_Vista_Superior, 6_Iso_Frontal, 7_Iso_Traseira, 8_Interior_Corte_Y4, 9_Corte_Vertical_X9, 10_Fundacao_Y0_2, 11_Entrada_Principal, 12_Equipamentos_POIs
+
+## Automated Block & Geometry Checks
+- Connected components: `5`
+- Inferred floor Y: `2`
+- Low headroom cells (<3): `4`
+- Roof gaps: `0`
+
+## Detected Issues
+- **[P1_HIGH] DISCONNECTED_OR_FLOATING_COMPONENT**: 4 disconnected component(s): [{'size': 51, 'minY': 9, 'sample': [9, 9, 9], 'block': 'minecraft:lantern'}, {'size': 42, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 34, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 10, 'minY': 17, 'sample': [7, 17, 7], 'block': 'tribesofmca:clay_roof_ridge'}]
+
+![Template Sheet](rev22_captains_tavern_sheet.png)

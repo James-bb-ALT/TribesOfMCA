@@ -1,0 +1,89 @@
+{
+  "templateId": "tribesofmca:modular/hausa/royal_palace",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/royal_palace.nbt",
+  "sha256": "28a40ac9684ef124efd021de3e538115ff8135c9e5ad445015ee87c8cb686593",
+  "culture": "hausa",
+  "name": "royal_palace",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 19,
+  "height": 16,
+  "depth": 25,
+  "nonAirBlocks": 2513,
+  "uniqueBlockTypes": 13,
+  "minNonAirY": 0,
+  "maxNonAirY": 15,
+  "topMaterials": "minecraft:sandstone(1425); minecraft:orange_terracotta(624); minecraft:smooth_sandstone(246); minecraft:cut_sandstone(155); minecraft:sandstone_wall(35); minecraft:dark_oak_planks(10); minecraft:white_terracotta(9); minecraft:lantern(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/hausa/royal_palace_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/royal_palace",
+    "dimensions": [
+      19,
+      16,
+      25
+    ],
+    "nonAirCount": 2513,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 1,
+    "componentCount": 3,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "2 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [5, 7, 13], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 7, 'sample': [13, 7, 13], 'block': 'minecraft:lantern'}]",
+        "count": 2
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[5, 7, 13, 'minecraft:lantern'], [13, 7, 13, 'minecraft:lantern']]",
+        "count": 2
+      },
+      {
+        "type": "INACCESSIBLE_POI_OR_BED",
+        "severity": "P1_HIGH",
+        "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [9, 3, 14], 'block': 'minecraft:water_cauldron'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 3,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/royal_palace_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

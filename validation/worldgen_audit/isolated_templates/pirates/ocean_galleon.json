@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/pirates/ocean_galleon",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/ocean_galleon.nbt",
+  "sha256": "52d828c81f299d33e89b6e01be118b80e8908d32f2f96524ba188031f7d28e9e",
+  "culture": "pirates",
+  "name": "ocean_galleon",
+  "origin": "base_or_legacy_modular",
+  "category": "NAVAL_OR_DOCK",
+  "width": 19,
+  "height": 39,
+  "depth": 51,
+  "nonAirBlocks": 5216,
+  "uniqueBlockTypes": 17,
+  "minNonAirY": 0,
+  "maxNonAirY": 36,
+  "topMaterials": "minecraft:dark_oak_planks(2011); minecraft:water(1464); minecraft:spruce_planks(605); minecraft:brick_stairs(306); minecraft:white_wool(272); minecraft:calcite(196); minecraft:spruce_log(135); minecraft:dark_oak_fence(76)",
+  "doorCount": 2,
+  "inferredEntranceSide": "WEST(x=0)",
+  "doorCoords": [
+    {
+      "x": 9,
+      "y": 6,
+      "z": 32,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "z": 32,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "storage": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/ocean_galleon_start.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/ocean_galleon",
+    "dimensions": [
+      19,
+      39,
+      51
+    ],
+    "nonAirCount": 5216,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 21,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/ocean_galleon_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

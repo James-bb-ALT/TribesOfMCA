@@ -1,0 +1,103 @@
+# Geometry Validation Report (baseline)
+- Hulls Passed: 0/23
+- Sails Passed: 0/0
+
+## Hull Summary
+- **guarani_igara_large** [FAIL] max_seam_gap=2.3261px seam_gaps=91 vert_gaps=14 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=1.507px (center_delta=1.690px)
+  - port_strake_0 1->2: gap=1.977px (center_delta=2.023px)
+- **guarani_igara_medium** [FAIL] max_seam_gap=2.8165px seam_gaps=63 vert_gaps=10 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=1.946px (center_delta=2.189px)
+  - port_strake_0 1->2: gap=2.137px (center_delta=2.175px)
+- **guarani_igara_small** [FAIL] max_seam_gap=2.865px seam_gaps=49 vert_gaps=8 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.116px (center_delta=2.342px)
+  - port_strake_0 1->2: gap=2.035px (center_delta=2.061px)
+- **haudenosaunee_bark_canoe_small** [FAIL] max_seam_gap=3.5158px seam_gaps=49 vert_gaps=8 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.741px (center_delta=2.876px)
+  - port_strake_0 1->2: gap=1.932px (center_delta=2.024px)
+- **haudenosaunee_collective_canoe** [FAIL] max_seam_gap=3.0635px seam_gaps=91 vert_gaps=14 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.319px (center_delta=2.359px)
+  - port_strake_0 1->2: gap=2.106px (center_delta=2.221px)
+- **haudenosaunee_travel_canoe** [FAIL] max_seam_gap=3.4643px seam_gaps=63 vert_gaps=10 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.698px (center_delta=2.784px)
+  - port_strake_0 1->2: gap=2.141px (center_delta=2.246px)
+- **hausa_abara** [FAIL] max_seam_gap=2.643px seam_gaps=77 vert_gaps=12 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.168px (center_delta=2.262px)
+  - port_strake_0 1->2: gap=2.009px (center_delta=2.073px)
+  - bow strake z_min=2.20px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=2.20px does not reach z=0 or overlap stem/transom
+- **hausa_kwale_kwale** [FAIL] max_seam_gap=2.8295px seam_gaps=49 vert_gaps=8 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.267px (center_delta=2.379px)
+  - port_strake_0 1->2: gap=1.889px (center_delta=1.945px)
+  - bow strake z_min=1.42px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=1.42px does not reach z=0 or overlap stem/transom
+- **hausa_river_merchant** [FAIL] max_seam_gap=2.5571px seam_gaps=105 vert_gaps=16 bow_stern=2 clearance=1 uv=0
+  - port_strake_0 0->1: gap=2.145px (center_delta=2.227px)
+  - port_strake_0 1->2: gap=2.062px (center_delta=2.123px)
+  - bow strake z_min=3.27px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=3.27px does not reach z=0 or overlap stem/transom
+  - Low canopy headroom: 1.48b (< 1.55b threshold; rider_y=1.20 roof_y=2.68)
+- **maya_covered_merchant_canoe** [FAIL] max_seam_gap=3.319px seam_gaps=135 vert_gaps=16 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.546px (center_delta=2.657px)
+  - port_strake_0 1->2: gap=2.755px (center_delta=2.803px)
+  - bow strake z_min=0.50px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=0.50px does not reach z=0 or overlap stem/transom
+- **maya_fishing_canoe** [FAIL] max_seam_gap=3.1133px seam_gaps=49 vert_gaps=8 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.373px (center_delta=2.466px)
+  - port_strake_0 1->2: gap=2.081px (center_delta=2.132px)
+  - bow strake z_min=0.50px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=0.50px does not reach z=0 or overlap stem/transom
+- **maya_merchant_canoe** [FAIL] max_seam_gap=2.8084px seam_gaps=105 vert_gaps=16 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.030px (center_delta=2.173px)
+  - port_strake_0 1->2: gap=2.330px (center_delta=2.392px)
+  - bow strake z_min=0.50px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=0.50px does not reach z=0 or overlap stem/transom
+- **maya_transport_canoe** [FAIL] max_seam_gap=3.3296px seam_gaps=63 vert_gaps=10 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.540px (center_delta=2.613px)
+  - port_strake_0 1->2: gap=2.403px (center_delta=2.474px)
+  - bow strake z_min=0.50px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=0.50px does not reach z=0 or overlap stem/transom
+- **nordic_fishing_boat** [FAIL] max_seam_gap=4.2334px seam_gaps=49 vert_gaps=8 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=3.387px (center_delta=3.555px)
+  - port_strake_0 1->2: gap=2.647px (center_delta=2.737px)
+  - bow strake z_min=1.32px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=1.32px does not reach z=0 or overlap stem/transom
+- **nordic_karvi** [FAIL] max_seam_gap=4.4449px seam_gaps=77 vert_gaps=12 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=3.258px (center_delta=3.506px)
+  - port_strake_0 1->2: gap=2.821px (center_delta=2.998px)
+  - bow strake z_min=1.38px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=1.38px does not reach z=0 or overlap stem/transom
+  - shield_p_1 overlaps oar_l_loom_2
+  - shield_s_1 overlaps oar_r_loom_2
+- **nordic_knarr** [FAIL] max_seam_gap=3.6791px seam_gaps=135 vert_gaps=16 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.958px (center_delta=3.052px)
+  - port_strake_0 1->2: gap=2.859px (center_delta=2.929px)
+  - bow strake z_min=2.12px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=2.12px does not reach z=0 or overlap stem/transom
+- **nordic_longship** [FAIL] max_seam_gap=4.8775px seam_gaps=135 vert_gaps=16 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.682px (center_delta=2.810px)
+  - port_strake_0 1->2: gap=2.918px (center_delta=3.098px)
+  - bow strake z_min=1.48px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=1.48px does not reach z=0 or overlap stem/transom
+- **nordic_snekkja** [FAIL] max_seam_gap=4.2039px seam_gaps=135 vert_gaps=16 bow_stern=2 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.567px (center_delta=2.723px)
+  - port_strake_0 1->2: gap=2.625px (center_delta=2.764px)
+  - bow strake z_min=1.24px does not reach z=0 or overlap stem/transom
+  - stern strake z_min=1.24px does not reach z=0 or overlap stem/transom
+- **pirate_boat** [FAIL] max_seam_gap=3.3113px seam_gaps=49 vert_gaps=8 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.849px (center_delta=2.925px)
+  - port_strake_0 1->2: gap=2.514px (center_delta=2.541px)
+- **pirate_brigantine** [FAIL] max_seam_gap=3.6687px seam_gaps=135 vert_gaps=16 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=3.096px (center_delta=3.149px)
+  - port_strake_0 1->2: gap=3.295px (center_delta=3.331px)
+- **pirate_frigate** [FAIL] max_seam_gap=4.3835px seam_gaps=135 vert_gaps=16 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=3.503px (center_delta=3.569px)
+  - port_strake_0 1->2: gap=3.848px (center_delta=3.891px)
+- **pirate_schooner** [FAIL] max_seam_gap=3.2326px seam_gaps=135 vert_gaps=16 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.738px (center_delta=2.747px)
+  - port_strake_0 1->2: gap=2.858px (center_delta=2.890px)
+- **pirate_sloop** [FAIL] max_seam_gap=3.2349px seam_gaps=117 vert_gaps=14 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.638px (center_delta=2.758px)
+  - port_strake_0 1->2: gap=2.761px (center_delta=2.791px)
+
+## Sail Summary

@@ -1,0 +1,47 @@
+{
+  "body_models": {
+    "arabian": {
+      "renderer": "SmallHorseRenderer",
+      "geometry_class": "SmallHorseGeometry",
+      "bone_root": "root",
+      "texture_size": [
+        128,
+        128
+      ]
+    },
+    "andalusian": {
+      "renderer": "MediumHorseRenderer",
+      "geometry_class": "MediumHorseGeometry",
+      "bone_root": "root",
+      "texture_size": [
+        128,
+        128
+      ]
+    }
+  },
+  "shared_rig": [
+    "root",
+    "body",
+    "neck2",
+    "neck3",
+    "head2",
+    "snout2",
+    "left_ear2",
+    "right_ear2",
+    "mane2",
+    "mane3",
+    "tail2",
+    "front_left_leg",
+    "front_right_leg",
+    "back_left_leg",
+    "back_right_leg"
+  ],
+  "accessory_attachment_candidates": {
+    "horn": "head2",
+    "wings": [
+      "body",
+      "scapular dorsal surface"
+    ]
+  },
+  "caution": "Java ModelPart pivots are extracted from source and converted to a +Y-up preview coordinate frame; GeckoLib runtime coordinate equivalence is not yet verified"
+}

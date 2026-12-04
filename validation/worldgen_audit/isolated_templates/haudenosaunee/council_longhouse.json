@@ -1,0 +1,83 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/council_longhouse",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/council_longhouse.nbt",
+  "sha256": "eb0febc06510cf60d9cfc67170a5f53e5ddf31d2fd988bdfd44a6f1265597947",
+  "culture": "haudenosaunee",
+  "name": "council_longhouse",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 17,
+  "height": 17,
+  "depth": 20,
+  "nonAirBlocks": 1407,
+  "uniqueBlockTypes": 8,
+  "minNonAirY": 0,
+  "maxNonAirY": 16,
+  "topMaterials": "minecraft:dark_oak_planks(600); minecraft:packed_mud(456); minecraft:stripped_spruce_log(272); minecraft:stripped_dark_oak_log(56); minecraft:dark_oak_slab(18); minecraft:lantern(3); minecraft:campfire(1); minecraft:jigsaw(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 2,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/haudenosaunee/council_longhouse_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/council_longhouse",
+    "dimensions": [
+      17,
+      17,
+      20
+    ],
+    "nonAirCount": 1407,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 5,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "3 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [4, 6, 14], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 6, 'sample': [12, 6, 14], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 7, 'sample': [8, 7, 7], 'block': 'minecraft:lantern'}]",
+        "count": 3
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[4, 6, 14, 'minecraft:lantern'], [12, 6, 14, 'minecraft:lantern'], [8, 7, 7, 'minecraft:lantern']]",
+        "count": 3
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/council_longhouse_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

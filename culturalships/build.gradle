@@ -1,0 +1,158 @@
+buildscript {
+    repositories { mavenCentral() }
+    dependencies { classpath 'org.ow2.asm:asm:9.5' }
+}
+
+plugins {
+    id 'eclipse'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = '0.1.1-alpha.1'
+group = 'dev.arandu.culturalships'
+base {
+    archivesName = 'CulturalShips-Forge-1.20.1'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods {
+                culturalships {
+                    source sourceSets.main
+                }
+            }
+        }
+        server {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods {
+                culturalships {
+                    source sourceSets.main
+                }
+            }
+        }
+        configureEach {
+            System.properties.each { k, v ->
+                if (k.toString().startsWith('culturalships.')) {
+                    property k.toString(), v.toString()
+                }
+            }
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content {
+            includeGroup 'maven.modrinth'
+        }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
+    implementation fg.deobf('maven.modrinth:rGWEHQrP:9KNCbtCC')
+}
+
+// Upstream Small Ships (Architectury) defines `List<ShipPartEntity.Definition> getParts()` on Ship,
+// which collides at javac compile time (only) with Forge's `IForgeEntity.getParts() -> PartEntity<?>[]`.
+// Build a compile-only shim of Forge's IForgeEntity without getParts() so javac compiles clean Ship subclasses
+// while leaving Forge and Small Ships 100% untouched at runtime and in the output JAR.
+def shimDir = layout.buildDirectory.dir('compile-shim').get().asFile
+
+tasks.register('prepareCompileShim') {
+    doLast {
+        def targetClass = 'net/minecraftforge/common/extensions/IForgeEntity.class'
+        def forgeJar = configurations.compileClasspath.files.find { f ->
+            if (!f.name.endsWith('.jar')) return false
+            def jf = new java.util.jar.JarFile(f)
+            try { return jf.getEntry(targetClass) != null } finally { jf.close() }
+        }
+        if (forgeJar == null) {
+            throw new GradleException('Could not locate IForgeEntity.class on compileClasspath')
+        }
+        def jf = new java.util.jar.JarFile(forgeJar)
+        byte[] rawBytes
+        try {
+            rawBytes = jf.getInputStream(jf.getEntry(targetClass)).bytes
+        } finally {
+            jf.close()
+        }
+        def cr = new org.objectweb.asm.ClassReader(rawBytes)
+        def cw = new org.objectweb.asm.ClassWriter(0)
+        def cv = new org.objectweb.asm.ClassVisitor(org.objectweb.asm.Opcodes.ASM9, cw) {
+            @Override
+            org.objectweb.asm.MethodVisitor visitMethod(int access, String name, String desc, String sig, String[] ex) {
+                if (name == 'getParts' && desc.startsWith('()')) {
+                    return null
+                }
+                return super.visitMethod(access, name, desc, sig, ex)
+            }
+        }
+        cr.accept(cv, 0)
+        def outFile = new File(shimDir, targetClass)
+        outFile.parentFile.mkdirs()
+        outFile.bytes = cw.toByteArray()
+    }
+}
+
+tasks.named('compileJava', JavaCompile) {
+    dependsOn 'prepareCompileShim'
+    doFirst {
+        classpath = files(shimDir) + classpath
+    }
+}
+
+tasks.named('compileTestJava', JavaCompile) {
+    dependsOn 'prepareCompileShim'
+    doFirst {
+        classpath = files(shimDir) + classpath
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+def domainSuites = fileTree('src/test/java/dev/arandu/culturalships') {
+    include '*Test.java'
+}.files.toList().sort { it.name }.collect { File testSource ->
+    def testClass = testSource.name.substring(0, testSource.name.length() - '.java'.length())
+    tasks.register('regression' + testClass, JavaExec) {
+        group = 'verification'
+        description = 'Standalone Java 17 regression ' + testClass
+        dependsOn tasks.named('testClasses')
+        classpath = sourceSets.test.runtimeClasspath
+        mainClass = 'dev.arandu.culturalships.' + testClass
+        jvmArgs '-ea'
+    }
+}
+
+tasks.named('check') {
+    dependsOn domainSuites
+}
+
+tasks.named('jar', Jar) {
+    manifest.attributes([
+        'Specification-Title': 'Cultural Ships',
+        'Specification-Version': project.version,
+        'Implementation-Title': 'culturalships',
+        'Implementation-Version': project.version
+    ])
+    finalizedBy 'reobfJar'
+}

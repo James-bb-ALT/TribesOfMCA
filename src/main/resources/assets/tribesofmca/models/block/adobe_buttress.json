@@ -1,0 +1,106 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "adobe": "tribesofmca:block/adobe_bricks",
+    "trim": "tribesofmca:block/adobe_plaster",
+    "particle": "tribesofmca:block/adobe_bricks"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        14,
+        6,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#adobe"
+        },
+        "down": {
+          "texture": "#adobe"
+        },
+        "north": {
+          "texture": "#adobe"
+        },
+        "south": {
+          "texture": "#adobe"
+        },
+        "east": {
+          "texture": "#adobe"
+        },
+        "west": {
+          "texture": "#adobe"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        6,
+        8
+      ],
+      "to": [
+        13,
+        12,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#adobe"
+        },
+        "down": {
+          "texture": "#adobe"
+        },
+        "north": {
+          "texture": "#adobe"
+        },
+        "south": {
+          "texture": "#adobe"
+        },
+        "east": {
+          "texture": "#adobe"
+        },
+        "west": {
+          "texture": "#adobe"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        12,
+        12
+      ],
+      "to": [
+        12,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        },
+        "north": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "status": "PASS",
+  "source": "Live Icy BhHorseModel/BhEquineGait procedural state, Forge 47.4.28 harness",
+  "sampling": {
+    "interval_seconds": 0.05,
+    "ticks_per_scenario": 48,
+    "breed_count": 2,
+    "pose_count": 2
+  },
+  "scenario_count": 4,
+  "sample_count_total": 192,
+  "zero_obb_contact_scenarios": 4,
+  "scenarios": [
+    {
+      "breed": "arabian",
+      "pose": "graze",
+      "status": "PASS",
+      "sample_count": 48,
+      "game_time_start": 24470,
+      "game_time_end": 24517,
+      "pose_weight_range": [
+        1.0,
+        1.0
+      ],
+      "opposite_pose_weight_max": 0.0,
+      "body_cuboids_per_sample": [
+        21
+      ],
+      "wing_cuboids_per_sample": [
+        146
+      ],
+      "skipped_degenerate_body_cuboids_per_sample": [
+        0
+      ],
+      "body_wing_pair_hits": 0,
+      "minimum_wing_ground_clearance_blocks": 1.1542596310603699,
+      "maximum_wing_ground_clearance_blocks": 1.2271653890609855,
+      "rider_body_pair_hits": 0,
+      "rider_armor_pair_hits": 0,
+      "distinct_body_neck_head_rotations": [
+        48,
+        48,
+        19
+      ],
+      "checks": {
+        "contiguous_48_ticks": true,
+        "pose_weight_active": true,
+        "opposite_pose_weight_inactive": true,
+        "body_and_wing_counts": true,
+        "known_degenerate_source_cubes_only": true,
+        "zero_body_wing_obb_contacts": true,
+        "wing_ground_clearance_nonnegative": true,
+        "mounted_rider_sample_synchronized": true,
+        "zero_wing_rider_obb_contacts": true,
+        "mounted_rider_armor_sample_available": true,
+        "zero_wing_rider_armor_obb_contacts": true,
+        "four_real_forge_views": true
+      },
+      "run_log": "local_development/forge_harness/run/logs/debug-3.log.gz",
+      "run_log_sha256": "c9cd52401198e2f83a1ae96673def7d4f2fb592495de6ca61efc21279aa0cf06",
+      "screenshots": [
+        {
+          "view": "front",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_arabian_graze_view_front",
+          "path": "renders/in_game/mythic_equines_icy_arabian_graze_view_front.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "ea7c3929df9ff87f972af84fb2135b9d92b509ca72823e3f1f938e78adad440d"
+        },
+        {
+          "view": "left",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_arabian_graze_view_left",
+          "path": "renders/in_game/mythic_equines_icy_arabian_graze_view_left.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "183d0b0dbbaa78128fc56a2150abf122788ac98592a63a3277b467ab97496ea7"
+        },
+        {
+          "view": "rear",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_arabian_graze_view_rear",
+          "path": "renders/in_game/mythic_equines_icy_arabian_graze_view_rear.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "3311b4eb6e935fad32be54cc9601e15772a3b772a40c6c0972eed805b4c0a4d7"
+        },
+        {
+          "view": "right",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_arabian_graze_view_right",
+          "path": "renders/in_game/mythic_equines_icy_arabian_graze_view_right.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "c29d69ec176b1a14d26af681cc6974121c945e729f3d0d006b8fdfeaaac61b99"
+        }
+      ]
+    },
+    {
+      "breed": "arabian",
+      "pose": "rear",
+      "status": "PASS",
+      "sample_count": 48,
+      "game_time_start": 24467,
+      "game_time_end": 24514,
+      "pose_weight_range": [
+        1.0,
+        1.0
+      ],
+      "opposite_pose_weight_max": 0.0,
+      "body_cuboids_per_sample": [
+        21
+      ],
+      "wing_cuboids_per_sample": [
+        146
+      ],
+      "skipped_degenerate_body_cuboids_per_sample": [
+        0
+      ],
+      "body_wing_pair_hits": 0,
+      "minimum_wing_ground_clearance_blocks": 1.499258995813591,
+      "maximum_wing_ground_clearance_blocks": 1.5799896001873321,
+      "rider_body_pair_hits": 0,
+      "rider_armor_pair_hits": 0,
+      "distinct_body_neck_head_rotations": [
+        48,
+        48,
+        1
+      ],
+      "checks": {
+        "contiguous_48_ticks": true,
+        "pose_weight_active": true,
+        "opposite_pose_weight_inactive": true,
+        "body_and_wing_counts": true,
+        "known_degenerate_source_cubes_only": true,
+        "zero_body_wing_obb_contacts": true,
+        "wing_ground_clearance_nonnegative": true,
+        "mounted_rider_sample_synchronized": true,
+        "zero_wing_rider_obb_contacts": true,
+        "mounted_rider_armor_sample_available": true,
+        "zero_wing_rider_armor_obb_contacts": true,
+        "four_real_forge_views": true
+      },
+      "run_log": "local_development/forge_harness/run/logs/debug-2.log.gz",
+      "run_log_sha256": "dd0379f80701c3042ff8df3036f71ac617783fbeec2eacbb56c9032af2f3b96b",
+      "screenshots": [
+        {
+          "view": "front",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_arabian_rear_view_front",
+          "path": "renders/in_game/mythic_equines_icy_arabian_rear_view_front.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "38e24eeb40fcdb3247a2189140f3a3d0f9c0f9e3e3991bb52ceabe83044a50f3"
+        },
+        {
+          "view": "left",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_arabian_rear_view_left",
+          "path": "renders/in_game/mythic_equines_icy_arabian_rear_view_left.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "bc935ca389570f8575346f3107c5e9262220965210ee458ea340d69b9d63ec4f"
+        },
+        {
+          "view": "rear",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_arabian_rear_view_rear",
+          "path": "renders/in_game/mythic_equines_icy_arabian_rear_view_rear.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "5cc49daa5ae662f41c79e8246d834e62de30e736c986d26d69b74d94db69a73f"
+        },
+        {
+          "view": "right",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_arabian_rear_view_right",
+          "path": "renders/in_game/mythic_equines_icy_arabian_rear_view_right.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "f4e7548b0660c9a3033aaa4df4e977d8ce00f78e7c6829d5f7938b15835f4d2a"
+        }
+      ]
+    },
+    {
+      "breed": "andalusian",
+      "pose": "graze",
+      "status": "PASS",
+      "sample_count": 48,
+      "game_time_start": 24477,
+      "game_time_end": 24524,
+      "pose_weight_range": [
+        1.0,
+        1.0
+      ],
+      "opposite_pose_weight_max": 0.0,
+      "body_cuboids_per_sample": [
+        21
+      ],
+      "wing_cuboids_per_sample": [
+        146
+      ],
+      "skipped_degenerate_body_cuboids_per_sample": [
+        2
+      ],
+      "body_wing_pair_hits": 0,
+      "minimum_wing_ground_clearance_blocks": 1.1245884180069083,
+      "maximum_wing_ground_clearance_blocks": 1.1765008449554557,
+      "rider_body_pair_hits": 0,
+      "rider_armor_pair_hits": 0,
+      "distinct_body_neck_head_rotations": [
+        48,
+        48,
+        1
+      ],
+      "checks": {
+        "contiguous_48_ticks": true,
+        "pose_weight_active": true,
+        "opposite_pose_weight_inactive": true,
+        "body_and_wing_counts": true,
+        "known_degenerate_source_cubes_only": true,
+        "zero_body_wing_obb_contacts": true,
+        "wing_ground_clearance_nonnegative": true,
+        "mounted_rider_sample_synchronized": true,
+        "zero_wing_rider_obb_contacts": true,
+        "mounted_rider_armor_sample_available": true,
+        "zero_wing_rider_armor_obb_contacts": true,
+        "four_real_forge_views": true
+      },
+      "run_log": "local_development/forge_harness/run/logs/debug-1.log.gz",
+      "run_log_sha256": "e029f9872b94e4d6c69cd8a578c2d35a9da5e6707d9a76e75f544890482f2441",
+      "screenshots": [
+        {
+          "view": "front",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_andalusian_graze_view_front",
+          "path": "renders/in_game/mythic_equines_icy_andalusian_graze_view_front.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "1dfba60f9d07b47a8697d4ae96779d0e0ef2fc05b7a9d89d98ce8dcd1aea4554"
+        },
+        {
+          "view": "left",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_andalusian_graze_view_left",
+          "path": "renders/in_game/mythic_equines_icy_andalusian_graze_view_left.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "7dc6a65871b9bf907b4486ed5be793635fe72442a07a3d80ebe25d901a8e6ffb"
+        },
+        {
+          "view": "rear",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_andalusian_graze_view_rear",
+          "path": "renders/in_game/mythic_equines_icy_andalusian_graze_view_rear.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "c2141292eb4911047374e4b74536395313ae576d8e5aa13a5dbd4adffa5f3643"
+        },
+        {
+          "view": "right",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_andalusian_graze_view_right",
+          "path": "renders/in_game/mythic_equines_icy_andalusian_graze_view_right.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "643664fc295d5332937b0a3e8fd38965f85156cd328f5ddf47af7b5b88365326"
+        }
+      ]
+    },
+    {
+      "breed": "andalusian",
+      "pose": "rear",
+      "status": "PASS",
+      "sample_count": 48,
+      "game_time_start": 24472,
+      "game_time_end": 24519,
+      "pose_weight_range": [
+        1.0,
+        1.0
+      ],
+      "opposite_pose_weight_max": 0.0,
+      "body_cuboids_per_sample": [
+        21
+      ],
+      "wing_cuboids_per_sample": [
+        146
+      ],
+      "skipped_degenerate_body_cuboids_per_sample": [
+        2
+      ],
+      "body_wing_pair_hits": 0,
+      "minimum_wing_ground_clearance_blocks": 1.466468238066284,
+      "maximum_wing_ground_clearance_blocks": 1.5904394268989677,
+      "rider_body_pair_hits": 0,
+      "rider_armor_pair_hits": 0,
+      "distinct_body_neck_head_rotations": [
+        48,
+        48,
+        48
+      ],
+      "checks": {
+        "contiguous_48_ticks": true,
+        "pose_weight_active": true,
+        "opposite_pose_weight_inactive": true,
+        "body_and_wing_counts": true,
+        "known_degenerate_source_cubes_only": true,
+        "zero_body_wing_obb_contacts": true,
+        "wing_ground_clearance_nonnegative": true,
+        "mounted_rider_sample_synchronized": true,
+        "zero_wing_rider_obb_contacts": true,
+        "mounted_rider_armor_sample_available": true,
+        "zero_wing_rider_armor_obb_contacts": true,
+        "four_real_forge_views": true
+      },
+      "run_log": "local_development/forge_harness/run/logs/latest.log",
+      "run_log_sha256": "c1fb8263e8e795514f6ecb1b28af1a4bf5238f8a9eb3e9ea5a0cb3d35df95d97",
+      "screenshots": [
+        {
+          "view": "front",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_andalusian_rear_view_front",
+          "path": "renders/in_game/mythic_equines_icy_andalusian_rear_view_front.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "0bf90adf338bfdf985018237adc4164701f0d034c3bba048024df77f080986c7"
+        },
+        {
+          "view": "left",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_andalusian_rear_view_left",
+          "path": "renders/in_game/mythic_equines_icy_andalusian_rear_view_left.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "71bbd384d65969387a8dbe6d85aa000b0e68cdf81cd4bca14a6191d2c1a5146c"
+        },
+        {
+          "view": "rear",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_andalusian_rear_view_rear",
+          "path": "renders/in_game/mythic_equines_icy_andalusian_rear_view_rear.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "f765fbae047665835ba09f0fa822193bce5d6b2cd8ea9ba533b07a0a23af5f67"
+        },
+        {
+          "view": "right",
+          "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_andalusian_rear_view_right",
+          "path": "renders/in_game/mythic_equines_icy_andalusian_rear_view_right.png",
+          "width": 1100,
+          "height": 720,
+          "sha256": "abd35d985a2b05320b0efe34b93416da2123dea2a1a1f1f0ac561004e7656bb3"
+        }
+      ]
+    }
+  ],
+  "contact_sheet": "renders/contact_sheets/44_icy_java_original_poses_runtime.png",
+  "limitations": [
+    "The harness holds the original Icy eating/rearing entity flags to obtain steady validation poses; it does not retarget these poses to production GeckoLib.",
+    "The four image angles are captured after each 48-tick OBB run while the held pose remains active; the image callbacks are not same-tick OBB samples.",
+    "Two degenerate Andalusian source body cuboids are skipped by the SAT collector and are recorded per run."
+  ]
+}

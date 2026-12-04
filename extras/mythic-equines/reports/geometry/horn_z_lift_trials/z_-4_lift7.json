@@ -1,0 +1,191 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "model": "reports\\geometry\\horn_z_lift_trials\\z_-4_lift7.geo.json",
+  "geometry_sha256": "76e07777af916896bc1407f1d9c28ae2c245827c0477bafa67c3df69df8e2ef9",
+  "method": "AABB broad-phase + OBB SAT on custom horn_root cubes versus exact Icy SmallArmorGeometry and SmallSaddleGeometry Java cubes, plus the two Small copper neck-armor rod boxes reconstructed from SmallArmorGeometry.addRod(p_head2,-6,-4,...); when copper plates are present, the tested custom horn is moved up 7 model pixels. Evaluated every temporary unicorn animation frame (50 ms source sampling); CubeDeformation included on parsed equipment.",
+  "sampling": {
+    "sequence_count": 4,
+    "frame_count_per_equipment": {
+      "small_armor": 77,
+      "small_saddle": 77,
+      "small_saddle_with_copper_plates": 77,
+      "small_copper_armor_rod": 77
+    },
+    "interval_seconds": 0.05
+  },
+  "equipment_sources": {
+    "small_armor": {
+      "path": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\SmallArmorGeometry.java",
+      "sha256": "bc6efb75930d53f79e5b57377b83997fc4904da65b197aece6a96976b9d9a74d",
+      "cube_count": 6,
+      "bone_count": 13
+    },
+    "small_saddle": {
+      "path": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\SmallSaddleGeometry.java",
+      "sha256": "a866d46a5360695e69a95e8568e002d13ef7cc16ac48ec90682a87ef11d3aa5d",
+      "cube_count": 7,
+      "bone_count": 14
+    },
+    "small_saddle_with_copper_plates": {
+      "path": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\SmallSaddleGeometry.java",
+      "sha256": "a866d46a5360695e69a95e8568e002d13ef7cc16ac48ec90682a87ef11d3aa5d",
+      "cube_count": 7,
+      "bone_count": 14
+    },
+    "small_copper_armor_rod": {
+      "path": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\SmallArmorGeometry.java",
+      "sha256": "bc6efb75930d53f79e5b57377b83997fc4904da65b197aece6a96976b9d9a74d",
+      "cube_count": 2,
+      "bone_count": 13
+    }
+  },
+  "copper_rod_geometry": {
+    "source_path": "src/main/java/icy/betterhorses/net/client/render/SmallArmorGeometry.java",
+    "source_sha256": "bc6efb75930d53f79e5b57377b83997fc4904da65b197aece6a96976b9d9a74d",
+    "definition": "plates.addRod(p_head2, -6.0F, -4.0F, 8, 0)",
+    "neck_plate_source_path": "src/main/java/icy/betterhorses/net/client/render/BhNeckPlates.java",
+    "neck_plate_source_sha256": "76c25c7ca9f513532935d8a702de27cdad6f1bcca345ee1aa48fb21088133ec5",
+    "head2_pivot_y_up": [
+      0.0,
+      27.0,
+      -11.0
+    ],
+    "boxes_java_down": [
+      {
+        "name": "copper_rod_lower",
+        "local_origin": [
+          -2.0,
+          -12.0,
+          -3.0
+        ],
+        "size": [
+          4.0,
+          4.0,
+          4.0
+        ]
+      },
+      {
+        "name": "copper_rod_tip",
+        "local_origin": [
+          -1.0,
+          -4.0,
+          -2.0
+        ],
+        "size": [
+          2.0,
+          2.0,
+          2.0
+        ]
+      }
+    ],
+    "custom_horn_up_offset_for_plates": 6.0,
+    "additional_custom_clearance_offset": 1.0,
+    "total_custom_horn_up_offset": 7.0
+  },
+  "results": {
+    "small_armor": {
+      "pair_frame_hits": 0,
+      "unique_pair_count": 0,
+      "pairs": [],
+      "first_contact": null
+    },
+    "small_saddle": {
+      "pair_frame_hits": 77,
+      "unique_pair_count": 1,
+      "pairs": [
+        {
+          "horn_element": "horn_root_0",
+          "equipment_element": "snout2_0",
+          "sample_hits": 77,
+          "classification": "REVIEW_ATTACHMENT_OR_SURFACE_CONTACT"
+        }
+      ],
+      "first_contact": {
+        "sequence": "unicorn_alert",
+        "frame_index": 0,
+        "time_seconds": 0.0,
+        "pairs": [
+          {
+            "horn_element": "horn_root_0",
+            "horn_bone": "horn_root",
+            "equipment_element": "snout2_0",
+            "equipment_bone": "snout2",
+            "classification": "REVIEW_ATTACHMENT_OR_SURFACE_CONTACT"
+          }
+        ]
+      }
+    },
+    "small_saddle_with_copper_plates": {
+      "pair_frame_hits": 0,
+      "unique_pair_count": 0,
+      "pairs": [],
+      "first_contact": null
+    },
+    "small_copper_armor_rod": {
+      "pair_frame_hits": 145,
+      "unique_pair_count": 5,
+      "pairs": [
+        {
+          "horn_element": "horn_root_0",
+          "equipment_element": "copper_rod_lower",
+          "sample_hits": 36,
+          "classification": "REVIEW_ATTACHMENT_OR_SURFACE_CONTACT"
+        },
+        {
+          "horn_element": "horn_root_1",
+          "equipment_element": "copper_rod_lower",
+          "sample_hits": 31,
+          "classification": "REVIEW_ATTACHMENT_OR_SURFACE_CONTACT"
+        },
+        {
+          "horn_element": "horn_root_2",
+          "equipment_element": "copper_rod_lower",
+          "sample_hits": 18,
+          "classification": "REVIEW_ATTACHMENT_OR_SURFACE_CONTACT"
+        },
+        {
+          "horn_element": "horn_root_7",
+          "equipment_element": "copper_rod_lower",
+          "sample_hits": 32,
+          "classification": "REVIEW_ATTACHMENT_OR_SURFACE_CONTACT"
+        },
+        {
+          "horn_element": "horn_root_8",
+          "equipment_element": "copper_rod_lower",
+          "sample_hits": 28,
+          "classification": "REVIEW_ATTACHMENT_OR_SURFACE_CONTACT"
+        }
+      ],
+      "first_contact": {
+        "sequence": "unicorn_charge_prepare",
+        "frame_index": 6,
+        "time_seconds": 0.3,
+        "pairs": [
+          {
+            "horn_element": "horn_root_0",
+            "horn_bone": "horn_root",
+            "equipment_element": "copper_rod_lower",
+            "equipment_bone": "head2",
+            "classification": "REVIEW_ATTACHMENT_OR_SURFACE_CONTACT"
+          }
+        ]
+      }
+    }
+  },
+  "highlight_render": {
+    "context_file": "reports/geometry/horn_z_lift_trials/z_-4_lift7.png",
+    "contact_crop_file": "reports/geometry/horn_z_lift_trials/z_-4_lift7_head.png",
+    "note": "Diagnostic cuboid views; neither is an in-game render or proof of visible-surface collision."
+  },
+  "visual_review": {
+    "reviewed": true,
+    "observation": "The diagnostic context render and contact crop show the unplated Small saddle head2 cuboid crossing the first horn-root/connector volume. At the native 6 px copper-plate lift, the same Small saddle geometry has zero SAT contacts across all 67 samples; the combined armor+saddle runtime captures show the rendered attachment. Copper rod contacts remain in that plated condition.",
+    "disposition": "Keep unplated saddle and plated copper-rod contacts review-required; do not auto-exempt cuboid intersections or call them visible defects without in-game layer validation.",
+    "contact_crop_sha256": "96136875ea0bec9e71e3e8ef3a4915e31e7fb7fe2ecd06dc63ccf69153e5c8dc"
+  },
+  "limitations": [
+    "SAT identifies volume contact, not visible-surface occlusion; all candidates require inspection against rendered layer offsets/draw order.",
+    "The Icy C&C horn is a separate conditional render layer and is not included in this geometric SAT. See ICY_UNICORN_HORN_COMPATIBILITY.json.",
+    "Shared bone names/coordinates permit a diagnostic comparison but do not prove GeckoLib-to-Icy ModelPart runtime transform equivalence."
+  ]
+}

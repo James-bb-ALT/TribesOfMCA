@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/stilt_granary",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/stilt_granary.nbt",
+  "sha256": "902a9ba5995839ac34f8ad630eeb65b7d1c47f59975d506a6e4b93b9ffc68d6e",
+  "culture": "haudenosaunee",
+  "name": "stilt_granary",
+  "origin": "base_or_legacy_modular",
+  "category": "STILT_OR_GRANARY",
+  "width": 15,
+  "height": 14,
+  "depth": 25,
+  "nonAirBlocks": 1087,
+  "uniqueBlockTypes": 12,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:coarse_dirt(449); minecraft:spruce_planks(190); minecraft:dark_oak_log(179); minecraft:packed_mud(165); minecraft:stripped_spruce_log(76); minecraft:spruce_slab(15); minecraft:spruce_stairs(4); minecraft:hay_block(2)",
+  "doorCount": 2,
+  "inferredEntranceSide": "WEST(x=0)",
+  "doorCoords": [
+    {
+      "x": 7,
+      "y": 7,
+      "z": 9,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 7,
+      "y": 8,
+      "z": 9,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "lighting": 1,
+    "doors_gates": 1,
+    "jigsaw": 1,
+    "storage": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/haudenosaunee/stilt_granary_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/stilt_granary",
+    "dimensions": [
+      15,
+      14,
+      25
+    ],
+    "nonAirCount": 1087,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 2,
+    "componentCount": 2,
+    "lowHeadroomCells": 1,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/stilt_granary_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

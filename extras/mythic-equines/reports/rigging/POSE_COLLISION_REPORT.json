@@ -1,0 +1,2535 @@
+{
+  "unicorn_small": {
+    "bind": {
+      "sat_test": "Oriented-box separating axis theorem; cube inflate excluded from the transform mesh",
+      "new_vs_original_intersections": 1,
+      "expected_attachment_intersections": 1,
+      "other_intersection_candidates": 0,
+      "pairs": [
+        {
+          "new_element": "horn_00_root",
+          "source_element": "head2_1",
+          "source_bone": "head2",
+          "classification": "expected_attachment_intersection"
+        }
+      ]
+    },
+    "dynamic_sequences": {
+      "method": "AABB broad phase + oriented-box SAT narrow phase over current generated geometry",
+      "classifier_version": 3,
+      "geometry_sha256": "3518d64c7b79e9d3e8a281434961d776555d21e7253e7b124f18cfce187b98f9",
+      "sequence_sha256_by_file": {
+        "pegasus_bank_left.json": "cd2e7a24b5a1fcde8de210fc561ed86fc290245d487f26fe82a83613c7580e8e",
+        "pegasus_bank_right.json": "f5e038f49254ee4ef7e0c63b0528d447a3f1f6e40420f1f7cab288817d22ac24",
+        "pegasus_brake.json": "7285e072090a93b7033858bdf845e9b5519ff44b4f3f4550c4c469633158556c",
+        "pegasus_dive.json": "3d65eda185ce73b41bb003d024a8f6bbaf424e079b2d6def9db850adc5ec60e6",
+        "pegasus_flap.json": "c717121ede3f2960c6ddbb951bc68940a752aa8c2d9a1001973c54c87232abfe",
+        "pegasus_fold.json": "77168e7c02ae899ff8e2b55f54b45a7450bf6bb4ad69d0a5e23950a2797af882",
+        "pegasus_glide.json": "5dd631fe944f182d7ff34b002f8c6ef229457dae606163233b566ad3287275b4",
+        "pegasus_land.json": "7b46d7de83e3a3e38ed3bc58a8b87a5906d1852ce8f0370feecc70e6a4c00d91",
+        "pegasus_mounted_clearance_all.json": "9c2dfce0e0adff25034f94e4fa6efcc3019e7f247bdafd5f7cdc7db8acc4da24",
+        "pegasus_mounted_clearance_midpoints.json": "3a274c8d58abfc22eeeb1cbbfb1a1a2fdd71e6a74a7db99a493ffd9f84842e45",
+        "pegasus_takeoff.json": "59ff3f5a3df08d32ed59013dd067af7a3a6a7d7d7e343416c2edf91838acc160",
+        "pegasus_unfold.json": "2fcc2bc0bb5463f8ce477efd5c48dc4524c80a44bd169c294b2ed4f1a1425495",
+        "unicorn_alert.json": "d7e035f9b5381976564b78d27997c493f443426f97d2087c5cc5111204497b83",
+        "unicorn_charge_prepare.json": "61fb1d97c32492d58cc63d3c20e5ec27b727c1f7648a21bb39f51343f4ef5755",
+        "unicorn_charge_recover.json": "9b2d878edbf92de20119fd6a3998fcb82627d8fb60f111aab4551927b7ed2ba4",
+        "unicorn_charge_run.json": "cf3edcb2aeca66560daaf075e707f3f66394a0780da1a59d246e35878d5b8985"
+      },
+      "sample_interval_seconds": 0.05,
+      "sampled_frames": 77,
+      "sequences": [
+        {
+          "sequence": "unicorn_alert",
+          "samples": 25,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "expected_attachment_intersection": 25,
+            "horn_segment_contact": 150,
+            "intentional_ridge_overlap": 150
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "unicorn_charge_prepare",
+          "samples": 17,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "expected_attachment_intersection": 17,
+            "horn_segment_contact": 102,
+            "intentional_ridge_overlap": 102
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "unicorn_charge_recover",
+          "samples": 14,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "expected_attachment_intersection": 14,
+            "horn_segment_contact": 84,
+            "intentional_ridge_overlap": 84
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "unicorn_charge_run",
+          "samples": 21,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "expected_attachment_intersection": 21,
+            "horn_segment_contact": 126,
+            "intentional_ridge_overlap": 126
+          },
+          "unexpected_pair_count": 0
+        }
+      ],
+      "contact_counts": {
+        "expected_attachment_intersection": 77,
+        "horn_segment_contact": 462,
+        "intentional_ridge_overlap": 462
+      },
+      "unique_pairs_by_class": {
+        "expected_attachment_intersection": [
+          [
+            "head2_1",
+            "horn_00_root"
+          ]
+        ],
+        "horn_segment_contact": [
+          [
+            "horn_00_root",
+            "horn_01"
+          ],
+          [
+            "horn_01",
+            "horn_02"
+          ],
+          [
+            "horn_02",
+            "horn_03"
+          ],
+          [
+            "horn_03",
+            "horn_04"
+          ],
+          [
+            "horn_04",
+            "horn_05"
+          ],
+          [
+            "horn_05",
+            "horn_06_tip"
+          ]
+        ],
+        "intentional_ridge_overlap": [
+          [
+            "horn_00_root",
+            "ridge_00"
+          ],
+          [
+            "horn_01",
+            "ridge_01"
+          ],
+          [
+            "horn_02",
+            "ridge_02"
+          ],
+          [
+            "horn_03",
+            "ridge_03"
+          ],
+          [
+            "horn_04",
+            "ridge_04"
+          ],
+          [
+            "horn_05",
+            "ridge_05"
+          ]
+        ]
+      },
+      "unexpected_pairs_by_sequence": {
+        "unicorn_alert": [],
+        "unicorn_charge_prepare": [],
+        "unicorn_charge_recover": [],
+        "unicorn_charge_run": []
+      },
+      "status": "PASS"
+    }
+  },
+  "pegasus_medium": {
+    "fully_open": {
+      "sat_test": "Oriented-box separating axis theorem; cube inflate excluded from the transform mesh",
+      "new_vs_original_intersections": 0,
+      "expected_attachment_intersections": 0,
+      "other_intersection_candidates": 0,
+      "pairs": []
+    },
+    "folded": {
+      "sat_test": "Oriented-box separating axis theorem; cube inflate excluded from the transform mesh",
+      "new_vs_original_intersections": 0,
+      "expected_attachment_intersections": 0,
+      "other_intersection_candidates": 0,
+      "pairs": []
+    },
+    "half_open": {
+      "sat_test": "Oriented-box separating axis theorem; cube inflate excluded from the transform mesh",
+      "new_vs_original_intersections": 0,
+      "expected_attachment_intersections": 0,
+      "other_intersection_candidates": 0,
+      "pairs": []
+    },
+    "upstroke": {
+      "sat_test": "Oriented-box separating axis theorem; cube inflate excluded from the transform mesh",
+      "new_vs_original_intersections": 0,
+      "expected_attachment_intersections": 0,
+      "other_intersection_candidates": 0,
+      "pairs": []
+    },
+    "downstroke": {
+      "sat_test": "Oriented-box separating axis theorem; cube inflate excluded from the transform mesh",
+      "new_vs_original_intersections": 0,
+      "expected_attachment_intersections": 0,
+      "other_intersection_candidates": 0,
+      "pairs": []
+    },
+    "glide": {
+      "sat_test": "Oriented-box separating axis theorem; cube inflate excluded from the transform mesh",
+      "new_vs_original_intersections": 0,
+      "expected_attachment_intersections": 0,
+      "other_intersection_candidates": 0,
+      "pairs": []
+    },
+    "dynamic_sequences": {
+      "method": "AABB broad phase + oriented-box SAT narrow phase over current generated geometry",
+      "classifier_version": 3,
+      "geometry_sha256": "31113990bb4d25cddd487d83aa03c6a6e717ac8157cce86d43b37f08a0d2c2fa",
+      "sequence_sha256_by_file": {
+        "pegasus_bank_left.json": "cd2e7a24b5a1fcde8de210fc561ed86fc290245d487f26fe82a83613c7580e8e",
+        "pegasus_bank_right.json": "f5e038f49254ee4ef7e0c63b0528d447a3f1f6e40420f1f7cab288817d22ac24",
+        "pegasus_brake.json": "7285e072090a93b7033858bdf845e9b5519ff44b4f3f4550c4c469633158556c",
+        "pegasus_dive.json": "3d65eda185ce73b41bb003d024a8f6bbaf424e079b2d6def9db850adc5ec60e6",
+        "pegasus_flap.json": "c717121ede3f2960c6ddbb951bc68940a752aa8c2d9a1001973c54c87232abfe",
+        "pegasus_fold.json": "77168e7c02ae899ff8e2b55f54b45a7450bf6bb4ad69d0a5e23950a2797af882",
+        "pegasus_glide.json": "5dd631fe944f182d7ff34b002f8c6ef229457dae606163233b566ad3287275b4",
+        "pegasus_land.json": "7b46d7de83e3a3e38ed3bc58a8b87a5906d1852ce8f0370feecc70e6a4c00d91",
+        "pegasus_mounted_clearance_all.json": "9c2dfce0e0adff25034f94e4fa6efcc3019e7f247bdafd5f7cdc7db8acc4da24",
+        "pegasus_mounted_clearance_midpoints.json": "3a274c8d58abfc22eeeb1cbbfb1a1a2fdd71e6a74a7db99a493ffd9f84842e45",
+        "pegasus_takeoff.json": "59ff3f5a3df08d32ed59013dd067af7a3a6a7d7d7e343416c2edf91838acc160",
+        "pegasus_unfold.json": "2fcc2bc0bb5463f8ce477efd5c48dc4524c80a44bd169c294b2ed4f1a1425495",
+        "unicorn_alert.json": "d7e035f9b5381976564b78d27997c493f443426f97d2087c5cc5111204497b83",
+        "unicorn_charge_prepare.json": "61fb1d97c32492d58cc63d3c20e5ec27b727c1f7648a21bb39f51343f4ef5755",
+        "unicorn_charge_recover.json": "9b2d878edbf92de20119fd6a3998fcb82627d8fb60f111aab4551927b7ed2ba4",
+        "unicorn_charge_run.json": "cf3edcb2aeca66560daaf075e707f3f66394a0780da1a59d246e35878d5b8985"
+      },
+      "sample_interval_seconds": 0.05,
+      "sampled_frames": 662,
+      "sequences": [
+        {
+          "sequence": "pegasus_bank_left",
+          "samples": 7,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 14,
+            "allowed_feather_structure_attachment": 219,
+            "intentional_segment_overlap": 588,
+            "intentional_feather_layer_overlap": 1479
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_bank_right",
+          "samples": 7,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 14,
+            "allowed_feather_structure_attachment": 224,
+            "intentional_segment_overlap": 588,
+            "intentional_feather_layer_overlap": 1429
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_brake",
+          "samples": 11,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 22,
+            "allowed_feather_structure_attachment": 308,
+            "intentional_segment_overlap": 924,
+            "intentional_feather_layer_overlap": 2420
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_dive",
+          "samples": 13,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 26,
+            "allowed_feather_structure_attachment": 422,
+            "intentional_segment_overlap": 1092,
+            "intentional_feather_layer_overlap": 2696
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_flap",
+          "samples": 21,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 42,
+            "allowed_feather_structure_attachment": 680,
+            "intentional_segment_overlap": 1764,
+            "intentional_feather_layer_overlap": 3638
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_fold",
+          "samples": 22,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 44,
+            "allowed_feather_structure_attachment": 716,
+            "intentional_segment_overlap": 1848,
+            "intentional_feather_layer_overlap": 3958
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_glide",
+          "samples": 61,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 122,
+            "allowed_feather_structure_attachment": 1952,
+            "intentional_segment_overlap": 5124,
+            "intentional_feather_layer_overlap": 14314
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_land",
+          "samples": 33,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 66,
+            "allowed_feather_structure_attachment": 1042,
+            "intentional_segment_overlap": 2772,
+            "intentional_feather_layer_overlap": 6458
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_mounted_clearance_all",
+          "samples": 224,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 448,
+            "allowed_feather_structure_attachment": 6923,
+            "intentional_segment_overlap": 18816,
+            "intentional_feather_layer_overlap": 46850
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_mounted_clearance_midpoints",
+          "samples": 214,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 428,
+            "allowed_feather_structure_attachment": 6634,
+            "intentional_segment_overlap": 17976,
+            "intentional_feather_layer_overlap": 44915
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_takeoff",
+          "samples": 31,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 62,
+            "allowed_feather_structure_attachment": 884,
+            "intentional_segment_overlap": 2604,
+            "intentional_feather_layer_overlap": 6862
+          },
+          "unexpected_pair_count": 0
+        },
+        {
+          "sequence": "pegasus_unfold",
+          "samples": 18,
+          "sample_interval_seconds": 0.05,
+          "contact_counts": {
+            "intentional_joint_overlap": 36,
+            "allowed_feather_structure_attachment": 578,
+            "intentional_segment_overlap": 1512,
+            "intentional_feather_layer_overlap": 3438
+          },
+          "unexpected_pair_count": 0
+        }
+      ],
+      "contact_counts": {
+        "intentional_joint_overlap": 1324,
+        "allowed_feather_structure_attachment": 20582,
+        "intentional_segment_overlap": 55608,
+        "intentional_feather_layer_overlap": 138457
+      },
+      "unique_pairs_by_class": {
+        "intentional_joint_overlap": [
+          [
+            "wing_l_scapula_cap",
+            "wing_l_upper_arm"
+          ],
+          [
+            "wing_r_scapula_cap",
+            "wing_r_upper_arm"
+          ]
+        ],
+        "allowed_feather_structure_attachment": [
+          [
+            "wing_l_covert_01_seg_1",
+            "wing_l_elbow_cover"
+          ],
+          [
+            "wing_l_covert_01_seg_1",
+            "wing_l_upper_arm"
+          ],
+          [
+            "wing_l_covert_02_seg_1",
+            "wing_l_elbow_cover"
+          ],
+          [
+            "wing_l_covert_02_seg_1",
+            "wing_l_forearm"
+          ],
+          [
+            "wing_l_covert_02_seg_1",
+            "wing_l_upper_arm"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_elbow_cover"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_forearm"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_forearm"
+          ],
+          [
+            "wing_l_covert_05_seg_1",
+            "wing_l_elbow_cover"
+          ],
+          [
+            "wing_l_covert_05_seg_1",
+            "wing_l_forearm"
+          ],
+          [
+            "wing_l_covert_06_seg_1",
+            "wing_l_forearm"
+          ],
+          [
+            "wing_l_covert_07_seg_1",
+            "wing_l_forearm"
+          ],
+          [
+            "wing_l_covert_07_seg_1",
+            "wing_l_wrist_blade"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_forearm"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_wrist_blade"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_wrist_blade"
+          ],
+          [
+            "wing_l_covert_10_seg_1",
+            "wing_l_wrist_blade"
+          ],
+          [
+            "wing_l_forearm",
+            "wing_l_secondary_03_seg_1"
+          ],
+          [
+            "wing_l_forearm",
+            "wing_l_secondary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_01_seg_1",
+            "wing_r_elbow_cover"
+          ],
+          [
+            "wing_r_covert_01_seg_1",
+            "wing_r_upper_arm"
+          ],
+          [
+            "wing_r_covert_02_seg_1",
+            "wing_r_elbow_cover"
+          ],
+          [
+            "wing_r_covert_02_seg_1",
+            "wing_r_forearm"
+          ],
+          [
+            "wing_r_covert_02_seg_1",
+            "wing_r_upper_arm"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_elbow_cover"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_forearm"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_forearm"
+          ],
+          [
+            "wing_r_covert_05_seg_1",
+            "wing_r_elbow_cover"
+          ],
+          [
+            "wing_r_covert_05_seg_1",
+            "wing_r_forearm"
+          ],
+          [
+            "wing_r_covert_06_seg_1",
+            "wing_r_forearm"
+          ],
+          [
+            "wing_r_covert_07_seg_1",
+            "wing_r_forearm"
+          ],
+          [
+            "wing_r_covert_07_seg_1",
+            "wing_r_wrist_blade"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_forearm"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_wrist_blade"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_wrist_blade"
+          ],
+          [
+            "wing_r_covert_10_seg_1",
+            "wing_r_wrist_blade"
+          ],
+          [
+            "wing_r_forearm",
+            "wing_r_secondary_03_seg_1"
+          ],
+          [
+            "wing_r_forearm",
+            "wing_r_secondary_04_seg_1"
+          ]
+        ],
+        "intentional_segment_overlap": [
+          [
+            "wing_l_covert_01_seg_1",
+            "wing_l_covert_01_seg_2"
+          ],
+          [
+            "wing_l_covert_02_seg_1",
+            "wing_l_covert_02_seg_2"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_covert_03_seg_2"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_covert_04_seg_2"
+          ],
+          [
+            "wing_l_covert_05_seg_1",
+            "wing_l_covert_05_seg_2"
+          ],
+          [
+            "wing_l_covert_06_seg_1",
+            "wing_l_covert_06_seg_2"
+          ],
+          [
+            "wing_l_covert_07_seg_1",
+            "wing_l_covert_07_seg_2"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_covert_08_seg_2"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_covert_09_seg_2"
+          ],
+          [
+            "wing_l_covert_10_seg_1",
+            "wing_l_covert_10_seg_2"
+          ],
+          [
+            "wing_l_primary_01_seg_1",
+            "wing_l_primary_01_seg_2"
+          ],
+          [
+            "wing_l_primary_01_seg_2",
+            "wing_l_primary_01_seg_3"
+          ],
+          [
+            "wing_l_primary_02_seg_1",
+            "wing_l_primary_02_seg_2"
+          ],
+          [
+            "wing_l_primary_02_seg_2",
+            "wing_l_primary_02_seg_3"
+          ],
+          [
+            "wing_l_primary_03_seg_1",
+            "wing_l_primary_03_seg_2"
+          ],
+          [
+            "wing_l_primary_03_seg_2",
+            "wing_l_primary_03_seg_3"
+          ],
+          [
+            "wing_l_primary_04_seg_1",
+            "wing_l_primary_04_seg_2"
+          ],
+          [
+            "wing_l_primary_04_seg_2",
+            "wing_l_primary_04_seg_3"
+          ],
+          [
+            "wing_l_primary_05_seg_1",
+            "wing_l_primary_05_seg_2"
+          ],
+          [
+            "wing_l_primary_05_seg_2",
+            "wing_l_primary_05_seg_3"
+          ],
+          [
+            "wing_l_primary_06_seg_1",
+            "wing_l_primary_06_seg_2"
+          ],
+          [
+            "wing_l_primary_06_seg_2",
+            "wing_l_primary_06_seg_3"
+          ],
+          [
+            "wing_l_primary_07_seg_1",
+            "wing_l_primary_07_seg_2"
+          ],
+          [
+            "wing_l_primary_07_seg_2",
+            "wing_l_primary_07_seg_3"
+          ],
+          [
+            "wing_l_primary_08_seg_1",
+            "wing_l_primary_08_seg_2"
+          ],
+          [
+            "wing_l_primary_08_seg_2",
+            "wing_l_primary_08_seg_3"
+          ],
+          [
+            "wing_l_secondary_01_seg_1",
+            "wing_l_secondary_01_seg_2"
+          ],
+          [
+            "wing_l_secondary_01_seg_2",
+            "wing_l_secondary_01_seg_3"
+          ],
+          [
+            "wing_l_secondary_02_seg_1",
+            "wing_l_secondary_02_seg_2"
+          ],
+          [
+            "wing_l_secondary_02_seg_2",
+            "wing_l_secondary_02_seg_3"
+          ],
+          [
+            "wing_l_secondary_03_seg_1",
+            "wing_l_secondary_03_seg_2"
+          ],
+          [
+            "wing_l_secondary_03_seg_2",
+            "wing_l_secondary_03_seg_3"
+          ],
+          [
+            "wing_l_secondary_04_seg_1",
+            "wing_l_secondary_04_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_2",
+            "wing_l_secondary_04_seg_3"
+          ],
+          [
+            "wing_l_secondary_05_seg_1",
+            "wing_l_secondary_05_seg_2"
+          ],
+          [
+            "wing_l_secondary_05_seg_2",
+            "wing_l_secondary_05_seg_3"
+          ],
+          [
+            "wing_l_secondary_06_seg_1",
+            "wing_l_secondary_06_seg_2"
+          ],
+          [
+            "wing_l_secondary_06_seg_2",
+            "wing_l_secondary_06_seg_3"
+          ],
+          [
+            "wing_l_secondary_07_seg_1",
+            "wing_l_secondary_07_seg_2"
+          ],
+          [
+            "wing_l_secondary_07_seg_2",
+            "wing_l_secondary_07_seg_3"
+          ],
+          [
+            "wing_l_secondary_08_seg_1",
+            "wing_l_secondary_08_seg_2"
+          ],
+          [
+            "wing_l_secondary_08_seg_2",
+            "wing_l_secondary_08_seg_3"
+          ],
+          [
+            "wing_r_covert_01_seg_1",
+            "wing_r_covert_01_seg_2"
+          ],
+          [
+            "wing_r_covert_02_seg_1",
+            "wing_r_covert_02_seg_2"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_covert_03_seg_2"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_covert_04_seg_2"
+          ],
+          [
+            "wing_r_covert_05_seg_1",
+            "wing_r_covert_05_seg_2"
+          ],
+          [
+            "wing_r_covert_06_seg_1",
+            "wing_r_covert_06_seg_2"
+          ],
+          [
+            "wing_r_covert_07_seg_1",
+            "wing_r_covert_07_seg_2"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_covert_08_seg_2"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_covert_09_seg_2"
+          ],
+          [
+            "wing_r_covert_10_seg_1",
+            "wing_r_covert_10_seg_2"
+          ],
+          [
+            "wing_r_primary_01_seg_1",
+            "wing_r_primary_01_seg_2"
+          ],
+          [
+            "wing_r_primary_01_seg_2",
+            "wing_r_primary_01_seg_3"
+          ],
+          [
+            "wing_r_primary_02_seg_1",
+            "wing_r_primary_02_seg_2"
+          ],
+          [
+            "wing_r_primary_02_seg_2",
+            "wing_r_primary_02_seg_3"
+          ],
+          [
+            "wing_r_primary_03_seg_1",
+            "wing_r_primary_03_seg_2"
+          ],
+          [
+            "wing_r_primary_03_seg_2",
+            "wing_r_primary_03_seg_3"
+          ],
+          [
+            "wing_r_primary_04_seg_1",
+            "wing_r_primary_04_seg_2"
+          ],
+          [
+            "wing_r_primary_04_seg_2",
+            "wing_r_primary_04_seg_3"
+          ],
+          [
+            "wing_r_primary_05_seg_1",
+            "wing_r_primary_05_seg_2"
+          ],
+          [
+            "wing_r_primary_05_seg_2",
+            "wing_r_primary_05_seg_3"
+          ],
+          [
+            "wing_r_primary_06_seg_1",
+            "wing_r_primary_06_seg_2"
+          ],
+          [
+            "wing_r_primary_06_seg_2",
+            "wing_r_primary_06_seg_3"
+          ],
+          [
+            "wing_r_primary_07_seg_1",
+            "wing_r_primary_07_seg_2"
+          ],
+          [
+            "wing_r_primary_07_seg_2",
+            "wing_r_primary_07_seg_3"
+          ],
+          [
+            "wing_r_primary_08_seg_1",
+            "wing_r_primary_08_seg_2"
+          ],
+          [
+            "wing_r_primary_08_seg_2",
+            "wing_r_primary_08_seg_3"
+          ],
+          [
+            "wing_r_secondary_01_seg_1",
+            "wing_r_secondary_01_seg_2"
+          ],
+          [
+            "wing_r_secondary_01_seg_2",
+            "wing_r_secondary_01_seg_3"
+          ],
+          [
+            "wing_r_secondary_02_seg_1",
+            "wing_r_secondary_02_seg_2"
+          ],
+          [
+            "wing_r_secondary_02_seg_2",
+            "wing_r_secondary_02_seg_3"
+          ],
+          [
+            "wing_r_secondary_03_seg_1",
+            "wing_r_secondary_03_seg_2"
+          ],
+          [
+            "wing_r_secondary_03_seg_2",
+            "wing_r_secondary_03_seg_3"
+          ],
+          [
+            "wing_r_secondary_04_seg_1",
+            "wing_r_secondary_04_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_2",
+            "wing_r_secondary_04_seg_3"
+          ],
+          [
+            "wing_r_secondary_05_seg_1",
+            "wing_r_secondary_05_seg_2"
+          ],
+          [
+            "wing_r_secondary_05_seg_2",
+            "wing_r_secondary_05_seg_3"
+          ],
+          [
+            "wing_r_secondary_06_seg_1",
+            "wing_r_secondary_06_seg_2"
+          ],
+          [
+            "wing_r_secondary_06_seg_2",
+            "wing_r_secondary_06_seg_3"
+          ],
+          [
+            "wing_r_secondary_07_seg_1",
+            "wing_r_secondary_07_seg_2"
+          ],
+          [
+            "wing_r_secondary_07_seg_2",
+            "wing_r_secondary_07_seg_3"
+          ],
+          [
+            "wing_r_secondary_08_seg_1",
+            "wing_r_secondary_08_seg_2"
+          ],
+          [
+            "wing_r_secondary_08_seg_2",
+            "wing_r_secondary_08_seg_3"
+          ]
+        ],
+        "intentional_feather_layer_overlap": [
+          [
+            "wing_l_covert_01_seg_1",
+            "wing_l_covert_02_seg_1"
+          ],
+          [
+            "wing_l_covert_01_seg_2",
+            "wing_l_covert_02_seg_1"
+          ],
+          [
+            "wing_l_covert_01_seg_2",
+            "wing_l_covert_02_seg_2"
+          ],
+          [
+            "wing_l_covert_02_seg_1",
+            "wing_l_covert_03_seg_1"
+          ],
+          [
+            "wing_l_covert_02_seg_1",
+            "wing_l_covert_05_seg_1"
+          ],
+          [
+            "wing_l_covert_02_seg_1",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_02_seg_2",
+            "wing_l_covert_03_seg_1"
+          ],
+          [
+            "wing_l_covert_02_seg_2",
+            "wing_l_covert_05_seg_1"
+          ],
+          [
+            "wing_l_covert_02_seg_2",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_covert_04_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_covert_04_seg_2"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_covert_05_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_covert_05_seg_2"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_covert_06_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_1",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_2",
+            "wing_l_covert_04_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_2",
+            "wing_l_covert_04_seg_2"
+          ],
+          [
+            "wing_l_covert_03_seg_2",
+            "wing_l_covert_05_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_2",
+            "wing_l_covert_05_seg_2"
+          ],
+          [
+            "wing_l_covert_03_seg_2",
+            "wing_l_covert_06_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_2",
+            "wing_l_covert_06_seg_2"
+          ],
+          [
+            "wing_l_covert_03_seg_2",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_03_seg_2",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_covert_05_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_covert_05_seg_2"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_covert_06_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_covert_07_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_1",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_2",
+            "wing_l_covert_05_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_2",
+            "wing_l_covert_05_seg_2"
+          ],
+          [
+            "wing_l_covert_04_seg_2",
+            "wing_l_covert_06_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_2",
+            "wing_l_covert_06_seg_2"
+          ],
+          [
+            "wing_l_covert_04_seg_2",
+            "wing_l_covert_07_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_2",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_2",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_04_seg_2",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_05_seg_1",
+            "wing_l_covert_06_seg_1"
+          ],
+          [
+            "wing_l_covert_05_seg_1",
+            "wing_l_secondary_02_seg_1"
+          ],
+          [
+            "wing_l_covert_05_seg_1",
+            "wing_l_secondary_03_seg_1"
+          ],
+          [
+            "wing_l_covert_05_seg_1",
+            "wing_l_secondary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_05_seg_2",
+            "wing_l_covert_06_seg_1"
+          ],
+          [
+            "wing_l_covert_05_seg_2",
+            "wing_l_secondary_02_seg_1"
+          ],
+          [
+            "wing_l_covert_05_seg_2",
+            "wing_l_secondary_03_seg_1"
+          ],
+          [
+            "wing_l_covert_05_seg_2",
+            "wing_l_secondary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_1",
+            "wing_l_covert_07_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_1",
+            "wing_l_secondary_03_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_1",
+            "wing_l_secondary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_1",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_1",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_1",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_2",
+            "wing_l_covert_07_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_2",
+            "wing_l_secondary_03_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_2",
+            "wing_l_secondary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_2",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_06_seg_2",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_1",
+            "wing_l_covert_08_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_1",
+            "wing_l_primary_01_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_1",
+            "wing_l_secondary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_1",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_1",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_2",
+            "wing_l_covert_08_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_2",
+            "wing_l_covert_08_seg_2"
+          ],
+          [
+            "wing_l_covert_07_seg_2",
+            "wing_l_primary_01_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_2",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_07_seg_2",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_covert_09_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_primary_01_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_primary_02_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_primary_03_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_primary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_1",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_2",
+            "wing_l_primary_01_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_2",
+            "wing_l_primary_02_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_2",
+            "wing_l_primary_03_seg_1"
+          ],
+          [
+            "wing_l_covert_08_seg_2",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_covert_10_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_primary_01_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_primary_02_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_primary_03_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_primary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_primary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_1",
+            "wing_l_primary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_2",
+            "wing_l_primary_02_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_2",
+            "wing_l_primary_03_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_2",
+            "wing_l_primary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_2",
+            "wing_l_primary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_09_seg_2",
+            "wing_l_primary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_1",
+            "wing_l_primary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_1",
+            "wing_l_primary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_1",
+            "wing_l_primary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_1",
+            "wing_l_primary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_1",
+            "wing_l_primary_08_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_2",
+            "wing_l_primary_04_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_2",
+            "wing_l_primary_05_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_2",
+            "wing_l_primary_06_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_2",
+            "wing_l_primary_07_seg_1"
+          ],
+          [
+            "wing_l_covert_10_seg_2",
+            "wing_l_primary_08_seg_1"
+          ],
+          [
+            "wing_l_primary_01_seg_1",
+            "wing_l_primary_02_seg_1"
+          ],
+          [
+            "wing_l_primary_01_seg_1",
+            "wing_l_primary_03_seg_1"
+          ],
+          [
+            "wing_l_primary_01_seg_1",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_primary_01_seg_1",
+            "wing_l_secondary_07_seg_2"
+          ],
+          [
+            "wing_l_primary_01_seg_1",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_l_primary_01_seg_1",
+            "wing_l_secondary_08_seg_2"
+          ],
+          [
+            "wing_l_primary_01_seg_1",
+            "wing_l_secondary_08_seg_3"
+          ],
+          [
+            "wing_l_primary_01_seg_2",
+            "wing_l_primary_02_seg_1"
+          ],
+          [
+            "wing_l_primary_01_seg_2",
+            "wing_l_primary_02_seg_2"
+          ],
+          [
+            "wing_l_primary_01_seg_2",
+            "wing_l_secondary_07_seg_2"
+          ],
+          [
+            "wing_l_primary_01_seg_2",
+            "wing_l_secondary_07_seg_3"
+          ],
+          [
+            "wing_l_primary_01_seg_2",
+            "wing_l_secondary_08_seg_2"
+          ],
+          [
+            "wing_l_primary_01_seg_2",
+            "wing_l_secondary_08_seg_3"
+          ],
+          [
+            "wing_l_primary_02_seg_1",
+            "wing_l_primary_03_seg_1"
+          ],
+          [
+            "wing_l_primary_02_seg_1",
+            "wing_l_primary_04_seg_1"
+          ],
+          [
+            "wing_l_primary_02_seg_1",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_l_primary_02_seg_1",
+            "wing_l_secondary_08_seg_2"
+          ],
+          [
+            "wing_l_primary_02_seg_1",
+            "wing_l_secondary_08_seg_3"
+          ],
+          [
+            "wing_l_primary_02_seg_2",
+            "wing_l_primary_03_seg_1"
+          ],
+          [
+            "wing_l_primary_02_seg_2",
+            "wing_l_primary_03_seg_2"
+          ],
+          [
+            "wing_l_primary_02_seg_2",
+            "wing_l_secondary_08_seg_3"
+          ],
+          [
+            "wing_l_primary_03_seg_1",
+            "wing_l_primary_04_seg_1"
+          ],
+          [
+            "wing_l_primary_03_seg_1",
+            "wing_l_primary_04_seg_2"
+          ],
+          [
+            "wing_l_primary_03_seg_1",
+            "wing_l_primary_05_seg_1"
+          ],
+          [
+            "wing_l_primary_03_seg_1",
+            "wing_l_secondary_08_seg_2"
+          ],
+          [
+            "wing_l_primary_03_seg_2",
+            "wing_l_primary_04_seg_1"
+          ],
+          [
+            "wing_l_primary_03_seg_2",
+            "wing_l_primary_04_seg_2"
+          ],
+          [
+            "wing_l_primary_04_seg_1",
+            "wing_l_primary_05_seg_1"
+          ],
+          [
+            "wing_l_primary_04_seg_1",
+            "wing_l_primary_05_seg_2"
+          ],
+          [
+            "wing_l_primary_04_seg_1",
+            "wing_l_primary_06_seg_1"
+          ],
+          [
+            "wing_l_primary_04_seg_2",
+            "wing_l_primary_05_seg_1"
+          ],
+          [
+            "wing_l_primary_04_seg_2",
+            "wing_l_primary_05_seg_2"
+          ],
+          [
+            "wing_l_primary_05_seg_1",
+            "wing_l_primary_06_seg_1"
+          ],
+          [
+            "wing_l_primary_05_seg_1",
+            "wing_l_primary_06_seg_2"
+          ],
+          [
+            "wing_l_primary_05_seg_1",
+            "wing_l_primary_07_seg_1"
+          ],
+          [
+            "wing_l_primary_05_seg_1",
+            "wing_l_primary_08_seg_1"
+          ],
+          [
+            "wing_l_primary_05_seg_2",
+            "wing_l_primary_06_seg_1"
+          ],
+          [
+            "wing_l_primary_05_seg_2",
+            "wing_l_primary_06_seg_2"
+          ],
+          [
+            "wing_l_primary_05_seg_2",
+            "wing_l_primary_06_seg_3"
+          ],
+          [
+            "wing_l_primary_06_seg_1",
+            "wing_l_primary_07_seg_1"
+          ],
+          [
+            "wing_l_primary_06_seg_1",
+            "wing_l_primary_07_seg_2"
+          ],
+          [
+            "wing_l_primary_06_seg_1",
+            "wing_l_primary_08_seg_1"
+          ],
+          [
+            "wing_l_primary_06_seg_1",
+            "wing_l_primary_08_seg_2"
+          ],
+          [
+            "wing_l_primary_06_seg_2",
+            "wing_l_primary_07_seg_2"
+          ],
+          [
+            "wing_l_primary_06_seg_2",
+            "wing_l_primary_07_seg_3"
+          ],
+          [
+            "wing_l_primary_07_seg_1",
+            "wing_l_primary_08_seg_1"
+          ],
+          [
+            "wing_l_primary_07_seg_1",
+            "wing_l_primary_08_seg_2"
+          ],
+          [
+            "wing_l_primary_07_seg_2",
+            "wing_l_primary_08_seg_2"
+          ],
+          [
+            "wing_l_primary_07_seg_2",
+            "wing_l_primary_08_seg_3"
+          ],
+          [
+            "wing_l_secondary_01_seg_1",
+            "wing_l_secondary_02_seg_1"
+          ],
+          [
+            "wing_l_secondary_01_seg_1",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_secondary_01_seg_2",
+            "wing_l_secondary_02_seg_1"
+          ],
+          [
+            "wing_l_secondary_01_seg_2",
+            "wing_l_secondary_02_seg_2"
+          ],
+          [
+            "wing_l_secondary_02_seg_1",
+            "wing_l_secondary_03_seg_1"
+          ],
+          [
+            "wing_l_secondary_02_seg_1",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_secondary_02_seg_1",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_secondary_02_seg_2",
+            "wing_l_secondary_03_seg_1"
+          ],
+          [
+            "wing_l_secondary_02_seg_2",
+            "wing_l_secondary_03_seg_2"
+          ],
+          [
+            "wing_l_secondary_02_seg_2",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_secondary_02_seg_2",
+            "wing_l_secondary_05_seg_2"
+          ],
+          [
+            "wing_l_secondary_02_seg_2",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_secondary_02_seg_3",
+            "wing_l_secondary_05_seg_2"
+          ],
+          [
+            "wing_l_secondary_03_seg_1",
+            "wing_l_secondary_04_seg_1"
+          ],
+          [
+            "wing_l_secondary_03_seg_1",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_secondary_03_seg_1",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_secondary_03_seg_1",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_secondary_03_seg_2",
+            "wing_l_secondary_04_seg_1"
+          ],
+          [
+            "wing_l_secondary_03_seg_2",
+            "wing_l_secondary_04_seg_2"
+          ],
+          [
+            "wing_l_secondary_03_seg_2",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_secondary_03_seg_2",
+            "wing_l_secondary_05_seg_2"
+          ],
+          [
+            "wing_l_secondary_03_seg_2",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_secondary_03_seg_2",
+            "wing_l_secondary_06_seg_2"
+          ],
+          [
+            "wing_l_secondary_03_seg_2",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_secondary_03_seg_3",
+            "wing_l_secondary_05_seg_2"
+          ],
+          [
+            "wing_l_secondary_03_seg_3",
+            "wing_l_secondary_05_seg_3"
+          ],
+          [
+            "wing_l_secondary_03_seg_3",
+            "wing_l_secondary_06_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_1",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_secondary_04_seg_1",
+            "wing_l_secondary_05_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_1",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_secondary_04_seg_1",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_secondary_04_seg_2",
+            "wing_l_secondary_05_seg_1"
+          ],
+          [
+            "wing_l_secondary_04_seg_2",
+            "wing_l_secondary_05_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_2",
+            "wing_l_secondary_05_seg_3"
+          ],
+          [
+            "wing_l_secondary_04_seg_2",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_secondary_04_seg_2",
+            "wing_l_secondary_06_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_2",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_secondary_04_seg_2",
+            "wing_l_secondary_07_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_3",
+            "wing_l_secondary_05_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_3",
+            "wing_l_secondary_05_seg_3"
+          ],
+          [
+            "wing_l_secondary_04_seg_3",
+            "wing_l_secondary_06_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_3",
+            "wing_l_secondary_06_seg_3"
+          ],
+          [
+            "wing_l_secondary_04_seg_3",
+            "wing_l_secondary_07_seg_2"
+          ],
+          [
+            "wing_l_secondary_04_seg_3",
+            "wing_l_secondary_07_seg_3"
+          ],
+          [
+            "wing_l_secondary_05_seg_1",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_secondary_05_seg_1",
+            "wing_l_secondary_06_seg_2"
+          ],
+          [
+            "wing_l_secondary_05_seg_2",
+            "wing_l_secondary_06_seg_1"
+          ],
+          [
+            "wing_l_secondary_05_seg_2",
+            "wing_l_secondary_06_seg_2"
+          ],
+          [
+            "wing_l_secondary_06_seg_1",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_secondary_06_seg_1",
+            "wing_l_secondary_07_seg_2"
+          ],
+          [
+            "wing_l_secondary_06_seg_2",
+            "wing_l_secondary_07_seg_1"
+          ],
+          [
+            "wing_l_secondary_06_seg_2",
+            "wing_l_secondary_07_seg_2"
+          ],
+          [
+            "wing_l_secondary_07_seg_1",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_l_secondary_07_seg_2",
+            "wing_l_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_covert_01_seg_1",
+            "wing_r_covert_02_seg_1"
+          ],
+          [
+            "wing_r_covert_01_seg_2",
+            "wing_r_covert_02_seg_1"
+          ],
+          [
+            "wing_r_covert_01_seg_2",
+            "wing_r_covert_02_seg_2"
+          ],
+          [
+            "wing_r_covert_02_seg_1",
+            "wing_r_covert_03_seg_1"
+          ],
+          [
+            "wing_r_covert_02_seg_1",
+            "wing_r_covert_05_seg_1"
+          ],
+          [
+            "wing_r_covert_02_seg_1",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_02_seg_2",
+            "wing_r_covert_03_seg_1"
+          ],
+          [
+            "wing_r_covert_02_seg_2",
+            "wing_r_covert_05_seg_1"
+          ],
+          [
+            "wing_r_covert_02_seg_2",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_covert_04_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_covert_04_seg_2"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_covert_05_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_covert_05_seg_2"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_covert_06_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_1",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_2",
+            "wing_r_covert_04_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_2",
+            "wing_r_covert_04_seg_2"
+          ],
+          [
+            "wing_r_covert_03_seg_2",
+            "wing_r_covert_05_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_2",
+            "wing_r_covert_05_seg_2"
+          ],
+          [
+            "wing_r_covert_03_seg_2",
+            "wing_r_covert_06_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_2",
+            "wing_r_covert_06_seg_2"
+          ],
+          [
+            "wing_r_covert_03_seg_2",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_03_seg_2",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_covert_05_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_covert_05_seg_2"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_covert_06_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_covert_07_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_1",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_2",
+            "wing_r_covert_05_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_2",
+            "wing_r_covert_05_seg_2"
+          ],
+          [
+            "wing_r_covert_04_seg_2",
+            "wing_r_covert_06_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_2",
+            "wing_r_covert_06_seg_2"
+          ],
+          [
+            "wing_r_covert_04_seg_2",
+            "wing_r_covert_07_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_2",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_2",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_04_seg_2",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_05_seg_1",
+            "wing_r_covert_06_seg_1"
+          ],
+          [
+            "wing_r_covert_05_seg_1",
+            "wing_r_secondary_02_seg_1"
+          ],
+          [
+            "wing_r_covert_05_seg_1",
+            "wing_r_secondary_03_seg_1"
+          ],
+          [
+            "wing_r_covert_05_seg_1",
+            "wing_r_secondary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_05_seg_2",
+            "wing_r_covert_06_seg_1"
+          ],
+          [
+            "wing_r_covert_05_seg_2",
+            "wing_r_secondary_02_seg_1"
+          ],
+          [
+            "wing_r_covert_05_seg_2",
+            "wing_r_secondary_03_seg_1"
+          ],
+          [
+            "wing_r_covert_05_seg_2",
+            "wing_r_secondary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_1",
+            "wing_r_covert_07_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_1",
+            "wing_r_secondary_03_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_1",
+            "wing_r_secondary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_1",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_1",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_1",
+            "wing_r_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_2",
+            "wing_r_covert_07_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_2",
+            "wing_r_secondary_03_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_2",
+            "wing_r_secondary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_2",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_06_seg_2",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_1",
+            "wing_r_covert_08_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_1",
+            "wing_r_primary_01_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_1",
+            "wing_r_secondary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_1",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_1",
+            "wing_r_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_2",
+            "wing_r_covert_08_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_2",
+            "wing_r_covert_08_seg_2"
+          ],
+          [
+            "wing_r_covert_07_seg_2",
+            "wing_r_primary_01_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_2",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_07_seg_2",
+            "wing_r_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_covert_09_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_primary_01_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_primary_02_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_primary_03_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_primary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_1",
+            "wing_r_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_2",
+            "wing_r_primary_01_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_2",
+            "wing_r_primary_02_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_2",
+            "wing_r_primary_03_seg_1"
+          ],
+          [
+            "wing_r_covert_08_seg_2",
+            "wing_r_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_covert_10_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_primary_01_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_primary_02_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_primary_03_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_primary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_primary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_1",
+            "wing_r_primary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_2",
+            "wing_r_primary_02_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_2",
+            "wing_r_primary_03_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_2",
+            "wing_r_primary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_2",
+            "wing_r_primary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_09_seg_2",
+            "wing_r_primary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_1",
+            "wing_r_primary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_1",
+            "wing_r_primary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_1",
+            "wing_r_primary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_1",
+            "wing_r_primary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_1",
+            "wing_r_primary_08_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_2",
+            "wing_r_primary_04_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_2",
+            "wing_r_primary_05_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_2",
+            "wing_r_primary_06_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_2",
+            "wing_r_primary_07_seg_1"
+          ],
+          [
+            "wing_r_covert_10_seg_2",
+            "wing_r_primary_08_seg_1"
+          ],
+          [
+            "wing_r_primary_01_seg_1",
+            "wing_r_primary_02_seg_1"
+          ],
+          [
+            "wing_r_primary_01_seg_1",
+            "wing_r_primary_03_seg_1"
+          ],
+          [
+            "wing_r_primary_01_seg_1",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_primary_01_seg_1",
+            "wing_r_secondary_07_seg_2"
+          ],
+          [
+            "wing_r_primary_01_seg_1",
+            "wing_r_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_primary_01_seg_1",
+            "wing_r_secondary_08_seg_2"
+          ],
+          [
+            "wing_r_primary_01_seg_1",
+            "wing_r_secondary_08_seg_3"
+          ],
+          [
+            "wing_r_primary_01_seg_2",
+            "wing_r_primary_02_seg_1"
+          ],
+          [
+            "wing_r_primary_01_seg_2",
+            "wing_r_primary_02_seg_2"
+          ],
+          [
+            "wing_r_primary_01_seg_2",
+            "wing_r_secondary_07_seg_2"
+          ],
+          [
+            "wing_r_primary_01_seg_2",
+            "wing_r_secondary_07_seg_3"
+          ],
+          [
+            "wing_r_primary_01_seg_2",
+            "wing_r_secondary_08_seg_2"
+          ],
+          [
+            "wing_r_primary_01_seg_2",
+            "wing_r_secondary_08_seg_3"
+          ],
+          [
+            "wing_r_primary_02_seg_1",
+            "wing_r_primary_03_seg_1"
+          ],
+          [
+            "wing_r_primary_02_seg_1",
+            "wing_r_primary_04_seg_1"
+          ],
+          [
+            "wing_r_primary_02_seg_1",
+            "wing_r_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_primary_02_seg_1",
+            "wing_r_secondary_08_seg_2"
+          ],
+          [
+            "wing_r_primary_02_seg_1",
+            "wing_r_secondary_08_seg_3"
+          ],
+          [
+            "wing_r_primary_02_seg_2",
+            "wing_r_primary_03_seg_1"
+          ],
+          [
+            "wing_r_primary_02_seg_2",
+            "wing_r_primary_03_seg_2"
+          ],
+          [
+            "wing_r_primary_02_seg_2",
+            "wing_r_secondary_08_seg_3"
+          ],
+          [
+            "wing_r_primary_03_seg_1",
+            "wing_r_primary_04_seg_1"
+          ],
+          [
+            "wing_r_primary_03_seg_1",
+            "wing_r_primary_04_seg_2"
+          ],
+          [
+            "wing_r_primary_03_seg_1",
+            "wing_r_primary_05_seg_1"
+          ],
+          [
+            "wing_r_primary_03_seg_1",
+            "wing_r_secondary_08_seg_2"
+          ],
+          [
+            "wing_r_primary_03_seg_2",
+            "wing_r_primary_04_seg_1"
+          ],
+          [
+            "wing_r_primary_03_seg_2",
+            "wing_r_primary_04_seg_2"
+          ],
+          [
+            "wing_r_primary_04_seg_1",
+            "wing_r_primary_05_seg_1"
+          ],
+          [
+            "wing_r_primary_04_seg_1",
+            "wing_r_primary_05_seg_2"
+          ],
+          [
+            "wing_r_primary_04_seg_1",
+            "wing_r_primary_06_seg_1"
+          ],
+          [
+            "wing_r_primary_04_seg_2",
+            "wing_r_primary_05_seg_1"
+          ],
+          [
+            "wing_r_primary_04_seg_2",
+            "wing_r_primary_05_seg_2"
+          ],
+          [
+            "wing_r_primary_05_seg_1",
+            "wing_r_primary_06_seg_1"
+          ],
+          [
+            "wing_r_primary_05_seg_1",
+            "wing_r_primary_06_seg_2"
+          ],
+          [
+            "wing_r_primary_05_seg_1",
+            "wing_r_primary_07_seg_1"
+          ],
+          [
+            "wing_r_primary_05_seg_1",
+            "wing_r_primary_08_seg_1"
+          ],
+          [
+            "wing_r_primary_05_seg_2",
+            "wing_r_primary_06_seg_1"
+          ],
+          [
+            "wing_r_primary_05_seg_2",
+            "wing_r_primary_06_seg_2"
+          ],
+          [
+            "wing_r_primary_05_seg_2",
+            "wing_r_primary_06_seg_3"
+          ],
+          [
+            "wing_r_primary_06_seg_1",
+            "wing_r_primary_07_seg_1"
+          ],
+          [
+            "wing_r_primary_06_seg_1",
+            "wing_r_primary_07_seg_2"
+          ],
+          [
+            "wing_r_primary_06_seg_1",
+            "wing_r_primary_08_seg_1"
+          ],
+          [
+            "wing_r_primary_06_seg_1",
+            "wing_r_primary_08_seg_2"
+          ],
+          [
+            "wing_r_primary_06_seg_2",
+            "wing_r_primary_07_seg_2"
+          ],
+          [
+            "wing_r_primary_06_seg_2",
+            "wing_r_primary_07_seg_3"
+          ],
+          [
+            "wing_r_primary_07_seg_1",
+            "wing_r_primary_08_seg_1"
+          ],
+          [
+            "wing_r_primary_07_seg_1",
+            "wing_r_primary_08_seg_2"
+          ],
+          [
+            "wing_r_primary_07_seg_2",
+            "wing_r_primary_08_seg_2"
+          ],
+          [
+            "wing_r_primary_07_seg_2",
+            "wing_r_primary_08_seg_3"
+          ],
+          [
+            "wing_r_secondary_01_seg_1",
+            "wing_r_secondary_02_seg_1"
+          ],
+          [
+            "wing_r_secondary_01_seg_1",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_secondary_01_seg_2",
+            "wing_r_secondary_02_seg_1"
+          ],
+          [
+            "wing_r_secondary_01_seg_2",
+            "wing_r_secondary_02_seg_2"
+          ],
+          [
+            "wing_r_secondary_02_seg_1",
+            "wing_r_secondary_03_seg_1"
+          ],
+          [
+            "wing_r_secondary_02_seg_1",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_secondary_02_seg_1",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_secondary_02_seg_2",
+            "wing_r_secondary_03_seg_1"
+          ],
+          [
+            "wing_r_secondary_02_seg_2",
+            "wing_r_secondary_03_seg_2"
+          ],
+          [
+            "wing_r_secondary_02_seg_2",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_secondary_02_seg_2",
+            "wing_r_secondary_05_seg_2"
+          ],
+          [
+            "wing_r_secondary_02_seg_2",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_secondary_02_seg_3",
+            "wing_r_secondary_05_seg_2"
+          ],
+          [
+            "wing_r_secondary_03_seg_1",
+            "wing_r_secondary_04_seg_1"
+          ],
+          [
+            "wing_r_secondary_03_seg_1",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_secondary_03_seg_1",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_secondary_03_seg_1",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_secondary_03_seg_2",
+            "wing_r_secondary_04_seg_1"
+          ],
+          [
+            "wing_r_secondary_03_seg_2",
+            "wing_r_secondary_04_seg_2"
+          ],
+          [
+            "wing_r_secondary_03_seg_2",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_secondary_03_seg_2",
+            "wing_r_secondary_05_seg_2"
+          ],
+          [
+            "wing_r_secondary_03_seg_2",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_secondary_03_seg_2",
+            "wing_r_secondary_06_seg_2"
+          ],
+          [
+            "wing_r_secondary_03_seg_2",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_secondary_03_seg_3",
+            "wing_r_secondary_05_seg_2"
+          ],
+          [
+            "wing_r_secondary_03_seg_3",
+            "wing_r_secondary_05_seg_3"
+          ],
+          [
+            "wing_r_secondary_03_seg_3",
+            "wing_r_secondary_06_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_1",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_secondary_04_seg_1",
+            "wing_r_secondary_05_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_1",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_secondary_04_seg_1",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_secondary_04_seg_2",
+            "wing_r_secondary_05_seg_1"
+          ],
+          [
+            "wing_r_secondary_04_seg_2",
+            "wing_r_secondary_05_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_2",
+            "wing_r_secondary_05_seg_3"
+          ],
+          [
+            "wing_r_secondary_04_seg_2",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_secondary_04_seg_2",
+            "wing_r_secondary_06_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_2",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_secondary_04_seg_2",
+            "wing_r_secondary_07_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_3",
+            "wing_r_secondary_05_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_3",
+            "wing_r_secondary_05_seg_3"
+          ],
+          [
+            "wing_r_secondary_04_seg_3",
+            "wing_r_secondary_06_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_3",
+            "wing_r_secondary_06_seg_3"
+          ],
+          [
+            "wing_r_secondary_04_seg_3",
+            "wing_r_secondary_07_seg_2"
+          ],
+          [
+            "wing_r_secondary_04_seg_3",
+            "wing_r_secondary_07_seg_3"
+          ],
+          [
+            "wing_r_secondary_05_seg_1",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_secondary_05_seg_1",
+            "wing_r_secondary_06_seg_2"
+          ],
+          [
+            "wing_r_secondary_05_seg_2",
+            "wing_r_secondary_06_seg_1"
+          ],
+          [
+            "wing_r_secondary_05_seg_2",
+            "wing_r_secondary_06_seg_2"
+          ],
+          [
+            "wing_r_secondary_06_seg_1",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_secondary_06_seg_1",
+            "wing_r_secondary_07_seg_2"
+          ],
+          [
+            "wing_r_secondary_06_seg_2",
+            "wing_r_secondary_07_seg_1"
+          ],
+          [
+            "wing_r_secondary_06_seg_2",
+            "wing_r_secondary_07_seg_2"
+          ],
+          [
+            "wing_r_secondary_07_seg_1",
+            "wing_r_secondary_08_seg_1"
+          ],
+          [
+            "wing_r_secondary_07_seg_2",
+            "wing_r_secondary_08_seg_1"
+          ]
+        ]
+      },
+      "unexpected_pairs_by_sequence": {
+        "pegasus_bank_left": [],
+        "pegasus_bank_right": [],
+        "pegasus_brake": [],
+        "pegasus_dive": [],
+        "pegasus_flap": [],
+        "pegasus_fold": [],
+        "pegasus_glide": [],
+        "pegasus_land": [],
+        "pegasus_mounted_clearance_all": [],
+        "pegasus_mounted_clearance_midpoints": [],
+        "pegasus_takeoff": [],
+        "pegasus_unfold": []
+      },
+      "status": "PASS"
+    }
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "status": "FAIL_NATIVE_GECKOLIB_RIDER_CLEARANCE",
+  "scenario": "Mounted rider wearing full diamond armor during one native GeckoLib wing-flap cycle",
+  "environment": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "geckolib": "4.8.6",
+    "java": "17"
+  },
+  "method": "An isolated Forge runClient mounts a player on the native MythicEquineEntity Pegasus. A GeckoLib render layer captures the 146 rendered wing cuboids from live per-bone render matrices, while RenderPlayerEvent and armor layers capture posed player/armor cuboids. 15-axis OBB SAT runs within the same native entity render pass for each requested game tick.",
+  "animation": {
+    "resource": "animation.harness.pegasus_flap_from_spec",
+    "frame_count": 21,
+    "interval_ticks": 1,
+    "interval_seconds": 0.05,
+    "distinct_bone_rotation_signatures": 20,
+    "rotation_signatures_per_bone": {
+      "wing_l_shoulder": 20,
+      "wing_l_elbow": 20,
+      "wing_l_wrist": 20,
+      "wing_r_shoulder": 20,
+      "wing_r_elbow": 20,
+      "wing_r_wrist": 20
+    }
+  },
+  "armor_material": "diamond",
+  "geometry": {
+    "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+    "sha256": "bb2a4de77470c161baf1620b0d6555aa49cf7b22898d2c550bede1c137fff4dd"
+  },
+  "checks": {
+    "exactly_21_samples": true,
+    "consecutive_game_ticks": true,
+    "rider_pose_current_tick": true,
+    "rider_body_cuboids_present": true,
+    "full_armor_present": true,
+    "all_wing_cuboids_audited": true,
+    "animation_pose_changes": true,
+    "all_six_wing_bones_animate": true,
+    "rider_yaw_stable": true,
+    "zero_rider_and_armor_contacts": false,
+    "sequence_completion_logged": true,
+    "all_expected_visual_frames_exist": true
+  },
+  "audit": {
+    "actual_samples": 21,
+    "rider_cuboids_per_sample": [
+      12
+    ],
+    "armor_cuboids_per_sample": [
+      10
+    ],
+    "wing_cuboids_per_sample": [
+      146
+    ],
+    "sample_age_ticks": [
+      0
+    ],
+    "rider_yaw_values": [
+      0.0
+    ],
+    "rider_body_yaw_values": [
+      0.0
+    ],
+    "rider_head_yaw_values": [
+      0.0
+    ],
+    "rider_pair_hits": 2,
+    "armor_pair_hits": 6,
+    "samples": [
+      {
+        "sample": 0,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24532,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.038746316, 0.07749263, -0.15242545], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.14474598, 0.08470664, -0.5789839], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.09110619, 0.09110619, 0.17965257], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.038746316, -0.07749263, 0.15242545], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.14474598, -0.08470664, 0.5789839], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.09110619, -0.09110619, -0.17965257]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 1,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24533,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.01675517, 0.03351034, -0.17592917], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.030717842, 0.114493586, -0.7218681], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.0034906187, 0.04188792, 0.011170179], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.01675517, -0.03351034, 0.17592917], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.030717842, -0.114493586, 0.7218681], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.0034906187, -0.04188792, -0.011170179]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 2,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24534,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.21188296], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.07062765, 0.13962634, -0.8808095], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.1412553], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.21188296], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.07062765, -0.13962634, 0.8808095], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.1412553]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 3,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24535,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.22933626], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.076445416, 0.13962634, -0.93898714], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.15289083], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.22933626], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.076445416, -0.13962634, 0.93898714], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.15289083]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 4,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24536,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.24399702], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.08133234, 0.13962634, -0.9878563], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.16266468], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.24399702], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.08133234, -0.13962634, 0.9878563], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.16266468]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 5,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24537,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 2,
+        "armor_pair_hits": 2,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.25795966], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.085986555, 0.13962634, -1.0343984], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.17197311], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.25795966], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.085986555, -0.13962634, 1.0343984], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.17197311]]",
+        "pairs": "[wing_r_shoulder/cube_0 <> armor.feet.right_leg//0, wing_r_shoulder/cube_0 <> armor.legs.right_leg//0, wing_l_secondary_01/cube_0 <> rider.left_arm//0, wing_l_secondary_01/cube_0 <> rider.left_sleeve//0]"
+      },
+      {
+        "sample": 6,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24538,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.2617994], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.08726646, 0.13962634, -1.0471976], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.17453292], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.2617994], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.08726646, -0.13962634, 1.0471976], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.17453292]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 7,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24539,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.2617994], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.08726646, 0.13962634, -1.0471976], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.17453292], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.2617994], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.08726646, -0.13962634, 1.0471976], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.17453292]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 8,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24540,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.24818581], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.08726646, 0.13055062, -1.0108947], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.16545722], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.24818581], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.08726646, -0.13055062, 1.0108947], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.16545722]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 9,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24541,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.23038346], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.08726646, 0.11868239, -0.96342176], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.15358898], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.23038346], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.08726646, -0.11868239, 0.96342176], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.15358898]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 10,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24542,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 2,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[0.0, 0.0, -0.21327923], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.08726646, 0.10727957, -0.9178105], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.08726646, 0.0, -0.14218615], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[0.0, 0.0, 0.21327923], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.08726646, -0.10727957, 0.9178105], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.08726646, 0.0, 0.14218615]]",
+        "pairs": "[wing_r_shoulder/cube_0 <> armor.feet.right_leg//0, wing_r_shoulder/cube_0 <> armor.legs.right_leg//0]"
+      },
+      {
+        "sample": 11,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24543,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.02146755, 0.03577925, -0.15934856], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[-0.030019663, 0.061784655, -0.44959682], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.051487215, 0.03577925, -0.06806784], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.02146755, -0.03577925, 0.15934856], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[-0.030019663, -0.061784655, 0.44959682], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.051487215, -0.03577925, 0.06806784]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 12,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24544,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.046076693, 0.07679449, -0.10192723], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.03560472, 0.012566368, 0.07539825], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[0.010471974, 0.07679449, 0.013962639], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.046076693, -0.07679449, 0.10192723], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.03560472, -0.012566368, -0.07539825], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[0.010471974, -0.07679449, -0.013962639]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 13,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24545,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.0616683, 0.11053752, -0.12915437], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.08493936, 0.009308423, -0.009308426], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.027925268, 0.101229094, 0.0814487], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.0616683, -0.11053752, 0.12915437], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.08493936, -0.009308423, 0.009308426], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.027925268, -0.101229094, -0.0814487]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 14,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24546,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.073071115, 0.13904457, -0.18046704], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.12484922, 0.020711241, -0.27727464], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.062133722, 0.118333325, 0.13846278], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.073071115, -0.13904457, 0.18046704], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.12484922, -0.020711241, 0.27727464], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.062133722, -0.118333325, -0.13846278]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 15,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24547,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.08493936, 0.16871516, -0.23387413], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.16638805, 0.032579478, -0.5561783], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.09773844, 0.13613568, 0.19780399], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.08493936, -0.16871516, 0.23387413], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.16638805, -0.032579478, 0.5561783], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.09773844, -0.13613568, -0.19780399]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 16,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24548,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.08726646, 0.17453292, -0.26738444], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.1860521, 0.04066617, -0.6857399], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.11623893, 0.13962634, 0.22095868], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.08726646, -0.17453292, 0.26738444], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.1860521, -0.04066617, 0.6857399], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.11623893, -0.13962634, -0.22095868]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 17,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24549,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.08726646, 0.17453292, -0.3064798], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.20559978, 0.050440017, -0.8127998], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.13578662, 0.13962634, 0.24050637], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.08726646, -0.17453292, 0.3064798], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.20559978, -0.050440017, 0.8127998], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.13578662, -0.13962634, -0.24050637]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 18,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24550,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 2,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.07400196, 0.14800392, -0.26994425], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.1917535, 0.06120288, -0.767014], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.12636183, 0.12636183, 0.22666009], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.07400196, -0.14800392, 0.26994425], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.1917535, -0.06120288, 0.767014], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.12636183, -0.12636183, -0.22666009]]",
+        "pairs": "[wing_l_shoulder/cube_0 <> armor.feet.left_leg//0, wing_l_shoulder/cube_0 <> armor.legs.left_leg//0]"
+      },
+      {
+        "sample": 19,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24551,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.055850536, 0.11170107, -0.20943952], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.1675516, 0.073303826, -0.6702064], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.108210415, 0.108210415, 0.20245819], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.055850536, -0.11170107, 0.20943952], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.1675516, -0.073303826, 0.6702064], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.108210415, -0.108210415, -0.20245819]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 20,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 132,
+        "game_time": 24552,
+        "age_ticks": 0,
+        "rider_yaw": 0.0,
+        "rider_body_yaw": 0.0,
+        "rider_head_yaw": 0.0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[back_left_leg=[0.0, 0.0, 0.0], back_right_leg=[0.0, 0.0, 0.0], body=[0.0, 0.0, 0.0], front_left_leg=[0.0, 0.0, 0.0], front_right_leg=[0.0, 0.0, 0.0], head2=[0.0, 0.0, 0.0], headpiece_head=[0.0, 0.0, 0.0], headpiece_neck=[0.0, 0.0, 0.0], headpiece_snout=[0.0, 0.0, 0.0], left_ear2=[0.0, 0.0, 0.0], left_rein2=[0.0, 0.0, 0.0], left_rein3=[0.0, 0.0, 0.0], left_saddle=[0.0, 0.0, 0.0], mane2=[0.0, 0.0, 0.0], mane3=[0.0, 0.0, 0.0], neck2=[0.0, 0.0, 0.0], neck3=[0.0, 0.0, 0.0], right_ear2=[0.0, 0.0, 0.0], right_rein2=[0.0, 0.0, 0.0], right_rein3=[0.0, 0.0, 0.0], right_saddle=[0.0, 0.0, 0.0], root=[0.0, 0.0, 0.0], saddle=[0.0, 0.0, 0.0], snout2=[0.0, 0.0, 0.0], tail=[0.0, 0.0, 0.0], tail2=[0.0, 0.0, 0.0], test_armor=[0.0, 0.0, 0.0], test_saddle=[0.0, 0.0, 0.0], wing_l_anchor=[0.0, 0.0, 0.0], wing_l_covert_01=[0.13962634, 0.08726646, 0.0], wing_l_covert_02=[0.13962634, 0.12217305, 0.0], wing_l_covert_03=[0.13962634, 0.17453292, 0.0], wing_l_covert_04=[0.13962634, 0.2268928, 0.0], wing_l_covert_05=[0.13962634, 0.27925268, 0.0], wing_l_covert_06=[0.13962634, 0.34906584, 0.0], wing_l_covert_07=[0.13962634, 0.41887903, 0.0], wing_l_covert_08=[0.13962634, 0.5235988, 0.0], wing_l_covert_09=[0.13962634, 0.6806784, 0.0], wing_l_covert_10=[0.13962634, 0.83775806, 0.0], wing_l_elbow=[-0.040840704, 0.08168141, -0.15940674], wing_l_primary_01=[0.034906585, 0.2443461, 0.0], wing_l_primary_02=[0.034906585, 0.34906584, 0.0], wing_l_primary_03=[0.034906585, 0.4712389, 0.0], wing_l_primary_04=[0.034906585, 0.5934119, 0.0], wing_l_primary_05=[0.034906585, 0.7330383, 0.0], wing_l_primary_06=[0.034906585, 0.87266463, 0.0], wing_l_primary_07=[0.034906585, 1.012291, 0.0], wing_l_primary_08=[0.034906585, 1.1519173, 0.0], wing_l_secondary_01=[0.05235988, 0.05235988, 0.0], wing_l_secondary_02=[0.05235988, 0.08726646, 0.0], wing_l_secondary_03=[0.05235988, 0.12217305, 0.0], wing_l_secondary_04=[0.05235988, 0.15707964, 0.0], wing_l_secondary_05=[0.05235988, 0.19198622, 0.0], wing_l_secondary_06=[0.05235988, 0.2268928, 0.0], wing_l_secondary_07=[0.05235988, 0.27925268, 0.0], wing_l_secondary_08=[0.05235988, 0.34906584, 0.0], wing_l_shoulder=[0.1475385, 0.08331038, -0.590154], wing_l_tip_locator=[0.0, 0.0, 0.0], wing_l_wrist=[-0.09320058, 0.09320058, 0.18244508], wing_r_anchor=[0.0, 0.0, 0.0], wing_r_covert_01=[0.13962634, -0.08726646, 0.0], wing_r_covert_02=[0.13962634, -0.12217305, 0.0], wing_r_covert_03=[0.13962634, -0.17453292, 0.0], wing_r_covert_04=[0.13962634, -0.2268928, 0.0], wing_r_covert_05=[0.13962634, -0.27925268, 0.0], wing_r_covert_06=[0.13962634, -0.34906584, 0.0], wing_r_covert_07=[0.13962634, -0.41887903, 0.0], wing_r_covert_08=[0.13962634, -0.5235988, 0.0], wing_r_covert_09=[0.13962634, -0.6806784, 0.0], wing_r_covert_10=[0.13962634, -0.83775806, 0.0], wing_r_elbow=[-0.040840704, -0.08168141, 0.15940674], wing_r_primary_01=[0.034906585, -0.2443461, 0.0], wing_r_primary_02=[0.034906585, -0.34906584, 0.0], wing_r_primary_03=[0.034906585, -0.4712389, 0.0], wing_r_primary_04=[0.034906585, -0.5934119, 0.0], wing_r_primary_05=[0.034906585, -0.7330383, 0.0], wing_r_primary_06=[0.034906585, -0.87266463, 0.0], wing_r_primary_07=[0.034906585, -1.012291, 0.0], wing_r_primary_08=[0.034906585, -1.1519173, 0.0], wing_r_secondary_01=[0.05235988, -0.05235988, 0.0], wing_r_secondary_02=[0.05235988, -0.08726646, 0.0], wing_r_secondary_03=[0.05235988, -0.12217305, 0.0], wing_r_secondary_04=[0.05235988, -0.15707964, 0.0], wing_r_secondary_05=[0.05235988, -0.19198622, 0.0], wing_r_secondary_06=[0.05235988, -0.2268928, 0.0], wing_r_secondary_07=[0.05235988, -0.27925268, 0.0], wing_r_secondary_08=[0.05235988, -0.34906584, 0.0], wing_r_shoulder=[0.1475385, -0.08331038, 0.590154], wing_r_tip_locator=[0.0, 0.0, 0.0], wing_r_wrist=[-0.09320058, -0.09320058, -0.18244508]]",
+        "pairs": "[]"
+      }
+    ]
+  },
+  "visual_captures": [
+    {
+      "frame": 0,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_00",
+      "sha256": "5483a3869326d0b2303924b1491c7e8a0bf907a1e65f55a8ca77aa4932a8161a",
+      "exists": true
+    },
+    {
+      "frame": 1,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_01",
+      "sha256": "b77c977d1321c24db949b64ca5b2f4b1eb274b8d04bca1926893a86681025a0c",
+      "exists": true
+    },
+    {
+      "frame": 2,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_02",
+      "sha256": "f26eb53a0001e5b6126a96eec6f60976592efc096359ad9c3cdfa1da5aa599ff",
+      "exists": true
+    },
+    {
+      "frame": 3,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_03",
+      "sha256": "f253a05cb865cb769d200efc5eec58f283a1ac959c292ed93a9ebd820d7cfc1e",
+      "exists": true
+    },
+    {
+      "frame": 4,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_04",
+      "sha256": "c827050f9130c84fe196c9d6c779ed658eba832704a30990cbfa92bf61657524",
+      "exists": true
+    },
+    {
+      "frame": 5,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_05",
+      "sha256": "51c79f8b6ca307067bae3fb84b84aa2270ae9dba90c78aa3de97f231536c0d9e",
+      "exists": true
+    },
+    {
+      "frame": 6,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_06",
+      "sha256": "aab15bc4b10902e5f44369992990b60a3e871a77df774814a9052960dcc747fe",
+      "exists": true
+    },
+    {
+      "frame": 7,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_07",
+      "sha256": "bda490fc8ab7739d33f17dae5e694338897ddd9d89b3538c6ea87d09dc0803fd",
+      "exists": true
+    },
+    {
+      "frame": 8,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_08",
+      "sha256": "637f79ba2d665efbfcfe9c7949fa88d8fe2abf3ca395de501be903db5ab51483",
+      "exists": true
+    },
+    {
+      "frame": 9,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_09",
+      "sha256": "d332e99d2242fb392fcf0f6acbd2957695e30469b6a0a1c0d076ca47ba1906cb",
+      "exists": true
+    },
+    {
+      "frame": 10,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_10",
+      "sha256": "864908e4cb5ab2ca5ce6493c826fe2a7cf9815f06980d9e2c330ea6c4bd871d5",
+      "exists": true
+    },
+    {
+      "frame": 11,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_11",
+      "sha256": "b25b33ea9af8a12c0f543cec309b5dd2f5e13f032de449614defd4b2d3223790",
+      "exists": true
+    },
+    {
+      "frame": 12,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_12",
+      "sha256": "1cef9c41ee1fc0ffb87d5fb6174d1a04b56bc5dc2e67e8fb82dafa04367440f6",
+      "exists": true
+    },
+    {
+      "frame": 13,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_13",
+      "sha256": "1253b50055593d926686db2c08fc1e680c9ee310ea91af0d89deb7f9c595105b",
+      "exists": true
+    },
+    {
+      "frame": 14,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_14",
+      "sha256": "afbe302280fc59abac0070323b4d5c400336be9f9ad3424e423cddb23bb24347",
+      "exists": true
+    },
+    {
+      "frame": 15,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_15",
+      "sha256": "87d75f3927b6dc67a9567e7e1ca0b1b49a4f80e1c1eb9853b30b612f082f8f2e",
+      "exists": true
+    },
+    {
+      "frame": 16,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_16",
+      "sha256": "7e9683ec1c3a8a74e34c05fefb1bfa84d25a477b91cb4a8451a8bb650154dfdf",
+      "exists": true
+    },
+    {
+      "frame": 17,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_17",
+      "sha256": "268fb2e99b1e82b446cbad088819eb3190a829876256e47b2069550fc1913aaf",
+      "exists": true
+    },
+    {
+      "frame": 18,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_18",
+      "sha256": "74c3239423802ae2d3433650fc453c8c5ef1b5795b219a14c671e67a3ac474fd",
+      "exists": true
+    },
+    {
+      "frame": 19,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_19",
+      "sha256": "965f44356e2a606e72d71f35befa257b3fdb78aaa1284f58f54b34c4da1154c6",
+      "exists": true
+    },
+    {
+      "frame": 20,
+      "material": "diamond",
+      "path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_diamond_frame_20",
+      "sha256": "64268b9d2e08e2dd6696edd3c88a0b01227eda53e683dcf26a820e2a9df7ba00",
+      "exists": true
+    }
+  ],
+  "runclient_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_rootheight2_repeat.log",
+  "runclient_log_sha256": "98b404f47edb170238fbae07adc910bec024ea5b987cea73ac517511f61d06dd"
+}

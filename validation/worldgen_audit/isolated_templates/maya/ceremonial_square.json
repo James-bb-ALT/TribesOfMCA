@@ -1,0 +1,70 @@
+{
+  "templateId": "tribesofmca:modular/maya/ceremonial_square",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/ceremonial_square.nbt",
+  "sha256": "cb72566acb92e57fd14eaa3d01a559aada92f66b8c707eaa5e94ffba09cfb94f",
+  "culture": "maya",
+  "name": "ceremonial_square",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 54,
+  "height": 14,
+  "depth": 54,
+  "nonAirBlocks": 10065,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:stone_bricks(6775); minecraft:smooth_sandstone(3040); minecraft:grass_block(100); minecraft:red_terracotta(47); minecraft:chiseled_sandstone(39); minecraft:chiseled_stone_bricks(21); minecraft:sandstone_stairs(16); minecraft:orange_terracotta(13)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/maya/ceremonial_start.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/ceremonial_square",
+    "dimensions": [
+      54,
+      14,
+      54
+    ],
+    "nonAirCount": 10065,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/ceremonial_square_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X27",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

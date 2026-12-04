@@ -1,0 +1,90 @@
+{
+  "templateId": "tribesofmca:modular/guarani/craft_courtyard",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/craft_courtyard.nbt",
+  "sha256": "07c87bbd99f285205f3c5fcc625e510c903831401a43a435a3e4bb1aa41af0d1",
+  "culture": "guarani",
+  "name": "craft_courtyard",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 17,
+  "height": 15,
+  "depth": 20,
+  "nonAirBlocks": 979,
+  "uniqueBlockTypes": 8,
+  "minNonAirY": 0,
+  "maxNonAirY": 14,
+  "topMaterials": "minecraft:packed_mud(711); minecraft:hay_block(191); minecraft:jungle_planks(52); minecraft:stripped_jungle_log(20); minecraft:lantern(2); minecraft:loom(1); minecraft:crafting_table(1); minecraft:jigsaw(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 2,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/guarani/craft_courtyard_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/craft_courtyard",
+    "dimensions": [
+      17,
+      15,
+      20
+    ],
+    "nonAirCount": 979,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 2,
+    "componentCount": 10,
+    "lowHeadroomCells": 0,
+    "roofGaps": 4,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "9 disconnected component(s): [{'size': 109, 'minY': 11, 'sample': [5, 11, 5], 'block': 'minecraft:hay_block'}, {'size': 9, 'minY': 10, 'sample': [4, 10, 7], 'block': 'minecraft:hay_block'}, {'size': 9, 'minY': 10, 'sample': [12, 10, 7], 'block': 'minecraft:hay_block'}, {'size': 1, 'minY': 10, 'sample': [4, 10, 5], 'block': 'minecraft:hay_block'}]",
+        "count": 9
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[4, 7, 11, 'minecraft:lantern'], [12, 7, 11, 'minecraft:lantern']]",
+        "count": 2
+      },
+      {
+        "type": "ROOF_GAP",
+        "severity": "P2_MEDIUM",
+        "detail": "4 isolated 1x1 roof hole(s) surrounded on all 4 sides by roof blocks",
+        "count": 4
+      }
+    ],
+    "defectCount": 3,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/craft_courtyard_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "templateId": "tribesofmca:civic/haudenosaunee/garden",
+  "file": "src/main/resources/data/tribesofmca/structures/civic/haudenosaunee/garden.nbt",
+  "sha256": "ae7d6632d5e736cb1ffb56fc6f1e27ef02d614b7da31cf2f57dde19167ba5e9d",
+  "culture": "haudenosaunee",
+  "name": "garden",
+  "origin": "civic_expansion_18",
+  "category": "AGRICULTURAL",
+  "width": 11,
+  "height": 2,
+  "depth": 10,
+  "nonAirBlocks": 97,
+  "uniqueBlockTypes": 3,
+  "minNonAirY": 0,
+  "maxNonAirY": 1,
+  "topMaterials": "minecraft:oak_planks(72); minecraft:oak_fence(16); minecraft:lantern(9)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:civic/haudenosaunee/garden",
+    "dimensions": [
+      11,
+      2,
+      10
+    ],
+    "nonAirCount": 97,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/garden_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": [
+      {
+        "perspective": "8_Interior",
+        "reason": "Flat open template (height=2 < 4), no enclosed interior"
+      }
+    ]
+  }
+}

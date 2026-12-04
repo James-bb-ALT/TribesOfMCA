@@ -1,0 +1,121 @@
+{
+  "templateId": "tribesofmca:modular/hausa/gida_small",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/gida_small.nbt",
+  "sha256": "dc0380631b9ba29a1c6fe36e2a1e77ba8159a8ec40e3f5bbd287d752d431dfb1",
+  "culture": "hausa",
+  "name": "gida_small",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 19,
+  "height": 10,
+  "depth": 25,
+  "nonAirBlocks": 2049,
+  "uniqueBlockTypes": 14,
+  "minNonAirY": 0,
+  "maxNonAirY": 9,
+  "topMaterials": "minecraft:sandstone(1420); minecraft:orange_terracotta(328); minecraft:smooth_sandstone(142); minecraft:cut_sandstone(77); minecraft:sandstone_wall(23); minecraft:dark_oak_slab(21); minecraft:white_terracotta(8); minecraft:dark_oak_log(8)",
+  "doorCount": 8,
+  "inferredEntranceSide": "WEST(x=0)",
+  "doorCoords": [
+    {
+      "x": 5,
+      "y": 3,
+      "z": 10,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "z": 8,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 9,
+      "y": 3,
+      "z": 10,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 10,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 8,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 10,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/hausa/gida_small_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/gida_small",
+    "dimensions": [
+      19,
+      10,
+      25
+    ],
+    "nonAirCount": 2049,
+    "floorYInferred": 0,
+    "doorCount": 4,
+    "poiCount": 2,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/gida_small_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

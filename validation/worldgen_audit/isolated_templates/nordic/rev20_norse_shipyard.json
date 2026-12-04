@@ -1,0 +1,89 @@
+{
+  "templateId": "tribesofmca:modular/nordic/rev20_norse_shipyard",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/rev20_norse_shipyard.nbt",
+  "sha256": "b22f711c8be446b76e4395f4f40167f39177e9fa65e52f66d7a8887dfe945ab3",
+  "culture": "nordic",
+  "name": "rev20_norse_shipyard",
+  "origin": "hydrogen_rev20_prior",
+  "category": "NAVAL_OR_DOCK",
+  "width": 15,
+  "height": 14,
+  "depth": 21,
+  "nonAirBlocks": 946,
+  "uniqueBlockTypes": 20,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "tribesofmca:stone_foundation(291); tribesofmca:wooden_shingle_stairs(160); minecraft:cobblestone(135); minecraft:spruce_planks(135); tribesofmca:norse_vertical_planks(46); tribesofmca:norse_carved_beam(41); tribesofmca:wooden_shingle_eave(38); minecraft:spruce_stairs(22)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 1,
+    "storage": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/rev20_norse_shipyard",
+    "dimensions": [
+      15,
+      14,
+      21
+    ],
+    "nonAirCount": 946,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 2,
+    "componentCount": 5,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INVALID_JIGSAW_ORIENTATION",
+        "severity": "P2_MEDIUM",
+        "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+        "count": 1
+      },
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "4 disconnected component(s): [{'size': 21, 'minY': 12, 'sample': [7, 12, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 6, 'sample': [7, 6, 7], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 6, 'sample': [7, 6, 13], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 20], 'block': 'minecraft:jigsaw'}]",
+        "count": 4
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[7, 6, 7, 'minecraft:lantern'], [7, 6, 13, 'minecraft:lantern']]",
+        "count": 2
+      }
+    ],
+    "defectCount": 3,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_norse_shipyard_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

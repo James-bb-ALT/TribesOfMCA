@@ -1,0 +1,411 @@
+2026-12-02 01:19:52,346 main WARN Advanced terminal features are not available in this environment
+[01:19:52] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[01:19:52] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[01:19:52] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\tectonic_seed713_natural_scan-011949\config\fml.toml is not correct. Correcting
+[01:19:52] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[01:19:52] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true
+[01:19:52] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[01:19:52] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[01:19:52] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[01:19:52] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/victo/AppData/Local/Temp/tribes-worldgen-rework/tectonic_seed713_natural_scan-011949/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[01:19:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\tectonic_seed713_natural_scan-011949\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.28\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[01:19:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\tectonic_seed713_natural_scan-011949\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.28\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[01:19:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\tectonic_seed713_natural_scan-011949\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.28\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[01:19:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\tectonic_seed713_natural_scan-011949\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.28\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[01:19:53] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[01:19:55] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[01:19:55] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[01:19:56] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[01:20:04] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[01:20:04] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[01:20:04] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\tectonic_seed713_natural_scan-011949\config\tribesofmca-common.toml is not correct. Correcting
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key onlyTribesCulturesForNewMcaVillagers was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regionalCultures was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\tectonic_seed713_natural_scan-011949\config\tribesofmca-living-ships.toml is not correct. Correcting
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableNavalIntegration was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableAutonomousVessels was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableEmergentAdventures was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableMobileSettlements was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableShipboardModules was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableShipCannons was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enablePortCannons was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableExplorationDiscovery was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enablePirateShipboardProgression was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableShipboardDeckWalking was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\tectonic_seed713_natural_scan-011949\config\tribesofmca-livingworld.toml is not correct. Correcting
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableLivingWorld was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableCaravans was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableCartographers was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableDynamicRoads was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableCulturalBridges was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enablePhysicalResourceEconomy was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableSustainableForestry was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableMigrations was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableHistoricalRuins was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableChronicleBooks was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableSimulationInspectorCommands was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key optional_integrations was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key optional_integrations.enableIcyBetterHorsesIntegration was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key optional_integrations.enableAstikorCartsIntegration was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key optional_integrations.enableSmallShipsMultimodalIntegration was corrected from null to its default, true. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.maxSimulatedSettlementsPerTick was corrected from null to its default, 16. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.maxActiveCaravans was corrected from null to its default, 24. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.maxActiveExpeditions was corrected from null to its default, 12. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.ruinDecayRateMultiplier was corrected from null to its default, 1.0. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.roadUpgradeUsageThreshold was corrected from null to its default, 8. 
+[01:20:05] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.chronicleMaxRawEntries was corrected from null to its default, 1024. 
+[01:20:05] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[01:20:06] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
+[01:20:06] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[01:20:06] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribes-worldgen-rework/tectonic_seed713_natural_scan-011949/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23113!/assets/.mcassetsroot' uses unexpected schema
+[01:20:06] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribes-worldgen-rework/tectonic_seed713_natural_scan-011949/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23113!/data/.mcassetsroot' uses unexpected schema
+[01:20:06] [main/WARN] [minecraft/Pack]: Missing metadata in pack mod:tribesworldgenaudit
+[01:20:06] [main/WARN] [minecraft/MinecraftServer]: Missing data pack mod:tribesworldgenaudit
+[01:20:06] [main/INFO] [minecraft/MinecraftServer]: Found new data pack tectonic/tectonic, loading it automatically
+[01:20:06] [main/INFO] [minecraft/MinecraftServer]: Found new data pack tectonic/tectonic/overlay.mod, loading it automatically
+[01:20:06] [main/INFO] [minecraft/MinecraftServer]: Found new data pack lithostitched/breaks_seed_parity, loading it automatically
+[01:20:08] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[01:20:08] [main/INFO] [minecraft/AdvancementList]: Loaded 1492 advancements
+[01:20:08] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[01:20:08] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[01:20:08] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[01:20:08] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[01:20:08] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25692
+[01:20:08] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[01:20:09] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[01:20:09] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[01:20:09] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[01:20:09] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file .\world\serverconfig\forge-server.toml is not correct. Correcting
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. 
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. 
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[01:20:09] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.useItemWithDurationZero was corrected from null to its default, false. 
+[01:20:09] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[01:20:13] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[01:20:14] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:14] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:29] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:30] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:20:30] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 1%
+[01:20:31] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:20:31] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 3%
+[01:20:32] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 5%
+[01:20:32] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 5%
+[01:20:33] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 9%
+[01:20:33] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 9%
+[01:20:34] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 11%
+[01:20:34] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 12%
+[01:20:54] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:54] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:54] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:54] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:54] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:20:55] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 16%
+[01:20:56] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 19%
+[01:20:56] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 23%
+[01:20:57] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 25%
+[01:20:57] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 28%
+[01:20:58] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 31%
+[01:20:58] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 34%
+[01:20:59] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 38%
+[01:20:59] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 42%
+[01:21:00] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 43%
+[01:21:00] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 48%
+[01:21:01] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 52%
+[01:21:02] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 54%
+[01:21:02] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 54%
+[01:21:02] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 54%
+[01:21:03] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 55%
+[01:21:03] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 55%
+[01:21:04] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 58%
+[01:21:04] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 62%
+[01:21:05] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 65%
+[01:21:05] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 69%
+[01:21:06] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 71%
+[01:21:06] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 72%
+[01:21:07] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 75%
+[01:21:07] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 79%
+[01:21:08] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 83%
+[01:21:08] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 86%
+[01:21:09] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 87%
+[01:21:09] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 90%
+[01:21:10] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 93%
+[01:21:10] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 97%
+[01:21:10] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 57176 ms
+[01:21:10] [Server thread/INFO] [minecraft/DedicatedServer]: Done (61.733s)! For help, type "help"
+[01:21:10] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[TribesOfMCA] Politics loaded (Forge 1.20.1, data isolated from other addons)
+[TribesOfMCA] Optional Naval Integration -> smallships=false culturalships=false provider=false masterCfg=true vessels=false adventures=true mobile=false modules=false shipCannons=false portCannons=false reasons=mod_absent:smallships;mod_absent:culturalships
+[TribesLivingWorld] Startup capabilities: TransportCaps[icy=false, astikor=false, smallships=false, caps=2]
+[AUDIT_PROBE] CENSUS={
+  "guarani": 25,
+  "haudenosaunee": 72,
+  "hausa": 38,
+  "maya": 26,
+  "nordic": 75,
+  "pirates": 205
+} caves=0
+[AUDIT_PROBE] HAUSA_LOCATE r3=236,3/1,1ms(found=false) r16=41593,6/2,0ms(found=true)
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=e02d8d05-5e09-4c68-b705-ba4154d3a395
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=2e419bc8-95ba-4c75-a721-7a6f837116f7
+[AUDIT_PROBE] LOCATE guarani anchor=(512,-3584) matchedRegions=25 found=false ms=345,0
+[AUDIT_PROBE] LOCATE guarani anchor=(-5632,512) matchedRegions=25 found=false ms=5022,9
+[AUDIT_PROBE] LOCATE guarani anchor=(-512,-5632) matchedRegions=25 found=false ms=195,2
+[AUDIT_PROBE] LOCATE guarani anchor=(1536,6656) matchedRegions=25 found=false ms=2611,3
+[AUDIT_PROBE] LOCATE guarani anchor=(-4608,5632) matchedRegions=25 found=true ms=29735,0
+[TribesOfMCA] New villager culture=tribesofmca:guarani npc=b4c22b00-e0f1-46b1-977c-f899d749418f
+[TribesOfMCA] New villager culture=tribesofmca:guarani npc=32c7f61e-84d8-4278-9a87-93973207b425
+[AUDIT_PROBE] NATURAL guarani sid=guarani_seed713_-368_424 pos=-5888,6784 pieces=12 genMs=24618,9
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(-512,-512) matchedRegions=72 found=true ms=37348,3
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=866b712e-47dd-47bf-ae60-370f6f02459c
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=3316b5e1-d9d3-4cea-bcff-937bbee14176
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=a9804a4b-3304-4a1c-abba-60e969cf5345
+[AUDIT_PROBE] NATURAL haudenosaunee sid=haudenosaunee_seed713_-28_-22 pos=-448,-352 pieces=14 genMs=28487,2
+[AUDIT_PROBE] LOCATE hausa anchor=(2160,4768) matchedRegions=38 found=true ms=2,3
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=6da8158e-bdc7-4964-ae15-3bf8b3dffb9d
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=9da39cba-01db-4040-a56c-f570c92efe6a
+[AUDIT_PROBE] NATURAL hausa sid=hausa_seed713_135_298 pos=2160,4768 pieces=11 genMs=24514,0
+[AUDIT_PROBE] LOCATE hausa anchor=(-512,512) matchedRegions=38 found=false ms=85,2
+[AUDIT_PROBE] LOCATE hausa anchor=(512,2560) matchedRegions=38 found=false ms=81,4
+[AUDIT_PROBE] LOCATE hausa anchor=(2560,1536) matchedRegions=38 found=false ms=197,0
+[AUDIT_PROBE] LOCATE hausa anchor=(512,4608) matchedRegions=38 found=true ms=27,3
+[AUDIT_PROBE] LOCATE hausa anchor=(2560,4608) matchedRegions=38 found=true ms=35,1
+[AUDIT_PROBE] LOCATE hausa anchor=(-2560,-5632) matchedRegions=38 found=true ms=33572,5
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=92c16fa4-6a2b-4a10-bf70-537db81eb2f8
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=f2af57d1-6fe7-46b8-9ef5-501044303a91
+[AUDIT_PROBE] NATURAL hausa sid=hausa_seed713_-187_-345 pos=-2992,-5520 pieces=13 genMs=39507,0
+[AUDIT_PROBE] LOCATE maya anchor=(-1536,-512) matchedRegions=26 found=false ms=1040,0
+[AUDIT_PROBE] LOCATE maya anchor=(512,1536) matchedRegions=26 found=false ms=93,4
+[AUDIT_PROBE] LOCATE maya anchor=(-1536,2560) matchedRegions=26 found=true ms=21496,4
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=bf61f556-ed43-4cfb-9044-281f0988b0e4
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=97d44e3a-254b-4875-b29c-bfaa964fb340
+[AUDIT_PROBE] NATURAL maya sid=maya_seed713_-96_172 pos=-1536,2752 pieces=11 genMs=23250,6
+[AUDIT_PROBE] LOCATE nordic anchor=(512,-512) matchedRegions=75 found=false ms=26258,3
+[AUDIT_PROBE] LOCATE pirates anchor=(512,512) matchedRegions=205 found=false ms=122287,2
+[01:29:14] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 481939ms or 9638 ticks behind
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=3f570246-de21-46c7-8ce7-67e61e26f342
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=aae13e05-ab25-495d-a585-633fdac3ac3f
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=5b9acf80-4118-48ae-876e-b800129351c9
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=d8fe918a-574a-4f1a-82d5-4857a6691fcd
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=1e5370a3-643b-42da-8bf0-7ea86980db5d
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=5bd61a63-3469-42ec-98d4-e11c147aa375
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=7aafedbd-ca8d-426e-bb44-d86abccff26c
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=f9ca1121-549f-42cf-99c3-d2d82b34dd7a
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=e2f1d31f-cea3-491c-9876-84d6e49f6689
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=42f27ed6-5764-4568-9369-9b0c455bf545
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=71599783-2107-49bb-827d-87a15bea30e5
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=165729b5-7aaa-4211-b837-0738465da10d
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=083d8d6f-0ed5-4cee-81e6-03a4b3933052
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=57a725c3-4eb3-4d4b-828f-c74d8b8d0db6
+[AUDIT_PROBE] REPORT_WRITTEN=F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\validation\worldgen_rework\natural_worlds\tectonic_seed713_natural_scan_probe.json
+[AUDIT_PROBE] DONE
+[01:29:50] [Server thread/INFO] [minecraft/PlayerList]: TribesVqa2[/127.0.0.1:53789] logged in with entity id 1021 at (34.5, 64.0, -286.5)
+[01:29:50] [Server thread/INFO] [minecraft/MinecraftServer]: TribesVqa2 joined the game
+[01:29:51] [Server thread/INFO] [minecraft/MinecraftServer]: Set TribesVqa2's game mode to Spectator Mode
+[01:29:51] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 6000
+[01:29:51] [Server thread/INFO] [minecraft/MinecraftServer]: Set the weather to clear
+[01:29:51] [Server thread/INFO] [minecraft/MinecraftServer]: Gamerule doDaylightCycle is now set to: false
+[01:29:51] [Server thread/INFO] [minecraft/MinecraftServer]: Gamerule doWeatherCycle is now set to: false
+[01:29:52] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -5880.000000, 94.000000, 6792.000000
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=af1b4d4f-1108-4e30-b593-4037189e3a55
+[01:29:55] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -5935.000000, 108.000000, 6737.000000
+[01:29:59] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -5880.000000, 138.000000, 6792.000000
+[01:29:59] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 55.0,30.0,55.0
+[01:30:02] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -5834.000000, 96.000000, 6746.000000
+[01:30:02] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:02] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:02] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:05] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -5878.000000, 69.000000, 6810.000000
+[01:30:05] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -44.0,-27.0,64.0
+[01:30:07] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -5858.000000, 71.000000, 6802.000000
+[01:30:07] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 20.0,2.0,-8.0
+[01:30:07] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 20.0,2.0,-8.0
+[01:30:10] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -440.000000, 96.000000, -344.000000
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=d3b60403-3bce-42e9-a265-1230aecec9e4
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=469a6a56-af7b-427a-a908-e5a3afc1c15b
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=9ac3d110-49fe-495b-8ad0-8714b73294e7
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=01efb692-7519-46ae-b3db-647fef993238
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=22b564c7-a427-4d5e-8402-f80add7e4250
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=95834045-46a7-4e2b-b75d-5ced1c28dfd0
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=b429fbfb-06c5-44e0-9aa3-341ea1168fc6
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=cd9b5b8a-d336-4d9d-944b-7fa695eef26a
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=07de6005-14cd-4609-9034-4bed98cadfc3
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=600562e2-3615-4e7f-b71a-e0142752b2df
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=57a97910-576b-4d57-ba1a-3c9926919e30
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=b74b9bba-0c28-4de7-9a2a-047274c6e704
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=0c570cc3-dab2-4c00-b33a-200b8f8d16c2
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=abe56f43-e768-4c9e-8795-37757c560a88
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=31124271-4c76-4613-85de-d0f640883bf7
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=934b3e2c-24d1-480d-b467-4272be18033d
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=ec1b4780-8037-4513-9d18-cb1bc1c55153
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=5be4c37b-dcf4-4deb-aff3-be5c75b4b888
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=d66d0467-0a2a-47ac-bd42-1ffb8c8b85c9
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=7a5c9a59-4bf4-4a57-a462-a22ae6833574
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=6e74322d-eeb7-4a37-a65b-5df40c64d0b0
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=fd70ee41-2d5e-461f-a57f-6106e51aa092
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=4e0ff3f6-4726-40b1-907c-fe321ccc834a
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=70a4f982-9f84-4e76-8288-89dd64c80fbc
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=bbc7c3c2-e655-48d3-badc-e606a1fad9c6
+[TribesOfMCA] New villager culture=tribesofmca:haudenosaunee npc=f28fadc2-92b5-4be7-b846-35e18fd6d1ab
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=71f41a63-2670-4270-8123-064ee9fc64de
+[01:30:13] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -495.000000, 110.000000, -399.000000
+[01:30:16] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -440.000000, 140.000000, -344.000000
+[01:30:16] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 55.0,30.0,55.0
+[01:30:16] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 55.0,30.0,55.0
+[01:30:18] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -394.000000, 98.000000, -390.000000
+[01:30:18] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:18] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:21] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -438.000000, 71.000000, -326.000000
+[01:30:21] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -44.0,-27.0,64.0
+[01:30:23] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -418.000000, 73.000000, -334.000000
+[01:30:26] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -430.000000, 73.000000, -278.000000
+[01:30:26] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -12.0,0.0,56.0
+[01:30:28] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to 2168.000000, 103.000000, 4776.000000
+[01:30:28] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 2598.0,30.0,5054.0
+[01:30:28] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 2598.0,30.0,5054.0
+[01:30:32] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to 2113.000000, 117.000000, 4721.000000
+[01:30:32] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -55.0,14.0,-55.0
+[01:30:32] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -55.0,14.0,-55.0
+[TribesOfMCA] New villager culture=tribesofmca:guarani npc=def1a4fb-cf88-4481-9e3e-232d8456cbd9
+[01:30:34] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to 2168.000000, 147.000000, 4776.000000
+[01:30:34] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 55.0,30.0,55.0
+[01:30:34] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 55.0,30.0,55.0
+[01:30:37] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to 2214.000000, 105.000000, 4730.000000
+[01:30:37] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:37] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:37] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:39] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to 2170.000000, 78.000000, 4794.000000
+[01:30:39] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -44.0,-27.0,64.0
+[01:30:39] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -44.0,-27.0,64.0
+[01:30:42] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to 2166.000000, 80.000000, 4786.000000
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=2310f4d6-8842-41fc-8afb-3319bb26feed
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=6e80ca7f-ce95-48b1-8feb-2525b5484992
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=c0ea8461-e1b8-42ce-87e9-9f679afaa602
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=ead12a8b-8bf8-4419-b496-82ac3151cf0e
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=bfcc96f1-74ef-4225-8b78-30c9ab293cb2
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=454aa932-5a8d-4a28-915b-ec3a952eff07
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=660771f4-6931-40f5-87f4-f2b3ae83c8f2
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=eb956156-ee46-43ee-9f60-288cafd28a75
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=9f2aa424-0344-4942-9dd4-6aa52664d3d9
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=471c0188-17fc-4d89-985e-b9d25c2521ca
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=a55347f5-4b10-4f4e-a625-44c1d6f28705
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=71dfe109-c830-467f-97d7-a6df1358df5c
+[TribesOfMCA] New villager culture=tribesofmca:hausa npc=c92dfcc2-81c5-4ec3-abfe-c543080fd907
+[01:30:44] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to 2178.000000, 80.000000, 4816.000000
+[01:30:44] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 12.0,0.0,30.0
+[01:30:44] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 12.0,0.0,30.0
+[01:30:47] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -1528.000000, 144.000000, 2760.000000
+[01:30:51] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -1583.000000, 158.000000, 2705.000000
+[01:30:51] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -55.0,14.0,-55.0
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=7177f6a5-0b21-48b8-8a75-2a44966cec02
+[01:30:54] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -1528.000000, 188.000000, 2760.000000
+[01:30:54] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 55.0,30.0,55.0
+[01:30:54] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 55.0,30.0,55.0
+[01:30:54] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 55.0,30.0,55.0
+[01:30:56] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -1482.000000, 146.000000, 2714.000000
+[01:30:56] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 46.0,-42.0,-46.0
+[01:30:59] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -1526.000000, 119.000000, 2778.000000
+[01:30:59] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! -44.0,-27.0,64.0
+[01:31:01] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesVqa2 to -1506.000000, 121.000000, 2770.000000
+[01:31:01] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 moved too quickly! 20.0,2.0,-8.0
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=56fa832a-02e9-4e97-bbfa-ff473b6ae809
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=e15ebc5d-a899-48fb-990d-17059e6f6ad4
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=95825bdd-8983-4c24-8394-1e36946bcc64
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=aff5f677-bcbf-4e42-855e-75eeccd5787f
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=8add0855-69aa-4369-bf92-d8afb27634dc
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=83bdcdef-b06a-4f2a-86ca-558e3a29712f
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=a78eca2d-d9b2-4d0a-9670-99446dc6ad8e
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=24eab30a-dff6-44a1-bb4b-364071ba3028
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=e11d98df-20fa-416c-a683-2f5b1f3e9604
+[TribesOfMCA] New villager culture=tribesofmca:maya npc=1f954b89-60b5-457e-bb86-0dd2db315591
+[01:31:04] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TribesVqa2 lost connection: Disconnected
+[01:31:04] [Server thread/INFO] [minecraft/MinecraftServer]: TribesVqa2 left the game
+[01:31:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[01:31:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[01:31:04] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[01:31:04] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[01:31:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[01:31:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[01:31:05] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:31:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:31:06] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:31:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:31:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:31:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:31:06] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,30 @@
+{
+  "status": "PASS_TEMPORARY_POSE_ENVELOPE_AND_VISUAL_REVIEW",
+  "sequence_count": 2,
+  "sample_interval_ms": 50,
+  "angle_count": 8,
+  "total_frames": 34,
+  "total_render_pngs": 272,
+  "out_of_initial_envelope_findings": [],
+  "reviewed_contact_sheets": [
+    "renders/contact_sheets/10_pegasus_flap_sequence.png",
+    "renders/contact_sheets/14_pegasus_dive_sequence.png"
+  ],
+  "sequences": {
+    "pegasus_flap": {
+      "path": "validation/temporary_animations/pegasus_flap.json",
+      "sha256": "62d1099a4a10a3f6886f1e868cd496157ca5fa287779156185d847b2c86cb3eb",
+      "frames": 21,
+      "render_pngs": 168,
+      "contact_sheet": "renders/contact_sheets/10_pegasus_flap_sequence.png"
+    },
+    "pegasus_dive": {
+      "path": "validation/temporary_animations/pegasus_dive.json",
+      "sha256": "3d65eda185ce73b41bb003d024a8f6bbaf424e079b2d6def9db850adc5ec60e6",
+      "frames": 13,
+      "render_pngs": 104,
+      "contact_sheet": "renders/contact_sheets/14_pegasus_dive_sequence.png"
+    }
+  },
+  "scope_note": "Temporary design poses and Blender geometry previews only; not production GeckoLib local-axis validation or animation approval."
+}

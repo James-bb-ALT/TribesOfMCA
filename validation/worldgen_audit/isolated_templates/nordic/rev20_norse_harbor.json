@@ -1,0 +1,102 @@
+{
+  "templateId": "tribesofmca:modular/nordic/rev20_norse_harbor",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/rev20_norse_harbor.nbt",
+  "sha256": "837f1b60e1e812657bafff3581c27c51b46985b2be5f3f8d5c1575e60629add1",
+  "culture": "nordic",
+  "name": "rev20_norse_harbor",
+  "origin": "hydrogen_rev20_prior",
+  "category": "OTHER",
+  "width": 15,
+  "height": 10,
+  "depth": 19,
+  "nonAirBlocks": 467,
+  "uniqueBlockTypes": 23,
+  "minNonAirY": 0,
+  "maxNonAirY": 9,
+  "topMaterials": "minecraft:spruce_planks(138); tribesofmca:stone_foundation(106); tribesofmca:wooden_shingle_stairs(38); tribesofmca:norse_vertical_planks(33); tribesofmca:norse_wooden_beam(32); minecraft:cobblestone(25); tribesofmca:wooden_shingle_eave(18); tribesofmca:norse_decorative_frieze(15)",
+  "doorCount": 2,
+  "inferredEntranceSide": "WEST(x=0)",
+  "doorCoords": [
+    {
+      "x": 7,
+      "y": 3,
+      "z": 8,
+      "block": "minecraft:spruce_door"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 8,
+      "block": "minecraft:spruce_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/rev20_norse_harbor",
+    "dimensions": [
+      15,
+      10,
+      19
+    ],
+    "nonAirCount": 467,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 3,
+    "componentCount": 5,
+    "lowHeadroomCells": 4,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INVALID_JIGSAW_ORIENTATION",
+        "severity": "P2_MEDIUM",
+        "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+        "count": 1
+      },
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "4 disconnected component(s): [{'size': 11, 'minY': 8, 'sample': [7, 8, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 4, 'sample': [3, 4, 15], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 4, 'sample': [11, 4, 15], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 18], 'block': 'minecraft:jigsaw'}]",
+        "count": 4
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[3, 4, 15, 'minecraft:lantern'], [11, 4, 15, 'minecraft:lantern']]",
+        "count": 2
+      }
+    ],
+    "defectCount": 3,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_norse_harbor_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

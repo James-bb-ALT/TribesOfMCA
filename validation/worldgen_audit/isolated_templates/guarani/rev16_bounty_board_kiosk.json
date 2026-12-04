@@ -1,0 +1,82 @@
+{
+  "templateId": "tribesofmca:modular/guarani/rev16_bounty_board_kiosk",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/rev16_bounty_board_kiosk.nbt",
+  "sha256": "77a813de7832de9cccad69e9f455ff41c1b7c26ac958779817864536c0ca1f0c",
+  "culture": "guarani",
+  "name": "rev16_bounty_board_kiosk",
+  "origin": "hydrogen_rev16_active",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 7,
+  "height": 6,
+  "depth": 7,
+  "nonAirBlocks": 190,
+  "uniqueBlockTypes": 9,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "minecraft:packed_mud(98); minecraft:bamboo_planks(49); minecraft:bamboo_mosaic_slab(25); minecraft:stripped_jungle_log(8); minecraft:jungle_planks(6); minecraft:barrel(1); minecraft:lectern(1); minecraft:lantern(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1,
+    "workstations_or_markers": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "bountiful"
+  ],
+  "unregisteredTribesBlocks": [
+    "tribesofmca:wooden_bench"
+  ],
+  "usedBy": [
+    "GuaraniSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/rev16_bounty_board_kiosk",
+    "dimensions": [
+      7,
+      6,
+      7
+    ],
+    "nonAirCount": 190,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 1,
+    "lowHeadroomCells": 15,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "UNREGISTERED_BLOCK_ID",
+        "severity": "P1_HIGH",
+        "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:wooden_bench']",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_bounty_board_kiosk_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X3",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

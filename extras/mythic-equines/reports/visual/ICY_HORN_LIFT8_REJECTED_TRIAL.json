@@ -1,0 +1,69 @@
+{
+  "status": "REJECTED_VISUAL_DETACHMENT",
+  "purpose": "Compare smallest vertical lift that removes custom horn overlap with Icy Small copper neck armor rod.",
+  "geometry_sha256": "b78478f5a0e0452a66eb572b2fefcec5875d545be6020ad7e79c29daf6bc13b1",
+  "runtime": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "java": "17.0.21",
+    "method": "Isolated Forge runClient; Screenshot.grab callbacks and logger-confirmed ticks.",
+    "log": "reports/visual/runtime_logs/ICY_ARABIAN_CUSTOM_HORN_LIFT8_REJECTED.log",
+    "screenshots": [
+      {
+        "view": "positive_x",
+        "tick": 174,
+        "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_LIFT8_REJECTED_POSITIVE_X_TICK174.png",
+        "sha256": "52bbd039a5df426a044a4a608929f82c6c70bbad31db3059e1b5ca7133b8a174",
+        "dimensions_px": [
+          1100,
+          720
+        ]
+      },
+      {
+        "view": "positive_z",
+        "tick": 177,
+        "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_LIFT8_REJECTED_POSITIVE_Z_TICK177.png",
+        "sha256": "68f7dc7c29efaa947e83999f7d77d14e65bbfe12d5cc1f26a0d2935b84d258fa",
+        "dimensions_px": [
+          1100,
+          720
+        ]
+      },
+      {
+        "view": "negative_x",
+        "tick": 180,
+        "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_LIFT8_REJECTED_NEGATIVE_X_TICK180.png",
+        "sha256": "9ea55b13cc7fec1309234b58c0d3936901c53edce6e24995d213e2a720db8613",
+        "dimensions_px": [
+          1100,
+          720
+        ]
+      }
+    ]
+  },
+  "static_clearance_trials": {
+    "6": {
+      "samples": 77,
+      "copper_rod_pair_frame_hits": 158,
+      "copper_rod_unique_pairs": 5,
+      "plated_saddle_pair_frame_hits": 0,
+      "plain_saddle_pair_frame_hits": 154
+    },
+    "7": {
+      "samples": 77,
+      "copper_rod_pair_frame_hits": 27,
+      "copper_rod_unique_pairs": 4,
+      "plated_saddle_pair_frame_hits": 0,
+      "plain_saddle_pair_frame_hits": 154
+    },
+    "8": {
+      "samples": 77,
+      "copper_rod_pair_frame_hits": 0,
+      "copper_rod_unique_pairs": 0,
+      "plated_saddle_pair_frame_hits": 0,
+      "plain_saddle_pair_frame_hits": 154
+    }
+  },
+  "visual_inspection": "At total 8 px lift, SAT reports zero rod and plated-saddle contacts across 77 samples. Direct positive-X and positive-Z captures show a visible gap between horn and forehead, so reject this adjustment and keep native 6 px placement.",
+  "decision": "Keep authored horn geometry and native 6 px lift unchanged; do not claim rod clearance."
+}

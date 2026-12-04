@@ -1,0 +1,38 @@
+{
+  "namespace": "culturalships",
+  "smallShipsVersion": "2.0.2-forge-1.20.1",
+  "totalVessels": 26,
+  "vessels": [
+    {"id": "guarani_igara_small", "civilization": "guarani", "displayName": "Igara Pequena", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_small", "propulsion": ["OAR"], "seats": 2, "containerSlots": 9, "targetLengthBlocks": 3.0, "targetWidthBlocks": 1.15},
+    {"id": "guarani_igara_medium", "civilization": "guarani", "displayName": "Igara Media", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_medium", "propulsion": ["OAR"], "seats": 4, "containerSlots": 18, "targetLengthBlocks": 4.6, "targetWidthBlocks": 1.35},
+    {"id": "guarani_igara_large", "civilization": "guarani", "displayName": "Igara Grande", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_collective", "propulsion": ["OAR"], "seats": 8, "containerSlots": 36, "targetLengthBlocks": 6.8, "targetWidthBlocks": 1.60},
+
+    {"id": "haudenosaunee_bark_canoe_small", "civilization": "haudenosaunee", "displayName": "Canoa de Casca Pequena", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_small", "propulsion": ["OAR"], "seats": 2, "containerSlots": 9, "targetLengthBlocks": 3.1, "targetWidthBlocks": 1.05},
+    {"id": "haudenosaunee_travel_canoe", "civilization": "haudenosaunee", "displayName": "Canoa de Viagem", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_travel", "propulsion": ["OAR"], "seats": 4, "containerSlots": 27, "targetLengthBlocks": 4.8, "targetWidthBlocks": 1.25},
+    {"id": "haudenosaunee_collective_canoe", "civilization": "haudenosaunee", "displayName": "Canoa Coletiva", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_collective", "propulsion": ["OAR"], "seats": 8, "containerSlots": 54, "targetLengthBlocks": 7.0, "targetWidthBlocks": 1.50},
+
+    {"id": "hausa_kwale_kwale", "civilization": "hausa", "displayName": "Kwale-Kwale", "origin": "CUSTOM", "status": "VERIFIED", "role": "river_skiff", "propulsion": ["OAR"], "seats": 2, "containerSlots": 18, "targetLengthBlocks": 3.8, "targetWidthBlocks": 1.30},
+    {"id": "hausa_abara", "civilization": "hausa", "displayName": "Abara", "origin": "CUSTOM", "status": "VERIFIED", "role": "river_transport", "propulsion": ["OAR"], "seats": 5, "containerSlots": 54, "targetLengthBlocks": 5.8, "targetWidthBlocks": 1.95},
+    {"id": "hausa_river_merchant", "civilization": "hausa", "displayName": "Barco Mercante Hauca", "origin": "CUSTOM", "status": "VERIFIED", "role": "river_merchant", "propulsion": ["OAR"], "seats": 10, "containerSlots": 108, "targetLengthBlocks": 8.6, "targetWidthBlocks": 2.75},
+
+    {"id": "maya_fishing_canoe", "civilization": "maya", "displayName": "Canoa de Pesca Maia", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_small", "propulsion": ["OAR"], "seats": 2, "containerSlots": 9, "targetLengthBlocks": 3.2, "targetWidthBlocks": 1.15},
+    {"id": "maya_transport_canoe", "civilization": "maya", "displayName": "Canoa de Transporte Maia", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_transport", "propulsion": ["OAR"], "seats": 5, "containerSlots": 36, "targetLengthBlocks": 5.3, "targetWidthBlocks": 1.55},
+    {"id": "maya_merchant_canoe", "civilization": "maya", "displayName": "Canoa Mercante Maia", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_merchant", "propulsion": ["OAR"], "seats": 10, "containerSlots": 108, "targetLengthBlocks": 7.8, "targetWidthBlocks": 2.35},
+    {"id": "maya_covered_merchant_canoe", "civilization": "maya", "displayName": "Grande Canoa Coberta Maia", "origin": "CUSTOM", "status": "VERIFIED", "role": "canoe_covered_merchant", "propulsion": ["OAR"], "seats": 16, "containerSlots": 162, "targetLengthBlocks": 10.2, "targetWidthBlocks": 2.90},
+
+    {"id": "nordic_fishing_boat", "civilization": "nordic", "displayName": "Barco de Pesca Nordico", "origin": "CUSTOM", "status": "VERIFIED", "role": "fishing_boat", "propulsion": ["OAR"], "seats": 3, "containerSlots": 27, "targetLengthBlocks": 4.3, "targetWidthBlocks": 1.65},
+    {"id": "nordic_karvi", "civilization": "nordic", "displayName": "Karvi", "origin": "CUSTOM", "status": "VERIFIED", "role": "coastal_raider", "propulsion": ["OAR", "SAIL"], "seats": 6, "containerSlots": 54, "targetLengthBlocks": 6.4, "targetWidthBlocks": 2.15},
+    {"id": "nordic_knarr", "civilization": "nordic", "displayName": "Knarr", "origin": "CUSTOM", "status": "VERIFIED", "role": "nordic_merchant", "propulsion": ["SAIL"], "seats": 10, "containerSlots": 162, "targetLengthBlocks": 8.2, "targetWidthBlocks": 3.60},
+    {"id": "nordic_snekkja", "civilization": "nordic", "displayName": "Snekkja", "origin": "CUSTOM", "status": "VERIFIED", "role": "fast_longship", "propulsion": ["OAR", "SAIL"], "seats": 14, "containerSlots": 54, "targetLengthBlocks": 9.8, "targetWidthBlocks": 2.25},
+    {"id": "nordic_longship", "civilization": "nordic", "displayName": "Longship Nordico", "origin": "CUSTOM", "status": "VERIFIED", "role": "war_longship", "propulsion": ["OAR", "SAIL"], "seats": 20, "containerSlots": 108, "targetLengthBlocks": 11.5, "targetWidthBlocks": 2.45},
+    {"id": "nordic_drakkar", "civilization": "nordic", "displayName": "Drakkar", "origin": "REUSED_SMALL_SHIPS", "targetEntityId": "smallships:drakkar", "status": "ASSOCIATED", "role": "flagship_longship", "propulsion": ["OAR", "SAIL"]},
+
+    {"id": "pirate_boat", "civilization": "pirate", "displayName": "Bote Pirata", "origin": "CUSTOM", "status": "VERIFIED", "role": "dinghy", "propulsion": ["OAR"], "seats": 3, "containerSlots": 18, "targetLengthBlocks": 3.6, "targetWidthBlocks": 1.45},
+    {"id": "pirate_sloop", "civilization": "pirate", "displayName": "Sloop Pirata", "origin": "CUSTOM", "status": "VERIFIED", "role": "sloop", "propulsion": ["SAIL"], "seats": 8, "containerSlots": 54, "targetLengthBlocks": 7.2, "targetWidthBlocks": 2.45},
+    {"id": "pirate_schooner", "civilization": "pirate", "displayName": "Escuna Pirata", "origin": "CUSTOM", "status": "VERIFIED", "role": "schooner", "propulsion": ["SAIL"], "seats": 12, "containerSlots": 108, "targetLengthBlocks": 9.2, "targetWidthBlocks": 2.85},
+    {"id": "pirate_brigantine", "civilization": "pirate", "displayName": "Bergantim Pirata", "origin": "CUSTOM", "status": "VERIFIED", "role": "brigantine", "propulsion": ["SAIL"], "seats": 16, "containerSlots": 162, "targetLengthBlocks": 10.8, "targetWidthBlocks": 3.40},
+    {"id": "pirate_brigg", "civilization": "pirate", "displayName": "Brigue Pirata", "origin": "REUSED_SMALL_SHIPS", "targetEntityId": "smallships:brigg", "status": "ASSOCIATED", "role": "brig", "propulsion": ["SAIL"]},
+    {"id": "pirate_frigate", "civilization": "pirate", "displayName": "Fragata Pirata", "origin": "CUSTOM", "status": "VERIFIED", "role": "frigate", "propulsion": ["SAIL"], "seats": 24, "containerSlots": 216, "targetLengthBlocks": 13.2, "targetWidthBlocks": 4.10},
+    {"id": "pirate_galleon", "civilization": "pirate", "displayName": "Galeao Pirata", "origin": "REUSED_SMALL_SHIPS", "targetEntityId": "smallships:galleon", "status": "ASSOCIATED", "role": "galleon", "propulsion": ["SAIL"]}
+  ]
+}

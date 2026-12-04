@@ -1,0 +1,32 @@
+[
+  {
+    "select": {
+      "name": "minecraft:(savanna|savanna_plateau)"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "...": 24,
+          "dtbaobabtree:natural_baobab": 5,
+          "dtbaobabtree:natural_ancient_baobab": 1
+        }
+      }
+    }
+  },
+  {
+    "select": {
+      "name": "minecraft:windswept_savanna"
+    },
+    "apply": {
+      "species": {
+        "method": "splice_before",
+        "random": {
+          "...": 30,
+          "dtbaobabtree:natural_baobab": 3,
+          "dtbaobabtree:natural_ancient_baobab": 1
+        }
+      }
+    }
+  }
+]

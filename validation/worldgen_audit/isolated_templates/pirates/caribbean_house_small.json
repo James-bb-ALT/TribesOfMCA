@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/pirates/caribbean_house_small",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/caribbean_house_small.nbt",
+  "sha256": "7f686288cf786487de2f12305cccd32206c74b628d50b6c2c3ae661ffcb6fb0c",
+  "culture": "pirates",
+  "name": "caribbean_house_small",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 27,
+  "height": 13,
+  "depth": 31,
+  "nonAirBlocks": 3168,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 12,
+  "topMaterials": "minecraft:stone_bricks(1674); minecraft:spruce_planks(683); minecraft:dark_oak_planks(298); minecraft:brick_stairs(208); minecraft:calcite(170); minecraft:stripped_dark_oak_log(50); minecraft:dark_oak_fence(31); minecraft:oak_slab(21)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 13,
+      "y": 3,
+      "z": 7,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 4,
+      "z": 7,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/caribbean_house_small_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/caribbean_house_small",
+    "dimensions": [
+      27,
+      13,
+      31
+    ],
+    "nonAirCount": 3168,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 2,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/caribbean_house_small_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

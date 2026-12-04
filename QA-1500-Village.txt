@@ -1,0 +1,1606 @@
+Compiled from "Village.java"
+public class forge.net.conczin.mca.server.world.data.Village implements java.lang.Iterable<forge.net.conczin.mca.server.world.data.Building> {
+  private static final int MOVE_IN_COOLDOWN;
+
+  public static final int PLAYER_BORDER_MARGIN;
+
+  public static final int BORDER_MARGIN;
+
+  public static final int MERGE_MARGIN;
+
+  private static final long BED_SYNC_TIME;
+
+  private final net.minecraft.server.level.ServerLevel world;
+
+  private java.lang.String name;
+
+  private java.lang.String chatAIPrompt;
+
+  public final java.util.List<net.minecraft.world.item.ItemStack> storageBuffer;
+
+  private final java.util.Map<java.lang.Integer, forge.net.conczin.mca.server.world.data.Building> buildings;
+
+  private java.util.Map<java.util.UUID, java.util.Map<java.util.UUID, java.lang.Integer>> reputation;
+
+  private int beds;
+
+  private long lastBedSync;
+
+  private java.util.Map<java.util.UUID, java.lang.String> residentNames;
+
+  private java.util.Map<java.util.UUID, java.lang.Long> residentHomes;
+
+  public long lastMoveIn;
+
+  private final int id;
+
+  private float taxes;
+
+  private float populationThreshold;
+
+  private float marriageThreshold;
+
+  private boolean autoScan;
+
+  private forge.net.conczin.mca.util.BlockBoxExtended box;
+
+  private final forge.net.conczin.mca.server.world.data.villageComponents.VillageGuardsManager villageGuardsManager;
+
+  private final forge.net.conczin.mca.server.world.data.villageComponents.VillageInnManager villageInnManager;
+
+  private final forge.net.conczin.mca.server.world.data.villageComponents.VillageMarriageManager villageMarriageManager;
+
+  private final forge.net.conczin.mca.server.world.data.villageComponents.VillageProcreationManager villageProcreationManager;
+
+  private final forge.net.conczin.mca.server.world.data.villageComponents.VillageTaxesManager villageTaxesManager;
+
+  public forge.net.conczin.mca.server.world.data.Village(int, net.minecraft.server.level.ServerLevel);
+    Code:
+       0: aload_0
+       1: invokespecial #80                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: invokestatic  #86                 // Method forge/net/conczin/mca/resources/API.getVillagePool:()Lforge/net/conczin/mca/resources/VillageComponents;
+       8: ldc           #88                 // String village
+      10: invokevirtual #94                 // Method forge/net/conczin/mca/resources/VillageComponents.pickVillageName:(Ljava/lang/String;)Ljava/lang/String;
+      13: putfield      #96                 // Field name:Ljava/lang/String;
+      16: aload_0
+      17: ldc           #98                 // String
+      19: putfield      #100                // Field chatAIPrompt:Ljava/lang/String;
+      22: aload_0
+      23: new           #102                // class java/util/LinkedList
+      26: dup
+      27: invokespecial #103                // Method java/util/LinkedList."<init>":()V
+      30: putfield      #105                // Field storageBuffer:Ljava/util/List;
+      33: aload_0
+      34: new           #107                // class java/util/HashMap
+      37: dup
+      38: invokespecial #108                // Method java/util/HashMap."<init>":()V
+      41: putfield      #110                // Field buildings:Ljava/util/Map;
+      44: aload_0
+      45: new           #107                // class java/util/HashMap
+      48: dup
+      49: invokespecial #108                // Method java/util/HashMap."<init>":()V
+      52: putfield      #112                // Field reputation:Ljava/util/Map;
+      55: aload_0
+      56: new           #107                // class java/util/HashMap
+      59: dup
+      60: invokespecial #108                // Method java/util/HashMap."<init>":()V
+      63: putfield      #114                // Field residentNames:Ljava/util/Map;
+      66: aload_0
+      67: new           #107                // class java/util/HashMap
+      70: dup
+      71: invokespecial #108                // Method java/util/HashMap."<init>":()V
+      74: putfield      #116                // Field residentHomes:Ljava/util/Map;
+      77: aload_0
+      78: fconst_0
+      79: putfield      #118                // Field taxes:F
+      82: aload_0
+      83: ldc           #119                // float 0.75f
+      85: putfield      #121                // Field populationThreshold:F
+      88: aload_0
+      89: ldc           #122                // float 0.5f
+      91: putfield      #124                // Field marriageThreshold:F
+      94: aload_0
+      95: invokestatic  #130                // Method forge/net/conczin/mca/Config.getInstance:()Lforge/net/conczin/mca/Config;
+      98: getfield      #133                // Field forge/net/conczin/mca/Config.enableAutoScanByDefault:Z
+     101: putfield      #135                // Field autoScan:Z
+     104: aload_0
+     105: new           #137                // class forge/net/conczin/mca/util/BlockBoxExtended
+     108: dup
+     109: iconst_0
+     110: iconst_0
+     111: iconst_0
+     112: iconst_0
+     113: iconst_0
+     114: iconst_0
+     115: invokespecial #140                // Method forge/net/conczin/mca/util/BlockBoxExtended."<init>":(IIIIII)V
+     118: putfield      #142                // Field box:Lforge/net/conczin/mca/util/BlockBoxExtended;
+     121: aload_0
+     122: new           #144                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager
+     125: dup
+     126: aload_0
+     127: invokespecial #147                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     130: putfield      #149                // Field villageGuardsManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager;
+     133: aload_0
+     134: new           #151                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageInnManager
+     137: dup
+     138: aload_0
+     139: invokespecial #152                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageInnManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     142: putfield      #154                // Field villageInnManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageInnManager;
+     145: aload_0
+     146: new           #156                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageMarriageManager
+     149: dup
+     150: aload_0
+     151: invokespecial #157                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageMarriageManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     154: putfield      #159                // Field villageMarriageManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageMarriageManager;
+     157: aload_0
+     158: new           #161                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageProcreationManager
+     161: dup
+     162: aload_0
+     163: invokespecial #162                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageProcreationManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     166: putfield      #164                // Field villageProcreationManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageProcreationManager;
+     169: aload_0
+     170: new           #166                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager
+     173: dup
+     174: aload_0
+     175: invokespecial #167                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     178: putfield      #169                // Field villageTaxesManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager;
+     181: aload_0
+     182: iload_1
+     183: putfield      #171                // Field id:I
+     186: aload_0
+     187: aload_2
+     188: putfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+     191: return
+
+  public forge.net.conczin.mca.server.world.data.Village(net.minecraft.nbt.CompoundTag, net.minecraft.server.level.ServerLevel);
+    Code:
+       0: aload_0
+       1: invokespecial #80                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: invokestatic  #86                 // Method forge/net/conczin/mca/resources/API.getVillagePool:()Lforge/net/conczin/mca/resources/VillageComponents;
+       8: ldc           #88                 // String village
+      10: invokevirtual #94                 // Method forge/net/conczin/mca/resources/VillageComponents.pickVillageName:(Ljava/lang/String;)Ljava/lang/String;
+      13: putfield      #96                 // Field name:Ljava/lang/String;
+      16: aload_0
+      17: ldc           #98                 // String
+      19: putfield      #100                // Field chatAIPrompt:Ljava/lang/String;
+      22: aload_0
+      23: new           #102                // class java/util/LinkedList
+      26: dup
+      27: invokespecial #103                // Method java/util/LinkedList."<init>":()V
+      30: putfield      #105                // Field storageBuffer:Ljava/util/List;
+      33: aload_0
+      34: new           #107                // class java/util/HashMap
+      37: dup
+      38: invokespecial #108                // Method java/util/HashMap."<init>":()V
+      41: putfield      #110                // Field buildings:Ljava/util/Map;
+      44: aload_0
+      45: new           #107                // class java/util/HashMap
+      48: dup
+      49: invokespecial #108                // Method java/util/HashMap."<init>":()V
+      52: putfield      #112                // Field reputation:Ljava/util/Map;
+      55: aload_0
+      56: new           #107                // class java/util/HashMap
+      59: dup
+      60: invokespecial #108                // Method java/util/HashMap."<init>":()V
+      63: putfield      #114                // Field residentNames:Ljava/util/Map;
+      66: aload_0
+      67: new           #107                // class java/util/HashMap
+      70: dup
+      71: invokespecial #108                // Method java/util/HashMap."<init>":()V
+      74: putfield      #116                // Field residentHomes:Ljava/util/Map;
+      77: aload_0
+      78: fconst_0
+      79: putfield      #118                // Field taxes:F
+      82: aload_0
+      83: ldc           #119                // float 0.75f
+      85: putfield      #121                // Field populationThreshold:F
+      88: aload_0
+      89: ldc           #122                // float 0.5f
+      91: putfield      #124                // Field marriageThreshold:F
+      94: aload_0
+      95: invokestatic  #130                // Method forge/net/conczin/mca/Config.getInstance:()Lforge/net/conczin/mca/Config;
+      98: getfield      #133                // Field forge/net/conczin/mca/Config.enableAutoScanByDefault:Z
+     101: putfield      #135                // Field autoScan:Z
+     104: aload_0
+     105: new           #137                // class forge/net/conczin/mca/util/BlockBoxExtended
+     108: dup
+     109: iconst_0
+     110: iconst_0
+     111: iconst_0
+     112: iconst_0
+     113: iconst_0
+     114: iconst_0
+     115: invokespecial #140                // Method forge/net/conczin/mca/util/BlockBoxExtended."<init>":(IIIIII)V
+     118: putfield      #142                // Field box:Lforge/net/conczin/mca/util/BlockBoxExtended;
+     121: aload_0
+     122: new           #144                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager
+     125: dup
+     126: aload_0
+     127: invokespecial #147                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     130: putfield      #149                // Field villageGuardsManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager;
+     133: aload_0
+     134: new           #151                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageInnManager
+     137: dup
+     138: aload_0
+     139: invokespecial #152                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageInnManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     142: putfield      #154                // Field villageInnManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageInnManager;
+     145: aload_0
+     146: new           #156                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageMarriageManager
+     149: dup
+     150: aload_0
+     151: invokespecial #157                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageMarriageManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     154: putfield      #159                // Field villageMarriageManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageMarriageManager;
+     157: aload_0
+     158: new           #161                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageProcreationManager
+     161: dup
+     162: aload_0
+     163: invokespecial #162                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageProcreationManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     166: putfield      #164                // Field villageProcreationManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageProcreationManager;
+     169: aload_0
+     170: new           #166                // class forge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager
+     173: dup
+     174: aload_0
+     175: invokespecial #167                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager."<init>":(Lforge/net/conczin/mca/server/world/data/Village;)V
+     178: putfield      #169                // Field villageTaxesManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager;
+     181: aload_0
+     182: aload_1
+     183: ldc           #177                // String id
+     185: invokevirtual #183                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+     188: putfield      #171                // Field id:I
+     191: aload_0
+     192: aload_1
+     193: ldc           #184                // String name
+     195: invokevirtual #187                // Method net/minecraft/nbt/CompoundTag.m_128461_:(Ljava/lang/String;)Ljava/lang/String;
+     198: putfield      #96                 // Field name:Ljava/lang/String;
+     201: aload_0
+     202: aload_1
+     203: ldc           #188                // String chatAIPrompt
+     205: invokevirtual #187                // Method net/minecraft/nbt/CompoundTag.m_128461_:(Ljava/lang/String;)Ljava/lang/String;
+     208: putfield      #100                // Field chatAIPrompt:Ljava/lang/String;
+     211: aload_0
+     212: aload_1
+     213: ldc           #190                // String taxesFloat
+     215: invokevirtual #194                // Method net/minecraft/nbt/CompoundTag.m_128457_:(Ljava/lang/String;)F
+     218: putfield      #118                // Field taxes:F
+     221: aload_0
+     222: aload_1
+     223: ldc           #195                // String beds
+     225: invokevirtual #183                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+     228: putfield      #197                // Field beds:I
+     231: aload_0
+     232: aload_1
+     233: ldc           #198                // String reputation
+     235: invokevirtual #202                // Method net/minecraft/nbt/CompoundTag.m_128469_:(Ljava/lang/String;)Lnet/minecraft/nbt/CompoundTag;
+     238: invokedynamic #223,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+     243: invokedynamic #230,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+     248: invokestatic  #236                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.toMap:(Lnet/minecraft/nbt/CompoundTag;Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/Map;
+     251: putfield      #112                // Field reputation:Ljava/util/Map;
+     254: aload_0
+     255: aload_1
+     256: ldc           #237                // String residentNames
+     258: invokevirtual #202                // Method net/minecraft/nbt/CompoundTag.m_128469_:(Ljava/lang/String;)Lnet/minecraft/nbt/CompoundTag;
+     261: invokedynamic #223,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+     266: invokedynamic #247,  0            // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+     271: invokestatic  #236                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.toMap:(Lnet/minecraft/nbt/CompoundTag;Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/Map;
+     274: putfield      #114                // Field residentNames:Ljava/util/Map;
+     277: aload_0
+     278: aload_1
+     279: ldc           #248                // String residentHomes
+     281: invokevirtual #202                // Method net/minecraft/nbt/CompoundTag.m_128469_:(Ljava/lang/String;)Lnet/minecraft/nbt/CompoundTag;
+     284: invokedynamic #223,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+     289: invokedynamic #255,  0            // InvokeDynamic #3:apply:()Ljava/util/function/Function;
+     294: invokestatic  #236                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.toMap:(Lnet/minecraft/nbt/CompoundTag;Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/Map;
+     297: putfield      #116                // Field residentHomes:Ljava/util/Map;
+     300: aload_1
+     301: ldc_w         #257                // String populationThresholdFloat
+     304: invokevirtual #261                // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+     307: ifeq          321
+     310: aload_0
+     311: aload_1
+     312: ldc_w         #257                // String populationThresholdFloat
+     315: invokevirtual #194                // Method net/minecraft/nbt/CompoundTag.m_128457_:(Ljava/lang/String;)F
+     318: putfield      #121                // Field populationThreshold:F
+     321: aload_1
+     322: ldc_w         #265                // String marriageThresholdFloat
+     325: invokevirtual #261                // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+     328: ifeq          342
+     331: aload_0
+     332: aload_1
+     333: ldc_w         #265                // String marriageThresholdFloat
+     336: invokevirtual #194                // Method net/minecraft/nbt/CompoundTag.m_128457_:(Ljava/lang/String;)F
+     339: putfield      #124                // Field marriageThreshold:F
+     342: aload_0
+     343: aload_2
+     344: putfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+     347: aload_1
+     348: ldc_w         #266                // String autoScan
+     351: invokevirtual #261                // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+     354: ifeq          371
+     357: aload_0
+     358: aload_1
+     359: ldc_w         #266                // String autoScan
+     362: invokevirtual #269                // Method net/minecraft/nbt/CompoundTag.m_128471_:(Ljava/lang/String;)Z
+     365: putfield      #135                // Field autoScan:Z
+     368: goto          376
+     371: aload_0
+     372: iconst_1
+     373: putfield      #135                // Field autoScan:Z
+     376: aload_1
+     377: ldc_w         #270                // String buildings
+     380: bipush        10
+     382: invokevirtual #274                // Method net/minecraft/nbt/CompoundTag.m_128437_:(Ljava/lang/String;I)Lnet/minecraft/nbt/ListTag;
+     385: astore_3
+     386: iconst_0
+     387: istore        4
+     389: iload         4
+     391: aload_3
+     392: invokevirtual #280                // Method net/minecraft/nbt/ListTag.size:()I
+     395: if_icmpge     462
+     398: new           #282                // class forge/net/conczin/mca/server/world/data/Building
+     401: dup
+     402: aload_3
+     403: iload         4
+     405: invokevirtual #286                // Method net/minecraft/nbt/ListTag.m_128728_:(I)Lnet/minecraft/nbt/CompoundTag;
+     408: invokespecial #289                // Method forge/net/conczin/mca/server/world/data/Building."<init>":(Lnet/minecraft/nbt/CompoundTag;)V
+     411: astore        5
+     413: aload_2
+     414: ifnull        436
+     417: invokestatic  #294                // Method forge/net/conczin/mca/resources/BuildingTypes.getInstance:()Lforge/net/conczin/mca/resources/BuildingTypes;
+     420: invokevirtual #298                // Method forge/net/conczin/mca/resources/BuildingTypes.getBuildingTypes:()Ljava/util/Map;
+     423: aload         5
+     425: invokevirtual #301                // Method forge/net/conczin/mca/server/world/data/Building.getType:()Ljava/lang/String;
+     428: invokeinterface #305,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+     433: ifeq          456
+     436: aload_0
+     437: getfield      #110                // Field buildings:Ljava/util/Map;
+     440: aload         5
+     442: invokevirtual #308                // Method forge/net/conczin/mca/server/world/data/Building.getId:()I
+     445: invokestatic  #314                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     448: aload         5
+     450: invokeinterface #318,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     455: pop
+     456: iinc          4, 1
+     459: goto          389
+     462: aload_0
+     463: getfield      #110                // Field buildings:Ljava/util/Map;
+     466: invokeinterface #322,  1          // InterfaceMethod java/util/Map.isEmpty:()Z
+     471: ifne          478
+     474: aload_0
+     475: invokevirtual #325                // Method calculateDimensions:()V
+     478: return
+
+  public static java.util.Optional<forge.net.conczin.mca.server.world.data.Village> findNearest(net.minecraft.world.entity.Entity);
+    Code:
+       0: aload_0
+       1: invokevirtual #341                // Method net/minecraft/world/entity/Entity.m_9236_:()Lnet/minecraft/world/level/Level;
+       4: checkcast     #263                // class net/minecraft/server/level/ServerLevel
+       7: invokestatic  #347                // Method forge/net/conczin/mca/server/world/data/VillageManager.get:(Lnet/minecraft/server/level/ServerLevel;)Lforge/net/conczin/mca/server/world/data/VillageManager;
+      10: aload_0
+      11: invokevirtual #350                // Method forge/net/conczin/mca/server/world/data/VillageManager.findNearestVillage:(Lnet/minecraft/world/entity/Entity;)Ljava/util/Optional;
+      14: areturn
+
+  public boolean isWithinBorder(net.minecraft.world.entity.Entity);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #358                // Method net/minecraft/world/entity/Entity.m_20183_:()Lnet/minecraft/core/BlockPos;
+       5: aload_1
+       6: instanceof    #360                // class net/minecraft/world/entity/player/Player
+       9: ifeq          17
+      12: bipush        32
+      14: goto          19
+      17: bipush        48
+      19: invokevirtual #365                // Method isWithinBorder:(Lnet/minecraft/core/BlockPos;I)Z
+      22: ireturn
+
+  public java.lang.String getChatAIPrompt();
+    Code:
+       0: aload_0
+       1: getfield      #100                // Field chatAIPrompt:Ljava/lang/String;
+       4: areturn
+
+  public void setChatAIPrompt(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #100                // Field chatAIPrompt:Ljava/lang/String;
+       5: aload_0
+       6: invokevirtual #371                // Method markDirty:()V
+       9: return
+
+  public boolean isWithinBorder(net.minecraft.core.BlockPos, int);
+    Code:
+       0: aload_0
+       1: getfield      #142                // Field box:Lforge/net/conczin/mca/util/BlockBoxExtended;
+       4: iload_2
+       5: invokevirtual #375                // Method forge/net/conczin/mca/util/BlockBoxExtended.m_191961_:(I)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+       8: aload_1
+       9: invokevirtual #381                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.m_71051_:(Lnet/minecraft/core/Vec3i;)Z
+      12: ireturn
+
+  public java.util.Iterator<forge.net.conczin.mca.server.world.data.Building> iterator();
+    Code:
+       0: aload_0
+       1: getfield      #110                // Field buildings:Ljava/util/Map;
+       4: invokeinterface #391,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+       9: invokeinterface #395,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      14: areturn
+
+  public void removeBuilding(int);
+    Code:
+       0: aload_0
+       1: getfield      #110                // Field buildings:Ljava/util/Map;
+       4: iload_1
+       5: invokestatic  #314                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       8: invokeinterface #400,  2          // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      13: pop
+      14: aload_0
+      15: getfield      #110                // Field buildings:Ljava/util/Map;
+      18: invokeinterface #322,  1          // InterfaceMethod java/util/Map.isEmpty:()Z
+      23: ifne          30
+      26: aload_0
+      27: invokevirtual #325                // Method calculateDimensions:()V
+      30: aload_0
+      31: invokevirtual #371                // Method markDirty:()V
+      34: return
+
+  public java.util.stream.Stream<forge.net.conczin.mca.server.world.data.Building> getBuildingsOfType(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method getBuildings:()Ljava/util/Map;
+       4: invokeinterface #391,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+       9: invokeinterface #410,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+      14: aload_1
+      15: invokedynamic #422,  0            // InvokeDynamic #4:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+      20: invokeinterface #428,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      25: areturn
+
+  public java.util.Optional<forge.net.conczin.mca.server.world.data.Building> getBuildingAt(net.minecraft.core.Vec3i);
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method getBuildings:()Ljava/util/Map;
+       4: invokeinterface #391,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+       9: invokeinterface #410,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+      14: aload_1
+      15: invokedynamic #440,  0            // InvokeDynamic #5:test:(Lnet/minecraft/core/Vec3i;)Ljava/util/function/Predicate;
+      20: invokeinterface #428,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      25: invokeinterface #444,  1          // InterfaceMethod java/util/stream/Stream.findAny:()Ljava/util/Optional;
+      30: areturn
+
+  public void calculateDimensions();
+    Code:
+       0: ldc_w         #446                // int 2147483647
+       3: istore_1
+       4: ldc_w         #446                // int 2147483647
+       7: istore_2
+       8: ldc_w         #446                // int 2147483647
+      11: istore_3
+      12: ldc_w         #447                // int -2147483648
+      15: istore        4
+      17: ldc_w         #447                // int -2147483648
+      20: istore        5
+      22: ldc_w         #447                // int -2147483648
+      25: istore        6
+      27: aload_0
+      28: getfield      #110                // Field buildings:Ljava/util/Map;
+      31: invokeinterface #391,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      36: invokeinterface #395,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      41: astore        7
+      43: aload         7
+      45: invokeinterface #452,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      50: ifeq          152
+      53: aload         7
+      55: invokeinterface #456,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      60: checkcast     #282                // class forge/net/conczin/mca/server/world/data/Building
+      63: astore        8
+      65: aload         8
+      67: invokevirtual #459                // Method forge/net/conczin/mca/server/world/data/Building.getPos1:()Lnet/minecraft/core/BlockPos;
+      70: invokevirtual #462                // Method net/minecraft/core/BlockPos.m_123341_:()I
+      73: iload         4
+      75: invokestatic  #468                // Method java/lang/Math.max:(II)I
+      78: istore        4
+      80: aload         8
+      82: invokevirtual #471                // Method forge/net/conczin/mca/server/world/data/Building.getPos0:()Lnet/minecraft/core/BlockPos;
+      85: invokevirtual #462                // Method net/minecraft/core/BlockPos.m_123341_:()I
+      88: iload_1
+      89: invokestatic  #474                // Method java/lang/Math.min:(II)I
+      92: istore_1
+      93: aload         8
+      95: invokevirtual #459                // Method forge/net/conczin/mca/server/world/data/Building.getPos1:()Lnet/minecraft/core/BlockPos;
+      98: invokevirtual #477                // Method net/minecraft/core/BlockPos.m_123342_:()I
+     101: iload         5
+     103: invokestatic  #468                // Method java/lang/Math.max:(II)I
+     106: istore        5
+     108: aload         8
+     110: invokevirtual #471                // Method forge/net/conczin/mca/server/world/data/Building.getPos0:()Lnet/minecraft/core/BlockPos;
+     113: invokevirtual #477                // Method net/minecraft/core/BlockPos.m_123342_:()I
+     116: iload_2
+     117: invokestatic  #474                // Method java/lang/Math.min:(II)I
+     120: istore_2
+     121: aload         8
+     123: invokevirtual #459                // Method forge/net/conczin/mca/server/world/data/Building.getPos1:()Lnet/minecraft/core/BlockPos;
+     126: invokevirtual #480                // Method net/minecraft/core/BlockPos.m_123343_:()I
+     129: iload         6
+     131: invokestatic  #468                // Method java/lang/Math.max:(II)I
+     134: istore        6
+     136: aload         8
+     138: invokevirtual #471                // Method forge/net/conczin/mca/server/world/data/Building.getPos0:()Lnet/minecraft/core/BlockPos;
+     141: invokevirtual #480                // Method net/minecraft/core/BlockPos.m_123343_:()I
+     144: iload_3
+     145: invokestatic  #474                // Method java/lang/Math.min:(II)I
+     148: istore_3
+     149: goto          43
+     152: aload_0
+     153: new           #137                // class forge/net/conczin/mca/util/BlockBoxExtended
+     156: dup
+     157: iload_1
+     158: iload_2
+     159: iload_3
+     160: iload         4
+     162: iload         5
+     164: iload         6
+     166: invokespecial #140                // Method forge/net/conczin/mca/util/BlockBoxExtended."<init>":(IIIIII)V
+     169: putfield      #142                // Field box:Lforge/net/conczin/mca/util/BlockBoxExtended;
+     172: return
+
+  public net.minecraft.core.Vec3i getCenter();
+    Code:
+       0: aload_0
+       1: getfield      #142                // Field box:Lforge/net/conczin/mca/util/BlockBoxExtended;
+       4: invokevirtual #491                // Method forge/net/conczin/mca/util/BlockBoxExtended.m_162394_:()Lnet/minecraft/core/BlockPos;
+       7: areturn
+
+  public forge.net.conczin.mca.util.BlockBoxExtended getBox();
+    Code:
+       0: aload_0
+       1: getfield      #142                // Field box:Lforge/net/conczin/mca/util/BlockBoxExtended;
+       4: areturn
+
+  public java.util.List<java.lang.String> getResidents(int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: invokevirtual #500                // Method getBuilding:(I)Ljava/util/Optional;
+       5: aload_0
+       6: invokedynamic #509,  0            // InvokeDynamic #6:apply:(Lforge/net/conczin/mca/server/world/data/Village;)Ljava/util/function/Function;
+      11: invokevirtual #515                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      14: invokedynamic #527,  0            // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+      19: invokevirtual #531                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+      22: checkcast     #518                // class java/util/List
+      25: areturn
+
+  public float getTaxes();
+    Code:
+       0: aload_0
+       1: getfield      #118                // Field taxes:F
+       4: freturn
+
+  public void setTaxes(float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: putfield      #118                // Field taxes:F
+       5: return
+
+  public float getPopulationThreshold();
+    Code:
+       0: aload_0
+       1: getfield      #121                // Field populationThreshold:F
+       4: freturn
+
+  public void setPopulationThreshold(float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: putfield      #121                // Field populationThreshold:F
+       5: return
+
+  public float getMarriageThreshold();
+    Code:
+       0: aload_0
+       1: getfield      #124                // Field marriageThreshold:F
+       4: freturn
+
+  public void setMarriageThreshold(float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: putfield      #124                // Field marriageThreshold:F
+       5: return
+
+  public boolean isAutoScan();
+    Code:
+       0: aload_0
+       1: getfield      #135                // Field autoScan:Z
+       4: ireturn
+
+  public void setAutoScan(boolean);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #135                // Field autoScan:Z
+       5: return
+
+  public void toggleAutoScan();
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokevirtual #545                // Method isAutoScan:()Z
+       5: ifne          12
+       8: iconst_1
+       9: goto          13
+      12: iconst_0
+      13: invokevirtual #547                // Method setAutoScan:(Z)V
+      16: return
+
+  public java.lang.String getName();
+    Code:
+       0: aload_0
+       1: getfield      #96                 // Field name:Ljava/lang/String;
+       4: areturn
+
+  public void setName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #96                 // Field name:Ljava/lang/String;
+       5: return
+
+  public java.util.Map<java.lang.Integer, forge.net.conczin.mca.server.world.data.Building> getBuildings();
+    Code:
+       0: aload_0
+       1: getfield      #110                // Field buildings:Ljava/util/Map;
+       4: areturn
+
+  public java.util.Optional<forge.net.conczin.mca.server.world.data.Building> getBuilding(int);
+    Code:
+       0: aload_0
+       1: getfield      #110                // Field buildings:Ljava/util/Map;
+       4: iload_1
+       5: invokestatic  #314                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       8: invokeinterface #553,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      13: checkcast     #282                // class forge/net/conczin/mca/server/world/data/Building
+      16: invokestatic  #557                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+      19: areturn
+
+  public int getId();
+    Code:
+       0: aload_0
+       1: getfield      #171                // Field id:I
+       4: ireturn
+
+  public boolean hasSpace();
+    Code:
+       0: aload_0
+       1: invokevirtual #561                // Method getPopulation:()I
+       4: aload_0
+       5: invokevirtual #564                // Method getMaxPopulation:()I
+       8: if_icmpge     15
+      11: iconst_1
+      12: goto          16
+      15: iconst_0
+      16: ireturn
+
+  public int getPopulation();
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field residentNames:Ljava/util/Map;
+       4: invokeinterface #565,  1          // InterfaceMethod java/util/Map.size:()I
+       9: ireturn
+
+  public java.util.stream.Stream<java.util.UUID> getResidentsUUIDs();
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field residentNames:Ljava/util/Map;
+       4: invokeinterface #571,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+       9: invokeinterface #574,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+      14: areturn
+
+  public boolean isPositionValidBed(net.minecraft.core.BlockPos);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #578                // Method getBuildingAt:(Lnet/minecraft/core/Vec3i;)Ljava/util/Optional;
+       5: invokedynamic #585,  0            // InvokeDynamic #8:test:()Ljava/util/function/Predicate;
+      10: invokevirtual #588                // Method java/util/Optional.filter:(Ljava/util/function/Predicate;)Ljava/util/Optional;
+      13: invokevirtual #589                // Method java/util/Optional.isEmpty:()Z
+      16: ireturn
+
+  public java.util.List<forge.net.conczin.mca.entity.VillagerEntityMCA> getResidents(net.minecraft.server.level.ServerLevel);
+    Code:
+       0: aload_0
+       1: invokevirtual #593                // Method getResidentsUUIDs:()Ljava/util/stream/Stream;
+       4: aload_1
+       5: dup
+       6: invokestatic  #598                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+       9: pop
+      10: invokedynamic #607,  0            // InvokeDynamic #9:apply:(Lnet/minecraft/server/level/ServerLevel;)Ljava/util/function/Function;
+      15: invokeinterface #610,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      20: ldc_w         #612                // class forge/net/conczin/mca/entity/VillagerEntityMCA
+      23: dup
+      24: invokestatic  #598                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      27: pop
+      28: invokedynamic #622,  0            // InvokeDynamic #10:test:(Ljava/lang/Class;)Ljava/util/function/Predicate;
+      33: invokeinterface #428,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      38: ldc_w         #612                // class forge/net/conczin/mca/entity/VillagerEntityMCA
+      41: dup
+      42: invokestatic  #598                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      45: pop
+      46: invokedynamic #631,  0            // InvokeDynamic #11:apply:(Ljava/lang/Class;)Ljava/util/function/Function;
+      51: invokeinterface #610,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      56: invokestatic  #637                // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+      59: invokeinterface #641,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      64: checkcast     #518                // class java/util/List
+      67: areturn
+
+  public void updateMaxPopulation();
+    Code:
+       0: aload_0
+       1: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+       4: ifnull        99
+       7: aload_0
+       8: getfield      #142                // Field box:Lforge/net/conczin/mca/util/BlockBoxExtended;
+      11: invokevirtual #645                // Method forge/net/conczin/mca/util/BlockBoxExtended.m_71053_:()Lnet/minecraft/core/Vec3i;
+      14: astore_1
+      15: aload_1
+      16: invokevirtual #648                // Method net/minecraft/core/Vec3i.m_123341_:()I
+      19: aload_1
+      20: invokevirtual #648                // Method net/minecraft/core/Vec3i.m_123341_:()I
+      23: imul
+      24: aload_1
+      25: invokevirtual #649                // Method net/minecraft/core/Vec3i.m_123342_:()I
+      28: aload_1
+      29: invokevirtual #649                // Method net/minecraft/core/Vec3i.m_123342_:()I
+      32: imul
+      33: iadd
+      34: aload_1
+      35: invokevirtual #650                // Method net/minecraft/core/Vec3i.m_123343_:()I
+      38: aload_1
+      39: invokevirtual #650                // Method net/minecraft/core/Vec3i.m_123343_:()I
+      42: imul
+      43: iadd
+      44: i2d
+      45: invokestatic  #654                // Method java/lang/Math.sqrt:(D)D
+      48: d2i
+      49: istore_2
+      50: aload_0
+      51: aload_0
+      52: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+      55: invokevirtual #658                // Method net/minecraft/server/level/ServerLevel.m_8904_:()Lnet/minecraft/world/entity/ai/village/poi/PoiManager;
+      58: invokedynamic #665,  0            // InvokeDynamic #12:test:()Ljava/util/function/Predicate;
+      63: aload_0
+      64: invokedynamic #672,  0            // InvokeDynamic #13:test:(Lforge/net/conczin/mca/server/world/data/Village;)Ljava/util/function/Predicate;
+      69: new           #362                // class net/minecraft/core/BlockPos
+      72: dup
+      73: aload_0
+      74: invokevirtual #674                // Method getCenter:()Lnet/minecraft/core/Vec3i;
+      77: invokespecial #677                // Method net/minecraft/core/BlockPos."<init>":(Lnet/minecraft/core/Vec3i;)V
+      80: iload_2
+      81: bipush        48
+      83: iadd
+      84: getstatic     #681                // Field net/minecraft/world/entity/ai/village/poi/PoiManager$Occupancy.ANY:Lnet/minecraft/world/entity/ai/village/poi/PoiManager$Occupancy;
+      87: invokevirtual #685                // Method net/minecraft/world/entity/ai/village/poi/PoiManager.m_27138_:(Ljava/util/function/Predicate;Ljava/util/function/Predicate;Lnet/minecraft/core/BlockPos;ILnet/minecraft/world/entity/ai/village/poi/PoiManager$Occupancy;)Ljava/util/stream/Stream;
+      90: invokeinterface #689,  1          // InterfaceMethod java/util/stream/Stream.count:()J
+      95: l2i
+      96: putfield      #197                // Field beds:I
+      99: return
+
+  public int getMaxPopulation();
+    Code:
+       0: aload_0
+       1: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+       4: ifnull        41
+       7: aload_0
+       8: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+      11: invokevirtual #694                // Method net/minecraft/server/level/ServerLevel.m_46467_:()J
+      14: aload_0
+      15: getfield      #696                // Field lastBedSync:J
+      18: lsub
+      19: ldc2_w        #35                 // long 200l
+      22: lcmp
+      23: ifle          41
+      26: aload_0
+      27: aload_0
+      28: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+      31: invokevirtual #694                // Method net/minecraft/server/level/ServerLevel.m_46467_:()J
+      34: putfield      #696                // Field lastBedSync:J
+      37: aload_0
+      38: invokevirtual #698                // Method updateMaxPopulation:()V
+      41: aload_0
+      42: getfield      #197                // Field beds:I
+      45: ireturn
+
+  public boolean hasStoredResource();
+    Code:
+       0: aload_0
+       1: getfield      #105                // Field storageBuffer:Ljava/util/List;
+       4: invokeinterface #700,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+       9: ifne          16
+      12: iconst_1
+      13: goto          17
+      16: iconst_0
+      17: ireturn
+
+  public boolean hasBuilding(java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #110                // Field buildings:Ljava/util/Map;
+       4: invokeinterface #391,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+       9: invokeinterface #410,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+      14: aload_1
+      15: invokedynamic #706,  0            // InvokeDynamic #14:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+      20: invokeinterface #710,  2          // InterfaceMethod java/util/stream/Stream.anyMatch:(Ljava/util/function/Predicate;)Z
+      25: ireturn
+
+  public void tick(net.minecraft.server.level.ServerLevel, long);
+    Code:
+       0: lload_2
+       1: aload_0
+       2: invokevirtual #713                // Method getId:()I
+       5: i2l
+       6: ladd
+       7: lstore_2
+       8: lload_2
+       9: invokestatic  #130                // Method forge/net/conczin/mca/Config.getInstance:()Lforge/net/conczin/mca/Config;
+      12: getfield      #716                // Field forge/net/conczin/mca/Config.taxSeason:I
+      15: i2l
+      16: lrem
+      17: lconst_0
+      18: lcmp
+      19: ifne          26
+      22: iconst_1
+      23: goto          27
+      26: iconst_0
+      27: istore        4
+      29: lload_2
+      30: ldc2_w        #717                // long 1200l
+      33: lrem
+      34: lconst_0
+      35: lcmp
+      36: ifne          43
+      39: iconst_1
+      40: goto          44
+      43: iconst_0
+      44: istore        5
+      46: iload         4
+      48: ifeq          69
+      51: aload_0
+      52: ldc_w         #720                // String storage
+      55: invokevirtual #722                // Method hasBuilding:(Ljava/lang/String;)Z
+      58: ifeq          69
+      61: aload_0
+      62: getfield      #169                // Field villageTaxesManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager;
+      65: aload_1
+      66: invokevirtual #725                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager.taxes:(Lnet/minecraft/server/level/ServerLevel;)V
+      69: lload_2
+      70: ldc2_w        #726                // long 24000l
+      73: lrem
+      74: lconst_0
+      75: lcmp
+      76: ifne          83
+      79: aload_0
+      80: invokevirtual #730                // Method cleanReputation:()V
+      83: iload         5
+      85: ifeq          144
+      88: aload_0
+      89: getfield      #732                // Field lastMoveIn:J
+      92: ldc2_w        #717                // long 1200l
+      95: ladd
+      96: lload_2
+      97: lcmp
+      98: ifge          144
+     101: aload_1
+     102: aload_0
+     103: invokevirtual #674                // Method getCenter:()Lnet/minecraft/core/Vec3i;
+     106: invokestatic  #738                // InterfaceMethod forge/net/conczin/mca/util/WorldUtils.isChunkLoaded:(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/Vec3i;)Z
+     109: ifeq          144
+     112: aload_0
+     113: getfield      #149                // Field villageGuardsManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager;
+     116: aload_1
+     117: invokevirtual #741                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager.spawnGuards:(Lnet/minecraft/server/level/ServerLevel;)V
+     120: aload_0
+     121: getfield      #154                // Field villageInnManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageInnManager;
+     124: aload_1
+     125: invokevirtual #744                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageInnManager.updateInn:(Lnet/minecraft/server/level/ServerLevel;)V
+     128: aload_0
+     129: getfield      #159                // Field villageMarriageManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageMarriageManager;
+     132: aload_1
+     133: invokevirtual #747                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageMarriageManager.marry:(Lnet/minecraft/server/level/ServerLevel;)V
+     136: aload_0
+     137: getfield      #164                // Field villageProcreationManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageProcreationManager;
+     140: aload_1
+     141: invokevirtual #750                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageProcreationManager.procreate:(Lnet/minecraft/server/level/ServerLevel;)V
+     144: return
+
+  public void onEnter(net.minecraft.server.level.ServerLevel);
+    Code:
+       0: aload_0
+       1: getfield      #169                // Field villageTaxesManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager;
+       4: aload_1
+       5: invokevirtual #757                // Method forge/net/conczin/mca/server/world/data/villageComponents/VillageTaxesManager.deliverTaxes:(Lnet/minecraft/server/level/ServerLevel;)V
+       8: return
+
+  public void broadCastMessage(net.minecraft.server.level.ServerLevel, java.lang.String, forge.net.conczin.mca.entity.VillagerEntityMCA, forge.net.conczin.mca.entity.VillagerEntityMCA);
+    Code:
+       0: aload_1
+       1: invokevirtual #762                // Method net/minecraft/server/level/ServerLevel.m_6907_:()Ljava/util/List;
+       4: invokeinterface #763,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+       9: aload_0
+      10: aload_3
+      11: aload         4
+      13: invokedynamic #773,  0            // InvokeDynamic #15:test:(Lforge/net/conczin/mca/server/world/data/Village;Lforge/net/conczin/mca/entity/VillagerEntityMCA;Lforge/net/conczin/mca/entity/VillagerEntityMCA;)Ljava/util/function/Predicate;
+      18: invokeinterface #428,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      23: aload_2
+      24: aload_3
+      25: aload         4
+      27: invokedynamic #786,  0            // InvokeDynamic #16:accept:(Ljava/lang/String;Lforge/net/conczin/mca/entity/VillagerEntityMCA;Lforge/net/conczin/mca/entity/VillagerEntityMCA;)Ljava/util/function/Consumer;
+      32: invokeinterface #790,  2          // InterfaceMethod java/util/stream/Stream.forEach:(Ljava/util/function/Consumer;)V
+      37: return
+
+  public void broadCastMessage(net.minecraft.server.level.ServerLevel, java.lang.String, java.lang.String);
+    Code:
+       0: aload_1
+       1: invokevirtual #762                // Method net/minecraft/server/level/ServerLevel.m_6907_:()Ljava/util/List;
+       4: invokeinterface #763,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+       9: aload_0
+      10: invokedynamic #800,  0            // InvokeDynamic #17:test:(Lforge/net/conczin/mca/server/world/data/Village;)Ljava/util/function/Predicate;
+      15: invokeinterface #428,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      20: aload_2
+      21: aload_3
+      22: invokedynamic #808,  0            // InvokeDynamic #18:accept:(Ljava/lang/String;Ljava/lang/String;)Ljava/util/function/Consumer;
+      27: invokeinterface #790,  2          // InterfaceMethod java/util/stream/Stream.forEach:(Ljava/util/function/Consumer;)V
+      32: return
+
+  public void markDirty();
+    Code:
+       0: aload_0
+       1: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+       4: invokestatic  #347                // Method forge/net/conczin/mca/server/world/data/VillageManager.get:(Lnet/minecraft/server/level/ServerLevel;)Lforge/net/conczin/mca/server/world/data/VillageManager;
+       7: invokevirtual #812                // Method forge/net/conczin/mca/server/world/data/VillageManager.m_77762_:()V
+      10: return
+
+  public void cleanReputation();
+    Code:
+       0: aload_0
+       1: invokevirtual #593                // Method getResidentsUUIDs:()Ljava/util/stream/Stream;
+       4: invokestatic  #815                // Method java/util/stream/Collectors.toSet:()Ljava/util/stream/Collector;
+       7: invokeinterface #641,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      12: checkcast     #573                // class java/util/Set
+      15: astore_1
+      16: aload_0
+      17: getfield      #112                // Field reputation:Ljava/util/Map;
+      20: invokeinterface #391,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      25: invokeinterface #395,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      30: astore_2
+      31: aload_2
+      32: invokeinterface #452,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      37: ifeq          131
+      40: aload_2
+      41: invokeinterface #456,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      46: checkcast     #17                 // class java/util/Map
+      49: astore_3
+      50: aload_3
+      51: invokeinterface #571,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+      56: invokeinterface #574,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+      61: aload_1
+      62: invokedynamic #825,  0            // InvokeDynamic #19:test:(Ljava/util/Set;)Ljava/util/function/Predicate;
+      67: invokeinterface #428,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      72: invokestatic  #815                // Method java/util/stream/Collectors.toSet:()Ljava/util/stream/Collector;
+      75: invokeinterface #641,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      80: checkcast     #573                // class java/util/Set
+      83: astore        4
+      85: aload         4
+      87: invokeinterface #826,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      92: astore        5
+      94: aload         5
+      96: invokeinterface #452,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     101: ifeq          128
+     104: aload         5
+     106: invokeinterface #456,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     111: checkcast     #206                // class java/util/UUID
+     114: astore        6
+     116: aload_3
+     117: aload         6
+     119: invokeinterface #400,  2          // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+     124: pop
+     125: goto          94
+     128: goto          31
+     131: return
+
+  public void setReputation(net.minecraft.world.entity.player.Player, forge.net.conczin.mca.entity.VillagerEntityMCA, int);
+    Code:
+       0: aload_0
+       1: getfield      #112                // Field reputation:Ljava/util/Map;
+       4: aload_1
+       5: invokevirtual #839                // Method net/minecraft/world/entity/player/Player.m_20148_:()Ljava/util/UUID;
+       8: invokedynamic #846,  0            // InvokeDynamic #20:apply:()Ljava/util/function/Function;
+      13: invokeinterface #850,  3          // InterfaceMethod java/util/Map.computeIfAbsent:(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+      18: checkcast     #17                 // class java/util/Map
+      21: aload_2
+      22: invokevirtual #851                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.m_20148_:()Ljava/util/UUID;
+      25: iload_3
+      26: invokestatic  #314                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      29: invokeinterface #318,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      34: pop
+      35: aload_0
+      36: invokevirtual #371                // Method markDirty:()V
+      39: return
+
+  public int getReputation(net.minecraft.world.entity.player.Player);
+    Code:
+       0: aload_0
+       1: getfield      #112                // Field reputation:Ljava/util/Map;
+       4: aload_1
+       5: invokevirtual #839                // Method net/minecraft/world/entity/player/Player.m_20148_:()Ljava/util/UUID;
+       8: invokestatic  #862                // Method java/util/Collections.emptyMap:()Ljava/util/Map;
+      11: invokeinterface #865,  3          // InterfaceMethod java/util/Map.getOrDefault:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      16: checkcast     #17                 // class java/util/Map
+      19: invokeinterface #391,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      24: invokeinterface #410,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+      29: invokedynamic #877,  0            // InvokeDynamic #21:applyAsInt:()Ljava/util/function/ToIntFunction;
+      34: invokeinterface #881,  2          // InterfaceMethod java/util/stream/Stream.mapToInt:(Ljava/util/function/ToIntFunction;)Ljava/util/stream/IntStream;
+      39: invokeinterface #886,  1          // InterfaceMethod java/util/stream/IntStream.sum:()I
+      44: ireturn
+
+  public void pushHearts(net.minecraft.world.entity.player.Player, int);
+    Code:
+       0: new           #890                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #891                // Method java/util/ArrayList."<init>":()V
+       7: astore_3
+       8: aload_0
+       9: getfield      #114                // Field residentNames:Ljava/util/Map;
+      12: invokeinterface #571,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+      17: invokeinterface #826,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      22: astore        4
+      24: aload         4
+      26: invokeinterface #452,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      31: ifeq          91
+      34: aload         4
+      36: invokeinterface #456,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      41: checkcast     #206                // class java/util/UUID
+      44: astore        5
+      46: aload_0
+      47: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+      50: aload         5
+      52: invokevirtual #602                // Method net/minecraft/server/level/ServerLevel.m_8791_:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+      55: astore        7
+      57: aload         7
+      59: instanceof    #612                // class forge/net/conczin/mca/entity/VillagerEntityMCA
+      62: ifeq          88
+      65: aload         7
+      67: checkcast     #612                // class forge/net/conczin/mca/entity/VillagerEntityMCA
+      70: astore        6
+      72: aload_3
+      73: aload         6
+      75: invokevirtual #895                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.getVillagerBrain:()Lforge/net/conczin/mca/entity/ai/brain/VillagerBrain;
+      78: aload_1
+      79: invokevirtual #901                // Method forge/net/conczin/mca/entity/ai/brain/VillagerBrain.getMemoriesForPlayer:(Lnet/minecraft/world/entity/player/Player;)Lforge/net/conczin/mca/entity/ai/Memories;
+      82: invokeinterface #904,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      87: pop
+      88: goto          24
+      91: aload_3
+      92: invokeinterface #700,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+      97: ifeq          101
+     100: return
+     101: iload_2
+     102: i2d
+     103: aload_3
+     104: invokeinterface #905,  1          // InterfaceMethod java/util/List.size:()I
+     109: i2d
+     110: ddiv
+     111: invokestatic  #908                // Method java/lang/Math.ceil:(D)D
+     114: d2i
+     115: istore        4
+     117: aload_3
+     118: invokeinterface #909,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     123: astore        5
+     125: aload         5
+     127: invokeinterface #452,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     132: ifeq          157
+     135: aload         5
+     137: invokeinterface #456,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     142: checkcast     #911                // class forge/net/conczin/mca/entity/ai/Memories
+     145: astore        6
+     147: aload         6
+     149: iload         4
+     151: invokevirtual #914                // Method forge/net/conczin/mca/entity/ai/Memories.modHearts:(I)V
+     154: goto          125
+     157: aload_0
+     158: invokevirtual #371                // Method markDirty:()V
+     161: return
+
+  public void pushMood(int);
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field residentNames:Ljava/util/Map;
+       4: invokeinterface #571,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+       9: invokeinterface #826,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      14: astore_2
+      15: aload_2
+      16: invokeinterface #452,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      21: ifeq          71
+      24: aload_2
+      25: invokeinterface #456,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      30: checkcast     #206                // class java/util/UUID
+      33: astore_3
+      34: aload_0
+      35: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+      38: aload_3
+      39: invokevirtual #602                // Method net/minecraft/server/level/ServerLevel.m_8791_:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+      42: astore        5
+      44: aload         5
+      46: instanceof    #612                // class forge/net/conczin/mca/entity/VillagerEntityMCA
+      49: ifeq          68
+      52: aload         5
+      54: checkcast     #612                // class forge/net/conczin/mca/entity/VillagerEntityMCA
+      57: astore        4
+      59: aload         4
+      61: invokevirtual #895                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.getVillagerBrain:()Lforge/net/conczin/mca/entity/ai/brain/VillagerBrain;
+      64: iload_1
+      65: invokevirtual #924                // Method forge/net/conczin/mca/entity/ai/brain/VillagerBrain.modifyMoodValue:(I)V
+      68: goto          15
+      71: aload_0
+      72: invokevirtual #371                // Method markDirty:()V
+      75: return
+
+  public net.minecraft.nbt.CompoundTag save();
+    Code:
+       0: new           #179                // class net/minecraft/nbt/CompoundTag
+       3: dup
+       4: invokespecial #928                // Method net/minecraft/nbt/CompoundTag."<init>":()V
+       7: astore_1
+       8: aload_1
+       9: ldc           #177                // String id
+      11: aload_0
+      12: getfield      #171                // Field id:I
+      15: invokevirtual #932                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+      18: aload_1
+      19: ldc           #184                // String name
+      21: aload_0
+      22: getfield      #96                 // Field name:Ljava/lang/String;
+      25: invokevirtual #936                // Method net/minecraft/nbt/CompoundTag.m_128359_:(Ljava/lang/String;Ljava/lang/String;)V
+      28: aload_1
+      29: ldc           #188                // String chatAIPrompt
+      31: aload_0
+      32: getfield      #100                // Field chatAIPrompt:Ljava/lang/String;
+      35: invokevirtual #936                // Method net/minecraft/nbt/CompoundTag.m_128359_:(Ljava/lang/String;Ljava/lang/String;)V
+      38: aload_1
+      39: ldc           #190                // String taxesFloat
+      41: aload_0
+      42: getfield      #118                // Field taxes:F
+      45: invokevirtual #940                // Method net/minecraft/nbt/CompoundTag.m_128350_:(Ljava/lang/String;F)V
+      48: aload_1
+      49: ldc           #195                // String beds
+      51: aload_0
+      52: getfield      #197                // Field beds:I
+      55: invokevirtual #932                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+      58: aload_1
+      59: ldc           #198                // String reputation
+      61: new           #179                // class net/minecraft/nbt/CompoundTag
+      64: dup
+      65: invokespecial #928                // Method net/minecraft/nbt/CompoundTag."<init>":()V
+      68: aload_0
+      69: getfield      #112                // Field reputation:Ljava/util/Map;
+      72: invokedynamic #947,  0            // InvokeDynamic #22:apply:()Ljava/util/function/Function;
+      77: invokedynamic #954,  0            // InvokeDynamic #23:apply:()Ljava/util/function/Function;
+      82: invokestatic  #958                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.fromMap:(Lnet/minecraft/nbt/CompoundTag;Ljava/util/Map;Ljava/util/function/Function;Ljava/util/function/Function;)Lnet/minecraft/nbt/CompoundTag;
+      85: invokevirtual #962                // Method net/minecraft/nbt/CompoundTag.m_128365_:(Ljava/lang/String;Lnet/minecraft/nbt/Tag;)Lnet/minecraft/nbt/Tag;
+      88: pop
+      89: aload_1
+      90: ldc           #237                // String residentNames
+      92: new           #179                // class net/minecraft/nbt/CompoundTag
+      95: dup
+      96: invokespecial #928                // Method net/minecraft/nbt/CompoundTag."<init>":()V
+      99: aload_0
+     100: getfield      #114                // Field residentNames:Ljava/util/Map;
+     103: invokedynamic #965,  0            // InvokeDynamic #24:apply:()Ljava/util/function/Function;
+     108: invokedynamic #975,  0            // InvokeDynamic #25:apply:()Ljava/util/function/Function;
+     113: invokestatic  #958                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.fromMap:(Lnet/minecraft/nbt/CompoundTag;Ljava/util/Map;Ljava/util/function/Function;Ljava/util/function/Function;)Lnet/minecraft/nbt/CompoundTag;
+     116: invokevirtual #962                // Method net/minecraft/nbt/CompoundTag.m_128365_:(Ljava/lang/String;Lnet/minecraft/nbt/Tag;)Lnet/minecraft/nbt/Tag;
+     119: pop
+     120: aload_1
+     121: ldc           #248                // String residentHomes
+     123: new           #179                // class net/minecraft/nbt/CompoundTag
+     126: dup
+     127: invokespecial #928                // Method net/minecraft/nbt/CompoundTag."<init>":()V
+     130: aload_0
+     131: getfield      #116                // Field residentHomes:Ljava/util/Map;
+     134: invokedynamic #965,  0            // InvokeDynamic #24:apply:()Ljava/util/function/Function;
+     139: invokedynamic #985,  0            // InvokeDynamic #26:apply:()Ljava/util/function/Function;
+     144: invokestatic  #958                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.fromMap:(Lnet/minecraft/nbt/CompoundTag;Ljava/util/Map;Ljava/util/function/Function;Ljava/util/function/Function;)Lnet/minecraft/nbt/CompoundTag;
+     147: invokevirtual #962                // Method net/minecraft/nbt/CompoundTag.m_128365_:(Ljava/lang/String;Lnet/minecraft/nbt/Tag;)Lnet/minecraft/nbt/Tag;
+     150: pop
+     151: aload_1
+     152: ldc_w         #257                // String populationThresholdFloat
+     155: aload_0
+     156: getfield      #121                // Field populationThreshold:F
+     159: invokevirtual #940                // Method net/minecraft/nbt/CompoundTag.m_128350_:(Ljava/lang/String;F)V
+     162: aload_1
+     163: ldc_w         #265                // String marriageThresholdFloat
+     166: aload_0
+     167: getfield      #124                // Field marriageThreshold:F
+     170: invokevirtual #940                // Method net/minecraft/nbt/CompoundTag.m_128350_:(Ljava/lang/String;F)V
+     173: aload_1
+     174: ldc_w         #270                // String buildings
+     177: aload_0
+     178: getfield      #110                // Field buildings:Ljava/util/Map;
+     181: invokeinterface #391,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+     186: invokedynamic #991,  0            // InvokeDynamic #27:apply:()Ljava/util/function/Function;
+     191: invokestatic  #995                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.fromList:(Ljava/lang/Iterable;Ljava/util/function/Function;)Lnet/minecraft/nbt/ListTag;
+     194: invokevirtual #962                // Method net/minecraft/nbt/CompoundTag.m_128365_:(Ljava/lang/String;Lnet/minecraft/nbt/Tag;)Lnet/minecraft/nbt/Tag;
+     197: pop
+     198: aload_1
+     199: ldc_w         #266                // String autoScan
+     202: aload_0
+     203: getfield      #135                // Field autoScan:Z
+     206: invokevirtual #999                // Method net/minecraft/nbt/CompoundTag.m_128379_:(Ljava/lang/String;Z)V
+     209: aload_1
+     210: areturn
+
+  public void merge(forge.net.conczin.mca.server.world.data.Village);
+    Code:
+       0: aload_0
+       1: getfield      #110                // Field buildings:Ljava/util/Map;
+       4: aload_1
+       5: getfield      #110                // Field buildings:Ljava/util/Map;
+       8: invokeinterface #1004,  2         // InterfaceMethod java/util/Map.putAll:(Ljava/util/Map;)V
+      13: aload_0
+      14: invokevirtual #325                // Method calculateDimensions:()V
+      17: return
+
+  public boolean isVillage();
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method getBuildings:()Ljava/util/Map;
+       4: invokeinterface #565,  1          // InterfaceMethod java/util/Map.size:()I
+       9: invokestatic  #130                // Method forge/net/conczin/mca/Config.getInstance:()Lforge/net/conczin/mca/Config;
+      12: getfield      #1008               // Field forge/net/conczin/mca/Config.minimumBuildingsToBeConsideredAVillage:I
+      15: if_icmplt     22
+      18: iconst_1
+      19: goto          23
+      22: iconst_0
+      23: ireturn
+
+  public void updateResident(forge.net.conczin.mca.entity.VillagerEntityMCA);
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field residentNames:Ljava/util/Map;
+       4: aload_1
+       5: invokevirtual #851                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.m_20148_:()Ljava/util/UUID;
+       8: aload_1
+       9: invokevirtual #1014               // Method forge/net/conczin/mca/entity/VillagerEntityMCA.m_7755_:()Lnet/minecraft/network/chat/Component;
+      12: invokeinterface #1019,  1         // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      17: invokeinterface #318,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      22: pop
+      23: aload_1
+      24: invokevirtual #1023               // Method forge/net/conczin/mca/entity/VillagerEntityMCA.getResidency:()Lforge/net/conczin/mca/entity/ai/Residency;
+      27: invokevirtual #1028               // Method forge/net/conczin/mca/entity/ai/Residency.getHome:()Ljava/util/Optional;
+      30: astore_2
+      31: aload_2
+      32: invokevirtual #1031               // Method java/util/Optional.isPresent:()Z
+      35: ifeq          71
+      38: aload_0
+      39: getfield      #116                // Field residentHomes:Ljava/util/Map;
+      42: aload_1
+      43: invokevirtual #851                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.m_20148_:()Ljava/util/UUID;
+      46: aload_2
+      47: invokevirtual #1033               // Method java/util/Optional.get:()Ljava/lang/Object;
+      50: checkcast     #1035               // class net/minecraft/core/GlobalPos
+      53: invokevirtual #1038               // Method net/minecraft/core/GlobalPos.m_122646_:()Lnet/minecraft/core/BlockPos;
+      56: invokevirtual #1041               // Method net/minecraft/core/BlockPos.m_121878_:()J
+      59: invokestatic  #1046               // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+      62: invokeinterface #318,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      67: pop
+      68: goto          85
+      71: aload_0
+      72: getfield      #116                // Field residentHomes:Ljava/util/Map;
+      75: aload_1
+      76: invokevirtual #851                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.m_20148_:()Ljava/util/UUID;
+      79: invokeinterface #400,  2          // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      84: pop
+      85: return
+
+  public java.util.Map<java.util.UUID, java.lang.String> getResidentNames();
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field residentNames:Ljava/util/Map;
+       4: areturn
+
+  public boolean hasResident(java.util.UUID);
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field residentNames:Ljava/util/Map;
+       4: aload_1
+       5: invokeinterface #305,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      10: ireturn
+
+  public void removeResident(forge.net.conczin.mca.entity.VillagerEntityMCA);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #851                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.m_20148_:()Ljava/util/UUID;
+       5: invokevirtual #1057               // Method removeResident:(Ljava/util/UUID;)V
+       8: return
+
+  public void removeResident(java.util.UUID);
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field residentNames:Ljava/util/Map;
+       4: aload_1
+       5: invokeinterface #400,  2          // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      10: pop
+      11: aload_0
+      12: getfield      #116                // Field residentHomes:Ljava/util/Map;
+      15: aload_1
+      16: invokeinterface #400,  2          // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      21: pop
+      22: aload_0
+      23: invokevirtual #730                // Method cleanReputation:()V
+      26: aload_0
+      27: invokevirtual #371                // Method markDirty:()V
+      30: return
+
+  public forge.net.conczin.mca.server.world.data.villageComponents.VillageGuardsManager getVillageGuardsManager();
+    Code:
+       0: aload_0
+       1: getfield      #149                // Field villageGuardsManager:Lforge/net/conczin/mca/server/world/data/villageComponents/VillageGuardsManager;
+       4: areturn
+
+  public java.util.Optional<forge.net.conczin.mca.server.world.data.CivilRegistryManager> getCivilRegistry();
+    Code:
+       0: aload_0
+       1: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+       4: ifnull        21
+       7: aload_0
+       8: getfield      #173                // Field world:Lnet/minecraft/server/level/ServerLevel;
+      11: aload_0
+      12: invokestatic  #1066               // Method forge/net/conczin/mca/server/world/data/CivilRegistryManager.get:(Lnet/minecraft/server/level/ServerLevel;Lforge/net/conczin/mca/server/world/data/Village;)Lforge/net/conczin/mca/server/world/data/CivilRegistryManager;
+      15: invokestatic  #1068               // Method java/util/Optional.of:(Ljava/lang/Object;)Ljava/util/Optional;
+      18: goto          24
+      21: invokestatic  #1071               // Method java/util/Optional.empty:()Ljava/util/Optional;
+      24: areturn
+
+  private static net.minecraft.nbt.Tag lambda$save$18(java.util.Map);
+    Code:
+       0: new           #179                // class net/minecraft/nbt/CompoundTag
+       3: dup
+       4: invokespecial #928                // Method net/minecraft/nbt/CompoundTag."<init>":()V
+       7: aload_0
+       8: invokedynamic #947,  0            // InvokeDynamic #22:apply:()Ljava/util/function/Function;
+      13: invokedynamic #1081,  0           // InvokeDynamic #28:apply:()Ljava/util/function/Function;
+      18: invokestatic  #958                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.fromMap:(Lnet/minecraft/nbt/CompoundTag;Ljava/util/Map;Ljava/util/function/Function;Ljava/util/function/Function;)Lnet/minecraft/nbt/CompoundTag;
+      21: areturn
+
+  private static int lambda$getReputation$17(java.lang.Integer);
+    Code:
+       0: aload_0
+       1: invokevirtual #1084               // Method java/lang/Integer.intValue:()I
+       4: ireturn
+
+  private static java.util.Map lambda$setReputation$16(java.util.UUID);
+    Code:
+       0: new           #107                // class java/util/HashMap
+       3: dup
+       4: invokespecial #108                // Method java/util/HashMap."<init>":()V
+       7: areturn
+
+  private static boolean lambda$cleanReputation$15(java.util.Set, java.util.UUID);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #1088,  2         // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+       7: ifne          14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: ireturn
+
+  private static void lambda$broadCastMessage$14(java.lang.String, java.lang.String, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_2
+       1: aload_0
+       2: iconst_1
+       3: anewarray     #5                  // class java/lang/Object
+       6: dup
+       7: iconst_0
+       8: aload_1
+       9: aastore
+      10: invokestatic  #1092               // InterfaceMethod net/minecraft/network/chat/Component.m_237110_:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      13: invokestatic  #130                // Method forge/net/conczin/mca/Config.getInstance:()Lforge/net/conczin/mca/Config;
+      16: getfield      #1095               // Field forge/net/conczin/mca/Config.showNotificationsAsChat:Z
+      19: ifne          26
+      22: iconst_1
+      23: goto          27
+      26: iconst_0
+      27: invokevirtual #1105               // Method net/minecraft/server/level/ServerPlayer.m_5661_:(Lnet/minecraft/network/chat/Component;Z)V
+      30: return
+
+  private boolean lambda$broadCastMessage$13(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_1
+       1: invokestatic  #1111               // Method forge/net/conczin/mca/server/world/data/PlayerSaveData.get:(Lnet/minecraft/server/level/ServerPlayer;)Lforge/net/conczin/mca/server/world/data/PlayerSaveData;
+       4: invokevirtual #1114               // Method forge/net/conczin/mca/server/world/data/PlayerSaveData.getLastSeenVillageId:()Ljava/util/Optional;
+       7: bipush        -2
+       9: invokestatic  #314                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      12: invokevirtual #1117               // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      15: checkcast     #310                // class java/lang/Integer
+      18: invokevirtual #1084               // Method java/lang/Integer.intValue:()I
+      21: aload_0
+      22: invokevirtual #713                // Method getId:()I
+      25: if_icmpne     32
+      28: iconst_1
+      29: goto          33
+      32: iconst_0
+      33: ireturn
+
+  private static void lambda$broadCastMessage$12(java.lang.String, forge.net.conczin.mca.entity.VillagerEntityMCA, forge.net.conczin.mca.entity.VillagerEntityMCA, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_3
+       1: aload_0
+       2: iconst_2
+       3: anewarray     #5                  // class java/lang/Object
+       6: dup
+       7: iconst_0
+       8: aload_1
+       9: invokevirtual #1014               // Method forge/net/conczin/mca/entity/VillagerEntityMCA.m_7755_:()Lnet/minecraft/network/chat/Component;
+      12: aastore
+      13: dup
+      14: iconst_1
+      15: aload_2
+      16: invokevirtual #1014               // Method forge/net/conczin/mca/entity/VillagerEntityMCA.m_7755_:()Lnet/minecraft/network/chat/Component;
+      19: aastore
+      20: invokestatic  #1092               // InterfaceMethod net/minecraft/network/chat/Component.m_237110_:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;
+      23: invokestatic  #130                // Method forge/net/conczin/mca/Config.getInstance:()Lforge/net/conczin/mca/Config;
+      26: getfield      #1095               // Field forge/net/conczin/mca/Config.showNotificationsAsChat:Z
+      29: ifne          36
+      32: iconst_1
+      33: goto          37
+      36: iconst_0
+      37: invokevirtual #1105               // Method net/minecraft/server/level/ServerPlayer.m_5661_:(Lnet/minecraft/network/chat/Component;Z)V
+      40: return
+
+  private boolean lambda$broadCastMessage$11(forge.net.conczin.mca.entity.VillagerEntityMCA, forge.net.conczin.mca.entity.VillagerEntityMCA, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_3
+       1: invokestatic  #1111               // Method forge/net/conczin/mca/server/world/data/PlayerSaveData.get:(Lnet/minecraft/server/level/ServerPlayer;)Lforge/net/conczin/mca/server/world/data/PlayerSaveData;
+       4: invokevirtual #1114               // Method forge/net/conczin/mca/server/world/data/PlayerSaveData.getLastSeenVillageId:()Ljava/util/Optional;
+       7: bipush        -2
+       9: invokestatic  #314                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      12: invokevirtual #1117               // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      15: checkcast     #310                // class java/lang/Integer
+      18: invokevirtual #1084               // Method java/lang/Integer.intValue:()I
+      21: aload_0
+      22: invokevirtual #713                // Method getId:()I
+      25: if_icmpeq     68
+      28: aload_1
+      29: invokevirtual #895                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.getVillagerBrain:()Lforge/net/conczin/mca/entity/ai/brain/VillagerBrain;
+      32: aload_3
+      33: invokevirtual #901                // Method forge/net/conczin/mca/entity/ai/brain/VillagerBrain.getMemoriesForPlayer:(Lnet/minecraft/world/entity/player/Player;)Lforge/net/conczin/mca/entity/ai/Memories;
+      36: invokevirtual #1121               // Method forge/net/conczin/mca/entity/ai/Memories.getHearts:()I
+      39: invokestatic  #130                // Method forge/net/conczin/mca/Config.getInstance:()Lforge/net/conczin/mca/Config;
+      42: getfield      #1124               // Field forge/net/conczin/mca/Config.heartsToBeConsideredAsFriend:I
+      45: if_icmpgt     68
+      48: aload_2
+      49: invokevirtual #895                // Method forge/net/conczin/mca/entity/VillagerEntityMCA.getVillagerBrain:()Lforge/net/conczin/mca/entity/ai/brain/VillagerBrain;
+      52: aload_3
+      53: invokevirtual #901                // Method forge/net/conczin/mca/entity/ai/brain/VillagerBrain.getMemoriesForPlayer:(Lnet/minecraft/world/entity/player/Player;)Lforge/net/conczin/mca/entity/ai/Memories;
+      56: invokevirtual #1121               // Method forge/net/conczin/mca/entity/ai/Memories.getHearts:()I
+      59: invokestatic  #130                // Method forge/net/conczin/mca/Config.getInstance:()Lforge/net/conczin/mca/Config;
+      62: getfield      #1124               // Field forge/net/conczin/mca/Config.heartsToBeConsideredAsFriend:I
+      65: if_icmple     72
+      68: iconst_1
+      69: goto          73
+      72: iconst_0
+      73: ireturn
+
+  private static boolean lambda$hasBuilding$10(java.lang.String, forge.net.conczin.mca.server.world.data.Building);
+    Code:
+       0: aload_1
+       1: invokevirtual #301                // Method forge/net/conczin/mca/server/world/data/Building.getType:()Ljava/lang/String;
+       4: aload_0
+       5: invokevirtual #1127               // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       8: ifeq          22
+      11: aload_1
+      12: invokevirtual #1130               // Method forge/net/conczin/mca/server/world/data/Building.isComplete:()Z
+      15: ifeq          22
+      18: iconst_1
+      19: goto          23
+      22: iconst_0
+      23: ireturn
+
+  private static boolean lambda$updateMaxPopulation$9(net.minecraft.core.Holder);
+    Code:
+       0: aload_0
+       1: getstatic     #1136               // Field net/minecraft/world/entity/ai/village/poi/PoiTypes.f_218060_:Lnet/minecraft/resources/ResourceKey;
+       4: invokeinterface #1142,  2         // InterfaceMethod net/minecraft/core/Holder.m_203565_:(Lnet/minecraft/resources/ResourceKey;)Z
+       9: ireturn
+
+  private static boolean lambda$isPositionValidBed$8(forge.net.conczin.mca.server.world.data.Building);
+    Code:
+       0: aload_0
+       1: invokevirtual #1148               // Method forge/net/conczin/mca/server/world/data/Building.getBuildingType:()Lforge/net/conczin/mca/resources/data/BuildingType;
+       4: invokevirtual #1153               // Method forge/net/conczin/mca/resources/data/BuildingType.noBeds:()Z
+       7: ireturn
+
+  private java.util.List lambda$getResidents$7(forge.net.conczin.mca.server.world.data.Building);
+    Code:
+       0: aload_0
+       1: getfield      #116                // Field residentHomes:Ljava/util/Map;
+       4: invokeinterface #1156,  1         // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+       9: invokeinterface #574,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+      14: aload_1
+      15: invokedynamic #1166,  0           // InvokeDynamic #29:test:(Lforge/net/conczin/mca/server/world/data/Building;)Ljava/util/function/Predicate;
+      20: invokeinterface #428,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      25: aload_0
+      26: invokedynamic #1173,  0           // InvokeDynamic #30:apply:(Lforge/net/conczin/mca/server/world/data/Village;)Ljava/util/function/Function;
+      31: invokeinterface #610,  2          // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      36: invokestatic  #637                // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+      39: invokeinterface #641,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      44: checkcast     #518                // class java/util/List
+      47: areturn
+
+  private java.lang.String lambda$getResidents$6(java.util.Map$Entry);
+    Code:
+       0: aload_0
+       1: getfield      #114                // Field residentNames:Ljava/util/Map;
+       4: aload_1
+       5: invokeinterface #1177,  1         // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+      10: ldc_w         #1179               // String Unknown
+      13: invokeinterface #865,  3          // InterfaceMethod java/util/Map.getOrDefault:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      18: checkcast     #1097               // class java/lang/String
+      21: areturn
+
+  private static boolean lambda$getResidents$5(forge.net.conczin.mca.server.world.data.Building, java.util.Map$Entry);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #1184,  1         // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+       7: checkcast     #1043               // class java/lang/Long
+      10: invokevirtual #1187               // Method java/lang/Long.longValue:()J
+      13: invokestatic  #1191               // Method net/minecraft/core/BlockPos.m_122022_:(J)Lnet/minecraft/core/BlockPos;
+      16: invokevirtual #1194               // Method forge/net/conczin/mca/server/world/data/Building.containsPos:(Lnet/minecraft/core/Vec3i;)Z
+      19: ireturn
+
+  private static boolean lambda$getBuildingAt$4(net.minecraft.core.Vec3i, forge.net.conczin.mca.server.world.data.Building);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #1194               // Method forge/net/conczin/mca/server/world/data/Building.containsPos:(Lnet/minecraft/core/Vec3i;)Z
+       5: ireturn
+
+  private static boolean lambda$getBuildingsOfType$3(java.lang.String, forge.net.conczin.mca.server.world.data.Building);
+    Code:
+       0: aload_1
+       1: invokevirtual #301                // Method forge/net/conczin/mca/server/world/data/Building.getType:()Ljava/lang/String;
+       4: aload_0
+       5: invokevirtual #1127               // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       8: ireturn
+
+  private static java.lang.Long lambda$new$2(net.minecraft.nbt.Tag);
+    Code:
+       0: aload_0
+       1: checkcast     #977                // class net/minecraft/nbt/LongTag
+       4: invokevirtual #1197               // Method net/minecraft/nbt/LongTag.m_7046_:()J
+       7: invokestatic  #1046               // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+      10: areturn
+
+  private static java.util.Map lambda$new$1(net.minecraft.nbt.Tag);
+    Code:
+       0: aload_0
+       1: checkcast     #179                // class net/minecraft/nbt/CompoundTag
+       4: invokedynamic #223,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+       9: invokedynamic #1205,  0           // InvokeDynamic #31:apply:()Ljava/util/function/Function;
+      14: invokestatic  #236                // InterfaceMethod forge/net/conczin/mca/util/NbtHelper.toMap:(Lnet/minecraft/nbt/CompoundTag;Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/Map;
+      17: areturn
+
+  private static java.lang.Integer lambda$new$0(net.minecraft.nbt.Tag);
+    Code:
+       0: aload_0
+       1: checkcast     #1073               // class net/minecraft/nbt/IntTag
+       4: invokevirtual #1208               // Method net/minecraft/nbt/IntTag.m_7047_:()I
+       7: invokestatic  #314                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      10: areturn
+}

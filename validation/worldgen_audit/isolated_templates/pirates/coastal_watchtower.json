@@ -1,0 +1,77 @@
+{
+  "templateId": "tribesofmca:modular/pirates/coastal_watchtower",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/coastal_watchtower.nbt",
+  "sha256": "ac54f3b4ad933986156202a947c7c1b0f39a3dd99cc29d0fd34d05baa5e76eb5",
+  "culture": "pirates",
+  "name": "coastal_watchtower",
+  "origin": "base_or_legacy_modular",
+  "category": "DEFENSIVE",
+  "width": 27,
+  "height": 26,
+  "depth": 31,
+  "nonAirBlocks": 3589,
+  "uniqueBlockTypes": 12,
+  "minNonAirY": 0,
+  "maxNonAirY": 25,
+  "topMaterials": "minecraft:stone_bricks(2121); minecraft:spruce_planks(1017); minecraft:brick_stairs(240); minecraft:dark_oak_fence(74); minecraft:stripped_dark_oak_log(52); minecraft:calcite(42); minecraft:brick_slab(16); minecraft:spruce_log(12)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/coastal_watchtower_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/coastal_watchtower",
+    "dimensions": [
+      27,
+      26,
+      31
+    ],
+    "nonAirCount": 3589,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "1 disconnected component(s): [{'size': 303, 'minY': 17, 'sample': [8, 17, 11], 'block': 'minecraft:calcite'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/coastal_watchtower_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

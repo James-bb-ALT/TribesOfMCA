@@ -1,0 +1,234 @@
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "Windows_NT" == "Windows_NT" setlocal
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DIRNAME=F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\" == "" set DIRNAME=. 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_BASE_NAME=gradlew 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>for %i in ("F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\") do set APP_HOME=%~fi 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_HOME=C:\Users\victo\.jdks\temurin-17 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_EXE=C:\Users\victo\.jdks\temurin-17/bin/java.exe 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if exist "C:\Users\victo\.jdks\temurin-17/bin/java.exe" goto execute 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set CLASSPATH=F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>"C:\Users\victo\.jdks\temurin-17/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain build qa1300Jar reobfQa1300Jar --init-script tools/qa1300/probe.init.gradle --offline --no-daemon 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createMcpToSrg UP-TO-DATE
+> Task :reobfJar
+> Task :jarJar SKIPPED
+> Task :reobfJarJar SKIPPED
+> Task :compileQa1300Java UP-TO-DATE
+> Task :processQa1300Resources UP-TO-DATE
+> Task :qa1300Classes UP-TO-DATE
+> Task :qa1300Jar
+> Task :reobfQa1300Jar
+> Task :assemble
+> Task :compileTestJava UP-TO-DATE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+
+> Task :regressionAuditCorrectionsTest
+AuditCorrectionsTest: 83 checks passed
+
+> Task :regressionAutonomousWorldTest
+AutonomousWorldTest: 157 checks OK; all 6 cultures, bilateral opt-in, NPC consent, persistent crash markers, 18 approved sites, legacy save and fail-closed corruption
+
+> Task :regressionCapitalJurisdictionReaderTest
+CapitalJurisdictionReaderTest: 19 checks OK; MCA Capitals public read-only contract
+
+> Task :regressionCivicDevelopmentTest
+CivicDevelopmentTest: 192 assertions OK; 6 cultures, 18 projects, load/reload, corruption checks
+
+> Task :regressionCivicProfessionAlignmentTest
+CivicProfessionAlignmentTest: 95 assertions OK; 6 cultures, native jobs, rest/needs gate, non-destructive fallback
+
+> Task :regressionCivicSmallSettlementsTest
+CivicSmallSettlementsTest: 38 checks, all six cultures
+
+> Task :regressionClaimRumorsTest
+PASS: 19 claim/rumor checks
+
+> Task :regressionCommunityLedgerTest
+PASS: 29 assertions on membership, mutiny, events, succession, data durability, rejection
+
+> Task :regressionConstructionProtectionPolicyTest
+ConstructionProtectionPolicyTest: 99 assertions OK, six cultures and claims/terrain gates
+
+> Task :regressionCulturalDialogueCatalogTest
+CulturalDialogueCatalogTest: 179 checks OK; 54 topics / 6 cultures
+
+> Task :regressionCulturalHeadgearCatalogTest
+CulturalHeadgearCatalogTest: 44 checks OK
+
+> Task :regressionCulturalParityTest
+PASS: 163 cultural parity checks across all six cultures
+
+> Task :regressionCulturalPropCatalogTest
+CulturalPropCatalogTest: 26 checks OK; six unambiguous cosmetic items
+
+> Task :regressionCultureIdentityPolicyTest
+CultureIdentityPolicyTest: 33 checks passed
+
+> Task :regressionCultureSecurityTest
+PASS: 9 cultural isolation and security checks
+
+> Task :regressionDwarfDiplomacyTest
+DwarfDiplomacyTest PASS
+
+> Task :regressionDwarfRelationsStoreTest
+DwarfRelationsStoreTest PASS: restart, PENDING, receipt, corruption and NPC whitelist
+
+> Task :regressionFestivalAttendanceTest
+FestivalAttendanceTest: 504 checks OK; 6 cultures, 24-person cap, OP kill switch, save/reload, legacy migration, AI coexistence
+
+> Task :regressionGuardDefenseTest
+PASS: 32 guard defense assertions
+
+> Task :regressionInterculturalGovernanceTest
+PASS: 26 intercultural governance checks
+
+> Task :regressionJurisdictionPolicyTest
+JurisdictionPolicyTest: 11 checks OK, external authority classification
+
+> Task :regressionKingdomsCivicActionBridgeTest
+KingdomsCivicActionBridgeTest: 14 checks OK; native civic actions, native permissions, no foreign governance writes
+
+> Task :regressionKingdomsCivicReaderTest
+KingdomsCivicReaderTest: 14 checks OK
+
+> Task :regressionKingdomsPoliticalOperationsTest
+KingdomsPoliticalOperationsTest: 15 checks OK; native revision and permission semantics
+
+> Task :regressionLeaderOutfitPolicyTest
+LeaderOutfitPolicyTest: ownership and opt-out checks passed
+
+> Task :regressionMcaCrimeBridgeTest
+McaCrimeBridgeTest PASS: absent, free, detained, refused, allowed and incompatible API
+
+> Task :regressionMcaPersonalityReaderTest
+McaPersonalityReaderTest: 18 assertions OK
+
+> Task :regressionMcaRelationshipReaderTest
+PASS: 12 MCA reflection contract assertions
+
+> Task :regressionMutinyRebellionTest
+PASS: 29 mutiny/rebellion tests
+
+> Task :regressionNativeConversationsIntegrationTest
+NativeConversationsIntegrationTest: 134 assertions OK
+
+> Task :regressionNativeDialogueResourceProbeTest
+NativeDialogueResourceProbeTest: 13 checks OK; 6 native questions, 18 answer keys, negative cases
+
+> Task :regressionNewVillagerCulturePolicyTest
+NewVillagerCulturePolicyTest PASS
+
+> Task :regressionOptionalConversationGuardTest
+OptionalConversationGuardTest: 18 checks passed
+
+> Task :regressionOutfitOwnershipPolicyTest
+OutfitOwnershipPolicyTest: 155 checks passed
+
+> Task :regressionPersistenceDuplicateTest
+PersistenceDuplicateTest: 13 checks passed
+
+> Task :regressionPersistenceIntegrityTest
+PersistenceIntegrityTest: 13 checks passed
+
+> Task :regressionPersistenceStressTest
+PersistenceStressTest: 251 checks passed; 2208442 bytes / 120 villages / 1200 NPCs / 1100 bonds / 220 relations
+
+> Task :regressionPhysicalBarterTest
+PhysicalBarterTest: 43 checks OK; six cultures, real-item quote, warehouses, pending crash marker, consent, legacy migration, corrupted save
+
+> Task :regressionPhysicalProductionTest
+PhysicalProductionTest: 127 checks OK; 6 cultures, recipes, opt-in, PENDING, reload, corruption, legacy saves
+
+> Task :regressionRegionalCulturePolicyTest
+RegionalCulturePolicyTest PASS: 2400 regions, six cultures, negative coordinates and stable interiors
+
+> Task :regressionReleaseDoctorTest
+ReleaseDoctorTest: 16 checks passed
+
+> Task :regressionSeapostIntegrationTest
+SeapostIntegrationTest: 58 assertions OK
+
+> Task :regressionSeapostKeyBoundsTest
+SeapostKeyBoundsTest: 33 checks passed
+
+> Task :regressionShipCrewsTest
+PASS: 53 tagged ship crew assertions
+
+> Task :regressionSocialConversationTest
+SocialConversationTest: 87 assertions OK
+
+> Task :regressionSocialDiplomacyTest
+PASS: 52 social/diplomacy regression assertions
+
+> Task :regressionSocialTargetPolicyTest
+SocialTargetPolicyTest: 13 checks passed
+
+> Task :regressionTownsteadWorkerBridgeTest
+TownsteadWorkerBridgeTest: 18 checks OK
+
+> Task :regressionTradeCorridorTest
+TradeCorridorTest: 55 checks OK; true physical checkpoints, NPC identity, six-community compatibility, reload and anti-duplication
+
+> Task :regressionVillageCrewsTest
+PASS: 26 village & officer checks
+
+> Task :regressionVisitPolicyTest
+VisitPolicyTest PASS: locality, cooldown boundary, inactivity, unknown cultures and four reactions
+
+> Task :regressionWardrobe400Test
+Wardrobe400Test: genders, six cultures, 70 civilian choices, three leaders and 21 native professions passed
+
+> Task :regressionWardrobeRegressionTest
+WardrobeRegressionTest: 67 checks passed
+
+> Task :regressionWorksitePolicyTest
+WorksitePolicyTest: 72 checks OK; 6 cultures, NPC AI coexistence and bounded worksite targeting
+
+> Task :regressionWorldDynamicsTest
+WorldDynamicsTest: 90 checks OK; 6 cultures, trade conservation, NPC contact, event scheduling, build reservation/reload, malformed save
+
+> Task :regressionWorldEventVarietyTest
+WorldEventVarietyTest: 117 checks OK; 18 outcomes, six cultures, reload, corruption and offline caps
+
+> Task :test
+> Task :check
+> Task :build
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 44s
+69 actionable tasks: 63 executed, 6 up-to-date
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if 0 EQU 0 goto mainEnd 
+
+F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "Windows_NT" == "Windows_NT" endlocal

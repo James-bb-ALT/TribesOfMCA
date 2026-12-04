@@ -1,0 +1,123 @@
+{
+  "status": "PASS_NO_HORN_EQUIPMENT_CONTACTS",
+  "model": "reports\\geometry\\horn_z_lift_trials\\fit_candidate_rot-5_z+2_y+1.geo.json",
+  "geometry_sha256": "cc97c12529c5eaf11617e01b53a936c07fc3f901330280eb093907cd88ac53e4",
+  "method": "AABB broad-phase + OBB SAT on custom horn_root cubes versus exact Icy SmallArmorGeometry and SmallSaddleGeometry Java cubes, plus the two Small copper neck-armor rod boxes reconstructed from SmallArmorGeometry.addRod(p_head2,-6,-4,...); when copper plates are present, the tested custom horn is moved up 6 model pixels. Evaluated every temporary unicorn animation frame (50 ms source sampling); CubeDeformation included on parsed equipment.",
+  "sampling": {
+    "sequence_count": 4,
+    "frame_count_per_equipment": {
+      "small_armor": 77,
+      "small_saddle": 77,
+      "small_saddle_with_copper_plates": 77,
+      "small_copper_armor_rod": 77
+    },
+    "interval_seconds": 0.05
+  },
+  "equipment_sources": {
+    "small_armor": {
+      "path": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\SmallArmorGeometry.java",
+      "sha256": "bc6efb75930d53f79e5b57377b83997fc4904da65b197aece6a96976b9d9a74d",
+      "cube_count": 6,
+      "bone_count": 13
+    },
+    "small_saddle": {
+      "path": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\SmallSaddleGeometry.java",
+      "sha256": "a866d46a5360695e69a95e8568e002d13ef7cc16ac48ec90682a87ef11d3aa5d",
+      "cube_count": 7,
+      "bone_count": 14
+    },
+    "small_saddle_with_copper_plates": {
+      "path": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\SmallSaddleGeometry.java",
+      "sha256": "a866d46a5360695e69a95e8568e002d13ef7cc16ac48ec90682a87ef11d3aa5d",
+      "cube_count": 7,
+      "bone_count": 14
+    },
+    "small_copper_armor_rod": {
+      "path": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\SmallArmorGeometry.java",
+      "sha256": "bc6efb75930d53f79e5b57377b83997fc4904da65b197aece6a96976b9d9a74d",
+      "cube_count": 2,
+      "bone_count": 13
+    }
+  },
+  "copper_rod_geometry": {
+    "source_path": "src/main/java/icy/betterhorses/net/client/render/SmallArmorGeometry.java",
+    "source_sha256": "bc6efb75930d53f79e5b57377b83997fc4904da65b197aece6a96976b9d9a74d",
+    "definition": "plates.addRod(p_head2, -6.0F, -4.0F, 8, 0)",
+    "neck_plate_source_path": "src/main/java/icy/betterhorses/net/client/render/BhNeckPlates.java",
+    "neck_plate_source_sha256": "76c25c7ca9f513532935d8a702de27cdad6f1bcca345ee1aa48fb21088133ec5",
+    "head2_pivot_y_up": [
+      0.0,
+      27.0,
+      -11.0
+    ],
+    "boxes_java_down": [
+      {
+        "name": "copper_rod_lower",
+        "local_origin": [
+          -2.0,
+          -12.0,
+          -3.0
+        ],
+        "size": [
+          4.0,
+          4.0,
+          4.0
+        ]
+      },
+      {
+        "name": "copper_rod_tip",
+        "local_origin": [
+          -1.0,
+          -4.0,
+          -2.0
+        ],
+        "size": [
+          2.0,
+          2.0,
+          2.0
+        ]
+      }
+    ],
+    "custom_horn_up_offset_for_plates": 6.0,
+    "additional_custom_clearance_offset": 0.0,
+    "total_custom_horn_up_offset": 6.0
+  },
+  "results": {
+    "small_armor": {
+      "pair_frame_hits": 0,
+      "unique_pair_count": 0,
+      "pairs": [],
+      "first_contact": null
+    },
+    "small_saddle": {
+      "pair_frame_hits": 0,
+      "unique_pair_count": 0,
+      "pairs": [],
+      "first_contact": null
+    },
+    "small_saddle_with_copper_plates": {
+      "pair_frame_hits": 0,
+      "unique_pair_count": 0,
+      "pairs": [],
+      "first_contact": null
+    },
+    "small_copper_armor_rod": {
+      "pair_frame_hits": 0,
+      "unique_pair_count": 0,
+      "pairs": [],
+      "first_contact": null
+    }
+  },
+  "highlight_render": null,
+  "visual_review": {
+    "reviewed": true,
+    "observation": "The diagnostic context render and contact crop show the unplated Small saddle head2 cuboid crossing the first horn-root/connector volume. At the native 6 px copper-plate lift, the same Small saddle geometry has zero SAT contacts across all 67 samples; the combined armor+saddle runtime captures show the rendered attachment. Copper rod contacts remain in that plated condition.",
+    "disposition": "Keep unplated saddle and plated copper-rod contacts review-required; do not auto-exempt cuboid intersections or call them visible defects without in-game layer validation.",
+    "contact_crop_sha256": null
+  },
+  "limitations": [
+    "SAT identifies volume contact, not visible-surface occlusion; all candidates require inspection against rendered layer offsets/draw order.",
+    "The Icy C&C horn is a separate conditional render layer and is not included in this geometric SAT. See ICY_UNICORN_HORN_COMPATIBILITY.json.",
+    "Shared bone names/coordinates permit a diagnostic comparison but do not prove GeckoLib-to-Icy ModelPart runtime transform equivalence."
+  ]
+}

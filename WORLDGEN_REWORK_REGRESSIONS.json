@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "1.0",
+  "phase": "REWORK_VERIFICATION",
+  "totalChecks": 16,
+  "passedChecks": 16,
+  "failedChecks": 0,
+  "liveForgeDataPresent": true,
+  "checks": [
+    {
+      "defectId": "DEF-001",
+      "title": "Per-culture biome tags and bounded Hausa dry/slope candidate search",
+      "passed": true,
+      "metrics": {
+        "perCultureTagsOk": true,
+        "boundedHausaSearch": true,
+        "liveHausaLocateMaxMs": 257263.76
+      }
+    },
+    {
+      "defectId": "DEF-002",
+      "title": "PathPieces receive explicit floorYs and strictly exterior thresholds",
+      "passed": true,
+      "metrics": {
+        "allSixPathPiecesFixed": true
+      }
+    },
+    {
+      "defectId": "DEF-003",
+      "title": "Exterior-only threshold ramps and 4-high road clearance across all 6 villages",
+      "passed": true,
+      "metrics": {
+        "anchoredStairRamps": true,
+        "roadHeadroomClearing": true,
+        "liveNavReachable": 39
+      }
+    },
+    {
+      "defectId": "DEF-004",
+      "title": "5x5 surface-aware RegionalCultures selection with subterranean cave filtering",
+      "passed": true,
+      "metrics": {
+        "surface5x5Grid": true,
+        "caveFilter": true,
+        "javaReg01": true
+      }
+    },
+    {
+      "defectId": "DEF-005",
+      "title": "Dynamic post-core wall sizing and protected building avoidance",
+      "passed": true,
+      "metrics": {
+        "dynamicWalls": true,
+        "nordicOpenGates": true,
+        "massSimWallOutliers": 0
+      }
+    },
+    {
+      "defectId": "DEF-006",
+      "title": "Walled settlement hydrology continuity rejecting bisecting river channels",
+      "passed": true,
+      "metrics": {
+        "coreDryCoherenceGate": true,
+        "massSimWaterConflicts": 0
+      }
+    },
+    {
+      "defectId": "DEF-007",
+      "title": "Tightened pedestal caps, deltaY<=2 compat gate, and natural retaining skirts",
+      "passed": true,
+      "metrics": {
+        "javaReg04CliffRejected": true,
+        "retainingSkirtWired": true
+      }
+    },
+    {
+      "defectId": "DEF-008",
+      "title": "All 66 catalog_* compatibility templates culturally styled with 0 defects",
+      "passed": true,
+      "metrics": {
+        "catalogFlaggedCount": 0,
+        "totalTemplatesScanned": 337
+      }
+    },
+    {
+      "defectId": "DEF-009",
+      "title": "Composition feasibility and workforce/compat guardrails across 6 cultures",
+      "passed": true,
+      "metrics": {
+        "javaReg06": true
+      }
+    },
+    {
+      "defectId": "DEF-010",
+      "title": "Real existing-building deduplication and road-facing rotation for compat structures",
+      "passed": true,
+      "metrics": {
+        "javaReg02Dedup": true,
+        "roadFacingRotationWired": true
+      }
+    },
+    {
+      "defectId": "DEF-011",
+      "title": "All unregistered tribesofmca:* block IDs remapped across all 337 NBTs",
+      "passed": true,
+      "metrics": {
+        "unregisteredBlockIssues": 0
+      }
+    },
+    {
+      "defectId": "DEF-012",
+      "title": "Zero blocked doors, floating lanterns/hives, roof holes, empty workshops, and active template defects",
+      "passed": true,
+      "metrics": {
+        "blockedDoors": 0,
+        "floatingDecor": 0,
+        "roofGaps": 0,
+        "emptyWorkshops": 0,
+        "invalidJigsaws": 0,
+        "activeFlaggedTemplates": 0
+      }
+    },
+    {
+      "defectId": "DEF-013",
+      "title": "Strictly chunk-clipped whole-tree resolution and expanded roof-safe vegetation padding",
+      "passed": true,
+      "metrics": {
+        "clipBoundedTreeResolver": true,
+        "expandedVegetationPadding": true
+      }
+    },
+    {
+      "defectId": "DEF-014",
+      "title": "Reduced exposure limits on monuments and towers preventing terrain spires",
+      "passed": true,
+      "metrics": {
+        "javaReg03": true
+      }
+    },
+    {
+      "defectId": "DEF-015",
+      "title": "Chunk load-order (NS vs EW) architectural determinism and planning determinism preserved",
+      "passed": true,
+      "metrics": {
+        "javaDigestDet": true,
+        "massSimDet": true,
+        "liveArchitecturalDeterminismIdentical": true,
+        "liveArchitecturalDiffCount": 0,
+        "liveAllBlocksIdentical": false
+      }
+    },
+    {
+      "defectId": "DEF-016",
+      "title": "Valid Jigsaw orientations and zero SimLab fatal/error violations across 720-settlement rework run",
+      "passed": true,
+      "metrics": {
+        "invalidJigsaws": 0,
+        "simulatedSettlements": 720,
+        "simLabFatalOrError": 0
+      }
+    }
+  ]
+}

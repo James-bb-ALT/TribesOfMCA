@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/guarani/woodcraft",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/woodcraft.nbt",
+  "sha256": "b37a2dbb6f5e0388c7350c6ebdf0abe11a5163fe7582b0d1de7c6463ce7de4af",
+  "culture": "guarani",
+  "name": "woodcraft",
+  "origin": "base_or_legacy_modular",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 13,
+  "height": 14,
+  "depth": 16,
+  "nonAirBlocks": 802,
+  "uniqueBlockTypes": 10,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:jungle_planks(312); minecraft:packed_mud(278); minecraft:hay_block(169); minecraft:stripped_jungle_log(36); minecraft:oak_fence(2); minecraft:fletching_table(1); minecraft:crafting_table(1); minecraft:lantern(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 2,
+    "lighting": 1,
+    "storage": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/guarani/woodcraft_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/woodcraft",
+    "dimensions": [
+      13,
+      14,
+      16
+    ],
+    "nonAirCount": 802,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+        "count": 1
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/woodcraft_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

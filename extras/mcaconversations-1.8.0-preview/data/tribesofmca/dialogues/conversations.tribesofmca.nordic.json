@@ -1,0 +1,46 @@
+{
+  "answers": [
+    {
+      "name": "community_hall",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.nordic.community_hall"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    },
+    {
+      "name": "shipyard",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.nordic.shipyard"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    },
+    {
+      "name": "provisions",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.nordic.provisions"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    }
+  ]
+}

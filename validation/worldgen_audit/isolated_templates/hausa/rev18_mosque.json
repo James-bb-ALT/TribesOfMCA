@@ -1,0 +1,82 @@
+{
+  "templateId": "tribesofmca:modular/hausa/rev18_mosque",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/rev18_mosque.nbt",
+  "sha256": "fa68e97702c87fd279f2f0eb9a70133bfb4eb9f9cf5fb60d5d8ba5b33b3b82d0",
+  "culture": "hausa",
+  "name": "rev18_mosque",
+  "origin": "hydrogen_rev18_active",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 17,
+  "height": 23,
+  "depth": 15,
+  "nonAirBlocks": 950,
+  "uniqueBlockTypes": 19,
+  "minNonAirY": 2,
+  "maxNonAirY": 18,
+  "topMaterials": "tribesofmca:adobe_block(351); minecraft:packed_mud(246); tribesofmca:hausa_vertical_frieze(74); tribesofmca:adobe_bricks(57); tribesofmca:adobe_roof_edge(52); tribesofmca:decorative_mat(45); tribesofmca:hausa_horizontal_frieze(33); tribesofmca:adobe_dome(32)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "HausaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/rev18_mosque",
+    "dimensions": [
+      17,
+      23,
+      15
+    ],
+    "nonAirCount": 950,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 3,
+    "lowHeadroomCells": 1,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "2 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [6, 7, 8], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 7, 'sample': [10, 7, 8], 'block': 'minecraft:lantern'}]",
+        "count": 2
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[6, 7, 8, 'minecraft:lantern'], [10, 7, 8, 'minecraft:lantern']]",
+        "count": 2
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_mosque_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,1477 @@
+{
+  "status": "PASS",
+  "breed": "arabian",
+  "entity_type": "entity.icys-better-horses.arabian_horse",
+  "source": "Icy Better Horses Java procedural renderer with runtime Pegasus overlay",
+  "sample_interval_seconds": 0.05,
+  "sample_count": 48,
+  "sample_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "game_time_start": 24591,
+  "game_time_end": 24638,
+  "contiguous_game_ticks": true,
+  "limb_swing_amount_active_threshold": 0.01,
+  "frames_above_limb_swing_threshold": 48,
+  "frames_with_any_limb_swing": 48,
+  "body_cuboids_per_sample": [
+    21
+  ],
+  "wing_cuboids_per_sample": [
+    146
+  ],
+  "skipped_degenerate_body_cuboids_per_sample": [
+    0
+  ],
+  "body_wing_pair_hits": 0,
+  "distinct_body_rotations": 48,
+  "distinct_neck_rotations": 48,
+  "distinct_head_rotations": 10,
+  "audit_micros_max": 2510,
+  "audit_micros_mean": 177.29166666666666,
+  "completed_marker_found": true,
+  "run_log": "local_development/forge_harness/run/logs/2026-12-04-9.log.gz",
+  "run_log_sha256": "f30ad50c102572298192974d74bb4e89449ca2e185cd2da0d552430c44aa861a",
+  "icy_mod_jar_sha256": "eb7bdbf9b9c053f26a5ecf5086a4aca27818ce82ee3f350e4ffced02a611ed4f",
+  "visual_captures": [
+    {
+      "visual_sequence_tick": 0,
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_body_wing_arabian_frame_00",
+      "path": "renders/in_game/mythic_equines_icy_body_wing_arabian_frame_00.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "a599191ea92958706dc47415b6a1fe739a06e885a90408b0b701d7f41588d7e8",
+      "method": "Minecraft Forge Screenshot.grab from live Icy renderer",
+      "capture_relation": "separate post-OBB visual sequence; ordinal is not the OBB sample index"
+    },
+    {
+      "visual_sequence_tick": 15,
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_body_wing_arabian_frame_15",
+      "path": "renders/in_game/mythic_equines_icy_body_wing_arabian_frame_15.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "19f77a948460a31521e5deab83b95809878f9b374eaafc19e87d34115cbc170d",
+      "method": "Minecraft Forge Screenshot.grab from live Icy renderer",
+      "capture_relation": "separate post-OBB visual sequence; ordinal is not the OBB sample index"
+    },
+    {
+      "visual_sequence_tick": 30,
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_body_wing_arabian_frame_30",
+      "path": "renders/in_game/mythic_equines_icy_body_wing_arabian_frame_30.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "51724fa1ff2b209f7261b7f9caa6019c85db3ce89ebc91a2436d13cd153746c3",
+      "method": "Minecraft Forge Screenshot.grab from live Icy renderer",
+      "capture_relation": "separate post-OBB visual sequence; ordinal is not the OBB sample index"
+    },
+    {
+      "visual_sequence_tick": 47,
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_body_wing_arabian_frame_47",
+      "path": "renders/in_game/mythic_equines_icy_body_wing_arabian_frame_47.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "55c1e787e9bbca469a54f823b33a627e545c105c88a2bb3b5d758151e4b18fd1",
+      "method": "Minecraft Forge Screenshot.grab from live Icy renderer",
+      "capture_relation": "separate post-OBB visual sequence; ordinal is not the OBB sample index"
+    }
+  ],
+  "samples": [
+    {
+      "sample": 0,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24591,
+      "limb_swing": 0.011074815,
+      "limb_swing_amount": 0.011074812,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.012003822,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.23981033,
+        -0.012026036,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        -0.017180052,
+        0.0
+      ],
+      "audit_micros": 2510
+    },
+    {
+      "sample": 1,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24592,
+      "limb_swing": 0.060691386,
+      "limb_swing_amount": 0.057369214,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.010776566,
+        0.0,
+        -0.0013090768
+      ],
+      "neck_rotation": [
+        0.2560984,
+        -0.049882792,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        -0.066024825,
+        0.0
+      ],
+      "audit_micros": 547
+    },
+    {
+      "sample": 2,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24593,
+      "limb_swing": 0.15048882,
+      "limb_swing_amount": 0.08979743,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.014218405,
+        0.0,
+        -0.012037946
+      ],
+      "neck_rotation": [
+        0.27663198,
+        0.15201427,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.26531503,
+        0.0
+      ],
+      "audit_micros": 261
+    },
+    {
+      "sample": 3,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24594,
+      "limb_swing": 0.2587265,
+      "limb_swing_amount": 0.11040844,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.016965069,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.29348364,
+        0.21000001,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "audit_micros": 159
+    },
+    {
+      "sample": 4,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24595,
+      "limb_swing": 0.41518602,
+      "limb_swing_amount": 0.15645951,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.023454377,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.33188784,
+        0.21000001,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "audit_micros": 276
+    },
+    {
+      "sample": 5,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24596,
+      "limb_swing": 0.5952709,
+      "limb_swing_amount": 0.1837532,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.0234634,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.3507722,
+        0.21000001,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "audit_micros": 205
+    },
+    {
+      "sample": 6,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24597,
+      "limb_swing": 0.8002063,
+      "limb_swing_amount": 0.20093009,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.019434279,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.35619074,
+        0.21000001,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "audit_micros": 171
+    },
+    {
+      "sample": 7,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24598,
+      "limb_swing": 1.0175183,
+      "limb_swing_amount": 0.21731204,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.012914191,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.35327196,
+        0.15783282,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.22547546,
+        0.0
+      ],
+      "audit_micros": 236
+    },
+    {
+      "sample": 8,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24599,
+      "limb_swing": 1.2446595,
+      "limb_swing_amount": 0.22714122,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.004460486,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.33982736,
+        0.094837345,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.13548192,
+        0.0
+      ],
+      "audit_micros": 133
+    },
+    {
+      "sample": 9,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24600,
+      "limb_swing": 1.4824923,
+      "limb_swing_amount": 0.23317495,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.004994741,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.31791353,
+        0.03367402,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.048105743,
+        0.0
+      ],
+      "audit_micros": 128
+    },
+    {
+      "sample": 10,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24601,
+      "limb_swing": 1.7202233,
+      "limb_swing_amount": 0.23773104,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.01373142,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.29224953,
+        0.022220297,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.03174328,
+        0.0
+      ],
+      "audit_micros": 127
+    },
+    {
+      "sample": 11,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24602,
+      "limb_swing": 1.9655288,
+      "limb_swing_amount": 0.2404983,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.020678254,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.26565623,
+        0.010537462,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.015053518,
+        0.0
+      ],
+      "audit_micros": 99
+    },
+    {
+      "sample": 12,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24603,
+      "limb_swing": 2.202807,
+      "limb_swing_amount": 0.2421191,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.024412863,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.24386568,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 123
+    },
+    {
+      "sample": 13,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24604,
+      "limb_swing": 2.4412608,
+      "limb_swing_amount": 0.24331939,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.024662822,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.22917861,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 132
+    },
+    {
+      "sample": 14,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24605,
+      "limb_swing": 2.690205,
+      "limb_swing_amount": 0.24406347,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.021145668,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.22371265,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 89
+    },
+    {
+      "sample": 15,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24606,
+      "limb_swing": 2.929811,
+      "limb_swing_amount": 0.24449557,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.014621626,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.22870663,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 79
+    },
+    {
+      "sample": 16,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24607,
+      "limb_swing": 3.1696727,
+      "limb_swing_amount": 0.24475697,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.0059651677,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.24296509,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 112
+    },
+    {
+      "sample": 17,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24608,
+      "limb_swing": 3.41459,
+      "limb_swing_amount": 0.24491705,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.0037583318,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.2648055,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 88
+    },
+    {
+      "sample": 18,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24609,
+      "limb_swing": 3.6645043,
+      "limb_swing_amount": 0.24501427,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.013084119,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.29112366,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 106
+    },
+    {
+      "sample": 19,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24610,
+      "limb_swing": 3.909576,
+      "limb_swing_amount": 0.24507143,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.020231904,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.31676468,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 81
+    },
+    {
+      "sample": 20,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24611,
+      "limb_swing": 4.159584,
+      "limb_swing_amount": 0.24510613,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.02435362,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.33854765,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 82
+    },
+    {
+      "sample": 21,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24612,
+      "limb_swing": 4.4144406,
+      "limb_swing_amount": 0.24505137,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.024596723,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.35251045,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 81
+    },
+    {
+      "sample": 22,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24613,
+      "limb_swing": 4.6441407,
+      "limb_swing_amount": 0.24436359,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.021346504,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.3557336,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 108
+    },
+    {
+      "sample": 23,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24614,
+      "limb_swing": 4.8978114,
+      "limb_swing_amount": 0.2439134,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.014475438,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.34863675,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 86
+    },
+    {
+      "sample": 24,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24615,
+      "limb_swing": 5.1415114,
+      "limb_swing_amount": 0.2437,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.005641109,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.33218583,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 78
+    },
+    {
+      "sample": 25,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24616,
+      "limb_swing": 5.375839,
+      "limb_swing_amount": 0.24409088,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.0036706328,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.30980986,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 82
+    },
+    {
+      "sample": 26,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24617,
+      "limb_swing": 5.6299534,
+      "limb_swing_amount": 0.2443413,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.013149415,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.28159595,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 77
+    },
+    {
+      "sample": 27,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24618,
+      "limb_swing": 5.864662,
+      "limb_swing_amount": 0.24448802,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.020031538,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.25572878,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 137
+    },
+    {
+      "sample": 28,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24619,
+      "limb_swing": 6.1093855,
+      "limb_swing_amount": 0.24472342,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.024223756,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.2329684,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 265
+    },
+    {
+      "sample": 29,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24620,
+      "limb_swing": 6.368947,
+      "limb_swing_amount": 0.24486984,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.024658492,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.21718256,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 78
+    },
+    {
+      "sample": 30,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24621,
+      "limb_swing": 6.5942993,
+      "limb_swing_amount": 0.24494809,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.02161981,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.2125153,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 111
+    },
+    {
+      "sample": 31,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24622,
+      "limb_swing": 6.849084,
+      "limb_swing_amount": 0.24498512,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.014871297,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.21814123,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 81
+    },
+    {
+      "sample": 32,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24623,
+      "limb_swing": 7.0940905,
+      "limb_swing_amount": 0.24500647,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.006065204,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.23361987,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 180
+    },
+    {
+      "sample": 33,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24624,
+      "limb_swing": 7.3391147,
+      "limb_swing_amount": 0.24502434,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.003661149,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.25662297,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 79
+    },
+    {
+      "sample": 34,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24625,
+      "limb_swing": 7.584229,
+      "limb_swing_amount": 0.2451143,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.012834062,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.28372166,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 89
+    },
+    {
+      "sample": 35,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24626,
+      "limb_swing": 7.8343015,
+      "limb_swing_amount": 0.24516892,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.020178266,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.31133276,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 101
+    },
+    {
+      "sample": 36,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24627,
+      "limb_swing": 8.074598,
+      "limb_swing_amount": 0.24520063,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.024240848,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.33384734,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 80
+    },
+    {
+      "sample": 37,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24628,
+      "limb_swing": 8.324723,
+      "limb_swing_amount": 0.2452203,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.024707537,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.34959853,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 136
+    },
+    {
+      "sample": 38,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24629,
+      "limb_swing": 8.56505,
+      "limb_swing_amount": 0.24523173,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.021472732,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.355146,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 80
+    },
+    {
+      "sample": 39,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24630,
+      "limb_swing": 8.824991,
+      "limb_swing_amount": 0.24522708,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.014469574,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.34973955,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 237
+    },
+    {
+      "sample": 40,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24631,
+      "limb_swing": 9.04562,
+      "limb_swing_amount": 0.24514247,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        -0.0065291086,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.33656028,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 89
+    },
+    {
+      "sample": 41,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24632,
+      "limb_swing": 9.310309,
+      "limb_swing_amount": 0.24508327,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.0039643543,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.312926,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 85
+    },
+    {
+      "sample": 42,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24633,
+      "limb_swing": 9.550464,
+      "limb_swing_amount": 0.24505527,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.012928555,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.28754142,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 78
+    },
+    {
+      "sample": 43,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24634,
+      "limb_swing": 9.79065,
+      "limb_swing_amount": 0.24508801,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.020008568,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.26235986,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 71
+    },
+    {
+      "sample": 44,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24635,
+      "limb_swing": 10.025954,
+      "limb_swing_amount": 0.24510758,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.024117272,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.24154823,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 70
+    },
+    {
+      "sample": 45,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24636,
+      "limb_swing": 10.280881,
+      "limb_swing_amount": 0.24512203,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.024750443,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.22683531,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 74
+    },
+    {
+      "sample": 46,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24637,
+      "limb_swing": 10.526042,
+      "limb_swing_amount": 0.24516053,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.021524113,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.22272786,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 65
+    },
+    {
+      "sample": 47,
+      "entity": "entity.icys-better-horses.arabian_horse",
+      "horse_id": 135,
+      "game_time": 24638,
+      "limb_swing": 10.766321,
+      "limb_swing_amount": 0.24518336,
+      "body_cuboids": 21,
+      "wing_cuboids": 146,
+      "skipped_degenerate_body_cuboids": 0,
+      "pair_hits": 0,
+      "body_rotation": [
+        0.015183516,
+        0.0,
+        0.0
+      ],
+      "neck_rotation": [
+        0.22902802,
+        0.0,
+        0.0
+      ],
+      "head_rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "audit_micros": 68
+    }
+  ],
+  "limitations": [
+    "Tests body-wing OBB clearance while the overlay inherits the live Icy Java model transforms.",
+    "This is not a retargeted Icy flight animation, production add-on integration, or rider/equipment clearance audit.",
+    "The OBB window contains 48 consecutive active gait samples. Screenshots are captured in a separate post-audit sequence and are not synchronized to same-ordinal OBB poses.",
+    "Degenerate source body cubes are skipped by the OBB collector and counted separately."
+  ]
+}

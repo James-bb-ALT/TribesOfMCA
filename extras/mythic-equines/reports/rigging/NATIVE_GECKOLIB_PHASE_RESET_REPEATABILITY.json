@@ -1,0 +1,172 @@
+{
+  "status": "PARTIAL_NO_ZERO_CONTACT_CANDIDATE",
+  "controller_reset": {
+    "api": "AnimationController.forceAnimationReset()",
+    "success": true,
+    "baseline_phase_offsets": [
+      0.972,
+      0.954,
+      0.965
+    ],
+    "baseline_pair_hits": [
+      [
+        4,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        6,
+        2
+      ]
+    ]
+  },
+  "scenario": "21 consecutive 50 ms frames; native GeckoLib source-spec flap; mounted diamond armor; rider yaw fixed to 0 degrees",
+  "runs": [
+    {
+      "name": "baseline_reset_1",
+      "root_height_offset": 0,
+      "root_spread": 3.0,
+      "geometry_sha256": "392179deceed65270e8573f1b12434ceda11a9f3cbc8b1ae257f9890ce3f7fd2",
+      "phase_offset_seconds": 0.972,
+      "track_status": "PASS",
+      "rider_pair_hits": 4,
+      "armor_pair_hits": 5,
+      "contact_samples": [
+        0,
+        3,
+        16,
+        18
+      ],
+      "capture_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_phase_reset.log"
+    },
+    {
+      "name": "baseline_reset_2",
+      "root_height_offset": 0,
+      "root_spread": 3.0,
+      "geometry_sha256": "392179deceed65270e8573f1b12434ceda11a9f3cbc8b1ae257f9890ce3f7fd2",
+      "phase_offset_seconds": 0.954,
+      "track_status": "PASS",
+      "rider_pair_hits": 2,
+      "armor_pair_hits": 7,
+      "contact_samples": [
+        0,
+        2,
+        6,
+        11,
+        15
+      ],
+      "capture_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_phase_reset_repeat.log"
+    },
+    {
+      "name": "baseline_reset_latest",
+      "root_height_offset": 0,
+      "root_spread": 3.0,
+      "geometry_sha256": "392179deceed65270e8573f1b12434ceda11a9f3cbc8b1ae257f9890ce3f7fd2",
+      "phase_offset_seconds": 0.965,
+      "track_status": "PASS",
+      "rider_pair_hits": 6,
+      "armor_pair_hits": 2,
+      "contact_samples": [
+        0,
+        1,
+        2
+      ],
+      "capture_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_phase_reset_final.log"
+    },
+    {
+      "name": "height_plus_1",
+      "root_height_offset": 1,
+      "root_spread": 3.0,
+      "geometry_sha256": "49c01a7f5484daa9400daef3e0bee0554d2d52321b7b649ae6c61c711884a69d",
+      "phase_offset_seconds": 0.957,
+      "track_status": "PASS",
+      "rider_pair_hits": 2,
+      "armor_pair_hits": 5,
+      "contact_samples": [
+        1,
+        2,
+        16
+      ],
+      "capture_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_rootheight1_phase_reset.log"
+    },
+    {
+      "name": "height_plus_2",
+      "root_height_offset": 2,
+      "root_spread": 3.0,
+      "geometry_sha256": "bb2a4de77470c161baf1620b0d6555aa49cf7b22898d2c550bede1c137fff4dd",
+      "phase_offset_seconds": 0.962,
+      "track_status": "PASS",
+      "rider_pair_hits": 2,
+      "armor_pair_hits": 4,
+      "contact_samples": [
+        0,
+        18
+      ],
+      "capture_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_rootheight2_phase_reset.log"
+    },
+    {
+      "name": "height_plus_3",
+      "root_height_offset": 3,
+      "root_spread": 3.0,
+      "geometry_sha256": "054f4e29f25a2a33802689a9f2043461a9fab37661463dda4ae0d5c6641c350f",
+      "phase_offset_seconds": 0.957,
+      "track_status": "PARTIAL",
+      "rider_pair_hits": 4,
+      "armor_pair_hits": 8,
+      "contact_samples": [
+        0,
+        1,
+        6,
+        16
+      ],
+      "capture_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_rootheight3_phase_reset.log"
+    },
+    {
+      "name": "height_plus_2_spread_plus_0_5",
+      "root_height_offset": 2,
+      "root_spread": 3.5,
+      "geometry_sha256": "80ce5e7359723fe1a1b8108ff8bd1cb723f35cfa83ac40642077a3ee37bb0ba9",
+      "phase_offset_seconds": 0.967,
+      "track_status": "PASS",
+      "rider_pair_hits": 4,
+      "armor_pair_hits": 4,
+      "contact_samples": [
+        0,
+        2,
+        3,
+        4,
+        15
+      ],
+      "capture_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_spread3_5_height2_phase_reset.log"
+    },
+    {
+      "name": "inner_feather_offset_5_5",
+      "inner_feather_clearance_offset": 5.5,
+      "root_height_offset": 0,
+      "root_spread": 3.0,
+      "geometry_sha256": "47786304b44eadcc967e121ddebc352760eec0a3b32ba7d6b1d5a3d780497f72",
+      "phase_offset_seconds": 0.957,
+      "track_status": "PASS",
+      "rider_pair_hits": 2,
+      "armor_pair_hits": 8,
+      "contact_samples": [
+        0,
+        1,
+        6,
+        11,
+        17
+      ],
+      "capture_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_innerfeather5_5.log"
+    }
+  ],
+  "finding": "Controller reset phase alignment stays within 0.954–0.972 s. Baseline OBB contact counts and their body/armor split still vary; the latest 0-offset capture reports 6/2. A +2 height capture near the same phase reports 2/4, while the current baseline remains nonzero. No root-height/spread candidate is proven better, and none is collision-free. The active geometry remains unchanged. An inner-feather offset increase from 4.5 to 5.5 at phase 0.957 s worsened the total to 2/8 rider/armor hits; the active offset remains 4.5.",
+  "active_geometry_sha256": "392179deceed65270e8573f1b12434ceda11a9f3cbc8b1ae257f9890ce3f7fd2",
+  "limitations": [
+    "Contact classifications remain sensitive to small pose/render sampling differences; minimum OBB separation/penetration margins are not reported.",
+    "Experimental offsets do not have all-pose/all-material or Blockbench UI validation.",
+    "Root-height +3 track comparison is PARTIAL; its native track report needs investigation."
+  ]
+}

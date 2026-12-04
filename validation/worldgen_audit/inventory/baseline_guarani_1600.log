@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\tools\Verificar-Guarani-1600.py", line 24, in <module>
+    for ident,digest in previous.items():assert sha256((data/'structures'/(ident.split(':')[1]+'.nbt')).read_bytes()).hexdigest()==digest,ident
+AssertionError: tribesofmca:modular/nordic/house_small

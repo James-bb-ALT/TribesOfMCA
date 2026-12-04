@@ -1,0 +1,98 @@
+{
+  "templateId": "tribesofmca:modular/maya/rev19_thatched_home_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/rev19_thatched_home_large.nbt",
+  "sha256": "c3b14e443f199f8dd59370f42f8168df36d9cff6a2d88967059868903a99996b",
+  "culture": "maya",
+  "name": "rev19_thatched_home_large",
+  "origin": "hydrogen_rev19_active",
+  "category": "RESIDENTIAL",
+  "width": 17,
+  "height": 13,
+  "depth": 11,
+  "nonAirBlocks": 501,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 2,
+  "maxNonAirY": 12,
+  "topMaterials": "minecraft:packed_mud(178); tribesofmca:woven_wooden_wall(137); tribesofmca:palm_thatch_roof(112); tribesofmca:white_stucco(37); minecraft:dirt_path(9); tribesofmca:thatch_ridge(8); minecraft:cyan_bed(5); tribesofmca:rounded_stone_wall(4)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 8,
+      "y": 3,
+      "z": 2,
+      "block": "minecraft:jungle_door"
+    },
+    {
+      "x": 8,
+      "y": 4,
+      "z": 2,
+      "block": "minecraft:jungle_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 2,
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 2
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "MayaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/rev19_thatched_home_large",
+    "dimensions": [
+      17,
+      13,
+      11
+    ],
+    "nonAirCount": 501,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 8,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 5, 'sample': [8, 5, 5], 'block': 'minecraft:lantern'}]",
+        "count": 1
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[8, 5, 5, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_thatched_home_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

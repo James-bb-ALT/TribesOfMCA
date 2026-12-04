@@ -1,0 +1,665 @@
+{
+  "profile": "C:\\Users\\victo\\AppData\\Roaming\\ModrinthApp\\profiles\\Optimized fps",
+  "forge": "47.4.28",
+  "mods": [
+    {
+      "id": "architectury",
+      "version": "9.2.14",
+      "file": "architectury-9.2.14-forge.jar",
+      "dependencies": [
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[46,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "geckolib",
+      "version": "4.8.5",
+      "file": "geckolib-forge-1.20.1-4.8.5.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47.1,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "geckoanimfix",
+          "mandatory": false,
+          "versionRange": "[9.removeoculusgeckolibcompat,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "guardvillagers",
+      "version": "${file.jarVersion}",
+      "file": "guardvillagers-1.20.1-1.6.19.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[46.0.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20,1.20.1]",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "mca",
+      "version": "7.7.1-beta.5+1.20.1",
+      "file": "minecraft-comes-alive-7.7.1-beta.5+1.20.1-universal.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47.0.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "mca_descendants",
+      "version": "1.2.5",
+      "file": "mca_descendants-forge-1.2.5.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mca",
+          "mandatory": true,
+          "versionRange": "[7.7.0,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "architectury",
+          "mandatory": true,
+          "versionRange": "[9.2.14,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "sync",
+          "mandatory": false,
+          "versionRange": "[0.1.8,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "regen",
+          "mandatory": false,
+          "versionRange": "[42.1.1,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "corpse",
+          "mandatory": false,
+          "versionRange": "[1.0.23,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "mcacapitals",
+      "version": "1.3.7",
+      "file": "mcacapitals-1.3.7.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "1.20.1",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "architectury",
+          "mandatory": true,
+          "versionRange": "[9.2.14,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mca",
+          "mandatory": true,
+          "versionRange": "[7.7.1-alpha.2+1.20.1,7.7.1)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "mcaconversations",
+      "version": "1.8.0",
+      "file": "mcaconversations-1.8.0.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,1.21)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mca",
+          "mandatory": true,
+          "versionRange": "[7.6,8)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcaquests",
+          "mandatory": false,
+          "versionRange": "[0.8,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcareputation",
+          "mandatory": false,
+          "versionRange": "[0.2,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcakingdoms",
+          "mandatory": false,
+          "versionRange": "[0.1,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "ultima_kingdoms",
+          "mandatory": false,
+          "versionRange": "[0.1,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcacapitals",
+          "mandatory": false,
+          "versionRange": "[1.3,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "townstead",
+          "mandatory": false,
+          "versionRange": "[0.7.5,0.9)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "mcacrime",
+      "version": "0.8.0",
+      "file": "mcacrime-0.8.0.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,1.21)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mca",
+          "mandatory": true,
+          "versionRange": "[7.6,8)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "geckolib",
+          "mandatory": true,
+          "versionRange": "[4.8.3,5)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcareputation",
+          "mandatory": false,
+          "versionRange": "[0.2,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcaquests",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "townstead",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcacapitals",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcakingdoms",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "BEFORE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "ultima_kingdoms",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "BEFORE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "mcamobcompat",
+      "version": "0.3.0+1.20.1",
+      "file": "mcamobcompat-forge-0.3.0-1.20.1.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,1.21)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mca",
+          "mandatory": true,
+          "versionRange": "[7.6,8)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "guardvillagers",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "swem",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "eanimod",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "dragnlivestock",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "icys_better_horses",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "alexsmobs",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "recruits",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "workers",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "mcaquests",
+      "version": "1.7.1",
+      "file": "mcaquests-1.7.1.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47,48)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,1.20.2)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mca",
+          "mandatory": true,
+          "versionRange": "[7.6,8)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "architectury",
+          "mandatory": false,
+          "versionRange": "[9.2,10)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "ftbquests",
+          "mandatory": false,
+          "versionRange": "[2001.4,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcareputation",
+          "mandatory": false,
+          "versionRange": "[0.2,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "townstead",
+          "mandatory": false,
+          "versionRange": "[0.7.5,0.9)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcakingdoms",
+          "mandatory": false,
+          "versionRange": "[0.1,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "ultima_kingdoms",
+          "mandatory": false,
+          "versionRange": "[0.1,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "journeymap",
+          "mandatory": false,
+          "versionRange": "[1.20.1-6.0.0,)",
+          "ordering": "AFTER",
+          "side": "CLIENT"
+        },
+        {
+          "modId": "xaerominimap",
+          "mandatory": false,
+          "versionRange": "[26.0.0,)",
+          "ordering": "AFTER",
+          "side": "CLIENT"
+        },
+        {
+          "modId": "mcacapitals",
+          "mandatory": false,
+          "versionRange": "[1.3.5,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "map_atlases",
+          "mandatory": false,
+          "versionRange": "*",
+          "ordering": "AFTER",
+          "side": "CLIENT"
+        }
+      ]
+    },
+    {
+      "id": "mcareputation",
+      "version": "0.6.2",
+      "file": "mcareputation-0.6.2.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,1.21)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mca",
+          "mandatory": true,
+          "versionRange": "[7.6,8)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcaquests",
+          "mandatory": false,
+          "versionRange": "[1.0,)",
+          "ordering": "BEFORE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcaconversations",
+          "mandatory": false,
+          "versionRange": "[1.0,)",
+          "ordering": "BEFORE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcacrime",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "BEFORE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mcakingdoms",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "BEFORE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "ultima_kingdoms",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "BEFORE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "townstead",
+          "mandatory": false,
+          "versionRange": "[0.7.5,0.9)",
+          "ordering": "BEFORE",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "id": "townstead",
+      "version": "0.8.0+1.20.1",
+      "file": "townstead-0.8.0-1.20.1.jar",
+      "dependencies": [
+        {
+          "modId": "forge",
+          "mandatory": true,
+          "versionRange": "[47.3,)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "minecraft",
+          "mandatory": true,
+          "versionRange": "[1.20.1,1.21)",
+          "ordering": "NONE",
+          "side": "BOTH"
+        },
+        {
+          "modId": "mca",
+          "mandatory": true,
+          "versionRange": "[1.20.1-SNAPSHOT],[7.7.1-beta.5+1.20.1]",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "configured",
+          "mandatory": false,
+          "versionRange": "[2.2.0,)",
+          "ordering": "NONE",
+          "side": "CLIENT"
+        },
+        {
+          "modId": "travelerstitles",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "NONE",
+          "side": "CLIENT"
+        },
+        {
+          "modId": "butchery",
+          "mandatory": false,
+          "versionRange": "[4.9,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "curios",
+          "mandatory": false,
+          "versionRange": "[0,)",
+          "ordering": "AFTER",
+          "side": "BOTH"
+        },
+        {
+          "modId": "bendylib",
+          "mandatory": false,
+          "versionRange": "[4.0.0,)",
+          "ordering": "NONE",
+          "side": "CLIENT"
+        },
+        {
+          "modId": "playeranimator",
+          "mandatory": false,
+          "versionRange": "[1.0.2-rc1,)",
+          "ordering": "NONE",
+          "side": "CLIENT"
+        },
+        {
+          "modId": "emotecraft",
+          "mandatory": false,
+          "versionRange": "[2.2.7-b.build.50,)",
+          "ordering": "NONE",
+          "side": "CLIENT"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

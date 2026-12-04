@@ -1,0 +1,124 @@
+{
+  "templateId": "tribesofmca:villages/haudenosaunee",
+  "file": "src/main/resources/data/tribesofmca/structures/villages/haudenosaunee.nbt",
+  "sha256": "ada49f10b5cb027b675d8cc26d93b4399838a07bc8f6b1c30aa57de33cf217d0",
+  "culture": "villages",
+  "name": "haudenosaunee",
+  "origin": "legacy_villages_root",
+  "category": "OTHER",
+  "width": 49,
+  "height": 24,
+  "depth": 49,
+  "nonAirBlocks": 14606,
+  "uniqueBlockTypes": 21,
+  "minNonAirY": 0,
+  "maxNonAirY": 12,
+  "topMaterials": "minecraft:cobblestone(9604); minecraft:spruce_planks(1680); minecraft:dark_oak_planks(1653); minecraft:grass_block(924); minecraft:gravel(532); minecraft:stripped_dark_oak_log(64); minecraft:farmland(33); minecraft:wheat(33)",
+  "doorCount": 8,
+  "inferredEntranceSide": "SOUTH(z=D-1)",
+  "doorCoords": [
+    {
+      "x": 10,
+      "y": 5,
+      "z": 17,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 10,
+      "y": 5,
+      "z": 45,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 10,
+      "y": 6,
+      "z": 17,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 10,
+      "y": 6,
+      "z": 45,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 38,
+      "y": 5,
+      "z": 17,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 38,
+      "y": 5,
+      "z": 45,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 38,
+      "y": 6,
+      "z": 17,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 38,
+      "y": 6,
+      "z": 45,
+      "block": "minecraft:oak_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 1,
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "workstations_or_markers": 4,
+    "crops_or_saplings": 2,
+    "bell": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:villages/haudenosaunee.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:villages/haudenosaunee",
+    "dimensions": [
+      49,
+      24,
+      49
+    ],
+    "nonAirCount": 14606,
+    "floorYInferred": 0,
+    "doorCount": 4,
+    "poiCount": 23,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/villages/haudenosaunee_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X24",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

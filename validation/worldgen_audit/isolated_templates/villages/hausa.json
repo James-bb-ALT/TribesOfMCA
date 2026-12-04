@@ -1,0 +1,124 @@
+{
+  "templateId": "tribesofmca:villages/hausa",
+  "file": "src/main/resources/data/tribesofmca/structures/villages/hausa.nbt",
+  "sha256": "db45b170bd149454084ad8e78b89579eb77b309098910f9f11f8ec69070f6e46",
+  "culture": "villages",
+  "name": "hausa",
+  "origin": "legacy_villages_root",
+  "category": "OTHER",
+  "width": 49,
+  "height": 24,
+  "depth": 49,
+  "nonAirBlocks": 13392,
+  "uniqueBlockTypes": 23,
+  "minNonAirY": 0,
+  "maxNonAirY": 10,
+  "topMaterials": "minecraft:mud_bricks(9604); minecraft:grass_block(1156); minecraft:terracotta(1120); minecraft:cut_red_sandstone(576); minecraft:gravel(504); minecraft:smooth_sandstone(169); minecraft:smooth_red_sandstone(64); minecraft:orange_wool(36)",
+  "doorCount": 8,
+  "inferredEntranceSide": "SOUTH(z=D-1)",
+  "doorCoords": [
+    {
+      "x": 9,
+      "y": 5,
+      "z": 14,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 5,
+      "z": 42,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "z": 14,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 6,
+      "z": 42,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 37,
+      "y": 5,
+      "z": 14,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 37,
+      "y": 5,
+      "z": 42,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 37,
+      "y": 6,
+      "z": 14,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 37,
+      "y": 6,
+      "z": 42,
+      "block": "minecraft:oak_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 1,
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "workstations_or_markers": 4,
+    "crops_or_saplings": 2,
+    "bell": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:villages/hausa.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:villages/hausa",
+    "dimensions": [
+      49,
+      24,
+      49
+    ],
+    "nonAirCount": 13392,
+    "floorYInferred": 0,
+    "doorCount": 4,
+    "poiCount": 23,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/villages/hausa_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X24",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/pirates/rev22_cargo_warehouse",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/rev22_cargo_warehouse.nbt",
+  "sha256": "357016fb27ea2568772984fd667be1c671ab4f5a6a240f71b094cfc8d7e5f97d",
+  "culture": "pirates",
+  "name": "rev22_cargo_warehouse",
+  "origin": "hydrogen_rev22_active",
+  "category": "COMMERCIAL_OR_STORAGE",
+  "width": 21,
+  "height": 17,
+  "depth": 15,
+  "nonAirBlocks": 1280,
+  "uniqueBlockTypes": 20,
+  "minNonAirY": 0,
+  "maxNonAirY": 16,
+  "topMaterials": "tribesofmca:colonial_stone_base(309); tribesofmca:clay_roof_tile_stairs(208); tribesofmca:dock_planks(143); minecraft:cobblestone(135); minecraft:oak_planks(135); tribesofmca:white_plaster_wall(128); tribesofmca:clay_roof_eave(60); minecraft:dark_oak_log(56)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 3,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "PirateSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/rev22_cargo_warehouse",
+    "dimensions": [
+      21,
+      17,
+      15
+    ],
+    "nonAirCount": 1280,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 15,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 2, 'sample': [10, 2, 14], 'block': 'minecraft:jigsaw'}]",
+        "count": 1
+      },
+      {
+        "type": "INACCESSIBLE_POI_OR_BED",
+        "severity": "P1_HIGH",
+        "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [3, 3, 7], 'block': 'tribesofmca:wooden_crate'}, {'pos': [12, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [14, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [16, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [17, 3, 6], 'block': 'tribesofmca:cargo_barrel'}]",
+        "count": 12
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_cargo_warehouse_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X10",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

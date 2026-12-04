@@ -1,0 +1,70 @@
+{
+  "templateId": "tribesofmca:modular/hausa/rev18_city_gate",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/rev18_city_gate.nbt",
+  "sha256": "1ed3f35dd8c7b96621333a3b094254b2fa168482315a53ca023447fcf0c93bfe",
+  "culture": "hausa",
+  "name": "rev18_city_gate",
+  "origin": "hydrogen_rev18_active",
+  "category": "DEFENSIVE",
+  "width": 21,
+  "height": 15,
+  "depth": 9,
+  "nonAirBlocks": 668,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 2,
+  "maxNonAirY": 12,
+  "topMaterials": "tribesofmca:adobe_block(227); minecraft:packed_mud(144); tribesofmca:hausa_vertical_frieze(64); tribesofmca:adobe_bricks(48); tribesofmca:adobe_roof_edge(48); minecraft:dirt_path(45); tribesofmca:hausa_horizontal_frieze(22); tribesofmca:hausa_pinnacle(16)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "doors_gates": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "HausaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/rev18_city_gate",
+    "dimensions": [
+      21,
+      15,
+      9
+    ],
+    "nonAirCount": 668,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_city_gate_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X10",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

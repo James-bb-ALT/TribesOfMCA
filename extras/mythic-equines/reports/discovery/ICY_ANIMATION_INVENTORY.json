@@ -1,0 +1,29 @@
+{
+  "horse_body": {
+    "source": "BhHorseModel.setupAnim and related helpers",
+    "format": "procedural Java ModelPart animation",
+    "states": "inspect source for gait, grazing, rider visibility, jump rig; not a GeckoLib animation JSON",
+    "reviewed": true
+  },
+  "stabilizer": {
+    "geometry": "assets/icys-better-horses/geo/st.geo.json",
+    "animation": "assets/icys-better-horses/animations/st.animation.json",
+    "geckolib_bones": [
+      "wingsL",
+      "wingsL2",
+      "brace",
+      "canister right",
+      "canister left"
+    ],
+    "animation_names": [
+      "animation",
+      "wingflap"
+    ],
+    "direct_parenting": "All five stabilizer bones have no parent in geo; this is not the same as the proposed articulated bird wing"
+  },
+  "other_geckolib_animations": [
+    "horse_cart.animation.json",
+    "horse_cart_large.animation.json"
+  ],
+  "runtime_pose_evaluation": "PARTIAL: live gait passes on Arabian and Andalusian; live Icy jump/recovery passes 48 OBB samples on both breeds; live graze/rear passes four breed-pose combinations and 192 OBB samples; production pose retargeting, rider clearance after retargeting and flight-state behavior remain unvalidated"
+}

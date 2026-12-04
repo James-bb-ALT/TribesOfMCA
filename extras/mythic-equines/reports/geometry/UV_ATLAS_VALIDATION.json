@@ -1,0 +1,64 @@
+{
+  "atlas_size": [
+    256,
+    256
+  ],
+  "source_uv_region": [
+    0,
+    0,
+    128,
+    128
+  ],
+  "models": {
+    "unicorn_small": {
+      "geometry_sha256": "3518d64c7b79e9d3e8a281434961d776555d21e7253e7b124f18cfce187b98f9",
+      "atlas": [
+        256,
+        256
+      ],
+      "original_cubes": 21,
+      "added_cubes": 13,
+      "added_uv_overlaps": 0,
+      "errors": [],
+      "preserved_original_uvs_exceeding_128px_height": [
+        {
+          "bone": "back_right_leg",
+          "rect": [
+            39,
+            117,
+            51.0,
+            131.0
+          ]
+        },
+        {
+          "bone": "back_left_leg",
+          "rect": [
+            0,
+            117,
+            12.0,
+            131.0
+          ]
+        }
+      ],
+      "layout_image": "reports/geometry/unicorn_small_uv_layout.png",
+      "status": "PASS",
+      "notes": "Existing original UV coordinates retained. Added cube UVs are boxed into x=128..256 with a one-pixel minimum gutter; visual layout omits source artwork. Any original-source UV overrun is reported separately and is not silently adjusted."
+    },
+    "pegasus_medium": {
+      "geometry_sha256": "31113990bb4d25cddd487d83aa03c6a6e717ac8157cce86d43b37f08a0d2c2fa",
+      "atlas": [
+        256,
+        256
+      ],
+      "original_cubes": 23,
+      "added_cubes": 146,
+      "added_uv_overlaps": 0,
+      "errors": [],
+      "preserved_original_uvs_exceeding_128px_height": [],
+      "layout_image": "reports/geometry/pegasus_medium_uv_layout.png",
+      "status": "PASS",
+      "notes": "Existing original UV coordinates retained. Added cube UVs are boxed into x=128..256 with a one-pixel minimum gutter; visual layout omits source artwork. Any original-source UV overrun is reported separately and is not silently adjusted."
+    }
+  },
+  "status": "PASS"
+}

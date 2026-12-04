@@ -1,0 +1,1041 @@
+{
+  "status": "PASS_SYNCHRONIZED_RENDER_TIME_OBB_AUDIT",
+  "run": "candidate4_5",
+  "method": "Forge RenderPlayerEvent.Post captures actual posed player ModelPart cuboids; wing layer transforms exported GeoModel ModelParts in its live horse renderer stack; OBB SAT uses each rendered cube's transformed corners.",
+  "engine": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "icy_better_horses": "2.1.8",
+    "java": "17"
+  },
+  "geometry": {
+    "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\validation\\pegasus_inner_feathers_outward_4_5.geo.json",
+    "sha256": "8ba1251a541ed75a51a6f7e300d9b5a11725dd35ab94a972b3ff390343f253ef"
+  },
+  "audit": {
+    "expected_samples": 32,
+    "actual_samples": 32,
+    "poses": [
+      "folded",
+      "glide",
+      "half_open",
+      "upstroke",
+      "downstroke",
+      "fully_open",
+      "upstroke_sweep_a",
+      "upstroke_sweep_b"
+    ],
+    "views_per_pose": 4,
+    "rider_cuboids_per_sample": [
+      12
+    ],
+    "wing_cuboids_per_sample": [
+      146
+    ],
+    "rider_sample_age_ticks": [
+      0
+    ],
+    "pair_hits_are": "count of wing-cube/player-cube OBB pairs that intersect, not unique surfaces or severity; duplicate base/outer clothing layers are included",
+    "poses_summary": {
+      "folded": {
+        "samples": 4,
+        "min_pair_hits": 4,
+        "median_pair_hits": 4,
+        "max_pair_hits": 4,
+        "pair_hits_by_view": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "glide": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "half_open": {
+        "samples": 4,
+        "min_pair_hits": 24,
+        "median_pair_hits": 26,
+        "max_pair_hits": 26,
+        "pair_hits_by_view": [
+          24,
+          26,
+          26,
+          26
+        ]
+      },
+      "upstroke": {
+        "samples": 4,
+        "min_pair_hits": 76,
+        "median_pair_hits": 78,
+        "max_pair_hits": 78,
+        "pair_hits_by_view": [
+          76,
+          78,
+          78,
+          78
+        ]
+      },
+      "downstroke": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fully_open": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "upstroke_sweep_a": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "upstroke_sweep_b": {
+        "samples": 4,
+        "min_pair_hits": 78,
+        "median_pair_hits": 78,
+        "max_pair_hits": 78,
+        "pair_hits_by_view": [
+          78,
+          78,
+          78,
+          78
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Player cuboids include overlapping base and clothing overlay layers, so pair_hits are conservative and can count the same visible region more than once.",
+    "This audit measures rider body mesh only; rider equipment and horse equipment are not part of the player mesh comparison.",
+    "SAT proves cuboid volume overlap for captured static poses; it does not judge whether a contact is visually acceptable or test interpolation between these samples."
+  ],
+  "captures": [
+    {
+      "capture_tick": 820,
+      "pose": "folded",
+      "horse_id": 229,
+      "game_time": 24874,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 4,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_sleeve//0"
+      ],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_folded_rear_tick_820.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "19768c10a7d31ea365027fdc473180a9bf7852251f3eadd6253af2ff8362a520"
+    },
+    {
+      "capture_tick": 828,
+      "pose": "folded",
+      "horse_id": 229,
+      "game_time": 24882,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 4,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_sleeve//0"
+      ],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_folded_left_tick_828.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "d3589c63677637ed188e29d74313753d7b1fa5618324bcaf64b1c41d8df698a3"
+    },
+    {
+      "capture_tick": 836,
+      "pose": "folded",
+      "horse_id": 229,
+      "game_time": 24890,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 4,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_sleeve//0"
+      ],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_folded_elevated_tick_836.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "b651f99d573298142e94cd6bc2b590539c0feff6049b15282ad778e7e907f3b9"
+    },
+    {
+      "capture_tick": 844,
+      "pose": "folded",
+      "horse_id": 229,
+      "game_time": 24898,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 4,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_sleeve//0"
+      ],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_folded_right_tick_844.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "9554e1be9f5ef77e3a5f0a8eb3dc786971725d9d411cdd0dc79e271f0d6df66e"
+    },
+    {
+      "capture_tick": 870,
+      "pose": "glide",
+      "horse_id": 229,
+      "game_time": 24924,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_glide_rear_tick_870.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "e0d1f515d82dbf32c28eeabed1820e57a15624e6127aad976a0b8807eefbc996"
+    },
+    {
+      "capture_tick": 878,
+      "pose": "glide",
+      "horse_id": 229,
+      "game_time": 24932,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_glide_left_tick_878.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "3164220ec40842260e89aed029e4cd45566a841f206b0b19f60af05b7492128e"
+    },
+    {
+      "capture_tick": 886,
+      "pose": "glide",
+      "horse_id": 229,
+      "game_time": 24940,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_glide_elevated_tick_886.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "b0a8a3613910990bb189ce7796abf8874fe2d88bd5f574d16e99f1799c85476e"
+    },
+    {
+      "capture_tick": 894,
+      "pose": "glide",
+      "horse_id": 229,
+      "game_time": 24948,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_glide_right_tick_894.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "07ace8d219f64692ea5560271eee2213f3c3b826284a4b6877164b9c70e92ae1"
+    },
+    {
+      "capture_tick": 920,
+      "pose": "half_open",
+      "horse_id": 229,
+      "game_time": 24974,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 24,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/0 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/1 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/1 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/1 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/1 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/2 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/2 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_elbow/wing_r_secondary_05/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_elbow/wing_r_secondary_05/0 <> rider.right_sleeve//0"
+      ],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_half_open_rear_tick_920.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "dd6e22570b913348532819c9a7e73ffe2265e2d904903060bff15411d8fd6741"
+    },
+    {
+      "capture_tick": 928,
+      "pose": "half_open",
+      "horse_id": 229,
+      "game_time": 24982,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 26,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/0 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/1 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/1 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/1 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/1 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/2 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/2 <> rider.right_sleeve//0"
+      ],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_half_open_left_tick_928.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "fc8b64a13d615f0877c0a9cc1405c4609526e7d5f6fc857e029e0f106eb922d7"
+    },
+    {
+      "capture_tick": 936,
+      "pose": "half_open",
+      "horse_id": 229,
+      "game_time": 24990,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 26,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/0 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/1 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/1 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/1 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/1 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/2 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/2 <> rider.right_sleeve//0"
+      ],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_half_open_elevated_tick_936.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "a47feb6d8f16a015c04aeeb704964cef52fad88831d1691598bd454751039c56"
+    },
+    {
+      "capture_tick": 944,
+      "pose": "half_open",
+      "horse_id": 229,
+      "game_time": 24998,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 26,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/0 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/1 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_02/1 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/0 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/1 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/1 <> rider.right_sleeve//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/2 <> rider.right_arm//0",
+        "wing_r//wing_r_shoulder/wing_r_secondary_01/2 <> rider.right_sleeve//0"
+      ],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_half_open_right_tick_944.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "20465718657fe533d6b87f6217ab601652dc882b622172a79447c88fb28424a1"
+    },
+    {
+      "capture_tick": 970,
+      "pose": "upstroke",
+      "horse_id": 229,
+      "game_time": 25024,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 76,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_pants//0"
+      ],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_rear_tick_970.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "2178a3cbe83267df346a6751f631fc0b6d86d1340efdca1ee464a5da889e5357"
+    },
+    {
+      "capture_tick": 978,
+      "pose": "upstroke",
+      "horse_id": 229,
+      "game_time": 25032,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 78,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_pants//0"
+      ],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_left_tick_978.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "21873993d96633b105f383809ad13d7b564e9adef4bb5a264792df9006f41431"
+    },
+    {
+      "capture_tick": 986,
+      "pose": "upstroke",
+      "horse_id": 229,
+      "game_time": 25040,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 78,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_pants//0"
+      ],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_elevated_tick_986.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "df6e8eda47ebf4dc7a5b7e80e8c749f5cc4c77081bd6773c177f8db17475c6b8"
+    },
+    {
+      "capture_tick": 994,
+      "pose": "upstroke",
+      "horse_id": 229,
+      "game_time": 25048,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 78,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_pants//0"
+      ],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_right_tick_994.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "fcb55ebca657ad25058d390e21e48de5eb526b2e1bd5c6ea8da9917ce61d2d7f"
+    },
+    {
+      "capture_tick": 1020,
+      "pose": "downstroke",
+      "horse_id": 229,
+      "game_time": 25074,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_downstroke_rear_tick_1020.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "d6bae3da0123ddd6a0ff47da85ba3c40194550e41a714ab7b1246c9a863efe9b"
+    },
+    {
+      "capture_tick": 1028,
+      "pose": "downstroke",
+      "horse_id": 229,
+      "game_time": 25082,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_downstroke_left_tick_1028.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "522162d28b4fb3f22e4fef8a9470c75a5ca6cfa323528a86c34dcc5e2cfc9a47"
+    },
+    {
+      "capture_tick": 1036,
+      "pose": "downstroke",
+      "horse_id": 229,
+      "game_time": 25090,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_downstroke_elevated_tick_1036.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "b7ced032a53596033b9f7ae432c8f661fc325e9a78ff5c390ec4534b54b85ad8"
+    },
+    {
+      "capture_tick": 1044,
+      "pose": "downstroke",
+      "horse_id": 229,
+      "game_time": 25098,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_downstroke_right_tick_1044.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "6dd0adb91e45c35370dd07aa91451a37b473a5b404c67e6b34a630f4fd368f63"
+    },
+    {
+      "capture_tick": 1070,
+      "pose": "fully_open",
+      "horse_id": 229,
+      "game_time": 25124,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_fully_open_rear_tick_1070.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "21a06ad065ae7984d6e4920bd31ac60d4ca1cf832a348c544bc0e6e96fa774af"
+    },
+    {
+      "capture_tick": 1078,
+      "pose": "fully_open",
+      "horse_id": 229,
+      "game_time": 25132,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_fully_open_left_tick_1078.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "d6db584b0867e036379c755dcbe5e0f076e7f84af43ce7023aee7d325ed76e38"
+    },
+    {
+      "capture_tick": 1086,
+      "pose": "fully_open",
+      "horse_id": 229,
+      "game_time": 25140,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_fully_open_elevated_tick_1086.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "fd53a3ff6393fd1f1684da1b78a36c11179633af06ba39db947448705a6e93f1"
+    },
+    {
+      "capture_tick": 1094,
+      "pose": "fully_open",
+      "horse_id": 229,
+      "game_time": 25148,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_fully_open_right_tick_1094.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "b912f5c300792374c3f731081079dec2be92d2da812e1e6a33c42e19e2e93c2e"
+    },
+    {
+      "capture_tick": 1120,
+      "pose": "upstroke_sweep_a",
+      "horse_id": 229,
+      "game_time": 25174,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_sweep_a_rear_tick_1120.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "c4ece8c1103c6960cbaaa09fff65b8e18cb2f2409f6428602bc25a898922cc39"
+    },
+    {
+      "capture_tick": 1128,
+      "pose": "upstroke_sweep_a",
+      "horse_id": 229,
+      "game_time": 25182,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_sweep_a_left_tick_1128.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "37acdd34ce21c5db8b7495604546e83e72118b54e954e47028190431b6bb5be2"
+    },
+    {
+      "capture_tick": 1136,
+      "pose": "upstroke_sweep_a",
+      "horse_id": 229,
+      "game_time": 25190,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_sweep_a_elevated_tick_1136.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "df33fae4c67b0d8db318c8f461ce58b2d439747b6967c77ee729e6d22c875313"
+    },
+    {
+      "capture_tick": 1144,
+      "pose": "upstroke_sweep_a",
+      "horse_id": 229,
+      "game_time": 25198,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_sweep_a_right_tick_1144.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "3a66b1d74dbf1b45d3dfdcdae9f7822112ea30100d916fab94b1b4f95bb5945c"
+    },
+    {
+      "capture_tick": 1170,
+      "pose": "upstroke_sweep_b",
+      "horse_id": 229,
+      "game_time": 25224,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 78,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_pants//0"
+      ],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_sweep_b_rear_tick_1170.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "717a4976080e0efb3097c798f30fedd239c643da77929129c8316546e11d5cbd"
+    },
+    {
+      "capture_tick": 1178,
+      "pose": "upstroke_sweep_b",
+      "horse_id": 229,
+      "game_time": 25232,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 78,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_pants//0"
+      ],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_sweep_b_left_tick_1178.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "18441791119d89af554594de9a45dff48146ea486b49404f1aff78fa38f7b1b6"
+    },
+    {
+      "capture_tick": 1186,
+      "pose": "upstroke_sweep_b",
+      "horse_id": 229,
+      "game_time": 25240,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 78,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_pants//0"
+      ],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_sweep_b_elevated_tick_1186.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "fa7c6491d0245f375f775108572fee3c59c7e15ea6f1f0a4922991068e105522"
+    },
+    {
+      "capture_tick": 1194,
+      "pose": "upstroke_sweep_b",
+      "horse_id": 229,
+      "game_time": 25248,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "wing_cuboids": 146,
+      "pair_hits": 78,
+      "reported_pairs_first_24": [
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_01/2 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_04/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_03/1 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_secondary_02/1 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_arm//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_sleeve//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/0 <> rider.left_pants//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_leg//0",
+        "wing_l//wing_l_shoulder/wing_l_elbow/wing_l_secondary_05/1 <> rider.left_pants//0"
+      ],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate4_5\\mythic_equines_harness_clearance_upstroke_sweep_b_right_tick_1194.png",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "dedf3a7905e4d7d2905f0ed9624961c37f692d5782b3ba1970588c8c22446940"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "templateId": "tribesofmca:modular/hausa/rev18_suq_market",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/rev18_suq_market.nbt",
+  "sha256": "9b425918f5d64fc2d4f1bd321c2e81abe7399abf0c8cc0f38cd9bbcddb0e1f8b",
+  "culture": "hausa",
+  "name": "rev18_suq_market",
+  "origin": "hydrogen_rev18_active",
+  "category": "COMMERCIAL_OR_STORAGE",
+  "width": 15,
+  "height": 10,
+  "depth": 13,
+  "nonAirBlocks": 399,
+  "uniqueBlockTypes": 19,
+  "minNonAirY": 2,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:packed_mud(156); tribesofmca:adobe_block(73); minecraft:dirt_path(39); tribesofmca:adobe_roof_edge(30); tribesofmca:adobe_bricks(22); tribesofmca:hausa_horizontal_frieze(22); tribesofmca:hausa_vertical_frieze(16); tribesofmca:hausa_pinnacle(10)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 3,
+    "workstations_or_markers": 2
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "HausaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/rev18_suq_market",
+    "dimensions": [
+      15,
+      10,
+      13
+    ],
+    "nonAirCount": 399,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 13,
+    "componentCount": 2,
+    "lowHeadroomCells": 4,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 5, 'sample': [7, 5, 5], 'block': 'tribesofmca:hanging_fabric'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_suq_market_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

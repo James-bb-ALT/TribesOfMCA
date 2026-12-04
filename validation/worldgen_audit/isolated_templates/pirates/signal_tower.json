@@ -1,0 +1,77 @@
+{
+  "templateId": "tribesofmca:modular/pirates/signal_tower",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/signal_tower.nbt",
+  "sha256": "92031a748886ee67a76e690a323ee4f3d0e41bb8eedfb2ea2551679c9a5d9f4d",
+  "culture": "pirates",
+  "name": "signal_tower",
+  "origin": "base_or_legacy_modular",
+  "category": "DEFENSIVE",
+  "width": 19,
+  "height": 24,
+  "depth": 29,
+  "nonAirBlocks": 2373,
+  "uniqueBlockTypes": 9,
+  "minNonAirY": 0,
+  "maxNonAirY": 23,
+  "topMaterials": "minecraft:cobblestone(1102); minecraft:spruce_planks(1083); minecraft:spruce_log(77); minecraft:spruce_fence(66); minecraft:oak_planks(30); minecraft:ladder(11); minecraft:lantern(2); minecraft:jigsaw(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/signal_tower_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/signal_tower",
+    "dimensions": [
+      19,
+      24,
+      29
+    ],
+    "nonAirCount": 2373,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "1 disconnected component(s): [{'size': 286, 'minY': 16, 'sample': [3, 16, 8], 'block': 'minecraft:spruce_planks'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/signal_tower_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

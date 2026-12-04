@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/guarani/rev16_raised_granary",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/rev16_raised_granary.nbt",
+  "sha256": "0f8a24d3a4bd212a74755ab3da8b8db2f2b82a03a899bb13d3ef75ec0d3a6a60",
+  "culture": "guarani",
+  "name": "rev16_raised_granary",
+  "origin": "hydrogen_rev16_active",
+  "category": "STILT_OR_GRANARY",
+  "width": 9,
+  "height": 16,
+  "depth": 13,
+  "nonAirBlocks": 226,
+  "uniqueBlockTypes": 12,
+  "minNonAirY": 2,
+  "maxNonAirY": 15,
+  "topMaterials": "tribesofmca:woven_panel(52); tribesofmca:thatch_stairs(49); minecraft:jungle_planks(33); tribesofmca:round_log(25); tribesofmca:thatch_eave(24); tribesofmca:bound_log(15); minecraft:jungle_stairs(12); minecraft:dirt_path(9)",
+  "doorCount": 2,
+  "inferredEntranceSide": "WEST(x=0)",
+  "doorCoords": [
+    {
+      "x": 4,
+      "y": 7,
+      "z": 6,
+      "block": "minecraft:bamboo_door"
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": 6,
+      "block": "minecraft:bamboo_door"
+    }
+  ],
+  "poiCounts": {
+    "doors_gates": 1,
+    "jigsaw": 1,
+    "storage": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "GuaraniSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/rev16_raised_granary",
+    "dimensions": [
+      9,
+      16,
+      13
+    ],
+    "nonAirCount": 226,
+    "floorYInferred": 3,
+    "doorCount": 1,
+    "poiCount": 2,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_raised_granary_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X4",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,249 @@
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "Windows_NT" == "Windows_NT" setlocal
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DIRNAME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\" == "" set DIRNAME=. 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_BASE_NAME=gradlew 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>for %i in ("C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\") do set APP_HOME=%~fi 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_HOME=C:\Users\victo\.jdks\temurin-17 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_EXE=C:\Users\victo\.jdks\temurin-17/bin/java.exe 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if exist "C:\Users\victo\.jdks\temurin-17/bin/java.exe" goto execute 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set CLASSPATH=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>"C:\Users\victo\.jdks\temurin-17/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain --no-daemon -I C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\qa.init.gradle runClient 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp UP-TO-DATE
+> Task :downloadMCMeta UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :extractNatives UP-TO-DATE
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunClient
+> Task :prepareRunClientCompile UP-TO-DATE
+
+> Task :runClient
+2026-11-24 14:55:13,933 main WARN Advanced terminal features are not available in this environment
+[14:55:14] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 5, --assetsDir, C:\Users\victo\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.3.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
+[14:55:14] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[14:55:14] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[14:55:14] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[14:55:15] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[14:55:15] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/victo/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[14:55:15] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: NVIDIA GeForce RTX 3080/PCIe/SSE2 GL version 4.6.0 NVIDIA 616.92, NVIDIA Corporation
+[14:55:15] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.0\d7ebc62120f202109e300e084ca1a31a7b946a62\javafmllanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[14:55:15] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.0\1bf3e845ea0ce750096da8c71c8364b188ab74d4\lowcodelanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[14:55:15] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.0\6093682e943ddccbabf70539319d7f2fe64db2e7\mclanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[14:55:15] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.0\3b6be96aba3e323f3c918e8ef6a96312d82d76ad\fmlcore-1.20.1-47.3.0.jar is missing mods.toml file
+[14:55:16] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 5 dependencies adding them to mods collection
+[14:55:19] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[14:55:19] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\victo\.gradle\caches\forge_gradle\assets, --assetIndex, 5]
+[14:55:20] [main/INFO] [mixin/]: Remapping refMap forge-mca.refmap.json using C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\build\createSrgToMcp\output.srg
+[14:55:22] [main/WARN] [mixin/]: Error loading class: toughasnails/init/ModTags$Items (java.lang.ClassNotFoundException: toughasnails.init.ModTags$Items)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/ExtendedCreature (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.ExtendedCreature)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/player/vampire/VampirePlayer (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.player.vampire.VampirePlayer)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/blockentity/TotemBlockEntity (java.lang.ClassNotFoundException: de.teamlapen.vampirism.blockentity.TotemBlockEntity)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/util/VampirismEventFactory (java.lang.ClassNotFoundException: de.teamlapen.vampirism.util.VampirismEventFactory)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/factions/FactionRegistry (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.factions.FactionRegistry)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/items/StakeItem (java.lang.ClassNotFoundException: de.teamlapen.vampirism.items.StakeItem)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/items/CrossbowArrowItem (java.lang.ClassNotFoundException: de.teamlapen.vampirism.items.CrossbowArrowItem)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/factions/FactionPredicate (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.factions.FactionPredicate)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: dev/otectus/mcacrime/detect/CrimeGate (java.lang.ClassNotFoundException: dev.otectus.mcacrime.detect.CrimeGate)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: toughasnails/thirst/ThirstHandler (java.lang.ClassNotFoundException: toughasnails.thirst.ThirstHandler)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/container/CookingPotResultSlot (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.container.CookingPotResultSlot)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/CookingPotBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.CookingPotBlockEntity)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/SkilletBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.SkilletBlockEntity)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/tiviacz/pizzadelight/container/slots/PizzaStationResultSlot (java.lang.ClassNotFoundException: com.tiviacz.pizzadelight.container.slots.PizzaStationResultSlot)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/StoveBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.StoveBlock)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/AbstractStoveBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.AbstractStoveBlock)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: top/theillusivec4/curios/common/data/CuriosEntityManager (java.lang.ClassNotFoundException: top.theillusivec4.curios.common.data.CuriosEntityManager)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/QueryProcDayProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.QueryProcDayProcedure)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/QueryProcDayFullProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.QueryProcDayFullProcedure)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/server/world/data/RoomWorkflow (java.lang.ClassNotFoundException: forge.net.conczin.mca.server.world.data.RoomWorkflow)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/entity/ai/brain/tasks/SeekIndoorShelterTask (java.lang.ClassNotFoundException: forge.net.conczin.mca.entity.ai.brain.tasks.SeekIndoorShelterTask)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/server/world/data/RoomWorkflow (java.lang.ClassNotFoundException: forge.net.conczin.mca.server.world.data.RoomWorkflow)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/common/capability/temperature/AbstractTempCap (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.common.capability.temperature.AbstractTempCap)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/util/world/WorldHelper (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.util.world.WorldHelper)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/common/blockentity/HearthBlockEntity (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.common.blockentity.HearthBlockEntity)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/api/temperature/modifier/WaterTempModifier (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.api.temperature.modifier.WaterTempModifier)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/common/temperature/BlockModifier (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.common.temperature.BlockModifier)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/util/internal/TemperatureUtilInternal (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.util.internal.TemperatureUtilInternal)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/common/integration/sereneseasons/SereneSeasonsModifier (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.common.integration.sereneseasons.SereneSeasonsModifier)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/util/WorldUtil (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.util.WorldUtil)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: toughasnails/temperature/TemperatureHelperImpl (java.lang.ClassNotFoundException: toughasnails.temperature.TemperatureHelperImpl)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: toughasnails/temperature/TemperatureHelperImpl (java.lang.ClassNotFoundException: toughasnails.temperature.TemperatureHelperImpl)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: toughasnails/client/handler/TooltipHandler (java.lang.ClassNotFoundException: toughasnails.client.handler.TooltipHandler)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: wb/stardewhud/hud/components/TimeDisplayComponent (java.lang.ClassNotFoundException: wb.stardewhud.hud.components.TimeDisplayComponent)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: wb/stardewhud/hud/components/SeasonComponent (java.lang.ClassNotFoundException: wb.stardewhud.hud.components.SeasonComponent)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: snownee/jade/util/ModIdentification (java.lang.ClassNotFoundException: snownee.jade.util.ModIdentification)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/mrbysco/justenoughprofessions/RenderHelper (java.lang.ClassNotFoundException: com.mrbysco.justenoughprofessions.RenderHelper)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/mrbysco/justenoughprofessions/VillagerCache (java.lang.ClassNotFoundException: com.mrbysco.justenoughprofessions.VillagerCache)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/yungnickyoung/minecraft/travelerstitles/render/TitleRenderer (java.lang.ClassNotFoundException: com.yungnickyoung.minecraft.travelerstitles.render.TitleRenderer)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/ReturnVanillaTimeProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.ReturnVanillaTimeProcedure)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: top/theillusivec4/curios/client/render/CuriosLayer (java.lang.ClassNotFoundException: top.theillusivec4.curios.client.render.CuriosLayer)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/mrcrayfish/backpacked/client/renderer/entity/layers/BackpackLayer (java.lang.ClassNotFoundException: com.mrcrayfish.backpacked.client.renderer.entity.layers.BackpackLayer)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: com/evandev/reliable_backpacks/client/rendering/BackpackLayer (java.lang.ClassNotFoundException: com.evandev.reliable_backpacks.client.rendering.BackpackLayer)
+[14:55:22] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/client/renderer/entity/layers/VampirePlayerHeadLayer (java.lang.ClassNotFoundException: de.teamlapen.vampirism.client.renderer.entity.layers.VampirePlayerHeadLayer)
+[14:55:22] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[14:55:24] [pool-4-thread-1/FATAL] [mixin/]: Mixin apply failed townstead.mixins.json:accessor.ItemEntityOwnerAccessor -> net.minecraft.world.entity.item.ItemEntity: org.spongepowered.asm.mixin.gen.throwables.InvalidAccessorException No candidates were found matching f_265881_:Ljava/util/UUID; in net/minecraft/world/entity/item/ItemEntity for townstead.mixins.json:accessor.ItemEntityOwnerAccessor->@Accessor[FIELD_GETTER]::townstead$pickupOwner()Ljava/util/UUID; [INJECT Applicator Phase -> townstead.mixins.json:accessor.ItemEntityOwnerAccessor -> Apply Accessors ->  -> Locate -> townstead.mixins.json:accessor.ItemEntityOwnerAccessor->@Accessor[FIELD_GETTER]::townstead$pickupOwner()Ljava/util/UUID;]
+org.spongepowered.asm.mixin.gen.throwables.InvalidAccessorException: No candidates were found matching f_265881_:Ljava/util/UUID; in net/minecraft/world/entity/item/ItemEntity for townstead.mixins.json:accessor.ItemEntityOwnerAccessor->@Accessor[FIELD_GETTER]::townstead$pickupOwner()Ljava/util/UUID; [INJECT Applicator Phase -> townstead.mixins.json:accessor.ItemEntityOwnerAccessor -> Apply Accessors ->  -> Locate -> townstead.mixins.json:accessor.ItemEntityOwnerAccessor->@Accessor[FIELD_GETTER]::townstead$pickupOwner()Ljava/util/UUID;]
+	at org.spongepowered.asm.mixin.gen.AccessorInfo.findTarget(AccessorInfo.java:518) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.gen.AccessorInfo.findTargetField(AccessorInfo.java:501) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.gen.AccessorInfo.locate(AccessorInfo.java:475) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinTargetContext.generateAccessors(MixinTargetContext.java:1389) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyAccessors(MixinApplicatorStandard.java:1060) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyMixin(MixinApplicatorStandard.java:398) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:325) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.apply(TargetClassContext.java:383) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.applyMixins(TargetClassContext.java:365) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:363) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClass(MixinTransformer.java:250) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.service.modlauncher.MixinTransformationHandler.processClass(MixinTransformationHandler.java:131) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.launch.MixinLaunchPluginLegacy.processClass(MixinLaunchPluginLegacy.java:131) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at cpw.mods.modlauncher.serviceapi.ILaunchPluginService.processClassWithFlags(ILaunchPluginService.java:156) ~[modlauncher-10.0.9.jar:10.0.9+10.0.9+main.dcd20f30] {}
+	at cpw.mods.modlauncher.LaunchPluginHandler.offerClassNodeToPlugins(LaunchPluginHandler.java:88) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.ClassTransformer.transform(ClassTransformer.java:120) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.TransformingClassLoader.maybeTransformClassBytes(TransformingClassLoader.java:50) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.readerToClass(ModuleClassLoader.java:113) ~[securejarhandler-2.1.10.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.lambda$findClass$15(ModuleClassLoader.java:219) ~[securejarhandler-2.1.10.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.loadFromModule(ModuleClassLoader.java:229) ~[securejarhandler-2.1.10.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.findClass(ModuleClassLoader.java:219) ~[securejarhandler-2.1.10.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.loadClass(ModuleClassLoader.java:135) ~[securejarhandler-2.1.10.jar:?] {}
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:525) ~[?:?] {}
+	at net.minecraftforge.registries.GameData.init(GameData.java:107) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar%23190%23197!/:?] {re:classloading}
+	at net.minecraftforge.registries.GameData.<clinit>(GameData.java:93) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar%23190%23197!/:?] {re:classloading}
+	at net.minecraft.core.registries.BuiltInRegistries.forge(BuiltInRegistries.java:429) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar%23191!/:?] {re:classloading,re:mixin}
+	at net.minecraft.core.registries.BuiltInRegistries.forge(BuiltInRegistries.java:409) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar%23191!/:?] {re:classloading,re:mixin}
+	at net.minecraft.core.registries.BuiltInRegistries.<clinit>(BuiltInRegistries.java:121) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar%23191!/:?] {re:classloading,re:mixin}
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:43) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar%23191!/:?] {re:classloading}
+	at net.minecraft.client.main.Main.lambda$main$0(Main.java:151) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar%23191!/:?] {re:classloading,pl:runtimedistcleaner:A}
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?] {}
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Exception in thread "main" java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:32)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.Launcher.run(Launcher.java:108)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.Launcher.main(Launcher.java:78)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23)
+	at cpw.mods.bootstraplauncher@1.1.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141)
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111)
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99)
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.targets.ForgeClientUserdevLaunchHandler.devService(ForgeClientUserdevLaunchHandler.java:19)
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.targets.CommonDevLaunchHandler.lambda$makeService$7(CommonDevLaunchHandler.java:135)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30)
+	... 7 more
+Caused by: java.lang.RuntimeException: org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.BackgroundWaiter.runAndTick(BackgroundWaiter.java:32)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.client.main.Main.main(Main.java:151)
+	... 16 more
+Caused by: org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:392)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClass(MixinTransformer.java:250)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.service.modlauncher.MixinTransformationHandler.processClass(MixinTransformationHandler.java:131)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.launch.MixinLaunchPluginLegacy.processClass(MixinLaunchPluginLegacy.java:131)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.serviceapi.ILaunchPluginService.processClassWithFlags(ILaunchPluginService.java:156)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchPluginHandler.offerClassNodeToPlugins(LaunchPluginHandler.java:88)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.ClassTransformer.transform(ClassTransformer.java:120)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.TransformingClassLoader.maybeTransformClassBytes(TransformingClassLoader.java:50)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.readerToClass(ModuleClassLoader.java:113)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.lambda$findClass$15(ModuleClassLoader.java:219)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.loadFromModule(ModuleClassLoader.java:229)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.findClass(ModuleClassLoader.java:219)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.loadClass(ModuleClassLoader.java:135)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at TRANSFORMER/forge@47.3.0/net.minecraftforge.registries.GameData.init(GameData.java:107)
+	at TRANSFORMER/forge@47.3.0/net.minecraftforge.registries.GameData.<clinit>(GameData.java:93)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.core.registries.BuiltInRegistries.forge(BuiltInRegistries.java:429)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.core.registries.BuiltInRegistries.forge(BuiltInRegistries.java:409)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.core.registries.BuiltInRegistries.<clinit>(BuiltInRegistries.java:121)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:43)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.client.main.Main.lambda$main$0(Main.java:151)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [townstead.mixins.json:accessor.ItemEntityOwnerAccessor] from phase [DEFAULT] in config [townstead.mixins.json] FAILED during APPLY
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.handleMixinError(MixinProcessor.java:636)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.handleMixinApplyError(MixinProcessor.java:588)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:379)
+	... 25 more
+Caused by: org.spongepowered.asm.mixin.gen.throwables.InvalidAccessorException: No candidates were found matching f_265881_:Ljava/util/UUID; in net/minecraft/world/entity/item/ItemEntity for townstead.mixins.json:accessor.ItemEntityOwnerAccessor->@Accessor[FIELD_GETTER]::townstead$pickupOwner()Ljava/util/UUID; [INJECT Applicator Phase -> townstead.mixins.json:accessor.ItemEntityOwnerAccessor -> Apply Accessors ->  -> Locate -> townstead.mixins.json:accessor.ItemEntityOwnerAccessor->@Accessor[FIELD_GETTER]::townstead$pickupOwner()Ljava/util/UUID;]
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.gen.AccessorInfo.findTarget(AccessorInfo.java:518)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.gen.AccessorInfo.findTargetField(AccessorInfo.java:501)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.gen.AccessorInfo.locate(AccessorInfo.java:475)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinTargetContext.generateAccessors(MixinTargetContext.java:1389)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyAccessors(MixinApplicatorStandard.java:1060)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyMixin(MixinApplicatorStandard.java:398)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:325)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.TargetClassContext.apply(TargetClassContext.java:383)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.TargetClassContext.applyMixins(TargetClassContext.java:365)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:363)
+	... 25 more
+
+> Task :runClient FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':runClient'.
+> Process 'command 'C:\Users\victo\.jdks\temurin-17\bin\java.exe'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 29s
+10 actionable tasks: 3 executed, 7 up-to-date
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if 1 EQU 0 goto mainEnd 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>rem Set variable GRADLE_EXIT_CONSOLE if you need the _script_ return code instead of 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>rem the _cmd.exe /c_ return code! 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set EXIT_CODE=1 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if 1 EQU 0 set EXIT_CODE=1 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if not "" == "" exit 1 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>exit /b 1 

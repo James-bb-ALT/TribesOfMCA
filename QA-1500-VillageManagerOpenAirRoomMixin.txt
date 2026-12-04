@@ -1,0 +1,148 @@
+Compiled from "VillageManagerOpenAirRoomMixin.java"
+public abstract class com.aetherianartificer.townstead.mixin.VillageManagerOpenAirRoomMixin {
+  public com.aetherianartificer.townstead.mixin.VillageManagerOpenAirRoomMixin();
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private void townstead$skipOpenAirRescan(net.minecraft.core.BlockPos, boolean, boolean, java.lang.String, org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<forge.net.conczin.mca.server.world.data.Building$validationResult>);
+    Code:
+       0: iload_2
+       1: ifeq          12
+       4: iload_3
+       5: ifne          12
+       8: aload_1
+       9: ifnonnull     13
+      12: return
+      13: aload_0
+      14: checkcast     #35                 // class com/aetherianartificer/townstead/mixin/accessor/VillageManagerAccessor
+      17: invokeinterface #39,  1           // InterfaceMethod com/aetherianartificer/townstead/mixin/accessor/VillageManagerAccessor.townstead$world:()Lnet/minecraft/server/level/ServerLevel;
+      22: astore        6
+      24: aload_0
+      25: checkcast     #41                 // class forge/net/conczin/mca/server/world/data/VillageManager
+      28: aload_1
+      29: bipush        64
+      31: invokevirtual #45                 // Method forge/net/conczin/mca/server/world/data/VillageManager.findNearestVillage:(Lnet/minecraft/core/BlockPos;I)Ljava/util/Optional;
+      34: aconst_null
+      35: invokevirtual #51                 // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      38: checkcast     #53                 // class forge/net/conczin/mca/server/world/data/Village
+      41: astore        7
+      43: aload         6
+      45: ifnull        53
+      48: aload         7
+      50: ifnonnull     54
+      53: return
+      54: aload         7
+      56: invokestatic  #61                 // Method com/aetherianartificer/townstead/compat/mca/McaBuildings.all:(Lforge/net/conczin/mca/server/world/data/Village;)Ljava/util/Collection;
+      59: invokeinterface #67,  1           // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      64: astore        8
+      66: aload         8
+      68: invokeinterface #73,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      73: ifeq          124
+      76: aload         8
+      78: invokeinterface #77,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      83: checkcast     #12                 // class forge/net/conczin/mca/server/world/data/Building
+      86: astore        9
+      88: aload_1
+      89: aload         9
+      91: invokevirtual #81                 // Method forge/net/conczin/mca/server/world/data/Building.getCenter:()Lnet/minecraft/core/BlockPos;
+      94: invokevirtual #87                 // Method net/minecraft/core/BlockPos.equals:(Ljava/lang/Object;)Z
+      97: ifeq          121
+     100: aload         6
+     102: aload         7
+     104: aload         9
+     106: invokestatic  #93                 // Method com/aetherianartificer/townstead/recognition/OptionalBuildingRecognition.isOpenAirSite:(Lnet/minecraft/server/level/ServerLevel;Lforge/net/conczin/mca/server/world/data/Village;Lforge/net/conczin/mca/server/world/data/Building;)Z
+     109: ifeq          121
+     112: aload         5
+     114: getstatic     #97                 // Field forge/net/conczin/mca/server/world/data/Building$validationResult.SUCCESS:Lforge/net/conczin/mca/server/world/data/Building$validationResult;
+     117: invokevirtual #103                // Method org/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable.setReturnValue:(Ljava/lang/Object;)V
+     120: return
+     121: goto          66
+     124: return
+
+  private boolean townstead$openAirSiteGround(forge.net.conczin.mca.server.world.data.Building, net.minecraft.core.BlockPos, com.llamalad7.mixinextras.injector.wrapoperation.Operation<java.lang.Boolean>);
+    Code:
+       0: aload_3
+       1: iconst_2
+       2: anewarray     #4                  // class java/lang/Object
+       5: dup
+       6: iconst_0
+       7: aload_1
+       8: aastore
+       9: dup
+      10: iconst_1
+      11: aload_2
+      12: aastore
+      13: invokeinterface #133,  2          // InterfaceMethod com/llamalad7/mixinextras/injector/wrapoperation/Operation.call:([Ljava/lang/Object;)Ljava/lang/Object;
+      18: checkcast     #135                // class java/lang/Boolean
+      21: invokevirtual #138                // Method java/lang/Boolean.booleanValue:()Z
+      24: istore        4
+      26: iload         4
+      28: ifne          33
+      31: iconst_0
+      32: ireturn
+      33: aload_0
+      34: checkcast     #35                 // class com/aetherianartificer/townstead/mixin/accessor/VillageManagerAccessor
+      37: invokeinterface #39,  1           // InterfaceMethod com/aetherianartificer/townstead/mixin/accessor/VillageManagerAccessor.townstead$world:()Lnet/minecraft/server/level/ServerLevel;
+      42: astore        5
+      44: aload         5
+      46: ifnonnull     53
+      49: aconst_null
+      50: goto          70
+      53: aload_0
+      54: checkcast     #41                 // class forge/net/conczin/mca/server/world/data/VillageManager
+      57: aload_2
+      58: bipush        64
+      60: invokevirtual #45                 // Method forge/net/conczin/mca/server/world/data/VillageManager.findNearestVillage:(Lnet/minecraft/core/BlockPos;I)Ljava/util/Optional;
+      63: aconst_null
+      64: invokevirtual #51                 // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      67: checkcast     #53                 // class forge/net/conczin/mca/server/world/data/Village
+      70: astore        6
+      72: aload         6
+      74: ifnull        88
+      77: aload         5
+      79: aload         6
+      81: aload_1
+      82: invokestatic  #93                 // Method com/aetherianartificer/townstead/recognition/OptionalBuildingRecognition.isOpenAirSite:(Lnet/minecraft/server/level/ServerLevel;Lforge/net/conczin/mca/server/world/data/Village;Lforge/net/conczin/mca/server/world/data/Building;)Z
+      85: ifne          91
+      88: iload         4
+      90: ireturn
+      91: aload         5
+      93: aload         6
+      95: aload_1
+      96: aload_2
+      97: invokestatic  #142                // Method com/aetherianartificer/townstead/compat/mca/McaBuildings.contains:(Lnet/minecraft/server/level/ServerLevel;Lforge/net/conczin/mca/server/world/data/Village;Lforge/net/conczin/mca/server/world/data/Building;Lnet/minecraft/core/BlockPos;)Z
+     100: ifne          105
+     103: iconst_0
+     104: ireturn
+     105: aload         6
+     107: invokestatic  #61                 // Method com/aetherianartificer/townstead/compat/mca/McaBuildings.all:(Lforge/net/conczin/mca/server/world/data/Village;)Ljava/util/Collection;
+     110: invokeinterface #67,  1           // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+     115: astore        7
+     117: aload         7
+     119: invokeinterface #73,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     124: ifeq          174
+     127: aload         7
+     129: invokeinterface #77,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     134: checkcast     #12                 // class forge/net/conczin/mca/server/world/data/Building
+     137: astore        8
+     139: aload         8
+     141: aload_1
+     142: if_acmpeq     117
+     145: aload         5
+     147: aload         6
+     149: aload         8
+     151: invokestatic  #93                 // Method com/aetherianartificer/townstead/recognition/OptionalBuildingRecognition.isOpenAirSite:(Lnet/minecraft/server/level/ServerLevel;Lforge/net/conczin/mca/server/world/data/Village;Lforge/net/conczin/mca/server/world/data/Building;)Z
+     154: ifeq          160
+     157: goto          117
+     160: aload         8
+     162: aload_2
+     163: invokevirtual #146                // Method forge/net/conczin/mca/server/world/data/Building.containsPos:(Lnet/minecraft/core/Vec3i;)Z
+     166: ifeq          171
+     169: iconst_0
+     170: ireturn
+     171: goto          117
+     174: iconst_1
+     175: ireturn
+}

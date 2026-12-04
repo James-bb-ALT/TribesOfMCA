@@ -1,0 +1,425 @@
+{
+  "templates": [
+    {
+      "id": "tribesofmca:modular/pirates/harbor_house_small",
+      "size": [
+        19,
+        12,
+        29
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "f99c9954a7697ce78501578df2467b4d505bd3121e77e14890f270dfc8ae55d8"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/harbor_house_medium",
+      "size": [
+        19,
+        13,
+        29
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            18,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/quay_corner_lot",
+          "final_state": "minecraft:spruce_fence",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "4eb1a4dec1f78011e4430e3c1e24c0931890b0d187d073c61e2f681ca3c0e26d"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/harbor_house_large",
+      "size": [
+        19,
+        14,
+        29
+      ],
+      "residents": 4,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            18,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/quay_corner_lot",
+          "final_state": "minecraft:spruce_fence",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "351667f329a0c38447a9322c2969a704c357759861f349298bbe68c94beaa4c9"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/captains_tavern",
+      "size": [
+        19,
+        15,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "d46b63e9040c0a396428db636751b3bf3271b3709f57c61399d0ca7a8ade3608"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/cargo_warehouse",
+      "size": [
+        19,
+        15,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            18,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/quay_corner_lot",
+          "final_state": "minecraft:spruce_fence",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "7781f70f848a269172c6afff1209db5fa2cb935769e3f9c20724076304c6da41"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/sailmakers_loft",
+      "size": [
+        19,
+        14,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "0b7879a4e60ed5369eda8ce5c8043447eb869c2a5ff4d7f21a301ed4ea8e5d52"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/signal_tower",
+      "size": [
+        19,
+        24,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "92031a748886ee67a76e690a323ee4f3d0e41bb8eedfb2ea2551679c9a5d9f4d"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/drydock_ship",
+      "size": [
+        19,
+        20,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            18,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/quay_corner_lot",
+          "final_state": "minecraft:spruce_fence",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "a960c03681c4dca749a146424722907b7233e1cdda36cc6db1d4c4c0881641e7"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/quay_corner",
+      "size": [
+        29,
+        7,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            0,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:spruce_fence",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "b7ab3b1733a2515b1a7f860a6a8197344f89a1281ab8e7120c9411582d6b2508"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/harbor_square",
+      "size": [
+        38,
+        9,
+        38
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/harbor_house_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            28,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/captains_tavern_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            37,
+            3,
+            9
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/drydock_ship_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            37,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/signal_tower_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            28,
+            3,
+            37
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/harbor_house_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            9,
+            3,
+            37
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/sailmakers_loft_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/cargo_warehouse_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            9
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/harbor_house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            19,
+            3,
+            19
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "4df50778adfd521858f7692c6a54fbe565a1483d2d7e5c570bfed1da7533b7c0"
+    }
+  ],
+  "roles": {
+    "harbor_house_small": [
+      "fisherman"
+    ],
+    "harbor_house_medium": [
+      "shepherd",
+      "shepherd"
+    ],
+    "harbor_house_large": [
+      "butcher",
+      "butcher",
+      "fisherman",
+      "fisherman"
+    ]
+  }
+}

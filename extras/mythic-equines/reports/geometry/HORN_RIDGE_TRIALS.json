@@ -1,0 +1,63 @@
+{
+  "review_date": "2026-12-03",
+  "scope": "Non-promoted visual trials of the unicorn horn spiral ridges",
+  "production_model_modified": false,
+  "production_geometry_sha256": "73B0EDF3818BA499CCF1DDB020FAD5C4B75B758AEA6AC2955EA1C5E3A9C1B684",
+  "trials": [
+    {
+      "id": "ridge_height_2x",
+      "candidate_path": "validation/unicorn_horn_ridge_2x.geo.json",
+      "candidate_sha256": "5C89A4B0BCEB22CA7ABBD9F91292678286B09C1E10C0C368AC10756678ED9FC5",
+      "comparison_render": "renders/diagnostics/horn_ridge_trial_comparison.png",
+      "result": "rejected",
+      "visual_review": "Doubling ridge height did not improve the spiral read; the bands still look stepped and add bulk."
+    },
+    {
+      "id": "helix_six_segments",
+      "candidate_path": "validation/unicorn_horn_helix_6seg.geo.json",
+      "candidate_sha256": "6342E7A0A2D99731EAC5B714DE1549034FC60ABB8636072DF71ACE6BCEB0520C",
+      "comparison_render": "renders/diagnostics/horn_ridge_helix6_comparison.png",
+      "result": "rejected",
+      "visual_review": "Compared profile, top, and front-left isometric views. The candidate is nearly indistinguishable from the current horn at these views; the ridge still reads as stacked bands rather than a continuous spiral. It provides no demonstrated visual improvement, so it is not promoted."
+    },
+    {
+      "id": "refined_24_axial_36_helix",
+      "candidate_path": "validation/unicorn_horn_refined_axial_36helix.geo.json",
+      "candidate_sha256": "B7C141FB8B32A6FE7490973FD35EF619F66D18BD85BE81845D2133B8C9C22C2C",
+      "axial_segments": 24,
+      "helical_segments": 36,
+      "helical_turns": 3,
+      "angular_step_degrees": 30,
+      "comparison_render": "renders/diagnostics/horn_refined_comparison.png",
+      "zoom_render": "renders/diagnostics/horn_refined_zoom.png",
+      "comparison_sha256": "0937A3798B97399106400E2AF48A50F7B1AD39C561292912C6B70353C77EF58F",
+      "zoom_sha256": "590EBA18A5FEE0E2BF9E6759F4A151E99B2B245E4C57EB5B1AE2DCA3A69B12E5",
+      "result": "rejected",
+      "visual_review": "The finer axial taper reduces the large stepped profile, but enlarged isometric views expose discontinuous protruding ridge shards and the helix still reads as ribbing from side/top views. Not an improvement suitable for promotion; current production horn remains unchanged."
+    },
+    {
+      "id": "helix_24_segments_four_turns",
+      "candidate_path": "validation/unicorn_horn_helix_24seg.geo.json",
+      "candidate_sha256": "DF5341D278B63FA22077D368A12343192A893E816A6092537C3914DEDD3A4C2C",
+      "helical_segments": 24,
+      "helical_turns": 4,
+      "comparison_render": "renders/diagnostics/horn_helix_dense_comparison.png",
+      "comparison_sha256": "8241B72AEECB513898EABE22C3BA389B750E42C0D3B068471B4728D21839A7AF",
+      "result": "rejected",
+      "visual_review": "The 24-piece/four-turn ridge remained a corrugated stack of small bands in side and top views; no defensible clean spiral improvement."
+    },
+    {
+      "id": "helix_48_segments_four_turns",
+      "candidate_path": "validation/unicorn_horn_helix_48seg.geo.json",
+      "candidate_sha256": "A80733FA5819DB82B7D95FBEC71D1E73FA625E621B576CF90853E6F6B2DEC170",
+      "helical_segments": 48,
+      "helical_turns": 4,
+      "comparison_render": "renders/diagnostics/horn_helix_48_comparison.png",
+      "comparison_sha256": "341F8BBA651610CE7512807D8EBC3AF0CA291E434B4D004B9DE90AC244AD38E9",
+      "result": "rejected",
+      "visual_review": "Thinner 48-piece ridge reduced the band width but remained a corrugated cone with no clear continuous spiral at the inspected views; rejected."
+    }
+  ],
+  "decision": "Keep the current production horn unchanged. Ridge-height, coarse and dense helical sampling, and refined axial taper trials did not yield a clean integrated spiral; the refined taper also exposed protruding ridge shards under enlarged review. Silhouette/art-direction review remains open.",
+  "notes": []
+}

@@ -1,0 +1,2987 @@
+{
+  "totalTemplates": 337,
+  "elapsedSeconds": 31.72,
+  "byStatus": {
+    "VISUALLY_INSPECTED": 182,
+    "DEFECTS_IDENTIFIED": 155
+  },
+  "issueCounts": {
+    "EMPTY_INTERIOR_NO_POIS": 2,
+    "DISCONNECTED_OR_FLOATING_COMPONENT": 137,
+    "FLOATING_LANTERN_OR_DECOR": 47,
+    "ROOF_GAP": 1,
+    "UNREGISTERED_BLOCK_ID": 6,
+    "BLOCKED_DOOR": 2,
+    "INACCESSIBLE_POI_OR_BED": 16,
+    "INVALID_JIGSAW_ORIENTATION": 25
+  },
+  "flaggedTemplatesCount": 155,
+  "flaggedTemplates": [
+    {
+      "templateId": "tribesofmca:civic/hausa/textile_workshop",
+      "culture": "hausa",
+      "origin": "civic_expansion_18",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/textile_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "EMPTY_INTERIOR_NO_POIS",
+          "severity": "P2_MEDIUM",
+          "detail": "Residential or workshop building has no detected beds, chests, or workstations",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:civic/nordic/workshop",
+      "culture": "nordic",
+      "origin": "civic_expansion_18",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/workshop_sheet.png",
+      "issues": [
+        {
+          "type": "EMPTY_INTERIOR_NO_POIS",
+          "severity": "P2_MEDIUM",
+          "detail": "Residential or workshop building has no detected beds, chests, or workstations",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/catalog_apiary",
+      "culture": "guarani",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/catalog_apiary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "8 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [3, 5, 12], 'block': 'tribesofmca:thatch_block'}, {'size': 3, 'minY': 6, 'sample': [4, 6, 12], 'block': 'tribesofmca:thatch_block'}, {'size': 3, 'minY': 6, 'sample': [8, 6, 12], 'block': 'tribesofmca:thatch_block'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:thatch_block'}]",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/catalog_bounty_post",
+      "culture": "guarani",
+      "origin": "compat_catalog_66",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/catalog_bounty_post_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 21, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 17, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 17, 'minY': 3, 'sample': [6, 3, 2], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/catalog_chef_house",
+      "culture": "guarani",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/catalog_chef_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 45, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 35, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 34, 'minY': 3, 'sample': [9, 3, 6], 'block': 'minecraft:lantern'}, {'size': 15, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:thatch_block'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/catalog_cleansing_sanctuary",
+      "culture": "guarani",
+      "origin": "compat_catalog_66",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/catalog_cleansing_sanctuary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 44, 'minY': 3, 'sample': [4, 8, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 13, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 13, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 13, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:thatch_block'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/catalog_cook_house",
+      "culture": "guarani",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/catalog_cook_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 38, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 11, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 11, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 11, 'minY': 6, 'sample': [6, 6, 0], 'block': 'tribesofmca:thatch_block'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/catalog_copper_golem_workshop",
+      "culture": "guarani",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/catalog_copper_golem_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 33, 'minY': 8, 'sample': [4, 8, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 25, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 1], 'block': 'minecraft:lantern'}, {'size': 11, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:thatch_block'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/catalog_hunter_residence",
+      "culture": "guarani",
+      "origin": "compat_catalog_66",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/catalog_hunter_residence_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 30, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 25, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:thatch_block'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 4], 'block': 'minecraft:lantern'}, {'size': 10, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:thatch_block'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/catalog_plantation",
+      "culture": "guarani",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/catalog_plantation_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "2 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [5, 5, 12], 'block': 'tribesofmca:thatch_block'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:thatch_block'}]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/craft_courtyard",
+      "culture": "guarani",
+      "origin": "base_or_legacy_modular",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/craft_courtyard_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "9 disconnected component(s): [{'size': 109, 'minY': 11, 'sample': [5, 11, 5], 'block': 'minecraft:hay_block'}, {'size': 9, 'minY': 10, 'sample': [4, 10, 7], 'block': 'minecraft:hay_block'}, {'size': 9, 'minY': 10, 'sample': [12, 10, 7], 'block': 'minecraft:hay_block'}, {'size': 1, 'minY': 10, 'sample': [4, 10, 5], 'block': 'minecraft:hay_block'}]",
+          "count": 9
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[4, 7, 11, 'minecraft:lantern'], [12, 7, 11, 'minecraft:lantern']]",
+          "count": 2
+        },
+        {
+          "type": "ROOF_GAP",
+          "severity": "P2_MEDIUM",
+          "detail": "4 isolated 1x1 roof hole(s) surrounded on all 4 sides by roof blocks",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/farm_shelter",
+      "culture": "guarani",
+      "origin": "base_or_legacy_modular",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/farm_shelter_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "6 disconnected component(s): [{'size': 14, 'minY': 8, 'sample': [2, 8, 11], 'block': 'minecraft:bamboo_slab'}, {'size': 14, 'minY': 8, 'sample': [9, 8, 11], 'block': 'minecraft:bamboo_slab'}, {'size': 14, 'minY': 9, 'sample': [4, 9, 11], 'block': 'minecraft:bamboo_slab'}, {'size': 14, 'minY': 9, 'sample': [7, 9, 11], 'block': 'minecraft:bamboo_slab'}]",
+          "count": 6
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 6, 14, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/house_medium",
+      "culture": "guarani",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/house_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [6, 7, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 7, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/house_small",
+      "culture": "guarani",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/house_small_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [4, 6, 5], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[4, 6, 5, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/kitchen_work_shelter",
+      "culture": "guarani",
+      "origin": "base_or_legacy_modular",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/kitchen_work_shelter_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 40, 'minY': 9, 'sample': [4, 9, 3], 'block': 'minecraft:bamboo_slab'}, {'size': 20, 'minY': 8, 'sample': [2, 8, 3], 'block': 'minecraft:bamboo_slab'}, {'size': 20, 'minY': 8, 'sample': [7, 8, 3], 'block': 'minecraft:bamboo_slab'}, {'size': 1, 'minY': 5, 'sample': [5, 5, 8], 'block': 'minecraft:chain'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/opy_prayer_house",
+      "culture": "guarani",
+      "origin": "base_or_legacy_modular",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/opy_prayer_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "11 disconnected component(s): [{'size': 22, 'minY': 13, 'sample': [6, 13, 4], 'block': 'minecraft:bamboo_slab'}, {'size': 11, 'minY': 9, 'sample': [2, 9, 4], 'block': 'minecraft:bamboo_slab'}, {'size': 11, 'minY': 9, 'sample': [10, 9, 4], 'block': 'minecraft:bamboo_slab'}, {'size': 11, 'minY': 10, 'sample': [3, 10, 4], 'block': 'minecraft:bamboo_slab'}]",
+          "count": 11
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[4, 7, 8, 'minecraft:lantern'], [8, 7, 8, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/rev16_bounty_board_kiosk",
+      "culture": "guarani",
+      "origin": "hydrogen_rev16_active",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_bounty_board_kiosk_sheet.png",
+      "issues": [
+        {
+          "type": "UNREGISTERED_BLOCK_ID",
+          "severity": "P1_HIGH",
+          "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:wooden_bench']",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/rev16_oga_large",
+      "culture": "guarani",
+      "origin": "hydrogen_rev16_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_oga_large_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [7, 6, 10], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 6, 10, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/rev16_opy_prayer_house",
+      "culture": "guarani",
+      "origin": "hydrogen_rev16_active",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_opy_prayer_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "2 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [4, 7, 8], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 7, 'sample': [8, 7, 8], 'block': 'minecraft:lantern'}]",
+          "count": 2
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[4, 7, 8, 'minecraft:lantern'], [8, 7, 8, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/rev16_tatyi_communal_house",
+      "culture": "guarani",
+      "origin": "hydrogen_rev16_active",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_tatyi_communal_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "2 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 9], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 6, 'sample': [16, 6, 9], 'block': 'minecraft:lantern'}]",
+          "count": 2
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 6, 9, 'minecraft:lantern'], [16, 6, 9, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/weaving_shelter",
+      "culture": "guarani",
+      "origin": "base_or_legacy_modular",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/weaving_shelter_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/guarani/woodcraft",
+      "culture": "guarani",
+      "origin": "base_or_legacy_modular",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/woodcraft_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/carver_shelter",
+      "culture": "haudenosaunee",
+      "origin": "base_or_legacy_modular",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/carver_shelter_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/catalog_apiary",
+      "culture": "haudenosaunee",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/catalog_apiary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 3, 'sample': [3, 3, 5], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [3, 3, 9], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [9, 3, 5], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [9, 3, 9], 'block': 'minecraft:beehive'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/council_longhouse",
+      "culture": "haudenosaunee",
+      "origin": "base_or_legacy_modular",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/council_longhouse_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "3 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [4, 6, 14], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 6, 'sample': [12, 6, 14], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 7, 'sample': [8, 7, 7], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[4, 6, 14, 'minecraft:lantern'], [12, 6, 14, 'minecraft:lantern'], [8, 7, 7, 'minecraft:lantern']]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/fiber_workshop",
+      "culture": "haudenosaunee",
+      "origin": "base_or_legacy_modular",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/fiber_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/house_medium",
+      "culture": "haudenosaunee",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/house_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [6, 7, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 7, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/house_small",
+      "culture": "haudenosaunee",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/house_small_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [4, 6, 5], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[4, 6, 5, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/rev17_arched_council_house",
+      "culture": "haudenosaunee",
+      "origin": "hydrogen_rev17_active",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_arched_council_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [7, 7, 1], 'block': 'tribesofmca:bark_roof_end'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/rev17_bounty_board_kiosk",
+      "culture": "haudenosaunee",
+      "origin": "hydrogen_rev17_active",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_bounty_board_kiosk_sheet.png",
+      "issues": [
+        {
+          "type": "UNREGISTERED_BLOCK_ID",
+          "severity": "P1_HIGH",
+          "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:wooden_bench']",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/rev17_open_workshop",
+      "culture": "haudenosaunee",
+      "origin": "hydrogen_rev17_active",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_open_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "2 disconnected component(s): [{'size': 63, 'minY': 7, 'sample': [3, 7, 2], 'block': 'tribesofmca:bark_roof'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 5], 'block': 'tribesofmca:hanging_maize'}]",
+          "count": 2
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 5, 5, 'tribesofmca:hanging_maize']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/rev17_palisade_gate",
+      "culture": "haudenosaunee",
+      "origin": "hydrogen_rev17_active",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_palisade_gate_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "2 disconnected component(s): [{'size': 2, 'minY': 5, 'sample': [3, 5, 7], 'block': 'minecraft:wall_torch'}, {'size': 2, 'minY': 5, 'sample': [12, 5, 7], 'block': 'minecraft:wall_torch'}]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/haudenosaunee/rev17_stilt_granary",
+      "culture": "haudenosaunee",
+      "origin": "hydrogen_rev17_active",
+      "category": "STILT_OR_GRANARY",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_stilt_granary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 23, 'minY': 8, 'sample': [4, 8, 5], 'block': 'tribesofmca:hanging_maize'}, {'size': 1, 'minY': 3, 'sample': [4, 3, 0], 'block': 'minecraft:spruce_stairs'}, {'size': 1, 'minY': 4, 'sample': [4, 4, 1], 'block': 'minecraft:spruce_stairs'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/hausa/catalog_apiary",
+      "culture": "hausa",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/catalog_apiary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 3, 'sample': [3, 3, 5], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [3, 3, 9], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [9, 3, 5], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [9, 3, 9], 'block': 'minecraft:beehive'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/hausa/gida_large",
+      "culture": "hausa",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/gida_large_sheet.png",
+      "issues": [
+        {
+          "type": "BLOCKED_DOOR",
+          "severity": "P0_CRITICAL",
+          "detail": "Door obstructed (fewer than 2 clear sides) at [{'pos': [9, 3, 17], 'clearDirs': 1}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/hausa/rev18_bounty_board_kiosk",
+      "culture": "hausa",
+      "origin": "hydrogen_rev18_active",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_bounty_board_kiosk_sheet.png",
+      "issues": [
+        {
+          "type": "UNREGISTERED_BLOCK_ID",
+          "severity": "P1_HIGH",
+          "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:hausa_adobe_wall', 'tribesofmca:hausa_terracotta_frieze', 'tribesofmca:wooden_bench']",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/hausa/rev18_gida_large",
+      "culture": "hausa",
+      "origin": "hydrogen_rev18_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_gida_large_sheet.png",
+      "issues": [
+        {
+          "type": "BLOCKED_DOOR",
+          "severity": "P0_CRITICAL",
+          "detail": "Door obstructed (fewer than 2 clear sides) at [{'pos': [5, 3, 15], 'clearDirs': 1}, {'pos': [13, 3, 15], 'clearDirs': 1}]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/hausa/rev18_mosque",
+      "culture": "hausa",
+      "origin": "hydrogen_rev18_active",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_mosque_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "2 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [6, 7, 8], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 7, 'sample': [10, 7, 8], 'block': 'minecraft:lantern'}]",
+          "count": 2
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 7, 8, 'minecraft:lantern'], [10, 7, 8, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/hausa/rev18_royal_palace",
+      "culture": "hausa",
+      "origin": "hydrogen_rev18_active",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_royal_palace_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [9, 7, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[9, 7, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/hausa/rev18_suq_market",
+      "culture": "hausa",
+      "origin": "hydrogen_rev18_active",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_suq_market_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 5, 'sample': [7, 5, 5], 'block': 'tribesofmca:hanging_fabric'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/hausa/royal_palace",
+      "culture": "hausa",
+      "origin": "base_or_legacy_modular",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/royal_palace_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "2 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [5, 7, 13], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 7, 'sample': [13, 7, 13], 'block': 'minecraft:lantern'}]",
+          "count": 2
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[5, 7, 13, 'minecraft:lantern'], [13, 7, 13, 'minecraft:lantern']]",
+          "count": 2
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [9, 3, 14], 'block': 'minecraft:water_cauldron'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/catalog_apiary",
+      "culture": "maya",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_apiary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "8 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [3, 5, 12], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 3, 'minY': 6, 'sample': [4, 6, 12], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 3, 'minY': 6, 'sample': [8, 6, 12], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:palm_thatch_roof'}]",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/catalog_bounty_post",
+      "culture": "maya",
+      "origin": "compat_catalog_66",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_bounty_post_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 21, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 17, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 17, 'minY': 3, 'sample': [6, 3, 2], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/catalog_chef_house",
+      "culture": "maya",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_chef_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 45, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 35, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 34, 'minY': 3, 'sample': [9, 3, 6], 'block': 'minecraft:lantern'}, {'size': 15, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:palm_thatch_roof'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/catalog_cleansing_sanctuary",
+      "culture": "maya",
+      "origin": "compat_catalog_66",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_cleansing_sanctuary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 44, 'minY': 3, 'sample': [4, 8, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 13, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 13, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 13, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:palm_thatch_roof'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/catalog_cook_house",
+      "culture": "maya",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_cook_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 38, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 11, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 11, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 11, 'minY': 6, 'sample': [6, 6, 0], 'block': 'tribesofmca:palm_thatch_roof'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/catalog_copper_golem_workshop",
+      "culture": "maya",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_copper_golem_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 33, 'minY': 8, 'sample': [4, 8, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 25, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 1], 'block': 'minecraft:lantern'}, {'size': 11, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:palm_thatch_roof'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/catalog_hunter_residence",
+      "culture": "maya",
+      "origin": "compat_catalog_66",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_hunter_residence_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 30, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 25, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 4], 'block': 'minecraft:lantern'}, {'size': 10, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:palm_thatch_roof'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/catalog_plantation",
+      "culture": "maya",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_plantation_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "2 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [5, 5, 12], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:palm_thatch_roof'}]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/jungle_garden",
+      "culture": "maya",
+      "origin": "base_or_legacy_modular",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/jungle_garden_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 27, 'minY': 2, 'sample': [20, 2, 20], 'block': 'minecraft:grass_block'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/pyramid_temple",
+      "culture": "maya",
+      "origin": "base_or_legacy_modular",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/pyramid_temple_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 9, 'sample': [14, 9, 6], 'block': 'minecraft:chiseled_sandstone'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/rev19_bounty_board_kiosk",
+      "culture": "maya",
+      "origin": "hydrogen_rev19_active",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_bounty_board_kiosk_sheet.png",
+      "issues": [
+        {
+          "type": "UNREGISTERED_BLOCK_ID",
+          "severity": "P1_HIGH",
+          "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:maya_limestone_pillar', 'tribesofmca:wooden_bench']",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/rev19_pyramid_temple_medium",
+      "culture": "maya",
+      "origin": "hydrogen_rev19_active",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_pyramid_temple_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 13, 'sample': [9, 13, 10], 'block': 'tribesofmca:maya_altar'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/rev19_pyramid_temple_small",
+      "culture": "maya",
+      "origin": "hydrogen_rev19_active",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_pyramid_temple_small_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "5 disconnected component(s): [{'size': 2, 'minY': 11, 'sample': [6, 11, 6], 'block': 'tribesofmca:carved_limestone'}, {'size': 2, 'minY': 11, 'sample': [8, 11, 6], 'block': 'tribesofmca:carved_limestone'}, {'size': 1, 'minY': 11, 'sample': [7, 11, 7], 'block': 'tribesofmca:maya_altar'}, {'size': 1, 'minY': 13, 'sample': [5, 13, 7], 'block': 'tribesofmca:maya_decorative_mask'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/rev19_round_observatory",
+      "culture": "maya",
+      "origin": "hydrogen_rev19_active",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_round_observatory_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 11, 'sample': [8, 11, 8], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[8, 11, 8, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/rev19_thatched_home_large",
+      "culture": "maya",
+      "origin": "hydrogen_rev19_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_thatched_home_large_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 5, 'sample': [8, 5, 5], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[8, 5, 5, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/rev19_thatched_home_medium",
+      "culture": "maya",
+      "origin": "hydrogen_rev19_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_thatched_home_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 5, 'sample': [6, 5, 4], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 5, 4, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/thatched_home_large",
+      "culture": "maya",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/thatched_home_large_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 66, 'minY': 12, 'sample': [12, 12, 4], 'block': 'minecraft:hay_block'}, {'size': 44, 'minY': 9, 'sample': [6, 9, 4], 'block': 'minecraft:hay_block'}, {'size': 44, 'minY': 9, 'sample': [19, 9, 4], 'block': 'minecraft:hay_block'}, {'size': 44, 'minY': 10, 'sample': [8, 10, 4], 'block': 'minecraft:hay_block'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/thatched_home_medium",
+      "culture": "maya",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/thatched_home_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 51, 'minY': 11, 'sample': [12, 11, 4], 'block': 'minecraft:hay_block'}, {'size': 34, 'minY': 9, 'sample': [8, 9, 4], 'block': 'minecraft:hay_block'}, {'size': 34, 'minY': 9, 'sample': [17, 9, 4], 'block': 'minecraft:hay_block'}, {'size': 34, 'minY': 10, 'sample': [10, 10, 4], 'block': 'minecraft:hay_block'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/maya/thatched_home_small",
+      "culture": "maya",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/maya/thatched_home_small_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 42, 'minY': 10, 'sample': [12, 10, 4], 'block': 'minecraft:hay_block'}, {'size': 28, 'minY': 9, 'sample': [10, 9, 4], 'block': 'minecraft:hay_block'}, {'size': 28, 'minY': 9, 'sample': [15, 9, 4], 'block': 'minecraft:hay_block'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/barn_stable",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "OTHER",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/barn_stable_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 16, 'sample': [8, 16, 11], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [8, 16, 25], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [10, 16, 11], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [10, 16, 25], 'block': 'minecraft:spruce_log'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/catalog_apiary",
+      "culture": "nordic",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_apiary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "8 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [3, 5, 12], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 3, 'minY': 6, 'sample': [4, 6, 12], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 3, 'minY': 6, 'sample': [8, 6, 12], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:wooden_shingle_block'}]",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/catalog_bounty_post",
+      "culture": "nordic",
+      "origin": "compat_catalog_66",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_bounty_post_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 21, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 17, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 17, 'minY': 3, 'sample': [6, 3, 2], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/catalog_chef_house",
+      "culture": "nordic",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_chef_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 45, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 35, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 34, 'minY': 3, 'sample': [9, 3, 6], 'block': 'minecraft:lantern'}, {'size': 15, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:wooden_shingle_block'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/catalog_cleansing_sanctuary",
+      "culture": "nordic",
+      "origin": "compat_catalog_66",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_cleansing_sanctuary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 44, 'minY': 3, 'sample': [4, 8, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 13, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 13, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 13, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:wooden_shingle_block'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/catalog_cook_house",
+      "culture": "nordic",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_cook_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 38, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 11, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 11, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 11, 'minY': 6, 'sample': [6, 6, 0], 'block': 'tribesofmca:wooden_shingle_block'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/catalog_copper_golem_workshop",
+      "culture": "nordic",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_copper_golem_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 33, 'minY': 8, 'sample': [4, 8, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 25, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 1], 'block': 'minecraft:lantern'}, {'size': 11, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:wooden_shingle_block'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/catalog_hunter_residence",
+      "culture": "nordic",
+      "origin": "compat_catalog_66",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_hunter_residence_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 30, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 25, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 4], 'block': 'minecraft:lantern'}, {'size': 10, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:wooden_shingle_block'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/catalog_plantation",
+      "culture": "nordic",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_plantation_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "2 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [5, 5, 12], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:wooden_shingle_block'}]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/chieftain_hall",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/chieftain_hall_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 19, 'sample': [8, 19, 3], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 19, 'sample': [8, 19, 25], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 19, 'sample': [10, 19, 3], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 19, 'sample': [10, 19, 25], 'block': 'minecraft:spruce_log'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/forge",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/forge_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/house_medium",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/house_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [6, 7, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 7, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/house_small",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/house_small_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [4, 6, 5], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[4, 6, 5, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/hunter_lodge",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "OTHER",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/hunter_lodge_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/moot_hall",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/moot_hall_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [8, 7, 7], 'block': 'minecraft:lantern'}]",
+          "count": 1
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[8, 7, 7, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_barn_stable",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "OTHER",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_barn_stable_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 17, 'minY': 11, 'sample': [7, 11, 1], 'block': 'tribesofmca:turf_roof_ridge'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 6], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 13], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 5, 6, 'minecraft:lantern'], [7, 5, 13, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_bounty_board_kiosk",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_bounty_board_kiosk_sheet.png",
+      "issues": [
+        {
+          "type": "UNREGISTERED_BLOCK_ID",
+          "severity": "P1_HIGH",
+          "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:wooden_bench']",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_carpentry_workshop",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_carpentry_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 13, 'minY': 10, 'sample': [6, 10, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 6], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [6, 2, 12], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 5, 6, 'minecraft:lantern']]",
+          "count": 1
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [9, 3, 4], 'block': 'tribesofmca:norse_storage_barrel'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_chieftain_hall",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_chieftain_hall_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 25, 'minY': 13, 'sample': [8, 13, 1], 'block': 'tribesofmca:norse_crossed_beam'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_fishing_hut",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_fishing_hut_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "2 disconnected component(s): [{'size': 13, 'minY': 8, 'sample': [5, 8, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 4, 'sample': [5, 4, 5], 'block': 'minecraft:lantern'}]",
+          "count": 2
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[5, 4, 5, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_moot_square",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_moot_square_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_norse_harbor",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "OTHER",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_norse_harbor_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 11, 'minY': 8, 'sample': [7, 8, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 4, 'sample': [3, 4, 15], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 4, 'sample': [11, 4, 15], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 18], 'block': 'minecraft:jigsaw'}]",
+          "count": 4
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[3, 4, 15, 'minecraft:lantern'], [11, 4, 15, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_norse_shipyard",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_norse_shipyard_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 21, 'minY': 12, 'sample': [7, 12, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 6, 'sample': [7, 6, 7], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 6, 'sample': [7, 6, 13], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 20], 'block': 'minecraft:jigsaw'}]",
+          "count": 4
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 6, 7, 'minecraft:lantern'], [7, 6, 13, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_smithy",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_smithy_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 17, 'minY': 11, 'sample': [7, 11, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 7], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 12], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 5, 7, 'minecraft:lantern'], [7, 5, 12, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_timber_gate",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_timber_gate_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 9, 'minY': 13, 'sample': [7, 13, 2], 'block': 'tribesofmca:norse_crossed_beam'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_timber_longhouse_large",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_timber_longhouse_large_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 23, 'minY': 12, 'sample': [7, 12, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 17], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 5, 5, 'minecraft:lantern'], [7, 5, 17, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_timber_longhouse_medium",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_timber_longhouse_medium_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 19, 'minY': 11, 'sample': [7, 11, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 13], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 5, 5, 'minecraft:lantern'], [7, 5, 13, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_timber_longhouse_small",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_timber_longhouse_small_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 15, 'minY': 10, 'sample': [6, 10, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 9], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 5, 5, 'minecraft:lantern'], [6, 5, 9, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_turf_house",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_turf_house_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 13, 'minY': 9, 'sample': [6, 9, 1], 'block': 'tribesofmca:turf_roof_ridge'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 4], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [6, 2, 14], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 5, 4, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev20_watchtower",
+      "culture": "nordic",
+      "origin": "hydrogen_rev20_prior",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_watchtower_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 2, 'sample': [5, 2, 10], 'block': 'minecraft:jigsaw'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_barn_stable",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "OTHER",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_barn_stable_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 17, 'minY': 11, 'sample': [7, 11, 1], 'block': 'tribesofmca:turf_roof_ridge'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 6], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 13], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 5, 6, 'minecraft:lantern'], [7, 5, 13, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_carpentry_workshop",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_carpentry_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 13, 'minY': 10, 'sample': [6, 10, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 6], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [6, 2, 12], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 5, 6, 'minecraft:lantern']]",
+          "count": 1
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [9, 3, 4], 'block': 'tribesofmca:norse_storage_barrel'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_chieftain_hall",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_chieftain_hall_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 25, 'minY': 13, 'sample': [8, 13, 1], 'block': 'tribesofmca:norse_crossed_beam'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_fishing_hut",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_fishing_hut_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "2 disconnected component(s): [{'size': 13, 'minY': 8, 'sample': [5, 8, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 4, 'sample': [5, 4, 5], 'block': 'minecraft:lantern'}]",
+          "count": 2
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[5, 4, 5, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_norse_harbor",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "OTHER",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_norse_harbor_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 11, 'minY': 8, 'sample': [7, 8, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 4, 'sample': [3, 4, 15], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 4, 'sample': [11, 4, 15], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 18], 'block': 'minecraft:jigsaw'}]",
+          "count": 4
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[3, 4, 15, 'minecraft:lantern'], [11, 4, 15, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_norse_shipyard",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_norse_shipyard_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 21, 'minY': 12, 'sample': [7, 12, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 6, 'sample': [7, 6, 7], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 6, 'sample': [7, 6, 13], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 20], 'block': 'minecraft:jigsaw'}]",
+          "count": 4
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 6, 7, 'minecraft:lantern'], [7, 6, 13, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_smithy",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_smithy_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 17, 'minY': 11, 'sample': [7, 11, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 7], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 12], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 5, 7, 'minecraft:lantern'], [7, 5, 12, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_timber_gate",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_timber_gate_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 9, 'minY': 13, 'sample': [7, 13, 2], 'block': 'tribesofmca:norse_crossed_beam'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_timber_longhouse_large",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_timber_longhouse_large_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 23, 'minY': 12, 'sample': [7, 12, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 17], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 5, 5, 'minecraft:lantern'], [7, 5, 17, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_timber_longhouse_medium",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_timber_longhouse_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 19, 'minY': 11, 'sample': [7, 11, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 13], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[7, 5, 5, 'minecraft:lantern'], [7, 5, 13, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_timber_longhouse_small",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_timber_longhouse_small_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 15, 'minY': 10, 'sample': [6, 10, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 9], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 5, 5, 'minecraft:lantern'], [6, 5, 9, 'minecraft:lantern']]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_turf_house",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_turf_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 13, 'minY': 9, 'sample': [6, 9, 1], 'block': 'tribesofmca:turf_roof_ridge'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 4], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [6, 2, 14], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        },
+        {
+          "type": "FLOATING_LANTERN_OR_DECOR",
+          "severity": "P2_MEDIUM",
+          "detail": "Unsupported hanging blocks: [[6, 5, 4, 'minecraft:lantern']]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/rev21_watchtower",
+      "culture": "nordic",
+      "origin": "hydrogen_rev21_active",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_watchtower_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 2, 'sample': [5, 2, 10], 'block': 'minecraft:jigsaw'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/smithy",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/smithy_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 17, 'sample': [8, 17, 9], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [8, 17, 25], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [10, 17, 9], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [10, 17, 25], 'block': 'minecraft:spruce_log'}]",
+          "count": 4
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [6, 3, 7], 'block': 'minecraft:anvil'}, {'pos': [5, 3, 13], 'block': 'minecraft:blast_furnace'}, {'pos': [5, 3, 15], 'block': 'minecraft:blast_furnace'}, {'pos': [5, 3, 17], 'block': 'minecraft:blast_furnace'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/timber_gate",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/timber_gate_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 18, 'sample': [8, 18, 22], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 18, 'sample': [8, 18, 28], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 18, 'sample': [10, 18, 22], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 18, 'sample': [10, 18, 28], 'block': 'minecraft:spruce_log'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/timber_longhouse_large",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/timber_longhouse_large_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 17, 'sample': [8, 17, 3], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [8, 17, 26], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [10, 17, 3], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [10, 17, 26], 'block': 'minecraft:spruce_log'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/timber_longhouse_medium",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/timber_longhouse_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 16, 'sample': [8, 16, 5], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [8, 16, 23], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [10, 16, 5], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 16, 'sample': [10, 16, 23], 'block': 'minecraft:spruce_log'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/timber_longhouse_small",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/timber_longhouse_small_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "4 disconnected component(s): [{'size': 1, 'minY': 15, 'sample': [8, 15, 6], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 15, 'sample': [8, 15, 19], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 15, 'sample': [10, 15, 6], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 15, 'sample': [10, 15, 19], 'block': 'minecraft:spruce_log'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/nordic/watchtower",
+      "culture": "nordic",
+      "origin": "base_or_legacy_modular",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/watchtower_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 282, 'minY': 17, 'sample': [3, 17, 11], 'block': 'minecraft:spruce_planks'}, {'size': 1, 'minY': 25, 'sample': [8, 25, 10], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 25, 'sample': [8, 25, 24], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 25, 'sample': [10, 25, 10], 'block': 'minecraft:spruce_log'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/captains_tavern",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/captains_tavern_sheet.png",
+      "issues": [
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [4, 3, 21], 'block': 'minecraft:smoker'}, {'pos': [4, 3, 23], 'block': 'minecraft:smoker'}, {'pos': [14, 3, 23], 'block': 'minecraft:chest'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/cargo_warehouse",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/cargo_warehouse_sheet.png",
+      "issues": [
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [5, 3, 10], 'block': 'minecraft:barrel'}, {'pos': [5, 3, 14], 'block': 'minecraft:barrel'}, {'pos': [5, 3, 18], 'block': 'minecraft:barrel'}, {'pos': [13, 3, 10], 'block': 'minecraft:chest'}, {'pos': [13, 3, 14], 'block': 'minecraft:chest'}]",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/caribbean_square",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/caribbean_square_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "16 disconnected component(s): [{'size': 1, 'minY': 11, 'sample': [7, 11, 10], 'block': 'minecraft:jungle_leaves'}, {'size': 1, 'minY': 11, 'sample': [7, 11, 43], 'block': 'minecraft:jungle_leaves'}, {'size': 1, 'minY': 11, 'sample': [10, 11, 7], 'block': 'minecraft:jungle_leaves'}, {'size': 1, 'minY': 11, 'sample': [10, 11, 13], 'block': 'minecraft:jungle_leaves'}]",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/caribbean_tavern",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/caribbean_tavern_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 4, 'minY': 9, 'sample': [12, 9, 8], 'block': 'minecraft:dark_oak_planks'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/catalog_apiary",
+      "culture": "pirates",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_apiary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "8 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [3, 5, 12], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 3, 'minY': 6, 'sample': [4, 6, 12], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 3, 'minY': 6, 'sample': [8, 6, 12], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:clay_roof_tile'}]",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/catalog_bounty_post",
+      "culture": "pirates",
+      "origin": "compat_catalog_66",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_bounty_post_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 21, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 17, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 17, 'minY': 3, 'sample': [6, 3, 2], 'block': 'minecraft:lantern'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/catalog_chef_house",
+      "culture": "pirates",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_chef_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 45, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 35, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 34, 'minY': 3, 'sample': [9, 3, 6], 'block': 'minecraft:lantern'}, {'size': 15, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:clay_roof_tile'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/catalog_cleansing_sanctuary",
+      "culture": "pirates",
+      "origin": "compat_catalog_66",
+      "category": "RELIGIOUS_OR_MONUMENT",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_cleansing_sanctuary_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 44, 'minY': 3, 'sample': [4, 8, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 13, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 13, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 13, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:clay_roof_tile'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/catalog_cook_house",
+      "culture": "pirates",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_cook_house_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 38, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 11, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 11, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 11, 'minY': 6, 'sample': [6, 6, 0], 'block': 'tribesofmca:clay_roof_tile'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/catalog_copper_golem_workshop",
+      "culture": "pirates",
+      "origin": "compat_catalog_66",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_copper_golem_workshop_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 33, 'minY': 8, 'sample': [4, 8, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 25, 'minY': 3, 'sample': [1, 5, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 1], 'block': 'minecraft:lantern'}, {'size': 11, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:clay_roof_tile'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/catalog_hunter_residence",
+      "culture": "pirates",
+      "origin": "compat_catalog_66",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_hunter_residence_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "7 disconnected component(s): [{'size': 30, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 25, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 4], 'block': 'minecraft:lantern'}, {'size': 10, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:clay_roof_tile'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/catalog_plantation",
+      "culture": "pirates",
+      "origin": "compat_catalog_66",
+      "category": "AGRICULTURAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_plantation_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "2 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [5, 5, 12], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:clay_roof_tile'}]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/coastal_watchtower",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/coastal_watchtower_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 303, 'minY': 17, 'sample': [8, 17, 11], 'block': 'minecraft:calcite'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/covered_shipyard",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/covered_shipyard_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 18, 'minY': 6, 'sample': [13, 6, 15], 'block': 'minecraft:chain'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/crane_warehouse",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/crane_warehouse_sheet.png",
+      "issues": [
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [6, 3, 14], 'block': 'minecraft:barrel'}, {'pos': [6, 3, 19], 'block': 'minecraft:barrel'}, {'pos': [6, 3, 24], 'block': 'minecraft:barrel'}, {'pos': [20, 3, 14], 'block': 'minecraft:chest'}, {'pos': [20, 3, 19], 'block': 'minecraft:chest'}]",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/harbor_tavern",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/harbor_tavern_sheet.png",
+      "issues": [
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [5, 3, 10], 'block': 'minecraft:barrel'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/quay_corner",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "INFRASTRUCTURE_OR_JIGSAW",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/quay_corner_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 4, 'minY': 3, 'sample': [3, 3, 25], 'block': 'minecraft:spruce_log'}, {'size': 4, 'minY': 3, 'sample': [25, 3, 3], 'block': 'minecraft:spruce_log'}, {'size': 4, 'minY': 3, 'sample': [25, 3, 25], 'block': 'minecraft:spruce_log'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_bounty_board_kiosk",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_bounty_board_kiosk_sheet.png",
+      "issues": [
+        {
+          "type": "UNREGISTERED_BLOCK_ID",
+          "severity": "P1_HIGH",
+          "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:harbor_cargo_barrel', 'tribesofmca:wooden_bench']",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_captains_residence",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_captains_residence_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 44, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 36, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 35, 'minY': 9, 'sample': [10, 9, 7], 'block': 'minecraft:lantern'}, {'size': 28, 'minY': 15, 'sample': [5, 15, 5], 'block': 'tribesofmca:clay_roof_corner'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_captains_tavern",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_captains_tavern_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 51, 'minY': 9, 'sample': [9, 9, 9], 'block': 'minecraft:lantern'}, {'size': 42, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 34, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 10, 'minY': 17, 'sample': [7, 17, 7], 'block': 'tribesofmca:clay_roof_ridge'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_cargo_warehouse",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_cargo_warehouse_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 2, 'sample': [10, 2, 14], 'block': 'minecraft:jigsaw'}]",
+          "count": 1
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [3, 3, 7], 'block': 'tribesofmca:wooden_crate'}, {'pos': [12, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [14, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [16, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [17, 3, 6], 'block': 'tribesofmca:cargo_barrel'}]",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_coastal_fort",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_coastal_fort_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "6 disconnected component(s): [{'size': 1, 'minY': 4, 'sample': [5, 4, 8], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 5, 'sample': [5, 5, 9], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 6, 'sample': [5, 6, 10], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 7, 'sample': [5, 7, 11], 'block': 'minecraft:stone_brick_stairs'}]",
+          "count": 6
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [12, 3, 12], 'block': 'tribesofmca:cargo_barrel'}, {'pos': [13, 3, 12], 'block': 'tribesofmca:wooden_crate'}, {'pos': [18, 3, 6], 'block': 'minecraft:chest'}, {'pos': [19, 3, 7], 'block': 'minecraft:red_bed'}, {'pos': [19, 3, 8], 'block': 'minecraft:red_bed'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_covered_shipyard",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_covered_shipyard_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 2, 'sample': [11, 2, 12], 'block': 'minecraft:jigsaw'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_harbor_square",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "CIVIC_OR_ADMIN",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_harbor_square_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_house_large",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_house_large_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 40, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 32, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 29, 'minY': 9, 'sample': [9, 9, 7], 'block': 'minecraft:lantern'}, {'size': 24, 'minY': 15, 'sample': [5, 15, 5], 'block': 'tribesofmca:clay_roof_corner'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_house_medium",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_house_medium_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 37, 'minY': 9, 'sample': [7, 9, 7], 'block': 'minecraft:lantern'}, {'size': 28, 'minY': 12, 'sample': [3, 12, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 3, 'minY': 15, 'sample': [6, 15, 6], 'block': 'tribesofmca:clay_roof_ridge'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 12], 'block': 'minecraft:jigsaw'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_house_small",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_house_small_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 16, 'minY': 8, 'sample': [3, 8, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 14, 'minY': 5, 'sample': [5, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [5, 2, 10], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_ocean_brigantine",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_ocean_brigantine_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 15, 'minY': 3, 'sample': [4, 3, 28], 'block': 'minecraft:spruce_planks'}, {'size': 4, 'minY': 4, 'sample': [3, 4, 28], 'block': 'tribesofmca:dock_planks'}, {'size': 4, 'minY': 4, 'sample': [7, 4, 28], 'block': 'tribesofmca:dock_planks'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_ocean_galleon",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_ocean_galleon_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 25, 'minY': 3, 'sample': [4, 3, 38], 'block': 'minecraft:spruce_planks'}, {'size': 3, 'minY': 2, 'sample': [4, 2, 39], 'block': 'minecraft:dark_oak_planks'}, {'size': 3, 'minY': 2, 'sample': [8, 2, 39], 'block': 'minecraft:dark_oak_planks'}, {'size': 1, 'minY': 4, 'sample': [3, 4, 38], 'block': 'tribesofmca:dock_planks'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_sailmakers_loft",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_sailmakers_loft_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 26, 'minY': 5, 'sample': [7, 5, 5], 'block': 'minecraft:lantern'}, {'size': 24, 'minY': 8, 'sample': [3, 8, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 10], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [3, 3, 7], 'block': 'tribesofmca:wooden_crate'}, {'pos': [11, 3, 5], 'block': 'tribesofmca:cargo_barrel'}, {'pos': [4, 3, 3], 'block': 'minecraft:loom'}, {'pos': [10, 3, 3], 'block': 'minecraft:loom'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev21_signal_tower",
+      "culture": "pirates",
+      "origin": "hydrogen_rev21_prior",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_signal_tower_sheet.png",
+      "issues": [
+        {
+          "type": "INVALID_JIGSAW_ORIENTATION",
+          "severity": "P2_MEDIUM",
+          "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+          "count": 1
+        },
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 8, 'minY': 15, 'sample': [3, 15, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 1, 'minY': 16, 'sample': [4, 16, 4], 'block': 'tribesofmca:clay_roof_ridge'}, {'size': 1, 'minY': 2, 'sample': [4, 2, 8], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_captains_residence",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_captains_residence_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 44, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 36, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 35, 'minY': 9, 'sample': [10, 9, 7], 'block': 'minecraft:lantern'}, {'size': 28, 'minY': 15, 'sample': [5, 15, 5], 'block': 'tribesofmca:clay_roof_corner'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_captains_tavern",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_captains_tavern_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 51, 'minY': 9, 'sample': [9, 9, 9], 'block': 'minecraft:lantern'}, {'size': 42, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 34, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 10, 'minY': 17, 'sample': [7, 17, 7], 'block': 'tribesofmca:clay_roof_ridge'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_cargo_warehouse",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "COMMERCIAL_OR_STORAGE",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_cargo_warehouse_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 2, 'sample': [10, 2, 14], 'block': 'minecraft:jigsaw'}]",
+          "count": 1
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [3, 3, 7], 'block': 'tribesofmca:wooden_crate'}, {'pos': [12, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [14, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [16, 3, 3], 'block': 'tribesofmca:wooden_crate'}, {'pos': [17, 3, 6], 'block': 'tribesofmca:cargo_barrel'}]",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_coastal_fort",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_coastal_fort_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "6 disconnected component(s): [{'size': 1, 'minY': 4, 'sample': [5, 4, 8], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 5, 'sample': [5, 5, 9], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 6, 'sample': [5, 6, 10], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 7, 'sample': [5, 7, 11], 'block': 'minecraft:stone_brick_stairs'}]",
+          "count": 6
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [12, 3, 12], 'block': 'tribesofmca:cargo_barrel'}, {'pos': [13, 3, 12], 'block': 'tribesofmca:wooden_crate'}, {'pos': [18, 3, 6], 'block': 'minecraft:chest'}, {'pos': [19, 3, 7], 'block': 'minecraft:red_bed'}, {'pos': [19, 3, 8], 'block': 'minecraft:red_bed'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_covered_shipyard",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_covered_shipyard_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P2_MEDIUM",
+          "detail": "1 disconnected component(s): [{'size': 1, 'minY': 2, 'sample': [11, 2, 12], 'block': 'minecraft:jigsaw'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_house_large",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_house_large_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 40, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 32, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 29, 'minY': 9, 'sample': [9, 9, 7], 'block': 'minecraft:lantern'}, {'size': 24, 'minY': 15, 'sample': [5, 15, 5], 'block': 'tribesofmca:clay_roof_corner'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_house_medium",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_house_medium_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "4 disconnected component(s): [{'size': 37, 'minY': 9, 'sample': [7, 9, 7], 'block': 'minecraft:lantern'}, {'size': 28, 'minY': 12, 'sample': [3, 12, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 3, 'minY': 15, 'sample': [6, 15, 6], 'block': 'tribesofmca:clay_roof_ridge'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 12], 'block': 'minecraft:jigsaw'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_house_small",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "RESIDENTIAL",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_house_small_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 16, 'minY': 8, 'sample': [3, 8, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 14, 'minY': 5, 'sample': [5, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 2, 'sample': [5, 2, 10], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_ocean_brigantine",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_ocean_brigantine_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 15, 'minY': 3, 'sample': [4, 3, 28], 'block': 'minecraft:spruce_planks'}, {'size': 4, 'minY': 4, 'sample': [3, 4, 28], 'block': 'tribesofmca:dock_planks'}, {'size': 4, 'minY': 4, 'sample': [7, 4, 28], 'block': 'tribesofmca:dock_planks'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_ocean_galleon",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "NAVAL_OR_DOCK",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_ocean_galleon_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "5 disconnected component(s): [{'size': 25, 'minY': 3, 'sample': [4, 3, 38], 'block': 'minecraft:spruce_planks'}, {'size': 3, 'minY': 2, 'sample': [4, 2, 39], 'block': 'minecraft:dark_oak_planks'}, {'size': 3, 'minY': 2, 'sample': [8, 2, 39], 'block': 'minecraft:dark_oak_planks'}, {'size': 1, 'minY': 4, 'sample': [3, 4, 38], 'block': 'tribesofmca:dock_planks'}]",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_sailmakers_loft",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_sailmakers_loft_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 26, 'minY': 5, 'sample': [7, 5, 5], 'block': 'minecraft:lantern'}, {'size': 24, 'minY': 8, 'sample': [3, 8, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 10], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        },
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [3, 3, 7], 'block': 'tribesofmca:wooden_crate'}, {'pos': [11, 3, 5], 'block': 'tribesofmca:cargo_barrel'}, {'pos': [4, 3, 3], 'block': 'minecraft:loom'}, {'pos': [10, 3, 3], 'block': 'minecraft:loom'}]",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/rev22_signal_tower",
+      "culture": "pirates",
+      "origin": "hydrogen_rev22_active",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": true,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_signal_tower_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "3 disconnected component(s): [{'size': 8, 'minY': 15, 'sample': [3, 15, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 1, 'minY': 16, 'sample': [4, 16, 4], 'block': 'tribesofmca:clay_roof_ridge'}, {'size': 1, 'minY': 2, 'sample': [4, 2, 8], 'block': 'minecraft:jigsaw'}]",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/sailmakers_loft",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "WORKSHOP_OR_PRODUCTION",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/sailmakers_loft_sheet.png",
+      "issues": [
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [5, 3, 17], 'block': 'minecraft:loom'}, {'pos': [7, 3, 17], 'block': 'minecraft:loom'}]",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:modular/pirates/signal_tower",
+      "culture": "pirates",
+      "origin": "base_or_legacy_modular",
+      "category": "DEFENSIVE",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/signal_tower_sheet.png",
+      "issues": [
+        {
+          "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+          "severity": "P1_HIGH",
+          "detail": "1 disconnected component(s): [{'size': 286, 'minY': 16, 'sample': [3, 16, 8], 'block': 'minecraft:spruce_planks'}]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "templateId": "tribesofmca:villages/guarani",
+      "culture": "villages",
+      "origin": "legacy_villages_root",
+      "category": "OTHER",
+      "isActiveInWorldgen": false,
+      "sheetPng": "validation/worldgen_audit/isolated_templates/villages/guarani_sheet.png",
+      "issues": [
+        {
+          "type": "INACCESSIBLE_POI_OR_BED",
+          "severity": "P1_HIGH",
+          "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [5, 6, 13], 'block': 'minecraft:barrel'}, {'pos': [5, 6, 41], 'block': 'minecraft:barrel'}, {'pos': [6, 6, 5], 'block': 'minecraft:green_bed'}, {'pos': [6, 6, 6], 'block': 'minecraft:green_bed'}, {'pos': [6, 6, 33], 'block': 'minecraft:green_bed'}]",
+          "count": 21
+        }
+      ]
+    }
+  ]
+}

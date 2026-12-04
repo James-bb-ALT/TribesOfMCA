@@ -1,0 +1,319 @@
+{
+  "status": "PASS_NO_UNEXPECTED_MIDPOINT_CONTACTS",
+  "method": "For every adjacent 50 ms temporary animation sample, linearly interpolates each exported bone Euler channel at t=0.5 and reruns OBB SAT against original Pegasus body cuboids and exact Icy Medium armor/saddle cuboids.",
+  "scope_limitations": [
+    "This is a deterministic midpoint simulation of the authored temporary linear-interpolation assumption; it is not a Forge or GeckoLib runtime capture.",
+    "Only the midpoint of each 50 ms interval is sampled; extrema can occur elsewhere within an interval.",
+    "Rider and rider-worn armor are covered by the separate same-tick Forge capture reports; this Python audit covers horse body and Icy Medium saddle/armor."
+  ],
+  "geometry": {
+    "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+    "sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c"
+  },
+  "equipment_sources": {
+    "medium_armor": {
+      "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\icy-source\\src\\main\\java\\icy\\betterhorses\\net\\client\\render\\MediumArmorGeometry.java",
+      "sha256": "69654660bf59498d1e32ad6ad0caf858ae986b43509cc8c3a8de98ccf6f890ab",
+      "cuboids": 6
+    },
+    "medium_saddle": {
+      "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\icy-source\\src\\main\\java\\icy\\betterhorses\\net\\client\\render\\MediumSaddleGeometry.java",
+      "sha256": "8d8181da585f6a1ad936c8ea3a2b92b5b3058a58489202955ed069010a1c4363",
+      "cuboids": 7
+    }
+  },
+  "totals": {
+    "sequences": 10,
+    "midpoints_per_sequence": {
+      "pegasus_bank_left": 6,
+      "pegasus_bank_right": 6,
+      "pegasus_brake": 10,
+      "pegasus_dive": 12,
+      "pegasus_flap": 20,
+      "pegasus_fold": 21,
+      "pegasus_glide": 60,
+      "pegasus_land": 32,
+      "pegasus_takeoff": 30,
+      "pegasus_unfold": 17
+    },
+    "body_pair_hits": 0,
+    "body_unexpected_pair_hits": 0,
+    "body_unique_pairs": 0,
+    "equipment": {
+      "medium_armor": {
+        "midpoints": 214,
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": 0
+      },
+      "medium_saddle": {
+        "midpoints": 214,
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": 0
+      }
+    }
+  },
+  "sequences": [
+    {
+      "sequence": "pegasus_bank_left",
+      "source": "validation/temporary_animations/pegasus_bank_left.json",
+      "frame_count": 7,
+      "midpoint_count": 6,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_bank_right",
+      "source": "validation/temporary_animations/pegasus_bank_right.json",
+      "frame_count": 7,
+      "midpoint_count": 6,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_brake",
+      "source": "validation/temporary_animations/pegasus_brake.json",
+      "frame_count": 11,
+      "midpoint_count": 10,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_dive",
+      "source": "validation/temporary_animations/pegasus_dive.json",
+      "frame_count": 13,
+      "midpoint_count": 12,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_flap",
+      "source": "validation/temporary_animations/pegasus_flap.json",
+      "frame_count": 21,
+      "midpoint_count": 20,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_fold",
+      "source": "validation/temporary_animations/pegasus_fold.json",
+      "frame_count": 22,
+      "midpoint_count": 21,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_glide",
+      "source": "validation/temporary_animations/pegasus_glide.json",
+      "frame_count": 61,
+      "midpoint_count": 60,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_land",
+      "source": "validation/temporary_animations/pegasus_land.json",
+      "frame_count": 33,
+      "midpoint_count": 32,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_takeoff",
+      "source": "validation/temporary_animations/pegasus_takeoff.json",
+      "frame_count": 31,
+      "midpoint_count": 30,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    },
+    {
+      "sequence": "pegasus_unfold",
+      "source": "validation/temporary_animations/pegasus_unfold.json",
+      "frame_count": 18,
+      "midpoint_count": 17,
+      "sample_interval_seconds": 0.05,
+      "equipment": {
+        "medium_armor": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        },
+        "medium_saddle": {
+          "pair_hits": 0,
+          "unexpected_pair_hits": 0,
+          "unique_pairs": [],
+          "first_contacts": []
+        }
+      },
+      "body": {
+        "pair_hits": 0,
+        "unexpected_pair_hits": 0,
+        "unique_pairs": []
+      }
+    }
+  ]
+}

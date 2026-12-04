@@ -1,0 +1,71 @@
+{
+  "target": "Minecraft Forge 1.20.1 / MCA 7.7.1-beta.5 / Townstead 0.8.0",
+  "scope": "static JAR signatures only (NOT a runtime/ForgeGradle test)",
+  "results": {
+    "mca": [
+      {
+        "class": "forge.net.conczin.mca.entity.VillagerEntityMCA",
+        "found": [
+          "getResidency()",
+          "getVillagerBrain()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.entity.VillagerLike",
+        "found": [
+          "getAgeState()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.entity.ai.Residency",
+        "found": [
+          "getHomeVillage()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.server.world.data.Village",
+        "found": [
+          "getId()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.entity.ai.brain.VillagerBrain",
+        "found": [
+          "getMemories()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.entity.ai.Memories",
+        "found": [
+          "getHearts()"
+        ],
+        "missing": []
+      }
+    ],
+    "townstead": [
+      {
+        "class": "com.aetherianartificer.townstead.culture.CultureAssignment",
+        "found": [
+          "recorded(",
+          "ofVillage(",
+          "ensure("
+        ],
+        "missing": []
+      },
+      {
+        "class": "com.aetherianartificer.townstead.culture.Culture",
+        "found": [
+          "id()"
+        ],
+        "missing": []
+      }
+    ]
+  },
+  "errors": [],
+  "pass": true
+}

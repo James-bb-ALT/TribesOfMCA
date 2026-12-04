@@ -1,0 +1,77 @@
+{
+  "templateId": "tribesofmca:modular/maya/pyramid_temple",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/pyramid_temple.nbt",
+  "sha256": "349a2ebcf3f25f746c8fdcfa50dad7b641672af4e006eacafd9170efae6e7f8d",
+  "culture": "maya",
+  "name": "pyramid_temple",
+  "origin": "base_or_legacy_modular",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 27,
+  "height": 24,
+  "depth": 29,
+  "nonAirBlocks": 5155,
+  "uniqueBlockTypes": 9,
+  "minNonAirY": 0,
+  "maxNonAirY": 23,
+  "topMaterials": "minecraft:stone_bricks(3952); minecraft:smooth_sandstone(710); minecraft:red_terracotta(254); minecraft:chiseled_sandstone(126); minecraft:orange_terracotta(71); minecraft:sandstone_stairs(36); minecraft:chiseled_stone_bricks(2); minecraft:campfire(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/maya/pyramid_temple_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/pyramid_temple",
+    "dimensions": [
+      27,
+      24,
+      29
+    ],
+    "nonAirCount": 5155,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 3,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 9, 'sample': [14, 9, 6], 'block': 'minecraft:chiseled_sandstone'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/pyramid_temple_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

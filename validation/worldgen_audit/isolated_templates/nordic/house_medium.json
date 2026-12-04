@@ -1,0 +1,98 @@
+{
+  "templateId": "tribesofmca:modular/nordic/house_medium",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/house_medium.nbt",
+  "sha256": "017ba6b7b92af52ff4a612e917f1072263bf00d4538875ccc65adac422034f55",
+  "culture": "nordic",
+  "name": "house_medium",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 13,
+  "height": 15,
+  "depth": 16,
+  "nonAirBlocks": 876,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 14,
+  "topMaterials": "minecraft:spruce_planks(336); minecraft:stone_bricks(278); minecraft:dark_oak_stairs(160); minecraft:stripped_spruce_log(68); minecraft:dark_oak_planks(20); minecraft:blue_bed(4); minecraft:lantern(3); minecraft:dark_oak_slab(2)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 6,
+      "y": 3,
+      "z": 4,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 4,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/nordic/house_medium_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/house_medium",
+    "dimensions": [
+      13,
+      15,
+      16
+    ],
+    "nonAirCount": 876,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 4,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [6, 7, 6], 'block': 'minecraft:lantern'}]",
+        "count": 1
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[6, 7, 6, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/house_medium_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

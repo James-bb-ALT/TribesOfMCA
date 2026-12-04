@@ -1,0 +1,80 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/catalog_apiary",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/catalog_apiary.nbt",
+  "sha256": "4305f822366c2ee554bbc5658a8979f645238473243f9d09ac9d41f10b40fa7d",
+  "culture": "haudenosaunee",
+  "name": "catalog_apiary",
+  "origin": "compat_catalog_66",
+  "category": "AGRICULTURAL",
+  "width": 13,
+  "height": 8,
+  "depth": 15,
+  "nonAirBlocks": 354,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 7,
+  "topMaterials": "minecraft:grass_block(132); minecraft:coarse_dirt(36); minecraft:dark_oak_fence(32); minecraft:spruce_planks(27); tribesofmca:bark_panel(27); tribesofmca:bark_roof(27); minecraft:oxeye_daisy(20); minecraft:cornflower(20)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 2,
+    "workstations_or_markers": 2,
+    "storage": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "friendsandfoes"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/catalog_apiary",
+    "dimensions": [
+      13,
+      8,
+      15
+    ],
+    "nonAirCount": 354,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 6,
+    "componentCount": 5,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "4 disconnected component(s): [{'size': 1, 'minY': 3, 'sample': [3, 3, 5], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [3, 3, 9], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [9, 3, 5], 'block': 'minecraft:beehive'}, {'size': 1, 'minY': 3, 'sample': [9, 3, 9], 'block': 'minecraft:beehive'}]",
+        "count": 4
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/catalog_apiary_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

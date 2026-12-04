@@ -1,0 +1,37 @@
+{
+  "schema": "townstead:founding_profile/v1",
+  "name": "Comunidade pirata costeira",
+  "culture": "tribesofmca:pirates",
+  "weight": 1,
+  "spawn_bias": {
+    "default": 0.12,
+    "biomes": {
+      "minecraft:beach": 34,
+      "minecraft:stony_shore": 23,
+      "minecraft:snowy_beach": 15,
+      "minecraft:warm_ocean": 28,
+      "minecraft:lukewarm_ocean": 27,
+      "minecraft:deep_lukewarm_ocean": 25,
+      "minecraft:ocean": 21,
+      "minecraft:deep_ocean": 18,
+      "minecraft:cold_ocean": 15,
+      "minecraft:frozen_ocean": 6,
+      "minecraft:river": 6,
+      "minecraft:mangrove_swamp": 4
+    },
+    "biome_tags": {
+      "#minecraft:is_ocean": 18,
+      "#minecraft:is_beach": 16,
+      "#tribesofmca:climate_pirates": 19
+    },
+    "dimensions": {
+      "minecraft:the_nether": 0,
+      "minecraft:the_end": 0
+    }
+  },
+  "population": {
+    "strategy": "townstead:cultural_affinity",
+    "outsider_baseline": 0.18,
+    "adjustments": []
+  }
+}

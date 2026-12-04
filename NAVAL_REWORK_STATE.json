@@ -1,0 +1,39 @@
+{
+  "phase": "Phase A -> Phase B",
+  "targetResolution": "1920x1080",
+  "totalVessels": 26,
+  "customVessels": 23,
+  "reusedVessels": [
+    "nordic_drakkar",
+    "pirate_brigg",
+    "pirate_galleon"
+  ],
+  "vessels": {
+    "guarani_igara_small": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "guarani", "defects": ["station_gaps", "flat_bow_transition", "rider_floating_standing"] },
+    "guarani_igara_medium": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "guarani", "defects": ["station_gaps", "flat_bow_transition", "rider_floating_standing"] },
+    "guarani_igara_large": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "guarani", "defects": ["station_gaps", "flat_bow_transition", "rider_floating_standing"] },
+    "haudenosaunee_bark_canoe_small": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "haudenosaunee", "defects": ["station_gaps", "picket_stripe_seams", "disconnected_end_tips", "rider_standing"] },
+    "haudenosaunee_travel_canoe": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "haudenosaunee", "defects": ["station_gaps", "picket_stripe_seams", "disconnected_end_tips", "rider_standing"] },
+    "haudenosaunee_collective_canoe": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "haudenosaunee", "defects": ["station_gaps", "picket_stripe_seams", "disconnected_end_tips", "rider_standing"] },
+    "hausa_kwale_kwale": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "hausa", "defects": ["station_gaps", "detached_blue_bow_stem", "rider_standing"] },
+    "hausa_abara": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "hausa", "defects": ["station_gaps", "detached_blue_bow_stem", "sparse_cargo", "rider_standing"] },
+    "hausa_river_merchant": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "hausa", "defects": ["station_gaps", "flat_boxy_awning", "blue_carving_blocks", "rider_standing"] },
+    "maya_fishing_canoe": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "maya", "defects": ["station_gaps", "detached_green_bow_plate", "rider_standing"] },
+    "maya_transport_canoe": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "maya", "defects": ["station_gaps", "detached_green_bow_plate", "rider_standing"] },
+    "maya_merchant_canoe": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "maya", "defects": ["station_gaps", "detached_green_bow_plate", "rider_standing"] },
+    "maya_covered_merchant_canoe": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "maya", "defects": ["station_gaps", "canopy_head_clipping", "yellow_plank_thatch_texture", "detached_green_bow_plate", "rider_standing"] },
+    "nordic_fishing_boat": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "nordic", "defects": ["station_gaps", "detached_stempost", "rider_standing"] },
+    "nordic_karvi": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "nordic", "defects": ["station_gaps", "flat_square_sail", "stempost_seam", "rider_standing"] },
+    "nordic_knarr": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "nordic", "defects": ["station_gaps", "flat_square_sail", "sparse_cargo_hold", "rider_standing"] },
+    "nordic_snekkja": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "nordic", "defects": ["station_gaps", "flat_square_sail", "shield_oar_proximity", "rider_standing"] },
+    "nordic_longship": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "nordic", "defects": ["station_gaps", "flat_square_sail", "shield_oar_proximity", "rider_standing"] },
+    "nordic_drakkar": { "status": "reused_benchmark_intact", "origin": "REUSED_SMALL_SHIPS", "civ": "nordic", "defects": [] },
+    "pirate_boat": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "pirate", "defects": ["station_gaps", "square_ends", "rider_standing"] },
+    "pirate_sloop": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "pirate", "defects": ["station_gaps", "stair_stepped_gaff_jib_sails", "flat_transom", "rider_standing"] },
+    "pirate_schooner": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "pirate", "defects": ["station_gaps", "stair_stepped_gaff_sails", "class_differentiation_from_brigantine"] },
+    "pirate_brigantine": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "pirate", "defects": ["station_gaps", "stair_stepped_gaff_jib_sails", "flat_square_sails"] },
+    "pirate_brigg": { "status": "reused_benchmark_intact", "origin": "REUSED_SMALL_SHIPS", "civ": "pirate", "defects": [] },
+    "pirate_frigate": { "status": "baseline_audited", "origin": "CUSTOM", "civ": "pirate", "defects": ["station_gaps", "stair_stepped_gaff_jib_sails", "flat_square_sails", "superstructure_seam_polish", "gunport_contrast"] },
+    "pirate_galleon": { "status": "reused_benchmark_intact", "origin": "REUSED_SMALL_SHIPS", "civ": "pirate", "defects": [] }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "templateId": "tribesofmca:modular/hausa/rev18_granary_court",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/rev18_granary_court.nbt",
+  "sha256": "d511105f696052bba284ca77bf50d4ee3d7e615e242620f63fab8d0d7e8c173f",
+  "culture": "hausa",
+  "name": "rev18_granary_court",
+  "origin": "hydrogen_rev18_active",
+  "category": "STILT_OR_GRANARY",
+  "width": 13,
+  "height": 12,
+  "depth": 13,
+  "nonAirBlocks": 372,
+  "uniqueBlockTypes": 13,
+  "minNonAirY": 2,
+  "maxNonAirY": 10,
+  "topMaterials": "minecraft:packed_mud(136); tribesofmca:adobe_bricks(117); tribesofmca:conical_thatch_roof(36); tribesofmca:thatch_block(27); minecraft:dirt_path(21); minecraft:farmland(11); minecraft:wheat(11); minecraft:composter(4)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 2,
+    "crops_or_saplings": 2,
+    "workstations_or_markers": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "HausaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/rev18_granary_court",
+    "dimensions": [
+      13,
+      12,
+      13
+    ],
+    "nonAirCount": 372,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 4,
+    "componentCount": 1,
+    "lowHeadroomCells": 3,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_granary_court_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

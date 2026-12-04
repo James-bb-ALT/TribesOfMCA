@@ -1,0 +1,71 @@
+{
+  "templateId": "tribesofmca:modular/guarani/tekoa_plaza",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/tekoa_plaza.nbt",
+  "sha256": "0ca08a3d2035ec888df8d7d41af5074d45d784913aceee943cb663c955f2432c",
+  "culture": "guarani",
+  "name": "tekoa_plaza",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 23,
+  "height": 7,
+  "depth": 23,
+  "nonAirBlocks": 1613,
+  "uniqueBlockTypes": 7,
+  "minNonAirY": 0,
+  "maxNonAirY": 6,
+  "topMaterials": "minecraft:packed_mud(1502); minecraft:jungle_planks(85); minecraft:stripped_jungle_log(12); minecraft:jigsaw(5); minecraft:jungle_fence(4); minecraft:lantern(4); minecraft:bell(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1,
+    "bell": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/guarani/tekoa_start.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/tekoa_plaza",
+    "dimensions": [
+      23,
+      7,
+      23
+    ],
+    "nonAirCount": 1613,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/tekoa_plaza_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X11",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

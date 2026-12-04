@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "animation": "animation.harness.pegasus_flap_from_spec",
+  "source_sequence": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\validation\\temporary_animations\\pegasus_flap.json",
+  "source_sequence_sha256": "62d1099a4a10a3f6886f1e868cd496157ca5fa287779156185d847b2c86cb3eb",
+  "runclient_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_diagnostic.log",
+  "runclient_log_sha256": "34c3678d4d0a4f2c17b28eb5c07e0bb12343cfb682000fc0549522c84cd2897e",
+  "live_frame_count": 21,
+  "phase_offset_seconds": 0.112,
+  "comparison": {
+    "bone_subset": [
+      "wing_l_shoulder",
+      "wing_l_elbow",
+      "wing_l_wrist",
+      "wing_r_shoulder",
+      "wing_r_elbow",
+      "wing_r_wrist"
+    ],
+    "units": "radians converted to degrees for report",
+    "rmse_degrees": 0.4712479075673735,
+    "per_bone": [
+      {
+        "bone": "wing_l_shoulder",
+        "max_absolute_error_degrees": 2.0799996937047833,
+        "rmse_degrees": 0.6775949243991
+      },
+      {
+        "bone": "wing_l_elbow",
+        "max_absolute_error_degrees": 1.5600001786305766,
+        "rmse_degrees": 0.36725803191609574
+      },
+      {
+        "bone": "wing_l_wrist",
+        "max_absolute_error_degrees": 1.4400000929530261,
+        "rmse_degrees": 0.26871997987045376
+      },
+      {
+        "bone": "wing_r_shoulder",
+        "max_absolute_error_degrees": 2.0799996937047833,
+        "rmse_degrees": 0.6775949243991
+      },
+      {
+        "bone": "wing_r_elbow",
+        "max_absolute_error_degrees": 1.5600001786305766,
+        "rmse_degrees": 0.36725803191609574
+      },
+      {
+        "bone": "wing_r_wrist",
+        "max_absolute_error_degrees": 1.4400000929530261,
+        "rmse_degrees": 0.26871997987045376
+      }
+    ]
+  },
+  "checks": {
+    "21_consecutive_live_frames": true,
+    "six_main_wing_bones_present": true,
+    "source_and_harness_track_error_below_1_degree": true
+  }
+}

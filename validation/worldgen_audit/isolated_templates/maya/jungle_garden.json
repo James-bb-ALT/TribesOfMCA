@@ -1,0 +1,76 @@
+{
+  "templateId": "tribesofmca:modular/maya/jungle_garden",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/jungle_garden.nbt",
+  "sha256": "e967f9fbd5af2d130dc831f994c4c129fbc16bc5b54048f515c01f1c907318f6",
+  "culture": "maya",
+  "name": "jungle_garden",
+  "origin": "base_or_legacy_modular",
+  "category": "AGRICULTURAL",
+  "width": 29,
+  "height": 6,
+  "depth": 29,
+  "nonAirBlocks": 523,
+  "uniqueBlockTypes": 5,
+  "minNonAirY": 0,
+  "maxNonAirY": 3,
+  "topMaterials": "minecraft:stone_bricks(330); minecraft:smooth_sandstone(165); minecraft:grass_block(25); minecraft:azalea(2); minecraft:jigsaw(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/maya/jungle_garden_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/jungle_garden",
+    "dimensions": [
+      29,
+      6,
+      29
+    ],
+    "nonAirCount": 523,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "1 disconnected component(s): [{'size': 27, 'minY': 2, 'sample': [20, 2, 20], 'block': 'minecraft:grass_block'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/jungle_garden_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X14",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

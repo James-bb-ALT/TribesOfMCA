@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0-rc.1",
+  "mode": "STATIC-SOURCE-ABI",
+  "checks": {
+    "core_java17": {
+      "status": "PASS",
+      "output": " checks passed\nOutfitOwnershipPolicyTest: 155 checks passed\nPersistenceDuplicateTest: 13 checks passed\nPersistenceIntegrityTest: 13 checks passed\nPersistenceStressTest: 251 checks passed; 2175784 bytes / 120 villages / 1200 NPCs / 1100 bonds / 220 relations\nPhysicalBarterTest: 43 checks OK; six cultures, real-item quote, warehouses, pending crash marker, consent, legacy migration, corrupted save\nPhysicalProductionTest: 127 checks OK; 6 cultures, recipes, opt-in, PENDING, reload, corruption, legacy saves\nReleaseDoctorTest: 16 checks passed\nSeapostIntegrationTest: 58 assertions OK\nSeapostKeyBoundsTest: 33 checks passed\nPASS: 53 tagged ship crew assertions\nSocialConversationTest: 87 assertions OK\nPASS: 52 social/diplomacy regression assertions\nSocialTargetPolicyTest: 13 checks passed\nTownsteadWorkerBridgeTest: 18 checks OK\nTradeCorridorTest: 55 checks OK; true physical checkpoints, NPC identity, six-community compatibility, reload and anti-duplication\nPASS: 26 village & officer checks\nWardrobeRegressionTest: 55 checks passed\nWorksitePolicyTest: 72 checks OK; 6 cultures, NPC AI coexistence and bounded worksite targeting\nWorldDynamicsTest: 90 checks OK; 6 cultures, trade conservation, NPC contact, event scheduling, build reservation/reload, malformed save\nWorldEventVarietyTest: 117 checks OK; 18 outcomes, six cultures, reload, corruption and offline caps\nPASS: 18 original gzip NBT templates, six cultures, three projects each; all block positions and checksums valid\nPASS: 6 artefatos 3D + 6 helmets vestiveis | 12 receitas | 24 nomes localizados\nPASS: 6 culturas | 6 perfis | 38 texturas piratas 64x64 + 10 texturas originais 128x128 | 38 registros piratas | JSONs validos | mods.toml 1.0.0-rc.1\nPASS: 48 standalone Java suites | 6 cultures | resources (not a Forge runtime check)\n"
+    },
+    "structures_and_resources": {
+      "status": "PASS",
+      "output": "PASS: 18 original gzip NBT templates, six cultures, three projects each; all block positions and checksums valid\nPASS: 6 artefatos 3D + 6 helmets vestiveis | 12 receitas | 24 nomes localizados\nPASS: 6 culturas | 6 perfis | 38 texturas piratas 64x64 + 10 texturas originais 128x128 | 38 registros piratas | JSONs validos | mods.toml 1.0.0-rc.1\n"
+    },
+    "mca_armor_layer": {
+      "status": "PASS",
+      "output": "MCA 7.7.1 renderer references vanilla HumanoidArmorLayer"
+    },
+    "kingdoms_politics": {
+      "status": "PASS",
+      "output": "PASS: MCA Kingdoms API read-only + user-initiated civic action signatures (static, NOT runtime QA)\n"
+    },
+    "capitals_read_only": {
+      "status": "PASS",
+      "output": "PASS: MCA Capitals public read-only ABI signatures (JAR inspected, NOT in-game validated)\n"
+    },
+    "conversations_preview": {
+      "status": "PASS",
+      "output": "PASS: 6 additive native dialogue questions / 18 preview answers / 2 locales; no collisions with MCA Conversations 1.8.0 JAR. GUI linkage NOT tested or implemented.\n"
+    },
+    "townstead": {
+      "status": "PASS",
+      "output": "Townstead public API marker"
+    }
+  },
+  "forge_build": "NOT_RUN",
+  "client_gameplay": "NOT_RUN",
+  "dedicated_server": "NOT_RUN",
+  "known_feature_gaps": [
+    "native Conversations menu",
+    "claims authorization",
+    "Capitals writes",
+    "custom headgear geometry"
+  ]
+}

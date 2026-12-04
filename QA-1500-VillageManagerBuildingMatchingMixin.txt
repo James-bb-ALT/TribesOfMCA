@@ -1,0 +1,25 @@
+Compiled from "VillageManagerBuildingMatchingMixin.java"
+public abstract class com.aetherianartificer.townstead.mixin.VillageManagerBuildingMatchingMixin {
+  public com.aetherianartificer.townstead.mixin.VillageManagerBuildingMatchingMixin();
+    Code:
+       0: aload_0
+       1: invokespecial #12                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private void townstead$rejectSupersededGroupedType(org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<forge.net.conczin.mca.resources.data.BuildingType>);
+    Code:
+       0: aload_1
+       1: invokevirtual #34                 // Method org/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable.getReturnValue:()Ljava/lang/Object;
+       4: checkcast     #36                 // class forge/net/conczin/mca/resources/data/BuildingType
+       7: astore_2
+       8: aload_2
+       9: ifnull        27
+      12: aload_2
+      13: invokevirtual #40                 // Method forge/net/conczin/mca/resources/data/BuildingType.name:()Ljava/lang/String;
+      16: invokestatic  #46                 // Method com/aetherianartificer/townstead/client/catalog/CatalogDataLoader.isActiveSupersededBuildingType:(Ljava/lang/String;)Z
+      19: ifeq          27
+      22: aload_1
+      23: aconst_null
+      24: invokevirtual #50                 // Method org/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable.setReturnValue:(Ljava/lang/Object;)V
+      27: return
+}

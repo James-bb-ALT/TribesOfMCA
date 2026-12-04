@@ -1,0 +1,19 @@
+{
+  "schema": "townstead:wardrobe_policy/v1",
+  "scope": "culture",
+  "cultures": [
+    "tribesofmca:nordic",
+    "tribesofmca:guarani",
+    "tribesofmca:maya",
+    "tribesofmca:hausa",
+    "tribesofmca:haudenosaunee",
+    "tribesofmca:pirates"
+  ],
+  "priority": 10,
+  "layers": {
+    "base": {
+      "require": "required",
+      "set": "<culture>"
+    }
+  }
+}

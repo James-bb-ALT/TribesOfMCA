@@ -1,0 +1,96 @@
+{
+  "suite": "WorldgenAuditRegressionSuite",
+  "totalTests": 7,
+  "confirmedReproductions": 7,
+  "tests": [
+    {
+      "id": "REG-JAVA-01",
+      "name": "RegionalCulturePolicy.COAST single-point lock",
+      "classification": "EXHIBITS_DEFECT",
+      "reproduced": true,
+      "metrics": {
+        "piratesCountOnCoastClimate": 21,
+        "samplesTested": 21
+      },
+      "notes": "Any macro-region whose center pixel falls on river/ocean/beach returns tribesofmca:pirates 100% of the time (confirmed 44.2%-82.3% macro dominance live)."
+    },
+    {
+      "id": "REG-JAVA-02",
+      "name": "CompatCompositionPlanner duplicate bounty trigger when CatalogSettlementPlacer hardcodes hasBountyBoardAlready=false",
+      "classification": "EXHIBITS_DEFECT",
+      "reproduced": true,
+      "metrics": {
+        "bountySelectedWhenFlagFalse": 18,
+        "samplesTested": 20,
+        "bountySelectedWhenFlagTrue": 0
+      },
+      "notes": "CatalogSettlementPlacer:53 passes literal false for hasBountyBoardAlready, causing catalog_bounty_post to spawn beside rev16_bounty_board_kiosk."
+    },
+    {
+      "id": "REG-JAVA-03",
+      "name": "CompatStructureRegistry uniform cross-culture silhouettes & offsets extending beyond wall perimeter",
+      "classification": "EXHIBITS_DEFECT",
+      "reproduced": true,
+      "metrics": {
+        "compatEntriesPerCulture": 11,
+        "all66DimensionsAndMaxFoundationUniform": true,
+        "agriculturalZoneWallBoundaryOverlaps": 4
+      },
+      "notes": "All 6 cultures share identical compat template footprints (no cultural geometry diversity) while offsets place apiaries/farms touching/outside rx=45."
+    },
+    {
+      "id": "REG-JAVA-04",
+      "name": "Steep 5-block terrain pedestal acceptance without entrance staircase continuity",
+      "classification": "EXHIBITS_DEFECT",
+      "reproduced": true,
+      "metrics": {
+        "validatorValid": true,
+        "targetFloorY": 69,
+        "deltaY": 5,
+        "centerY": 64,
+        "maxExposedFoundation": 5
+      },
+      "notes": "Reproduces guarani_seed713_37_527 4-5 block vertical cobble pedestal placed at targetY up to +6 blocks above nearby road."
+    },
+    {
+      "id": "REG-JAVA-05",
+      "name": "WalledVillageZone confirms agricultural/fortified outlier placement outside oval palisade",
+      "classification": "EXHIBITS_DEFECT",
+      "reproduced": true,
+      "metrics": {
+        "normalizedDistance": 1.288888888888889,
+        "palisadeRz": 45,
+        "sampleFarmOffsetZ": 58
+      },
+      "notes": "Matches live tectonic haudenosaunee_seed713_-28_-22 where Three Sisters fields & longhouse ends cross outside palisade."
+    },
+    {
+      "id": "REG-JAVA-06",
+      "name": "Low-population hamlet receives optional compat structures despite workforce=1",
+      "classification": "EXHIBITS_DEFECT",
+      "reproduced": true,
+      "metrics": {
+        "workforce": 1,
+        "selectedIds": [
+          "maya_compat_waystone_monument",
+          "maya_compat_territorial_monument",
+          "maya_compat_cook_house",
+          "maya_compat_plantation"
+        ],
+        "selectedCompatCount": 4
+      },
+      "notes": "Hamlets with workforce=1 still accept multiple compat additions alongside native composition."
+    },
+    {
+      "id": "REG-JAVA-07",
+      "name": "Isolated Java planning arithmetic determinism vs live chunk load-order divergence",
+      "classification": "PASS_BASELINE_DETERMINISM",
+      "reproduced": true,
+      "metrics": {
+        "digestPass2": "a3c8a3864103cbd30fb184b60b524b97ab578462023e2bde2353343a8cc20c6f",
+        "digestPass1": "a3c8a3864103cbd30fb184b60b524b97ab578462023e2bde2353343a8cc20c6f"
+      },
+      "notes": "Pure Java planners are deterministic; therefore live NS!=EW worldgen divergence originates in chunk/tree/compat placement order."
+    }
+  ]
+}

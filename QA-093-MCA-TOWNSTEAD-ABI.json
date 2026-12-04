@@ -1,0 +1,114 @@
+{
+  "target": "Minecraft Forge 1.20.1 / MCA 7.7.1-beta.5 / Townstead 0.8.0",
+  "scope": "static JAR signatures only (NOT a runtime/ForgeGradle test)",
+  "results": {
+    "mca": [
+      {
+        "class": "forge.net.conczin.mca.entity.VillagerEntityMCA",
+        "found": [
+          "getResidency()",
+          "getVillagerBrain()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.entity.VillagerLike",
+        "found": [
+          "getAgeState()",
+          "getClothes()",
+          "setClothes(java.lang.String)",
+          "isClothingLocked()",
+          "setClothingLocked(boolean)"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.resources.ClothingList",
+        "found": [
+          "getInstance()",
+          "clothing"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.entity.ai.Residency",
+        "found": [
+          "getHomeVillage()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.server.world.data.Village",
+        "found": [
+          "getId()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.server.world.data.VillageManager",
+        "found": [
+          "get(net.minecraft.server.level.ServerLevel)",
+          "findNearestVillage(net.minecraft.core.BlockPos, int)"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.entity.ai.brain.VillagerBrain",
+        "found": [
+          "getMemories()",
+          "getPersonalityId()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "forge.net.conczin.mca.entity.ai.Memories",
+        "found": [
+          "getHearts()"
+        ],
+        "missing": []
+      }
+    ],
+    "townstead": [
+      {
+        "class": "com.aetherianartificer.townstead.culture.CultureAssignment",
+        "found": [
+          "recorded(",
+          "ofVillage(",
+          "ensure("
+        ],
+        "missing": []
+      },
+      {
+        "class": "com.aetherianartificer.townstead.culture.Culture",
+        "found": [
+          "id()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "com.aetherianartificer.townstead.api.TownsteadAPI",
+        "found": [
+          "villager(forge.net.conczin.mca.entity.VillagerEntityMCA)"
+        ],
+        "missing": []
+      },
+      {
+        "class": "com.aetherianartificer.townstead.api.TownsteadVillagerSnapshot",
+        "found": [
+          "professionId()",
+          "needs()"
+        ],
+        "missing": []
+      },
+      {
+        "class": "com.aetherianartificer.townstead.api.TownsteadNeedsSnapshot",
+        "found": [
+          "collapsed()"
+        ],
+        "missing": []
+      }
+    ]
+  },
+  "errors": [],
+  "pass": true
+}

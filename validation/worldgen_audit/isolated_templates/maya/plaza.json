@@ -1,0 +1,71 @@
+{
+  "templateId": "tribesofmca:modular/maya/plaza",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/plaza.nbt",
+  "sha256": "3715084c4980b5b5ddaf803b81f2b076ec845a4dad3ec1fde34dcbf8a56e5bf6",
+  "culture": "maya",
+  "name": "plaza",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 23,
+  "height": 7,
+  "depth": 23,
+  "nonAirBlocks": 1613,
+  "uniqueBlockTypes": 6,
+  "minNonAirY": 0,
+  "maxNonAirY": 6,
+  "topMaterials": "minecraft:smooth_sandstone(1587); minecraft:cut_sandstone(12); minecraft:jigsaw(5); minecraft:jungle_fence(4); minecraft:lantern(4); minecraft:bell(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1,
+    "bell": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/maya/start.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/plaza",
+    "dimensions": [
+      23,
+      7,
+      23
+    ],
+    "nonAirCount": 1613,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/plaza_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X11",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

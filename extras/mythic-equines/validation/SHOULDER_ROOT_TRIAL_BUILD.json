@@ -1,0 +1,30 @@
+{
+  "production_geometry_modified": false,
+  "production_geo_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+  "source_java_sha256": "d3c02690e6bd3497a1457cf4a2281b02f243aa80876348c1512e9a565906d304",
+  "variants": [
+    {
+      "name": "current",
+      "scapula_cap_width": 4.25,
+      "upper_arm_length": 6.125,
+      "candidate_geo": null,
+      "candidate_geo_sha256": null
+    },
+    {
+      "name": "cap_3_75",
+      "scapula_cap_width": 3.75,
+      "upper_arm_length": 6.625,
+      "candidate_geo": "validation/pegasus_medium_cap_3_75.geo.json",
+      "candidate_geo_sha256": "4c67c6d20fdba9cd1709fc96d2379cbc963f7467347c73a06c10221a0ee31949"
+    },
+    {
+      "name": "cap_3_50",
+      "scapula_cap_width": 3.5,
+      "upper_arm_length": 6.875,
+      "candidate_geo": "validation/pegasus_medium_cap_3_50.geo.json",
+      "candidate_geo_sha256": "e3c880d0626b849d724764d493f8cecbb2b8d7d0fc048d72a6be81aca5570289"
+    }
+  ],
+  "render_spec": "validation/shoulder_root_trial_render_spec.json",
+  "render_count": 36
+}

@@ -1,0 +1,109 @@
+{
+  "templateId": "tribesofmca:modular/hausa/granary_court",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/granary_court.nbt",
+  "sha256": "7fdce9040bdfdbd323217c4ea2847e7ede23052f1095dc6a93a33fa0f83d6ad0",
+  "culture": "hausa",
+  "name": "granary_court",
+  "origin": "base_or_legacy_modular",
+  "category": "STILT_OR_GRANARY",
+  "width": 19,
+  "height": 13,
+  "depth": 25,
+  "nonAirBlocks": 2225,
+  "uniqueBlockTypes": 13,
+  "minNonAirY": 0,
+  "maxNonAirY": 12,
+  "topMaterials": "minecraft:sandstone(1361); minecraft:smooth_sandstone(372); minecraft:orange_terracotta(336); minecraft:farmland(48); minecraft:wheat(48); minecraft:cut_sandstone(19); minecraft:water(16); minecraft:sandstone_wall(7)",
+  "doorCount": 6,
+  "inferredEntranceSide": "WEST(x=0)",
+  "doorCoords": [
+    {
+      "x": 5,
+      "y": 3,
+      "z": 6,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 9,
+      "y": 3,
+      "z": 15,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 3,
+      "z": 6,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 6,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 15,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 4,
+      "z": 6,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "crops_or_saplings": 2,
+    "workstations_or_markers": 1,
+    "doors_gates": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/hausa/granary_court_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/granary_court",
+    "dimensions": [
+      19,
+      13,
+      25
+    ],
+    "nonAirCount": 2225,
+    "floorYInferred": 0,
+    "doorCount": 3,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/granary_court_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

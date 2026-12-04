@@ -1,0 +1,69 @@
+{
+  "templateId": "tribesofmca:modular/hausa/wall_corner",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/wall_corner.nbt",
+  "sha256": "6cab78736a2a5216b372cd2ed6686a64bab6f84f5596c0ccb1ba6c493ccafe6a",
+  "culture": "hausa",
+  "name": "wall_corner",
+  "origin": "base_or_legacy_modular",
+  "category": "DEFENSIVE",
+  "width": 25,
+  "height": 9,
+  "depth": 25,
+  "nonAirBlocks": 409,
+  "uniqueBlockTypes": 5,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:orange_terracotta(195); minecraft:sandstone(147); minecraft:cut_sandstone(49); minecraft:sandstone_wall(17); minecraft:jigsaw(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/hausa/wall_corner_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/wall_corner",
+    "dimensions": [
+      25,
+      9,
+      25
+    ],
+    "nonAirCount": 409,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/wall_corner_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X12",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

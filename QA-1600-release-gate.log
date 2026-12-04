@@ -1,0 +1,39 @@
+minimal: PASS seven saved MCA homes and workplaces; active AI; expected professions.
+terrain: PASS seven saved MCA homes and workplaces; active AI; expected professions.
+seed2: PASS seven saved MCA homes and workplaces; active AI; expected professions.
+PASS: eight individual sheets, before/reference/after comparison and available natural-world sheets.
+{
+  "version": "16.0.0-rc.1",
+  "sha256": "251240be370eb5119c139291672ad8f8dae91062a6cd927908fea74c1ed41bba",
+  "tested_binary_sha256": "9467cf01cf07ff93b0fa7cfe7127cb426110ebf058b852a22dc894451e54c886",
+  "final_description_updates_only": [
+    "pack.mcmeta",
+    "META-INF/mods.toml"
+  ],
+  "bytes": 10698010,
+  "regression_tasks": 58,
+  "scenarios": [
+    {
+      "scenario": "minimal",
+      "mods": 4,
+      "pass": true,
+      "captures": 10
+    },
+    {
+      "scenario": "terrain",
+      "mods": 30,
+      "pass": true,
+      "captures": 10
+    },
+    {
+      "scenario": "seed2",
+      "mods": 4,
+      "pass": true,
+      "captures": 10
+    }
+  ],
+  "flat_captures": 56,
+  "natural_captures": 30,
+  "flat_visual_resources_identical_to_release": true,
+  "production_contains_probe": false
+}

@@ -1,0 +1,210 @@
+Compiled from "CulturalSpawnBias.java"
+public final class com.aetherianartificer.townstead.culture.CulturalSpawnBias extends java.lang.Record {
+  private final java.util.Map<java.lang.String, java.lang.Float> weights;
+
+  public static final com.aetherianartificer.townstead.culture.CulturalSpawnBias EMPTY;
+
+  public com.aetherianartificer.townstead.culture.CulturalSpawnBias(java.util.Map<java.lang.String, java.lang.Float>);
+    Code:
+       0: aload_0
+       1: invokespecial #28                 // Method java/lang/Record."<init>":()V
+       4: aload_1
+       5: ifnonnull     14
+       8: invokestatic  #32                 // InterfaceMethod java/util/Map.of:()Ljava/util/Map;
+      11: goto          18
+      14: aload_1
+      15: invokestatic  #36                 // InterfaceMethod java/util/Map.copyOf:(Ljava/util/Map;)Ljava/util/Map;
+      18: astore_1
+      19: aload_0
+      20: aload_1
+      21: putfield      #38                 // Field weights:Ljava/util/Map;
+      24: return
+
+  public boolean isEmpty();
+    Code:
+       0: aload_0
+       1: getfield      #38                 // Field weights:Ljava/util/Map;
+       4: invokeinterface #43,  1           // InterfaceMethod java/util/Map.isEmpty:()Z
+       9: ireturn
+
+  public java.util.List<com.aetherianartificer.townstead.culture.CulturalSpawnBias$Entry> entries();
+    Code:
+       0: new           #48                 // class java/util/ArrayList
+       3: dup
+       4: aload_0
+       5: getfield      #38                 // Field weights:Ljava/util/Map;
+       8: invokeinterface #52,  1           // InterfaceMethod java/util/Map.size:()I
+      13: invokespecial #55                 // Method java/util/ArrayList."<init>":(I)V
+      16: astore_1
+      17: aload_0
+      18: getfield      #38                 // Field weights:Ljava/util/Map;
+      21: invokeinterface #59,  1           // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+      26: invokeinterface #65,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      31: astore_2
+      32: aload_2
+      33: invokeinterface #72,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      38: ifeq          89
+      41: aload_2
+      42: invokeinterface #76,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      47: checkcast     #9                  // class java/util/Map$Entry
+      50: astore_3
+      51: aload_1
+      52: new           #7                  // class com/aetherianartificer/townstead/culture/CulturalSpawnBias$Entry
+      55: dup
+      56: aload_3
+      57: invokeinterface #79,  1           // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+      62: checkcast     #81                 // class java/lang/String
+      65: aload_3
+      66: invokeinterface #84,  1           // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      71: checkcast     #86                 // class java/lang/Float
+      74: invokevirtual #90                 // Method java/lang/Float.floatValue:()F
+      77: invokespecial #93                 // Method com/aetherianartificer/townstead/culture/CulturalSpawnBias$Entry."<init>":(Ljava/lang/String;F)V
+      80: invokeinterface #97,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      85: pop
+      86: goto          32
+      89: aload_1
+      90: areturn
+
+  public com.aetherianartificer.townstead.culture.CulturalSpawnBias mergedWith(com.aetherianartificer.townstead.culture.CulturalSpawnBias);
+    Code:
+       0: aload_1
+       1: ifnull        11
+       4: aload_1
+       5: invokevirtual #105                // Method isEmpty:()Z
+       8: ifeq          13
+      11: aload_0
+      12: areturn
+      13: aload_0
+      14: invokevirtual #105                // Method isEmpty:()Z
+      17: ifeq          22
+      20: aload_1
+      21: areturn
+      22: new           #107                // class java/util/LinkedHashMap
+      25: dup
+      26: aload_0
+      27: getfield      #38                 // Field weights:Ljava/util/Map;
+      30: invokespecial #109                // Method java/util/LinkedHashMap."<init>":(Ljava/util/Map;)V
+      33: astore_2
+      34: aload_2
+      35: aload_1
+      36: getfield      #38                 // Field weights:Ljava/util/Map;
+      39: invokeinterface #112,  2          // InterfaceMethod java/util/Map.putAll:(Ljava/util/Map;)V
+      44: new           #2                  // class com/aetherianartificer/townstead/culture/CulturalSpawnBias
+      47: dup
+      48: aload_2
+      49: invokespecial #113                // Method "<init>":(Ljava/util/Map;)V
+      52: areturn
+
+  public static com.aetherianartificer.townstead.culture.CulturalSpawnBias parse(com.google.gson.JsonObject);
+    Code:
+       0: aload_0
+       1: ifnonnull     8
+       4: aconst_null
+       5: goto          14
+       8: aload_0
+       9: ldc           #119                // String cultural_spawn_bias
+      11: invokevirtual #125                // Method com/google/gson/JsonObject.get:(Ljava/lang/String;)Lcom/google/gson/JsonElement;
+      14: astore_1
+      15: aload_1
+      16: ifnull        26
+      19: aload_1
+      20: invokevirtual #130                // Method com/google/gson/JsonElement.isJsonArray:()Z
+      23: ifne          30
+      26: getstatic     #132                // Field EMPTY:Lcom/aetherianartificer/townstead/culture/CulturalSpawnBias;
+      29: areturn
+      30: new           #107                // class java/util/LinkedHashMap
+      33: dup
+      34: invokespecial #133                // Method java/util/LinkedHashMap."<init>":()V
+      37: astore_2
+      38: aload_1
+      39: invokevirtual #137                // Method com/google/gson/JsonElement.getAsJsonArray:()Lcom/google/gson/JsonArray;
+      42: invokevirtual #140                // Method com/google/gson/JsonArray.iterator:()Ljava/util/Iterator;
+      45: astore_3
+      46: aload_3
+      47: invokeinterface #72,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      52: ifeq          151
+      55: aload_3
+      56: invokeinterface #76,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      61: checkcast     #127                // class com/google/gson/JsonElement
+      64: astore        4
+      66: aload         4
+      68: ifnull        46
+      71: aload         4
+      73: invokevirtual #143                // Method com/google/gson/JsonElement.isJsonObject:()Z
+      76: ifne          82
+      79: goto          46
+      82: aload         4
+      84: invokevirtual #147                // Method com/google/gson/JsonElement.getAsJsonObject:()Lcom/google/gson/JsonObject;
+      87: astore        5
+      89: aload         5
+      91: ldc           #149                // String culture
+      93: ldc           #151                // String
+      95: invokestatic  #157                // Method net/minecraft/util/GsonHelper.m_13851_:(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      98: invokevirtual #161                // Method java/lang/String.trim:()Ljava/lang/String;
+     101: astore        6
+     103: aload         6
+     105: invokevirtual #162                // Method java/lang/String.isEmpty:()Z
+     108: ifeq          114
+     111: goto          46
+     114: aload         5
+     116: ldc           #164                // String rate
+     118: fconst_1
+     119: invokestatic  #168                // Method net/minecraft/util/GsonHelper.m_13820_:(Lcom/google/gson/JsonObject;Ljava/lang/String;F)F
+     122: fstore        7
+     124: fload         7
+     126: fconst_0
+     127: fcmpg
+     128: ifgt          134
+     131: goto          46
+     134: aload_2
+     135: aload         6
+     137: fload         7
+     139: invokestatic  #172                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+     142: invokeinterface #176,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     147: pop
+     148: goto          46
+     151: aload_2
+     152: invokeinterface #43,  1           // InterfaceMethod java/util/Map.isEmpty:()Z
+     157: ifeq          166
+     160: getstatic     #132                // Field EMPTY:Lcom/aetherianartificer/townstead/culture/CulturalSpawnBias;
+     163: goto          174
+     166: new           #2                  // class com/aetherianartificer/townstead/culture/CulturalSpawnBias
+     169: dup
+     170: aload_2
+     171: invokespecial #113                // Method "<init>":(Ljava/util/Map;)V
+     174: areturn
+
+  public final java.lang.String toString();
+    Code:
+       0: aload_0
+       1: invokedynamic #197,  0            // InvokeDynamic #0:toString:(Lcom/aetherianartificer/townstead/culture/CulturalSpawnBias;)Ljava/lang/String;
+       6: areturn
+
+  public final int hashCode();
+    Code:
+       0: aload_0
+       1: invokedynamic #201,  0            // InvokeDynamic #0:hashCode:(Lcom/aetherianartificer/townstead/culture/CulturalSpawnBias;)I
+       6: ireturn
+
+  public final boolean equals(java.lang.Object);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #205,  0            // InvokeDynamic #0:equals:(Lcom/aetherianartificer/townstead/culture/CulturalSpawnBias;Ljava/lang/Object;)Z
+       7: ireturn
+
+  public java.util.Map<java.lang.String, java.lang.Float> weights();
+    Code:
+       0: aload_0
+       1: getfield      #38                 // Field weights:Ljava/util/Map;
+       4: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class com/aetherianartificer/townstead/culture/CulturalSpawnBias
+       3: dup
+       4: invokestatic  #32                 // InterfaceMethod java/util/Map.of:()Ljava/util/Map;
+       7: invokespecial #113                // Method "<init>":(Ljava/util/Map;)V
+      10: putstatic     #132                // Field EMPTY:Lcom/aetherianartificer/townstead/culture/CulturalSpawnBias;
+      13: return
+}

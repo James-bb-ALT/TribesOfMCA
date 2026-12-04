@@ -1,0 +1,70 @@
+{
+  "templateId": "tribesofmca:modular/hausa/adobe_plaza",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/adobe_plaza.nbt",
+  "sha256": "3c56f271889fc963ba8dfbe7d4ec5b63b8db1de8b5d693b33b7df7f927db4443",
+  "culture": "hausa",
+  "name": "adobe_plaza",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 38,
+  "height": 6,
+  "depth": 38,
+  "nonAirBlocks": 4377,
+  "uniqueBlockTypes": 9,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "minecraft:sandstone(4232); minecraft:cut_sandstone(64); minecraft:grass_block(36); minecraft:sandstone_wall(12); minecraft:smooth_sandstone(12); minecraft:jigsaw(9); minecraft:azalea(4); minecraft:water(4)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/hausa/adobe_start.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/adobe_plaza",
+    "dimensions": [
+      38,
+      6,
+      38
+    ],
+    "nonAirCount": 4377,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/adobe_plaza_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X19",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "status": "ADOPTED_GEOMETRY_VISUALLY_AND_COLLISION_VALIDATED",
+  "model_candidate": "reports/geometry/horn_z_lift_trials/fit_candidate_rot-10_z+2_y+1.geo.json",
+  "model_sha256": "400af6155190cd664a11f7bfbc8796277cc665f7cc64eddd3d767ac87855fc31",
+  "clearance_report": "reports/rigging/SMALL_UNICORN_HORN_GEAR_CLEARANCE.json",
+  "clearance_result": "Current authored geometry and aligned temporary keyframes produce zero armor, plain-saddle, plated-saddle, or copper-rod OBB/SAT hits across all 77 samples.",
+  "runtime": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "java": "17.0.21",
+    "method": "Isolated Forge runClient; diagnostic overlay rendered the candidate Geo JSON directly under the live Arabian head.",
+    "log": "reports/visual/runtime_logs/HORN_FIT_CANDIDATE_ROT-10_Z+2_Y+1.log",
+    "screenshots": [
+      {
+        "view": "positive_x",
+        "tick": 174,
+        "path": "renders/in_game/HORN_FIT_CANDIDATE_ROT-10_Z+2_Y+1_POSITIVE_X_TICK174.png",
+        "sha256": "a282bd549b137865b1c0186023af9dca0f1ff5b80dbc14d7c679037f8c616191",
+        "dimensions_px": [
+          1100,
+          720
+        ]
+      },
+      {
+        "view": "positive_z",
+        "tick": 177,
+        "path": "renders/in_game/HORN_FIT_CANDIDATE_ROT-10_Z+2_Y+1_POSITIVE_Z_TICK177.png",
+        "sha256": "2b7d765f3c36038aec4d466cc0e92f8b20af0a370fbc883eb973244b51052385",
+        "dimensions_px": [
+          1100,
+          720
+        ]
+      },
+      {
+        "view": "negative_x",
+        "tick": 180,
+        "path": "renders/in_game/HORN_FIT_CANDIDATE_ROT-10_Z+2_Y+1_NEGATIVE_X_TICK180.png",
+        "sha256": "0a06b24cfdd9dd7b3320234020ac1cabe9b439db054806c7bb9a328019c5272c",
+        "dimensions_px": [
+          1100,
+          720
+        ]
+      }
+    ]
+  },
+  "visual_inspection": "All three current-geometry Forge views show horn root seated on the forehead; the native-6px baseline captures are retained under *_NATIVE6_BEFORE_*.",
+  "candidate_transform": {
+    "horn_root_bind_rotation_x_deg": -10.0,
+    "delta_from_temporary_pose_keys_deg": 17.5,
+    "model_y_translation_px": 1.0,
+    "model_z_translation_px": 2.0,
+    "native_plate_lift_px": 6.0
+  },
+  "active_geometry": {
+    "path": "local_development/models/unicorn_small/unicorn_small.geo.json",
+    "sha256": "3518d64c7b79e9d3e8a281434961d776555d21e7253e7b124f18cfce187b98f9",
+    "identical_to_tested_candidate": true
+  },
+  "contact_sheet": {
+    "path": "renders/contact_sheets/45_unicorn_horn_fitted_anchor_runtime.png",
+    "sha256": "288385769eb161f4fec977b6c592bb420dce971ec4e3bfa3cbcf90ec2ca0a2df"
+  }
+}

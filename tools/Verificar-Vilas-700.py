@@ -1,0 +1,42 @@
+from pathlib import Path
+import hashlib
+import json
+import nbtlib
+
+ROOT=Path(__file__).resolve().parents[1]
+DATA=ROOT/'src/main/resources/data/tribesofmca'
+manifest=json.loads((ROOT/'docs/villages-700.json').read_text(encoding='utf-8'))
+entries={entry['id']:entry for entry in manifest['templates']}
+assert len(entries)==72
+for key,entry in entries.items():
+    path=DATA/'structures'/(key.split(':')[1]+'.nbt')
+    assert hashlib.sha256(path.read_bytes()).hexdigest()==entry['sha256']
+    template=nbtlib.load(path)
+    assert int(template['DataVersion'])==3465 and list(template['size'])==entry['size']
+    palette=template['palette']
+    placed={}
+    for block in template['blocks']:
+        pos=tuple(map(int,block['pos']))
+        assert pos not in placed and all(0<=v<entry['size'][i] for i,v in enumerate(pos))
+        placed[pos]=str(palette[int(block['state'])]['Name'])
+    count=entry['residents']
+    assert len(template['entities'])==count
+    assert sum(b.endswith('_bed') for b in placed.values())==2*count
+    for e in template['entities']:
+        x,y,z=map(int,e['blockPos'])
+        assert placed[x,y,z]=='minecraft:air' and placed[x,y+1,z]=='minecraft:air'
+        assert placed[x,y-1,z]!='minecraft:air'
+        assert 'UUID' not in e['nbt']
+    module=key.rsplit('/',1)[-1]
+    if module in manifest['jobs']:
+        assert 'minecraft:'+manifest['jobs'][module] in placed.values()
+    connectors=[b for b in template['blocks'] if placed[tuple(b['pos'])]=='minecraft:jigsaw']
+    assert len(connectors)==len(entry['connectors'])
+    for c in connectors:
+        pool=str(c['nbt']['pool'])
+        if pool!='minecraft:empty':
+            p=DATA/'worldgen/template_pool'/(pool.split(':')[1]+'.json')
+            cfg=json.loads(p.read_text(encoding='utf-8'))
+            assert cfg['name']==pool
+            assert all(a['element']['location'] in entries for a in cfg['elements'])
+print('PASS 72 NBTs: SHA, geometry, beds, resident clearance, POIs and jigsaw pools')

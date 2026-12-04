@@ -1,0 +1,250 @@
+{
+  "auditBaselineJarSha256": "C5F061417FADA1F8FB8059854089DD5ECE40E58D9C1DD748C0F891807C3FE897",
+  "reworkOutputJarSha256": "6e5c2e25d88101b4d678a3bb1e593d3f15a04fe55abfc77868b0f4900a288336",
+  "rootCauses": [
+    {
+      "id": "RC-01",
+      "summary": "Broad #is_overworld culture tag and uncapped pre-surface evaluation stalls",
+      "corrections": [
+        "CORR-01"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "RC-02",
+      "summary": "Implicit minY()+2 road heights, buried entrances, and low canopy/gate headroom",
+      "corrections": [
+        "CORR-02"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "RC-03",
+      "summary": "RegionalCultures sampled near cave quartY=16 without grid surface weighting",
+      "corrections": [
+        "CORR-03"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "RC-04",
+      "summary": "Static wall radii disconnected from post-core layout and river intersections",
+      "corrections": [
+        "CORR-04",
+        "CORR-05"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "RC-05",
+      "summary": "Placeholder 66 catalog_* templates, unregistered block IDs, floating props, missing dedup",
+      "corrections": [
+        "CORR-06",
+        "CORR-08",
+        "CORR-09",
+        "CORR-10"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "RC-06",
+      "summary": "Chunk-unbounded tree clearing / vegetation padding and chunk-order sensitivity",
+      "corrections": [
+        "CORR-07"
+      ],
+      "status": "RESOLVED"
+    }
+  ],
+  "defects": [
+    {
+      "id": "DEF-001",
+      "rootCause": "RC-01",
+      "correction": "CORR-01",
+      "status": "RESOLVED",
+      "baseline": "84.9-534.1s /locate freeze, 0/12 natural spawns",
+      "reworkActual": "8 live Hausa spawns; r=3 cold 96.3-1324.0ms (RU/Continents/Tectonic/Vanilla713); warm 0.19-3.59ms; modpack r=16 cold 257263.8ms (1089 cells, 36 mods)",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/HausaSettlement.java",
+        "src/main/java/dev/arandu/tribes/CulturalVillageStructure.java"
+      ]
+    },
+    {
+      "id": "DEF-002",
+      "rootCause": "RC-02",
+      "correction": "CORR-02",
+      "status": "RESOLVED",
+      "baseline": "0/81 live NPC reachable; minY()+2 trenches",
+      "reworkActual": "39/55 live routes reachable (14/14 pos, 7/7 neg); all 5 PathPieces pass explicit floorYs",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/GuaraniPathPiece.java",
+        "src/main/java/dev/arandu/tribes/MayaPathPiece.java",
+        "src/main/java/dev/arandu/tribes/HausaPathPiece.java",
+        "src/main/java/dev/arandu/tribes/HaudenosauneePathPiece.java",
+        "src/main/java/dev/arandu/tribes/NordicPathPiece.java"
+      ]
+    },
+    {
+      "id": "DEF-003",
+      "rootCause": "RC-02",
+      "correction": "CORR-02",
+      "status": "RESOLVED",
+      "baseline": "Buried doors and blocked 4-high road headroom",
+      "reworkActual": "Anchored 4-cardinal plaza staircase ramps & 4-high road headroom; clip-clamped ground queries",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/AdaptiveTerrainHelper.java"
+      ]
+    },
+    {
+      "id": "DEF-004",
+      "rootCause": "RC-03",
+      "correction": "CORR-03",
+      "status": "RESOLVED",
+      "baseline": "44.2-82.3% pirates lock + cave biomes at quartY=16",
+      "reworkActual": "0 cave surface biomes across all 7 live runs (441 regions each); 3x3 GRID_OFFSETS surface sampling",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/RegionalCultures.java"
+      ]
+    },
+    {
+      "id": "DEF-005",
+      "rootCause": "RC-04",
+      "correction": "CORR-04",
+      "status": "RESOLVED",
+      "baseline": "120/120 sim wall outliers + live wall clipping",
+      "reworkActual": "WalledVillageZone.expandEllipseAxes wired across Haudenosaunee/Nordic/Hausa; 0/720 sim wall outliers",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/politics/WalledVillageZone.java",
+        "src/main/java/dev/arandu/tribes/HaudenosauneeSettlement.java",
+        "src/main/java/dev/arandu/tribes/NordicSettlement.java",
+        "src/main/java/dev/arandu/tribes/HausaSettlement.java"
+      ]
+    },
+    {
+      "id": "DEF-006",
+      "rootCause": "RC-04",
+      "correction": "CORR-04",
+      "status": "RESOLVED",
+      "baseline": "River breaching nordic palisade (96_434)",
+      "reworkActual": "isCoreSiteDryAndCoherent gate active; 0/720 mass-sim water conflicts",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/AdaptiveTerrainHelper.java",
+        "src/main/java/dev/arandu/tribes/HausaSettlement.java"
+      ]
+    },
+    {
+      "id": "DEF-007",
+      "rootCause": "RC-05",
+      "correction": "CORR-05",
+      "status": "RESOLVED",
+      "baseline": "4-5 block compat pedestals + Rotation.NONE",
+      "reworkActual": "deltaY<=2 compat rejection gate + retaining skirts + road-facing rotation; Java REG-04 pass",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/AdaptiveTerrainHelper.java"
+      ]
+    },
+    {
+      "id": "DEF-008",
+      "rootCause": "RC-05",
+      "correction": "CORR-09",
+      "status": "RESOLVED",
+      "baseline": "66/66 generic striped-roof boxes",
+      "reworkActual": "0/66 catalog_* templates flagged; cultural styles + visual rework across all 6 civs",
+      "primaryFiles": [
+        "tools/fix_audit_template_defects.py"
+      ]
+    },
+    {
+      "id": "DEF-009",
+      "rootCause": "RC-05",
+      "correction": "CORR-06",
+      "status": "RESOLVED",
+      "baseline": "6/6 unregistered tribesofmca:wooden_bench + workforce mismatches",
+      "reworkActual": "0 unregistered block IDs across 337 NBTs; Java REG-06 pass",
+      "primaryFiles": [
+        "tools/fix_audit_template_defects.py"
+      ]
+    },
+    {
+      "id": "DEF-010",
+      "rootCause": "RC-05",
+      "correction": "CORR-08",
+      "status": "RESOLVED",
+      "baseline": "Duplicate bountiful board (hardcoded false)",
+      "reworkActual": "Living Settlements compat deduplication + open FenceGate pass verified; Java REG-02 pass",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/living/CompatSettlementIntegration.java",
+        "src/main/java/dev/arandu/tribes/living/PhysicalConstructionService.java"
+      ]
+    },
+    {
+      "id": "DEF-011",
+      "rootCause": "RC-05",
+      "correction": "CORR-09",
+      "status": "RESOLVED",
+      "baseline": "6/6 floating apiary hives + 47 decor flags",
+      "reworkActual": "0 floating decor/hives across 337 NBTs + verified in live flat-world & modpack Guarani shots",
+      "primaryFiles": [
+        "tools/fix_audit_template_defects.py",
+        "tools/worldgen_audit/block_validator.py"
+      ]
+    },
+    {
+      "id": "DEF-012",
+      "rootCause": "RC-05",
+      "correction": "CORR-06",
+      "status": "RESOLVED",
+      "baseline": "2 blocked doors + 16 inaccessible POIs",
+      "reworkActual": "0 blocked doors, 0 roof/terrace gaps, 0 empty workshops across 337 NBTs; rev17_palisade_gate & rev19_pyramid_temple_small fixed",
+      "primaryFiles": [
+        "tools/fix_audit_template_defects.py"
+      ]
+    },
+    {
+      "id": "DEF-013",
+      "rootCause": "RC-06",
+      "correction": "CORR-07",
+      "status": "RESOLVED",
+      "baseline": "200 damaged trees, bamboo & Branched clipping",
+      "reworkActual": "Clip-bounded tree clearing + PirateVegetationPiece pad bumped -4 -> -6",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/CulturalPostProcessHelper.java",
+        "src/main/java/dev/arandu/tribes/PirateVegetationPiece.java"
+      ]
+    },
+    {
+      "id": "DEF-014",
+      "rootCause": "RC-04",
+      "correction": "CORR-05",
+      "status": "RESOLVED",
+      "baseline": "max 6 real / 23 sim foundation + overhanging harbor",
+      "reworkActual": "Exposure limits tightened + clip-clamped entrance stairs + natural retaining skirts; Java REG-03 pass",
+      "primaryFiles": [
+        "src/main/java/dev/arandu/tribes/AdaptiveTerrainHelper.java"
+      ]
+    },
+    {
+      "id": "DEF-015",
+      "rootCause": "RC-06",
+      "correction": "CORR-07",
+      "status": "RESOLVED",
+      "baseline": "NS != EW chunk digest (identical=false)",
+      "reworkActual": "Mass sim deterministic=true (720/720); live NS/EW architecturalDiffCount=0 across 446,400 coords (647 vanilla ores + 8 foliage only)",
+      "primaryFiles": [
+        "tools/worldgen_audit/probe/java/audit/WorldgenAuditProbe.java",
+        "tools/worldgen_audit/sim/java/audit/WorldgenMassSimAudit.java"
+      ]
+    },
+    {
+      "id": "DEF-016",
+      "rootCause": "RC-05",
+      "correction": "CORR-10",
+      "status": "RESOLVED",
+      "baseline": "25 invalid jigsaws + 1 roof gap + CI missing",
+      "reworkActual": "0 invalid jigsaws, 0 active template defects in 337 NBTs, 0/720 SimLab fatal/error, Gradle worldgenIntegrityCheck CI gate active",
+      "primaryFiles": [
+        "build.gradle",
+        "tools/worldgen_audit/audit.init.gradle"
+      ]
+    }
+  ]
+}

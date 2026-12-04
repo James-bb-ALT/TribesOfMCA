@@ -1,0 +1,81 @@
+{
+  "templateId": "tribesofmca:modular/maya/catalog_chef_house",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/catalog_chef_house.nbt",
+  "sha256": "f817fbbf43778f1bbb95c878cb08312323b673264feab98fb74e41138dc7f15b",
+  "culture": "maya",
+  "name": "catalog_chef_house",
+  "origin": "compat_catalog_66",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 13,
+  "height": 10,
+  "depth": 15,
+  "nonAirBlocks": 571,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 9,
+  "topMaterials": "tribesofmca:palm_thatch_roof(195); tribesofmca:limestone_bricks(165); tribesofmca:white_stucco(134); tribesofmca:limestone_block(30); tribesofmca:limestone_column(18); minecraft:jungle_planks(7); minecraft:chain(7); tribesofmca:seat(4)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 3,
+    "storage": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "chefsdelight",
+    "farmersdelight"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/catalog_chef_house",
+    "dimensions": [
+      13,
+      10,
+      15
+    ],
+    "nonAirCount": 571,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 6,
+    "componentCount": 8,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "7 disconnected component(s): [{'size': 45, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 35, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:palm_thatch_roof'}, {'size': 34, 'minY': 3, 'sample': [9, 3, 6], 'block': 'minecraft:lantern'}, {'size': 15, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:palm_thatch_roof'}]",
+        "count": 7
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_chef_house_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

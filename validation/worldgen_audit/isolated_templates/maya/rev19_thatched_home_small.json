@@ -1,0 +1,86 @@
+{
+  "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/rev19_thatched_home_small.nbt",
+  "sha256": "988d7cf46a99d762b19a260f59488e250dfcbdd5aacc62ca4fc29dfa262d1be8",
+  "culture": "maya",
+  "name": "rev19_thatched_home_small",
+  "origin": "hydrogen_rev19_active",
+  "category": "RESIDENTIAL",
+  "width": 9,
+  "height": 12,
+  "depth": 7,
+  "nonAirBlocks": 149,
+  "uniqueBlockTypes": 13,
+  "minNonAirY": 2,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:packed_mud(54); tribesofmca:woven_wooden_wall(33); tribesofmca:palm_thatch_roof(24); tribesofmca:white_stucco(13); minecraft:dirt_path(9); tribesofmca:rounded_stone_wall(4); tribesofmca:thatch_ridge(4); minecraft:jungle_door(2)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 4,
+      "y": 3,
+      "z": 2,
+      "block": "minecraft:jungle_door"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 2,
+      "block": "minecraft:jungle_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 2,
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "MayaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+    "dimensions": [
+      9,
+      12,
+      7
+    ],
+    "nonAirCount": 149,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 3,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_thatched_home_small_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X4",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

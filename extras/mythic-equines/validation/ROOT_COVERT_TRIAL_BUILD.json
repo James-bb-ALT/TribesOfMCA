@@ -1,0 +1,44 @@
+{
+  "production_geo_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+  "source_java_sha256": "d3c02690e6bd3497a1457cf4a2281b02f243aa80876348c1512e9a565906d304",
+  "production_geometry_modified": false,
+  "poses": [
+    "fully_open",
+    "half_open",
+    "downstroke"
+  ],
+  "views": [
+    "front",
+    "left",
+    "top",
+    "isometric_front_left"
+  ],
+  "render_count": 36,
+  "render_spec": "validation/root_covert_trial_render_spec.json",
+  "variants": [
+    {
+      "name": "current",
+      "inboard_offset_units": 0.0,
+      "downward_offset_units": 0.0,
+      "forward_offset_units": 0.0,
+      "candidate_geo": null,
+      "candidate_geo_sha256": null
+    },
+    {
+      "name": "inboard_025",
+      "inboard_offset_units": 0.25,
+      "downward_offset_units": 0.125,
+      "forward_offset_units": 0.125,
+      "candidate_geo": "validation/pegasus_root_covert_inboard_025.geo.json",
+      "candidate_geo_sha256": "cb2f79aa4ecec170a6d72201fb17197e246451074232e35f865972bd53b66418"
+    },
+    {
+      "name": "inboard_050",
+      "inboard_offset_units": 0.5,
+      "downward_offset_units": 0.25,
+      "forward_offset_units": 0.25,
+      "candidate_geo": "validation/pegasus_root_covert_inboard_050.geo.json",
+      "candidate_geo_sha256": "307f64f7d76f1662416a26847f6c6749f66765e37d12c178bf46f5ddb0b473dc"
+    }
+  ]
+}

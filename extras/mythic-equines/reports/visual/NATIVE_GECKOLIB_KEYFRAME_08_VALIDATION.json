@@ -1,0 +1,20 @@
+{
+  "status": "PASS_NATIVE_GECKOLIB_STATIC_KEYFRAME_CAPTURED_AND_VISUALLY_REVIEWED",
+  "captured_date": "2026-12-03",
+  "environment": "Forge 1.20.1 / 47.4.28, GeckoLib 4.8.6, isolated GeoEntityRenderer visual harness",
+  "model": "pegasus_white (Celestial)",
+  "geometry_sha256": "8ba1251a541ed75a51a6f7e300d9b5a11725dd35ab94a972b3ff390343f253ef",
+  "animation": "animation.harness.wing_flap",
+  "keyframe_index": 8,
+  "source_control": "Diagnostic static preview interpolates native GeoModel pose between the animation start and apex source values; it is not the GeckoLib timeline's sampled runtime frame.",
+  "capture_method": "Minecraft Screenshot.grab during isolated Forge runClient after QA command smoke test",
+  "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_geckolib_flap_keyframe_08",
+  "file": "renders/in_game/ICY_GECKOLIB_FLAP_KEYFRAME_08_v26.png",
+  "resolution_px": "1100x720",
+  "sha256": "d5b48fadef161cd1ff678202d8bab79d72d24c267e86073f8dbad90ea814f032",
+  "bytes": 385217,
+  "visual_review": "Inspected in-game image: Celestial and the open feathered wing are visible in diagnostic neutral material. The closer framing improves legibility; this single frame does not establish animation interpolation or collision clearance.",
+  "runclient_exit_code": 0,
+  "command_smoke_test": "PASS",
+  "shutdown_note": "Minecraft logged chunk-mailbox RejectedExecutionException messages during immediate integrated-world shutdown after the screenshot callback. The capture and QA smoke test had completed; Gradle runClient exited successfully (BUILD SUCCESSFUL)."
+}

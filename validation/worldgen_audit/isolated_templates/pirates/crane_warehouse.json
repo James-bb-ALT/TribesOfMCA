@@ -1,0 +1,78 @@
+{
+  "templateId": "tribesofmca:modular/pirates/crane_warehouse",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/crane_warehouse.nbt",
+  "sha256": "1fbbc1ef9732959b374c9aaabf4ea8bbdf3c2b0250d05be087dee4c17b4de754",
+  "culture": "pirates",
+  "name": "crane_warehouse",
+  "origin": "base_or_legacy_modular",
+  "category": "COMMERCIAL_OR_STORAGE",
+  "width": 27,
+  "height": 17,
+  "depth": 31,
+  "nonAirBlocks": 4028,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 16,
+  "topMaterials": "minecraft:stone_bricks(1674); minecraft:dark_oak_planks(786); minecraft:brick_stairs(483); minecraft:calcite(472); minecraft:spruce_planks(438); minecraft:stripped_dark_oak_log(84); minecraft:dark_oak_fence(32); minecraft:spruce_log(21)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "storage": 2,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/crane_warehouse_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/crane_warehouse",
+    "dimensions": [
+      27,
+      17,
+      31
+    ],
+    "nonAirCount": 4028,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 7,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INACCESSIBLE_POI_OR_BED",
+        "severity": "P1_HIGH",
+        "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [6, 3, 14], 'block': 'minecraft:barrel'}, {'pos': [6, 3, 19], 'block': 'minecraft:barrel'}, {'pos': [6, 3, 24], 'block': 'minecraft:barrel'}, {'pos': [20, 3, 14], 'block': 'minecraft:chest'}, {'pos': [20, 3, 19], 'block': 'minecraft:chest'}]",
+        "count": 7
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/crane_warehouse_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

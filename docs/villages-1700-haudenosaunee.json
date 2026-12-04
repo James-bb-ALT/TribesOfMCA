@@ -1,0 +1,130 @@
+{
+  "templates": [
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_small",
+      "size": [
+        9,
+        9,
+        17
+      ],
+      "residents": 1,
+      "connectors": [],
+      "sha256": "190d6619ca76690925bd58ac57d7fa7df4c5d17455c589d26c355a74ffc8e125"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_medium",
+      "size": [
+        11,
+        10,
+        27
+      ],
+      "residents": 2,
+      "connectors": [],
+      "sha256": "b63c7c4252038c8638153c1fcc8c024366f1a1f6cb8bf2314849bf1fbb24fd7a"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_large",
+      "size": [
+        13,
+        11,
+        35
+      ],
+      "residents": 4,
+      "connectors": [],
+      "sha256": "6976081395caa16ce41f9b75d1ed5cbdbcfb326715e0dd4f8f283202d3a2e990"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_arched_council_house",
+      "size": [
+        15,
+        11,
+        19
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "d0b3ca9b9b29d5925ae8206aa674cb14c361cb112d9d0609a3255b045e62aa7a"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_stilt_granary",
+      "size": [
+        9,
+        10,
+        11
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "377adfe0f82b62decdf587eb8a8037ac32e3fa33a1fc466589172f3ef359e2a6"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_open_workshop",
+      "size": [
+        13,
+        9,
+        11
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "34bf616feb7b9ac3dd8e181af6ca69e9763cb3b5122a4ceecd304a7aba939ab4"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_ceremonial_plaza",
+      "size": [
+        15,
+        9,
+        15
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "ea2a6ae9f31c33a4599054d1ed3ce6c696e4dc84026d2b1081d752bcf8af9572"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_palisade_gate",
+      "size": [
+        17,
+        12,
+        9
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "1c5481b5086d381973327c54c5184668a8f0d92f585cf94658c8bc3d9262d10b"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/rev17_three_sisters_field",
+      "size": [
+        15,
+        7,
+        15
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "c11cee9ce55d54b2cd33b460a239741a61328d511e3036ed3c2b951162a51059"
+    }
+  ],
+  "workplaces": {
+    "open_workshop": {
+      "fletching_table": 2,
+      "loom": 1
+    },
+    "arched_council_house": {
+      "lectern": 1
+    },
+    "three_sisters_field": {
+      "composter": 4
+    }
+  },
+  "roles": {
+    "bark_longhouse_small": [
+      "farmer"
+    ],
+    "bark_longhouse_medium": [
+      "fletcher",
+      "shepherd"
+    ],
+    "bark_longhouse_large": [
+      "fletcher",
+      "farmer",
+      "farmer",
+      "farmer"
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "status": "PASS_NATIVE_GECKOLIB_ZERO_RIDER_ARMOR_CONTACTS",
+  "scenario": "Mounted rider wearing full gold armor during one native GeckoLib wing-flap cycle",
+  "environment": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "geckolib": "4.8.6",
+    "java": "17"
+  },
+  "method": "An isolated Forge runClient mounts a player on the native MythicEquineEntity Pegasus. A GeckoLib render layer captures the 146 rendered wing cuboids from live per-bone render matrices, while RenderPlayerEvent and armor layers capture posed player/armor cuboids. 15-axis OBB SAT runs within the same native entity render pass for each requested game tick.",
+  "animation": {
+    "resource": "animation.harness.wing_flap",
+    "frame_count": 17,
+    "interval_ticks": 1,
+    "interval_seconds": 0.05,
+    "distinct_bone_rotation_signatures": 17,
+    "rotation_signatures_per_bone": {
+      "wing_l_shoulder": 17,
+      "wing_l_elbow": 17,
+      "wing_l_wrist": 17,
+      "wing_r_shoulder": 17,
+      "wing_r_elbow": 17,
+      "wing_r_wrist": 17
+    }
+  },
+  "armor_material": "gold",
+  "geometry": {
+    "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+    "sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c"
+  },
+  "checks": {
+    "exactly_17_samples": true,
+    "consecutive_game_ticks": true,
+    "rider_pose_current_tick": true,
+    "rider_body_cuboids_present": true,
+    "full_armor_present": true,
+    "all_wing_cuboids_audited": true,
+    "animation_pose_changes": true,
+    "all_six_wing_bones_animate": true,
+    "zero_rider_and_armor_contacts": true,
+    "sequence_completion_logged": true,
+    "visual_captures_at_start_middle_end": true
+  },
+  "audit": {
+    "actual_samples": 17,
+    "rider_cuboids_per_sample": [
+      12
+    ],
+    "armor_cuboids_per_sample": [
+      10
+    ],
+    "wing_cuboids_per_sample": [
+      146
+    ],
+    "sample_age_ticks": [
+      0
+    ],
+    "rider_pair_hits": 0,
+    "armor_pair_hits": 0,
+    "samples": [
+      {
+        "sample": 0,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24552,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.12566371, -0.23038346], wing_l_shoulder=[0.43284166, -0.50265485, -0.74700093], wing_l_wrist=[-0.055850536, 0.03141593, 0.024434613], wing_r_elbow=[0.0, 0.12566371, 0.23038346], wing_r_shoulder=[0.43284166, 0.50265485, 0.74700093], wing_r_wrist=[-0.055850536, -0.03141593, -0.024434613]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 1,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24553,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.09424778, -0.23823744], wing_l_shoulder=[0.34644786, -0.37699112, -0.8438667], wing_l_wrist=[-0.06370452, 0.023561945, -0.025307268], wing_r_elbow=[0.0, 0.09424778, 0.23823744], wing_r_shoulder=[0.34644786, 0.37699112, 0.8438667], wing_r_wrist=[-0.06370452, -0.023561945, 0.025307268]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 2,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24554,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.07644542, -0.24268803], wing_l_shoulder=[0.29749137, -0.3057817, -0.8987573], wing_l_wrist=[-0.0681551, 0.019111356, -0.053494334], wing_r_elbow=[0.0, 0.07644542, 0.24268803], wing_r_shoulder=[0.29749137, 0.3057817, 0.8987573], wing_r_wrist=[-0.0681551, -0.019111356, 0.053494334]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 3,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24555,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.038746312, -0.2521128], wing_l_shoulder=[0.19381882, -0.15498525, -1.0149962], wing_l_wrist=[-0.077579886, 0.009686578, -0.11318459], wing_r_elbow=[0.0, 0.038746312, 0.2521128], wing_r_shoulder=[0.19381882, 0.15498525, 1.0149962], wing_r_wrist=[-0.077579886, -0.009686578, 0.11318459]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 4,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24556,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.024609147, -0.2556471], wing_l_shoulder=[0.15494162, -0.09843659, -1.0585858], wing_l_wrist=[-0.08111417, 0.0061522867, -0.13556844], wing_r_elbow=[0.0, 0.024609147, 0.2556471], wing_r_shoulder=[0.15494162, 0.09843659, 1.0585858], wing_r_wrist=[-0.08111417, -0.0061522867, 0.13556844]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 5,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24557,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.0, -0.2617994], wing_l_shoulder=[0.08726646, -0.0, -1.134464], wing_l_wrist=[-0.08726646, 0.0, -0.17453292], wing_r_elbow=[0.0, 0.0, 0.2617994], wing_r_shoulder=[0.08726646, 0.0, 1.134464], wing_r_wrist=[-0.08726646, -0.0, 0.17453292]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 6,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24558,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.028274331, -0.2547308], wing_l_shoulder=[0.16502087, -0.113097325, -1.0472848], wing_l_wrist=[-0.08019788, 0.007068583, -0.12976523], wing_r_elbow=[0.0, 0.028274331, 0.2547308], wing_r_shoulder=[0.16502087, 0.113097325, 1.0472848], wing_r_wrist=[-0.08019788, -0.007068583, 0.12976523]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 7,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24559,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.051836275, -0.24884032], wing_l_shoulder=[0.22981623, -0.2073451, -0.9746355], wing_l_wrist=[-0.0743074, 0.012959069, -0.09245882], wing_r_elbow=[0.0, 0.051836275, 0.24884032], wing_r_shoulder=[0.22981623, 0.2073451, 0.9746355], wing_r_wrist=[-0.0743074, -0.012959069, 0.09245882]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 8,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24560,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.07592182, -0.24281894], wing_l_shoulder=[0.29605147, -0.30368727, -0.90037173], wing_l_wrist=[-0.06828601, 0.018980455, -0.05432338], wing_r_elbow=[0.0, 0.07592182, 0.24281894], wing_r_shoulder=[0.29605147, 0.30368727, 0.90037173], wing_r_wrist=[-0.06828601, -0.018980455, 0.05432338]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 9,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24561,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.10471975, -0.23561946], wing_l_shoulder=[0.37524578, -0.418879, -0.8115781], wing_l_wrist=[-0.061086524, 0.026179938, -0.008726651], wing_r_elbow=[0.0, 0.10471975, 0.23561946], wing_r_shoulder=[0.37524578, 0.418879, 0.8115781], wing_r_wrist=[-0.061086524, -0.026179938, 0.008726651]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 10,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24562,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.13404128, -0.22828907], wing_l_shoulder=[0.45588, -0.5361651, -0.72117007], wing_l_wrist=[-0.05375614, 0.03351032, 0.037699107], wing_r_elbow=[0.0, 0.13404128, 0.22828907], wing_r_shoulder=[0.45588, 0.5361651, 0.72117007], wing_r_wrist=[-0.05375614, -0.03351032, -0.037699107]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 11,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24563,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.15760323, -0.22239858], wing_l_shoulder=[0.52067536, -0.63041294, -0.6485207], wing_l_wrist=[-0.047865655, 0.03940081, 0.07500552], wing_r_elbow=[0.0, 0.15760323, 0.22239858], wing_r_shoulder=[0.52067536, 0.63041294, 0.6485207], wing_r_wrist=[-0.047865655, -0.03940081, -0.07500552]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 12,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24564,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.18692476, -0.21506819], wing_l_shoulder=[0.60130954, -0.747699, -0.5581127], wing_l_wrist=[-0.04053527, 0.04673119, 0.121431276], wing_r_elbow=[0.0, 0.18692476, 0.21506819], wing_r_shoulder=[0.60130954, 0.747699, 0.5581127], wing_r_wrist=[-0.04053527, -0.04673119, -0.121431276]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 13,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24565,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.20839232, -0.20970131], wing_l_shoulder=[0.6603453, -0.8335693, -0.49192104], wing_l_wrist=[-0.035168383, 0.05209808, 0.15542157], wing_r_elbow=[0.0, 0.20839232, 0.20970131], wing_r_shoulder=[0.6603453, 0.8335693, 0.49192104], wing_r_wrist=[-0.035168383, -0.05209808, -0.15542157]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 14,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24566,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.19006635, -0.2142828], wing_l_shoulder=[0.60994893, -0.7602654, -0.5484261], wing_l_wrist=[-0.039749872, 0.047516588, 0.12640548], wing_r_elbow=[0.0, 0.19006635, 0.2142828], wing_r_shoulder=[0.60994893, 0.7602654, 0.5484261], wing_r_wrist=[-0.039749872, -0.047516588, -0.12640548]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 15,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24567,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.15969764, -0.22187498], wing_l_shoulder=[0.52643496, -0.63879055, -0.64206296], wing_l_wrist=[-0.047342055, 0.03992441, 0.07832166], wing_r_elbow=[0.0, 0.15969764, 0.22187498], wing_r_shoulder=[0.52643496, 0.63879055, 0.64206296], wing_r_wrist=[-0.047342055, -0.03992441, -0.07832166]]",
+        "pairs": "[]"
+      },
+      {
+        "sample": 16,
+        "pose": "native_geckolib_wing_flap",
+        "horse_entity_id": 133,
+        "game_time": 24568,
+        "age_ticks": 0,
+        "rider_cuboids": 12,
+        "armor_cuboids": 10,
+        "wing_cuboids": 146,
+        "rider_pair_hits": 0,
+        "armor_pair_hits": 0,
+        "bone_rotations": "[wing_l_elbow=[0.0, -0.1335177, -0.22841996], wing_l_shoulder=[0.45444012, -0.5340708, -0.72278446], wing_l_wrist=[-0.05388704, 0.033379424, 0.036870085], wing_r_elbow=[0.0, 0.1335177, 0.22841996], wing_r_shoulder=[0.45444012, 0.5340708, 0.72278446], wing_r_wrist=[-0.05388704, -0.033379424, -0.036870085]]",
+        "pairs": "[]"
+      }
+    ]
+  },
+  "visual_captures": [
+    {
+      "frame": 0,
+      "material": "gold",
+      "path": "renders/in_game/native_geckolib_mounted_rider_gold_frame_00.png",
+      "sha256": "4eb91104943ce80c5d447878f1563f51b280613d31bca9c2a5cb3da71dcbf2a2",
+      "exists": true,
+      "source_path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_gold_frame_00"
+    },
+    {
+      "frame": 8,
+      "material": "gold",
+      "path": "renders/in_game/native_geckolib_mounted_rider_gold_frame_08.png",
+      "sha256": "0fc21b6925c9f9ac37658cac77816aee105eca4be33b48309f2fbe7187e1ef22",
+      "exists": true,
+      "source_path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_gold_frame_08"
+    },
+    {
+      "frame": 16,
+      "material": "gold",
+      "path": "renders/in_game/native_geckolib_mounted_rider_gold_frame_16.png",
+      "sha256": "7b13b13c1fe23b33f93150e357f9c0750004a429c8ccf0a358487e9bbb44fe7c",
+      "exists": true,
+      "source_path": "local_development\\forge_harness\\run\\screenshots\\mythic_equines_native_mounted_rider_gold_frame_16"
+    }
+  ],
+  "runclient_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\latest.log",
+  "runclient_log_sha256": "45aa00316495c48bfaf71ae9fe5c5b75ce91de6677a063b29c7c0bc04f0229b1"
+}

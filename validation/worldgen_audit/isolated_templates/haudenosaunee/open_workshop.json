@@ -1,0 +1,71 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/open_workshop",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/open_workshop.nbt",
+  "sha256": "9a38910b0ebf2d62612cba6201e11333a6b27dd011eb58bea3ca44bd95adb68f",
+  "culture": "haudenosaunee",
+  "name": "open_workshop",
+  "origin": "base_or_legacy_modular",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 15,
+  "height": 11,
+  "depth": 25,
+  "nonAirBlocks": 1148,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 10,
+  "topMaterials": "minecraft:coarse_dirt(573); minecraft:dark_oak_log(257); minecraft:packed_mud(165); minecraft:stripped_spruce_log(120); minecraft:spruce_slab(15); minecraft:spruce_planks(7); minecraft:fletching_table(2); minecraft:lantern(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 3,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/haudenosaunee/open_workshop_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/open_workshop",
+    "dimensions": [
+      15,
+      11,
+      25
+    ],
+    "nonAirCount": 1148,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 4,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/open_workshop_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

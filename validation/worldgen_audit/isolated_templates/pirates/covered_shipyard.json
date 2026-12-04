@@ -1,0 +1,78 @@
+{
+  "templateId": "tribesofmca:modular/pirates/covered_shipyard",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/covered_shipyard.nbt",
+  "sha256": "19ebd43f49b1b1adb3930959cce98531bbff81ff937feafa1a2b24d5d90986d9",
+  "culture": "pirates",
+  "name": "covered_shipyard",
+  "origin": "base_or_legacy_modular",
+  "category": "NAVAL_OR_DOCK",
+  "width": 27,
+  "height": 18,
+  "depth": 31,
+  "nonAirBlocks": 3573,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 17,
+  "topMaterials": "minecraft:stone_bricks(1674); minecraft:spruce_planks(837); minecraft:brick_stairs(600); minecraft:calcite(132); minecraft:dark_oak_planks(127); minecraft:spruce_log(59); minecraft:stripped_dark_oak_log(48); minecraft:oak_planks(30)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 2,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/covered_shipyard_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/covered_shipyard",
+    "dimensions": [
+      27,
+      18,
+      31
+    ],
+    "nonAirCount": 3573,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "1 disconnected component(s): [{'size': 18, 'minY': 6, 'sample': [13, 6, 15], 'block': 'minecraft:chain'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/covered_shipyard_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

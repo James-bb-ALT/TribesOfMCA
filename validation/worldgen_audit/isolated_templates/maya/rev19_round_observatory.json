@@ -1,0 +1,84 @@
+{
+  "templateId": "tribesofmca:modular/maya/rev19_round_observatory",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/rev19_round_observatory.nbt",
+  "sha256": "6a6a31ebfcda69f3ee2d551fdd74bf917246fd280a4df174ad5aa5a46ada6d94",
+  "culture": "maya",
+  "name": "rev19_round_observatory",
+  "origin": "hydrogen_rev19_active",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 17,
+  "height": 19,
+  "depth": 17,
+  "nonAirBlocks": 1001,
+  "uniqueBlockTypes": 13,
+  "minNonAirY": 2,
+  "maxNonAirY": 15,
+  "topMaterials": "tribesofmca:limestone_bricks(389); tribesofmca:weathered_limestone(269); tribesofmca:limestone_block(175); tribesofmca:red_stucco(43); tribesofmca:maya_decorated_cornice(43); tribesofmca:rounded_stone_wall(24); tribesofmca:rounded_stone_roof(20); tribesofmca:limestone_stairs(12)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "MayaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/rev19_round_observatory",
+    "dimensions": [
+      17,
+      19,
+      17
+    ],
+    "nonAirCount": 1001,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 1,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 11, 'sample': [8, 11, 8], 'block': 'minecraft:lantern'}]",
+        "count": 1
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[8, 11, 8, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_round_observatory_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

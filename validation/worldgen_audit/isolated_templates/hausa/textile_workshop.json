@@ -1,0 +1,74 @@
+{
+  "templateId": "tribesofmca:civic/hausa/textile_workshop",
+  "file": "src/main/resources/data/tribesofmca/structures/civic/hausa/textile_workshop.nbt",
+  "sha256": "324a5dd524ca400c6d6d85609333acf8499d21ddf3074a86f1fcbbbe13d68131",
+  "culture": "hausa",
+  "name": "textile_workshop",
+  "origin": "civic_expansion_18",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 11,
+  "height": 6,
+  "depth": 9,
+  "nonAirBlocks": 142,
+  "uniqueBlockTypes": 4,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "minecraft:orange_terracotta(63); minecraft:acacia_slab(62); minecraft:terracotta(16); minecraft:lantern(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:civic/hausa/textile_workshop",
+    "dimensions": [
+      11,
+      6,
+      9
+    ],
+    "nonAirCount": 142,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "EMPTY_INTERIOR_NO_POIS",
+        "severity": "P2_MEDIUM",
+        "detail": "Residential or workshop building has no detected beds, chests, or workstations",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/textile_workshop_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

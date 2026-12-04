@@ -1,0 +1,69 @@
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "Windows_NT" == "Windows_NT" setlocal
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DIRNAME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\" == "" set DIRNAME=. 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_BASE_NAME=gradlew 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>for %i in ("C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\") do set APP_HOME=%~fi 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_HOME=C:\Users\victo\.jdks\temurin-17 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_EXE=C:\Users\victo\.jdks\temurin-17/bin/java.exe 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if exist "C:\Users\victo\.jdks\temurin-17/bin/java.exe" goto execute 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set CLASSPATH=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>"C:\Users\victo\.jdks\temurin-17/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain -p C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\dwarven-legacy-source --no-daemon build reobfJar 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Task :compileJava
+C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\dwarven-legacy-source\src\main\java\org\dwarvenlegacy\DwarfStructures.java:15: warning: [removal] ResourceLocation(String,String) in ResourceLocation has been deprecated and marked for removal
+            Registries.STRUCTURE, new ResourceLocation("simpledwarves", "dwarven_mining_outpost"));
+                                  ^
+C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\dwarven-legacy-source\src\main\java\org\dwarvenlegacy\DwarvenLegacy.java:14: warning: [removal] get() in FMLJavaModLoadingContext has been deprecated and marked for removal
+        FMLJavaModLoadingContext.get().getModEventBus().addListener(this::commonSetup);
+                                ^
+C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\dwarven-legacy-source\src\main\java\org\dwarvenlegacy\KingdomsBridge.java:20: warning: [removal] ResourceLocation(String,String) in ResourceLocation has been deprecated and marked for removal
+    private static final ResourceLocation DWARVEN_KINGDOM = new ResourceLocation(PROVIDER, "deepforge");
+                                                            ^
+C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\dwarven-legacy-source\src\main\java\org\dwarvenlegacy\KingdomsBridge.java:58: warning: [removal] ResourceLocation(String,String) in ResourceLocation has been deprecated and marked for removal
+            ResourceLocation sourceId = new ResourceLocation(DwarvenLegacy.ID, "dwarven_hall");
+                                        ^
+4 warnings
+
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :downloadMcpConfig
+> Task :extractSrg
+> Task :createMcpToSrg
+> Task :reobfJar
+> Task :jarJar SKIPPED
+> Task :reobfJarJar SKIPPED
+> Task :assemble
+> Task :compileTestJava NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :check UP-TO-DATE
+> Task :build
+
+BUILD SUCCESSFUL in 30s
+7 actionable tasks: 7 executed
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if 0 EQU 0 goto mainEnd 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "Windows_NT" == "Windows_NT" endlocal

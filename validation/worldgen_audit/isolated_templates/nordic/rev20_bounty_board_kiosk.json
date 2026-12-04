@@ -1,0 +1,82 @@
+{
+  "templateId": "tribesofmca:modular/nordic/rev20_bounty_board_kiosk",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/rev20_bounty_board_kiosk.nbt",
+  "sha256": "554277f1a45863b5b9ab4238ccf64439a9f65aa3e8f9450ea34b369f42a67197",
+  "culture": "nordic",
+  "name": "rev20_bounty_board_kiosk",
+  "origin": "hydrogen_rev20_prior",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 7,
+  "height": 6,
+  "depth": 7,
+  "nonAirBlocks": 190,
+  "uniqueBlockTypes": 8,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "minecraft:cobblestone(98); minecraft:spruce_planks(55); minecraft:spruce_slab(25); minecraft:stripped_spruce_log(8); minecraft:barrel(1); minecraft:lectern(1); minecraft:lantern(1); tribesofmca:wooden_bench(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1,
+    "workstations_or_markers": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "bountiful"
+  ],
+  "unregisteredTribesBlocks": [
+    "tribesofmca:wooden_bench"
+  ],
+  "usedBy": [
+    "NordicSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/rev20_bounty_board_kiosk",
+    "dimensions": [
+      7,
+      6,
+      7
+    ],
+    "nonAirCount": 190,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 1,
+    "lowHeadroomCells": 15,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "UNREGISTERED_BLOCK_ID",
+        "severity": "P1_HIGH",
+        "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:wooden_bench']",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_bounty_board_kiosk_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X3",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

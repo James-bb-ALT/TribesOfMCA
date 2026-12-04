@@ -1,0 +1,69 @@
+{
+  "templateId": "tribesofmca:modular/maya/catalog_waystone_monument",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/catalog_waystone_monument.nbt",
+  "sha256": "40379f5d2a2b843bbba63d9896974852eaed11c111a2aec50df73c37115b58f3",
+  "culture": "maya",
+  "name": "catalog_waystone_monument",
+  "origin": "compat_catalog_66",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 7,
+  "height": 7,
+  "depth": 7,
+  "nonAirBlocks": 67,
+  "uniqueBlockTypes": 6,
+  "minNonAirY": 0,
+  "maxNonAirY": 4,
+  "topMaterials": "tribesofmca:limestone_bricks(46); tribesofmca:maya_geometric_frieze(10); tribesofmca:limestone_column(4); tribesofmca:limestone_block(3); minecraft:decorated_pot(2); minecraft:chiseled_stone_bricks(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {},
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "waystones"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/catalog_waystone_monument",
+    "dimensions": [
+      7,
+      7,
+      7
+    ],
+    "nonAirCount": 67,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 3,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_waystone_monument_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X3",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "16.0.8",
+  "auditBaselineJarSha256": "C5F061417FADA1F8FB8059854089DD5ECE40E58D9C1DD748C0F891807C3FE897",
+  "reworkOutputJar": "build/libs/TribesOfMCA-Forge-1.20.1-16.0.8.jar",
+  "reworkOutputJarSha256": "6e5c2e25d88101b4d678a3bb1e593d3f15a04fe55abfc77868b0f4900a288336",
+  "probeOutputJar": "build/reobfWorldgenAuditProbeJar/output.jar",
+  "probeOutputJarSha256": "e5779d66d3eb39d3d1dd37046a3f25c9e04e0087d72eb33aad36b06f840d1194",
+  "currentPhase": "COMPLETED",
+  "phases": {
+    "PHASE_A_HAUSA_AND_BIOME_TAGS": "DONE",
+    "PHASE_B_REGIONAL_CULTURE_SURFACE": "DONE",
+    "PHASE_C_TERRAIN_PLACEMENT_AND_COMPAT": "DONE",
+    "PHASE_D_ENTRANCES_PATHS_NAVIGATION": "DONE",
+    "PHASE_E_WALLS_AND_HYDROLOGY": "DONE",
+    "PHASE_F_VEGETATION_AND_DETERMINISM": "DONE",
+    "PHASE_G_TEMPLATES_66_AND_337": "DONE",
+    "PHASE_H_LIVING_AND_CI_GATES": "DONE",
+    "PHASE_I_FULL_VALIDATION_AND_REPORTS": "DONE"
+  },
+  "baselineAuditPreservedIntact": true,
+  "metricsSnapshot": {
+    "regressionsPassed": "16/16",
+    "massSimSettlements": 720,
+    "massSimDeterministic": true,
+    "templatesTotal": 337,
+    "templatesClean": 327,
+    "templatesActiveFlagged": 0,
+    "templatesInactiveFlagged": 10,
+    "catalogFlagged": 0,
+    "liveMatrixRuns": 7,
+    "liveSettlementsInvestigated": 17,
+    "naturalHausaSpawnsTotal": 8,
+    "liveNavReachable": "39/55",
+    "liveNavPositiveControls": "14/14",
+    "liveNavNegativeControls": "7/7",
+    "liveArchitecturalDiffsNsEw": 0
+  }
+}

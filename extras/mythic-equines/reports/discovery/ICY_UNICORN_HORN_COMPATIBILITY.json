@@ -1,0 +1,84 @@
+{
+  "status": "PARTIAL_INTEGRATION_RISK_DOCUMENTED",
+  "scope": "Source-based anchor and conditional-render audit for the custom Small unicorn horn against Icy Better Horses 2.1.8 and Caverns & Chasms horn/neck-plate integration.",
+  "sources": {
+    "icy_horn_layer": {
+      "path": "local_development/icy-source/src/main/java/icy/betterhorses/net/client/render/BhUnicornHornLayer.java",
+      "sha256": "1c3765eb34e78161bc17b39e189ba49ac5502bad4bbe95e5c5fdd243a7db2a43"
+    },
+    "icy_neck_plates": {
+      "path": "local_development/icy-source/src/main/java/icy/betterhorses/net/client/render/BhNeckPlates.java",
+      "sha256": "76c25c7ca9f513532935d8a702de27cdad6f1bcca345ee1aa48fb21088133ec5"
+    },
+    "icy_horse_model": {
+      "path": "local_development/icy-source/src/main/java/icy/betterhorses/net/client/render/BhHorseModel.java",
+      "sha256": "1cc0eb3a4685565b6802ca7fce4daa86b2c619c933ca088a257027133514dd07"
+    },
+    "unicorn_geometry": {
+      "path": "local_development/models/unicorn_small/unicorn_small.geo.json",
+      "sha256": "b78478f5a0e0452a66eb572b2fefcec5875d545be6020ad7e79c29daf6bc13b1"
+    }
+  },
+  "custom_model": {
+    "bone": "horn_root",
+    "parent": "head2",
+    "pivot_pixels": [
+      0.0,
+      33.0,
+      -12.76
+    ],
+    "rotation_degrees": [
+      -27.5,
+      0,
+      0
+    ],
+    "cube_count": 13,
+    "geometry_sha256": "b78478f5a0e0452a66eb572b2fefcec5875d545be6020ad7e79c29daf6bc13b1"
+  },
+  "icy_horn_layer": {
+    "activation": "Render layer reads CCDataProcessors.UNICORN_HORN; returns without rendering when the horn item is empty.",
+    "anchor": "The layer derives a temporary one-cube horn from the first cube visited on the current head ModelPart, then applies root, body, neck, and head transforms.",
+    "armor_adjustment": "When BhNeckPlates.of(barding) is non-null, the layer translates by (0, -6/16, 0) block before rendering.",
+    "coexistence": "Icy renders the C&C horn when its tracked unicorn_horn item is non-empty. The local diagnostic Mythic adapter now prefers that item and suppresses its custom horn; both paths were captured in Forge. This selection policy is proven only in the isolated diagnostic adapter, not in a production add-on."
+  },
+  "icy_neck_plates": {
+    "conditional": "SmallArmorGeometry adds plates and a head rod when BhNeckPlates is non-null.",
+    "head_rod_boxes_pixels": [
+      [
+        -2,
+        -12,
+        -3,
+        4,
+        4,
+        4
+      ],
+      [
+        -1,
+        -8,
+        -2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "custom_horn_adjustment": "The shipped Icy C&C layer shifts its horn 6 pixels up when neck plates are present. The diagnostic custom overlay now matches that native 6-pixel lift: an 8-pixel candidate cleared rod SAT but made a visible gap at the forehead in Forge and was rejected. The static GeoModel geometry itself has no equipment-conditional offset; production wiring must apply the native 6-pixel adjustment when copper plates are equipped.",
+    "visual_clearance": "AABB+OBB SAT over 67 temporary-animation samples at the native 6 px lift reports zero contacts against the Small armor shell and the Small saddle when copper plates are present, plus 128 copper-rod pair-frame contacts across five element pairs. Without plates/lift, the saddle-only comparison has 134 pair-frame contacts across two horn-root/headgear pairs. Forge captures at +X/+Z/-X show the base meeting the forehead; copper-rod cuboid intersections remain review-required for layer ordering and visible-surface behavior. The 8 px captures are preserved as a rejected comparison."
+  },
+  "comparison": {
+    "custom_horn_head_parent_matches": "head2",
+    "custom_horn_follows_head_hierarchy": true,
+    "same_render_anchor_transform_proven": true,
+    "armor_variant_alignment_proven": false,
+    "duplicate_horn_prevention_proven": "Passed in local diagnostic adapter only; production add-on integration remains unverified."
+  },
+  "required_follow_up": [
+    "Move the item-preference policy and equipment-conditional copper offset into the production renderer/integration path; the static GeoModel must otherwise remain unshifted without plates.",
+    "Validate visible clearance during the full gait and test exposed/oxidized finishes if their render geometry differs."
+  ],
+  "interpretation": "The matching head2 parent and live adapter attached through the same root/body/neck/head transforms confirm hierarchical anchoring. The local diagnostic harness proves the copper-plate offset clears the Small armor shell and rod in SAT and exercises both horn-selection states. Small saddle head-root contacts remain review-required. Production add-on renderer behavior, all-angle visible-surface fit, other armor variants and Icy pose retargeting remain unverified. Compatibility remains PARTIAL.",
+  "runtime_reference": {
+    "report": "reports/visual/ICY_HORN_ANCHOR_RUNTIME_REFERENCE.json",
+    "status": "PARTIAL_REAL_C_AND_C_HORN_AND_ARMOR_CAPTURE_CUSTOM_RENDERER_PENDING",
+    "note": "Both horn-selection states were exercised in Forge 47.4.28: custom horn only with empty C&C horn data, and C&C item preferred with the real unicorn_horn stack. Each state has +X, +Z and -X views with copper armor. The diagnostic adapter skips rendering when the C&C item is present; the Small armor shell and copper rods have zero SAT contacts at the custom offset, while Small saddle head-root contact remains under review. None of this is production-integrated."
+  }
+}

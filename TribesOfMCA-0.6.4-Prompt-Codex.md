@@ -1,0 +1,3 @@
+# PROMPT CODEX — Tribes of MCA 0.6.4-alpha.1
+
+Abra a pasta extraída do ZIP. Leia `CODEX_HANDOFF_064.md` e implemente **as pendências de integração restantes**, sem remover funcionalidades ou recursos das seis culturas. Comece pela compilação Forge 1.20.1-47.3.0 com Java 17 e dependências oficiais; execute o build e corrija cada erro. Depois teste cliente, servidor dedicado, roupas, Fish of Thieves, motins, MCA Conversations e multiplayer. Produza JAR JavaFML reobfuscado **somente se** o ForgeGradle passar; informe evidências e escreva `QA-RUNTIME-RESULTS.md` com PASS/FAIL/NOT RUN. Preserve saves antigos e não altere governos de Kingdoms/Capitals sem API pública comprovada.

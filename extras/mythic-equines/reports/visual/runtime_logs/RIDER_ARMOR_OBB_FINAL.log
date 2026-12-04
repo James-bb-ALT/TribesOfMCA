@@ -1,0 +1,527 @@
+[03Dec2026 20:51:24.159] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 5, --assetsDir, C:\Users\victo\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mixin.config, mythicequineharness.mixins.json, --width, 1100, --height, 720, --quickPlaySingleplayer, world]
+[03Dec2026 20:51:24.162] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[03Dec2026 20:51:24.271] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[03Dec2026 20:51:24.353] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[03Dec2026 20:51:24.742] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[03Dec2026 20:51:24.839] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/victo/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[03Dec2026 20:51:24.898] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: NVIDIA GeForce RTX 3080/PCIe/SSE2 GL version 4.6.0 NVIDIA 616.92, NVIDIA Corporation
+[03Dec2026 20:51:25.195] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.28\2f0765ea31561e9dfaf8eb8b54ac0548cd857559\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[03Dec2026 20:51:25.204] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.28\4e54a5f415a61888bd9c5d61b140ae5f86bf665f\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[03Dec2026 20:51:25.212] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.28\4d3efb7da0466927cc5b1e4487c3d3c33ba842d0\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[03Dec2026 20:51:25.219] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.28\99808794b6f9f27ca527ad9db1203409fb8552f8\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[03Dec2026 20:51:25.432] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[03Dec2026 20:51:27.423] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[03Dec2026 20:51:27.436] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\victo\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --width, 1100, --height, 720, --quickPlaySingleplayer, world]
+[03Dec2026 20:51:27.719] [main/INFO] [mixin/]: Remapping refMap blueprint.refmap.json using C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\extras\mythic-equines\local_development\forge_harness\build\createSrgToMcp\output.srg
+[03Dec2026 20:51:27.721] [main/INFO] [mixin/]: Remapping refMap caverns_and_chasms.refmap.json using C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\extras\mythic-equines\local_development\forge_harness\build\createSrgToMcp\output.srg
+[03Dec2026 20:51:27.723] [main/INFO] [mixin/]: Remapping refMap icys_better_horses.refmap.json using C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\extras\mythic-equines\local_development\forge_harness\build\createSrgToMcp\output.srg
+[03Dec2026 20:51:27.724] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\extras\mythic-equines\local_development\forge_harness\build\createSrgToMcp\output.srg
+[03Dec2026 20:51:28.313] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/entity/interaction/VillagerCommandHandler (java.lang.ClassNotFoundException: forge.net.conczin.mca.entity.interaction.VillagerCommandHandler)
+[03Dec2026 20:51:28.314] [main/WARN] [mixin/]: Error loading class: net/silvertide/kindred/attachment/KindredData (java.lang.ClassNotFoundException: net.silvertide.kindred.attachment.KindredData)
+[03Dec2026 20:51:28.315] [main/WARN] [mixin/]: Error loading class: com/vicmatskiv/pointblank/util/HitScan (java.lang.ClassNotFoundException: com.vicmatskiv.pointblank.util.HitScan)
+[03Dec2026 20:51:28.317] [main/WARN] [mixin/]: Error loading class: banduty/stoneycore/entity/custom/AbstractSiegeEntity (java.lang.ClassNotFoundException: banduty.stoneycore.entity.custom.AbstractSiegeEntity)
+[03Dec2026 20:51:28.318] [main/WARN] [mixin/]: Error loading class: net/favouriteless/trotting_wagons/common/entities/base/AbstractWagon (java.lang.ClassNotFoundException: net.favouriteless.trotting_wagons.common.entities.base.AbstractWagon)
+[03Dec2026 20:51:28.320] [main/WARN] [mixin/]: Error loading class: net/favouriteless/trotting_wagons/common/entities/base/AbstractWagon (java.lang.ClassNotFoundException: net.favouriteless.trotting_wagons.common.entities.base.AbstractWagon)
+[03Dec2026 20:51:28.321] [main/WARN] [mixin/]: Error loading class: org/violetmoon/quark/base/handler/SortingHandler (java.lang.ClassNotFoundException: org.violetmoon.quark.base.handler.SortingHandler)
+[03Dec2026 20:51:28.322] [main/WARN] [mixin/]: Error loading class: org/violetmoon/quark/base/handler/InventoryTransferHandler$Transfer (java.lang.ClassNotFoundException: org.violetmoon.quark.base.handler.InventoryTransferHandler$Transfer)
+[03Dec2026 20:51:28.324] [main/WARN] [mixin/]: Error loading class: org/violetmoon/quark/base/handler/InventoryTransferHandler (java.lang.ClassNotFoundException: org.violetmoon.quark.base.handler.InventoryTransferHandler)
+[03Dec2026 20:51:28.373] [main/WARN] [mixin/]: Error loading class: com/leclowndu93150/horseimprovements/compat/RawMovementInput (java.lang.ClassNotFoundException: com.leclowndu93150.horseimprovements.compat.RawMovementInput)
+[03Dec2026 20:51:28.381] [main/WARN] [mixin/]: Error loading class: com/brokenkeyboard/usefulspyglass/DrawOverlay (java.lang.ClassNotFoundException: com.brokenkeyboard.usefulspyglass.DrawOverlay)
+[03Dec2026 20:51:28.456] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[03Dec2026 20:51:32.800] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 188 Datafixer optimizations took 123 milliseconds
+[03Dec2026 20:51:34.362] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/victo/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.28_mapped_official_1.20.1/forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[03Dec2026 20:51:34.362] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/victo/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.28_mapped_official_1.20.1/forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[03Dec2026 20:51:34.381] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[03Dec2026 20:51:34.386] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[03Dec2026 20:51:34.463] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.1 build 7
+[03Dec2026 20:51:34.721] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[03Dec2026 20:51:34.721] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[03Dec2026 20:51:34.750] [modloading-worker-0/INFO] [icys_better_horses/]: Loaded config from C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\extras\mythic-equines\local_development\forge_harness\run\config\icys-better-horses.json
+[03Dec2026 20:51:34.750] [modloading-worker-0/INFO] [icys_better_horses/]: Abilities: class master yes, breed master yes, disabled [shire_brick, belgian_brick]
+[03Dec2026 20:51:34.943] [modloading-worker-0/INFO] [icys_better_horses/]: Icy's Better Horses initialized.
+[03Dec2026 20:51:35.415] [Render thread/INFO] [icys_better_horses/]: [registry] created archetype_types, ability_types, breed_types, gender_types, species_types, command_types
+[03Dec2026 20:51:36.439] [Render thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: []
+[03Dec2026 20:51:36.716] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources
+[03Dec2026 20:51:36.777] [Render thread/INFO] [com.teamabnormals.blueprint.core.Blueprint/]: Successfully loaded 2 assets remolders!
+[03Dec2026 20:51:37.026] [Worker-Main-13/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.0.06.hex, loading
+[03Dec2026 20:51:37.058] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[03Dec2026 20:51:37.181] [Render thread/INFO] [icys_better_horses/]: [content] 6 archetypes, 14 abilities, 15 breeds registered
+[03Dec2026 20:51:37.688] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
+[03Dec2026 20:51:40.553] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[03Dec2026 20:51:40.554] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[03Dec2026 20:51:40.618] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Fones de ouvido (6- Arctis GameBuds)
+[03Dec2026 20:51:40.620] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[03Dec2026 20:51:40.774] [Render thread/INFO] [com.teamabnormals.blueprint.core.Blueprint/]: Endimation Loader has loaded 1 endimations
+[03Dec2026 20:51:40.774] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[03Dec2026 20:51:40.786] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[03Dec2026 20:51:40.787] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[03Dec2026 20:51:40.787] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[03Dec2026 20:51:40.788] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x4 minecraft:textures/atlas/armor_trims.png-atlas
+[03Dec2026 20:51:40.797] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/chest.png-atlas
+[03Dec2026 20:51:40.804] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[03Dec2026 20:51:40.804] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[03Dec2026 20:51:40.804] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[03Dec2026 20:51:40.930] [Render thread/INFO] [MythicEquinesHarness/]: Attached custom GeckoModel horn adapter beside the real Icy/C&C horn layer on Arabian renderer
+[03Dec2026 20:51:40.933] [Render thread/INFO] [MythicEquinesHarness/]: Attached Mythic Equines wing layer to Icy renderer entity.icys-better-horses.arabian_horse (icy.betterhorses.net.client.render.SmallHorseRenderer)
+[03Dec2026 20:51:40.958] [Render thread/INFO] [MythicEquinesHarness/]: Attached Mythic Equines wing layer to Icy renderer entity.icys-better-horses.andalusian_horse (icy.betterhorses.net.client.render.MediumHorseRenderer)
+[03Dec2026 20:51:40.985] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[03Dec2026 20:51:41.038] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[03Dec2026 20:51:41.040] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[03Dec2026 20:51:41.041] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[03Dec2026 20:51:41.043] [Render thread/INFO] [com.teamabnormals.blueprint.core.Blueprint/]: Blueprint Splash Manager has loaded 0 splashes
+[03Dec2026 20:51:41.043] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 caverns_and_chasms:textures/atlas/peeper.png-atlas
+[03Dec2026 20:51:41.044] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 caverns_and_chasms:textures/atlas/grazer.png-atlas
+[03Dec2026 20:51:41.044] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 caverns_and_chasms:textures/atlas/evendeeper.png-atlas
+[03Dec2026 20:51:41.044] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 caverns_and_chasms:textures/atlas/deeper.png-atlas
+[03Dec2026 20:51:41.933] [Render thread/INFO] [com.teamabnormals.blueprint.core.Blueprint/]: Successfully loaded 1 data remolders!
+[03Dec2026 20:51:42.856] [Worker-Main-9/ERROR] [net.minecraftforge.common.ForgeHooks/]: Couldn't parse element loot_tables:caverns_and_chasms:blocks/eumus_brick
+com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'endergetic:eumus_brick'
+	at net.minecraft.util.GsonHelper.lambda$convertToItem$0(GsonHelper.java:145) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+	at net.minecraft.util.GsonHelper.convertToItem(GsonHelper.java:145) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.util.GsonHelper.getAsItem(GsonHelper.java:153) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.deserialize(LootItem.java:55) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootItem$Serializer.deserialize(LootItem.java:40) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.deserializeCustom(LootPoolSingletonContainer.java:151) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer$Serializer.deserializeCustom(LootPoolSingletonContainer.java:129) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.deserialize(LootPoolEntryContainer.java:86) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer$Serializer.deserialize(LootPoolEntryContainer.java:74) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.GsonAdapterFactory$JsonAdapter.deserialize(GsonAdapterFactory.java:102) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%23130!/:?]
+	at net.minecraft.util.GsonHelper.convertToObject(GsonHelper.java:463) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.util.GsonHelper.getAsObject(GsonHelper.java:471) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:192) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.LootPool$Serializer.deserialize(LootPool.java:189) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar%23130!/:?]
+	at net.minecraft.util.GsonHelper.convertToObject(GsonHelper.java:463) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.util.GsonHelper.getAsObject(GsonHelper.java:481) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:294) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.LootTable$Serializer.deserialize(LootTable.java:291) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar%23130!/:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar%23130!/:?]
+	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:872) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23190%23197!/:?]
+	at net.minecraftforge.common.ForgeHooks.lambda$getLootTableDeserializer$3(ForgeHooks.java:849) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23190%23197!/:?]
+	at net.minecraft.world.level.storage.loot.LootDataType.deserialize(LootDataType.java:45) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$4(LootDataManager.java:56) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at java.util.HashMap.forEach(HashMap.java:1421) ~[?:?]
+	at net.minecraft.world.level.storage.loot.LootDataManager.lambda$scheduleElementParse$5(LootDataManager.java:55) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?]
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?]
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?]
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?]
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?]
+[03Dec2026 20:51:42.948] [Render thread/INFO] [com.teamabnormals.blueprint.core.Blueprint/]: Loot Modification Manager has loaded 34 modifier groups
+[03Dec2026 20:51:42.979] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:smooth_cylindrite_from_baking as it's serializer returned null
+[03Dec2026 20:51:42.982] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:large_azalea_boat as it's serializer returned null
+[03Dec2026 20:51:42.984] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:golden_milk_bucket as it's serializer returned null
+[03Dec2026 20:51:42.986] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_ladder as it's serializer returned null
+[03Dec2026 20:51:42.986] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_bookshelf as it's serializer returned null
+[03Dec2026 20:51:42.986] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_sign_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:42.986] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_pressure_plate_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:42.987] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_slab_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:42.989] [Render thread/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe icys-better-horses:stable_handbook
+com.google.gson.JsonSyntaxException: Unknown item 'patchouli:guide_book'
+	at net.minecraftforge.common.crafting.CraftingHelper.getItem(CraftingHelper.java:160) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraftforge.common.crafting.CraftingHelper.getItemStack(CraftingHelper.java:186) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.ShapedRecipe.itemStackFromJson(ShapedRecipe.java:286) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.ShapelessRecipe$Serializer.fromJson(ShapelessRecipe.java:95) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.ShapelessRecipe$Serializer.fromJson(ShapelessRecipe.java:84) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraftforge.common.extensions.IForgeRecipeSerializer.fromJson(IForgeRecipeSerializer.java:23) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.RecipeManager.fromJson(RecipeManager.java:171) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.RecipeManager.apply(RecipeManager.java:67) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.RecipeManager.apply(RecipeManager.java:34) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.lambda$reload$1(SimplePreparableReloadListener.java:13) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$new$3(SimpleReloadInstance.java:69) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:156) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:130) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.gui.screens.worldselection.WorldOpenFlows.loadWorldDataBlocking(WorldOpenFlows.java:163) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.gui.screens.worldselection.WorldOpenFlows.loadWorldStem(WorldOpenFlows.java:113) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.gui.screens.worldselection.WorldOpenFlows.doLoadLevel(WorldOpenFlows.java:181) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.gui.screens.worldselection.WorldOpenFlows.doLoadLevel(WorldOpenFlows.java:169) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.gui.screens.worldselection.WorldOpenFlows.loadLevel(WorldOpenFlows.java:65) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.quickplay.QuickPlay.joinSingleplayerWorld(QuickPlay.java:62) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.quickplay.QuickPlay.lambda$connect$0(QuickPlay.java:46) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at java.util.concurrent.CompletableFuture$UniRun.tryFire(CompletableFuture.java:787) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.util.thread.BlockableEventLoop.execute(BlockableEventLoop.java:102) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at java.util.concurrent.CompletableFuture.uniRunNow(CompletableFuture.java:817) ~[?:?]
+	at java.util.concurrent.CompletableFuture.uniRunStage(CompletableFuture.java:803) ~[?:?]
+	at java.util.concurrent.CompletableFuture.thenRunAsync(CompletableFuture.java:2204) ~[?:?]
+	at net.minecraft.client.quickplay.QuickPlay.connect(QuickPlay.java:44) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.Minecraft.setInitialScreen(Minecraft.java:599) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.Minecraft.lambda$new$4(Minecraft.java:583) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.Util.ifElse(Util.java:421) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.Minecraft.lambda$new$5(Minecraft.java:564) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraftforge.client.loading.ForgeLoadingOverlay.render(ForgeLoadingOverlay.java:146) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:954) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1146) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.Minecraft.run(Minecraft.java:718) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at net.minecraft.client.main.Main.main(Main.java:218) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.ForgeClientUserdevLaunchHandler.devService(ForgeClientUserdevLaunchHandler.java:19) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonDevLaunchHandler.lambda$makeService$7(CommonDevLaunchHandler.java:135) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
+[03Dec2026 20:51:43.009] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:chiseled_azalea_bookshelf as it's serializer returned null
+[03Dec2026 20:51:43.010] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_ladder_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.011] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_boards as it's serializer returned null
+[03Dec2026 20:51:43.014] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_door_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.015] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:ender_brazier as it's serializer returned null
+[03Dec2026 20:51:43.016] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_planks_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.016] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_button_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.017] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_fence_gate_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.017] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_boards_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.018] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_button_from_azalea_planks_sawing as it's serializer returned null
+[03Dec2026 20:51:43.018] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_boards_from_azalea_planks_sawing as it's serializer returned null
+[03Dec2026 20:51:43.019] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_furnace_boat as it's serializer returned null
+[03Dec2026 20:51:43.020] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_ladder_from_azalea_planks_sawing as it's serializer returned null
+[03Dec2026 20:51:43.020] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_stairs_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.021] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:smooth_cassiterite_from_baking as it's serializer returned null
+[03Dec2026 20:51:43.021] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_fence_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.021] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_trapdoor_from_azalea_logs_sawing as it's serializer returned null
+[03Dec2026 20:51:43.021] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_slab_from_azalea_planks_sawing as it's serializer returned null
+[03Dec2026 20:51:43.022] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_stairs_from_azalea_planks_sawing as it's serializer returned null
+[03Dec2026 20:51:43.022] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_beehive as it's serializer returned null
+[03Dec2026 20:51:43.023] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:trapped_azalea_chest as it's serializer returned null
+[03Dec2026 20:51:43.023] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:smooth_tuff_from_baking as it's serializer returned null
+[03Dec2026 20:51:43.023] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_chest as it's serializer returned null
+[03Dec2026 20:51:43.023] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Skipping loading recipe caverns_and_chasms:azalea_fence_from_azalea_planks_sawing as it's serializer returned null
+[03Dec2026 20:51:43.026] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 8 recipes
+[03Dec2026 20:51:43.045] [Render thread/INFO] [com.teamabnormals.blueprint.core.Blueprint/]: Advancement Modification Manager has loaded 12 modifier groups
+[03Dec2026 20:51:43.052] [Render thread/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement icys-better-horses:stable_reading: Expected item to be an item, was unknown string 'patchouli:guide_book'
+[03Dec2026 20:51:43.103] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 2565 advancements
+[03Dec2026 20:51:43.108] [Render thread/INFO] [icys_better_horses/]: [breeds] loaded 15 breed definitions
+[03Dec2026 20:51:43.109] [Render thread/INFO] [icys_better_horses/]: [classes] loaded 6 class speed overrides
+[03Dec2026 20:51:43.109] [Render thread/INFO] [com.teamabnormals.blueprint.core.Blueprint/]: Chunk Generator Modification Manager has loaded 0 modifier groups
+[03Dec2026 20:51:43.852] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.20.1
+[03Dec2026 20:51:43.853] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[03Dec2026 20:51:44.632] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[03Dec2026 20:51:46.108] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[03Dec2026 20:51:46.108] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[03Dec2026 20:51:46.108] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[03Dec2026 20:51:46.147] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[03Dec2026 20:51:46.660] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 22%
+[03Dec2026 20:51:47.161] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 69%
+[03Dec2026 20:51:47.281] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[03Dec2026 20:51:47.289] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 2643 ms
+[03Dec2026 20:51:47.393] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[03Dec2026 20:51:47.394] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[03Dec2026 20:51:47.487] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[03Dec2026 20:51:48.123] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
+[03Dec2026 20:51:48.222] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:84fd4ec9] logged in with entity id 222 at (-7.41552734375, 141.84000002145768, -42.15771484375)
+[03Dec2026 20:51:48.280] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
+[03Dec2026 20:51:48.406] [Server thread/INFO] [MythicEquinesHarness/]: Creating isolated QA scene for harness session mythicequineharness_spawned_preview_238ed159-a2e1-485e-8c3f-9c0d1bd9c511
+[03Dec2026 20:51:48.604] [Server thread/INFO] [MythicEquinesHarness/]: Equipped harness rider with full diamond armor for mounted clearance capture
+[03Dec2026 20:51:48.608] [Server thread/INFO] [MythicEquinesHarness/]: Spawned QA equine unicorn_white at BlockPos{x=-12, y=197, z=-37} with flags 1
+[03Dec2026 20:51:48.608] [Server thread/INFO] [MythicEquinesHarness/]: Spawned QA equine unicorn_black at BlockPos{x=-9, y=197, z=-37} with flags 10
+[03Dec2026 20:51:48.609] [Server thread/INFO] [MythicEquinesHarness/]: Spawned QA equine pegasus_white at BlockPos{x=-6, y=197, z=-37} with flags 67
+[03Dec2026 20:51:48.609] [Server thread/INFO] [MythicEquinesHarness/]: Spawned QA equine pegasus_black at BlockPos{x=-3, y=197, z=-37} with flags 20
+[03Dec2026 20:51:48.610] [Server thread/INFO] [MythicEquinesHarness/]: Spawned moving, equipped Icy renderer preview entity.icys-better-horses.arabian_horse at BlockPos{x=-11, y=197, z=-41}; saddle=true, barding=1 copper_horse_armor, walking toward z=-16.5
+[03Dec2026 20:51:48.611] [Server thread/INFO] [MythicEquinesHarness/]: Spawned moving, equipped Icy renderer preview entity.icys-better-horses.andalusian_horse at BlockPos{x=-5, y=197, z=-41}; saddle=true, barding=1 diamond_horse_armor, walking toward z=-16.5
+[03Dec2026 20:51:48.611] [Server thread/INFO] [MythicEquinesHarness/]: Prepared QA platform at -8,196,-43 with four Mythic variants plus Icy Arabian/Andalusian renderer overlays
+[03Dec2026 20:51:48.675] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: caverns_and_chasms:miming/caverns_and_chasms:abnormals_banner_pattern
+[03Dec2026 20:51:48.685] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: caverns_and_chasms:miming/caverns_and_chasms:music_disc_epilogue
+[03Dec2026 20:51:49.252] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 27 advancements
+[03Dec2026 20:51:49.499] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=20 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:49.499] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=20 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:50.493] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=40 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:50.494] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=40 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:51.323] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Clean Icy overlay screenshot: Saved screenshot as mythic_equines_harness_icy_renderer_overlay_clean_1796341911222
+[03Dec2026 20:51:51.452] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=60 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:51.453] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=60 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:52.453] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=80 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:52.453] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=80 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:53.452] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=100 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:53.452] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=100 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:53.780] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 81): Saved screenshot as mythic_equines_harness_icy_walking_tick_80_1796341913709
+[03Dec2026 20:51:54.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=120 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:54.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=120 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:54.755] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Harness screenshot: Saved screenshot as mythic_equines_harness_flap_tick_100_1796341914710
+[03Dec2026 20:51:55.256] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Harness screenshot: Saved screenshot as mythic_equines_harness_flap_tick_110_1796341915209
+[03Dec2026 20:51:55.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=140 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:55.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=140 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:55.751] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Harness screenshot: Saved screenshot as mythic_equines_harness_flap_tick_120_1796341915706
+[03Dec2026 20:51:56.249] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Harness screenshot: Saved screenshot as mythic_equines_harness_flap_tick_130_1796341916205
+[03Dec2026 20:51:56.451] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=160 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:56.451] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=160 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:56.755] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 140): Saved screenshot as mythic_equines_harness_icy_walking_tick_140_1796341916709
+[03Dec2026 20:51:56.956] [Render thread/INFO] [MythicEquinesHarness/]: Starting native GeckoLib wing animation captures: entity=a136e266-4e59-4b2e-8fcd-c1b726041f46 animation=animation.harness.wing_flap frames=17 interval_ticks=1
+[03Dec2026 20:51:57.171] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 0/16: Saved screenshot as mythic_equines_native_geckolib_flap_00
+[03Dec2026 20:51:57.209] [IO-Worker-18/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 1/16: Saved screenshot as mythic_equines_native_geckolib_flap_01
+[03Dec2026 20:51:57.261] [IO-Worker-18/INFO] [MythicEquinesHarness/]: Icy overlay screenshot: Saved screenshot as mythic_equines_harness_icy_renderer_overlay_1796341917208
+[03Dec2026 20:51:57.262] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 2/16: Saved screenshot as mythic_equines_native_geckolib_flap_02
+[03Dec2026 20:51:57.312] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 3/16: Saved screenshot as mythic_equines_native_geckolib_flap_03
+[03Dec2026 20:51:57.365] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 4/16: Saved screenshot as mythic_equines_native_geckolib_flap_04
+[03Dec2026 20:51:57.410] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 5/16: Saved screenshot as mythic_equines_native_geckolib_flap_05
+[03Dec2026 20:51:57.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=180 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:57.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=180 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:57.462] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 6/16: Saved screenshot as mythic_equines_native_geckolib_flap_06
+[03Dec2026 20:51:57.510] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 7/16: Saved screenshot as mythic_equines_native_geckolib_flap_07
+[03Dec2026 20:51:57.560] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 8/16: Saved screenshot as mythic_equines_native_geckolib_flap_08
+[03Dec2026 20:51:57.612] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 9/16: Saved screenshot as mythic_equines_native_geckolib_flap_09
+[03Dec2026 20:51:57.661] [IO-Worker-18/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 10/16: Saved screenshot as mythic_equines_native_geckolib_flap_10
+[03Dec2026 20:51:57.712] [IO-Worker-18/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 11/16: Saved screenshot as mythic_equines_native_geckolib_flap_11
+[03Dec2026 20:51:57.763] [IO-Worker-18/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 12/16: Saved screenshot as mythic_equines_native_geckolib_flap_12
+[03Dec2026 20:51:57.818] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 13/16: Saved screenshot as mythic_equines_native_geckolib_flap_13
+[03Dec2026 20:51:57.865] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 14/16: Saved screenshot as mythic_equines_native_geckolib_flap_14
+[03Dec2026 20:51:57.914] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 15/16: Saved screenshot as mythic_equines_native_geckolib_flap_15
+[03Dec2026 20:51:57.962] [Render thread/INFO] [MythicEquinesHarness/]: Completed native GeckoLib wing animation capture sequence
+[03Dec2026 20:51:57.964] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Native GeckoLib wing animation frame 16/16: Saved screenshot as mythic_equines_native_geckolib_flap_16
+[03Dec2026 20:51:58.207] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=positive_x at (-6.05, 198.39499995708465, -40.5)
+[03Dec2026 20:51:58.262] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=positive_x at (-6.05, 198.39499995708465, -40.5)
+[03Dec2026 20:51:58.312] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=positive_x at (-6.05, 198.39499995708465, -40.5)
+[03Dec2026 20:51:58.354] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=positive_x at (-6.05, 198.39499995708465, -40.5)
+[03Dec2026 20:51:58.405] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=positive_x at (-6.05, 198.39499995708465, -40.5)
+[03Dec2026 20:51:58.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=200 type=entity.icys-better-horses.arabian_horse position=(-10.25, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:58.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=200 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:51:58.455] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=positive_z at (-10.25, 198.39499995708465, -36.3)
+[03Dec2026 20:51:58.459] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Icy Arabian horn integration screenshot view=positive_x tick=174 result=Saved screenshot as mythic_equines_harness_icy_arabian_cc_item_preferred_copper_horn_clearance_positive_x_tick174
+[03Dec2026 20:51:58.505] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=positive_z at (-10.25, 198.39499995708465, -36.3)
+[03Dec2026 20:51:58.562] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=positive_z at (-10.25, 198.39499995708465, -36.3)
+[03Dec2026 20:51:58.605] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=negative_x at (-14.45, 198.39499995708465, -40.5)
+[03Dec2026 20:51:58.613] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Icy Arabian horn integration screenshot view=positive_z tick=177 result=Saved screenshot as mythic_equines_harness_icy_arabian_cc_item_preferred_copper_horn_clearance_positive_z_tick177
+[03Dec2026 20:51:58.657] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=negative_x at (-14.45, 198.39499995708465, -40.5)
+[03Dec2026 20:51:58.710] [Render thread/INFO] [MythicEquinesHarness/]: Positioned real Icy/C&C horn clearance camera view=negative_x at (-14.45, 198.39499995708465, -40.5)
+[03Dec2026 20:51:58.792] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 181): Saved screenshot as mythic_equines_harness_icy_walking_tick_180_1796341918714
+[03Dec2026 20:51:58.793] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Icy Arabian horn integration screenshot view=negative_x tick=180 result=Saved screenshot as mythic_equines_harness_icy_arabian_cc_item_preferred_copper_horn_clearance_negative_x_tick180
+[03Dec2026 20:51:59.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=220 type=entity.icys-better-horses.arabian_horse position=(-9.700533497679157, 197.0, -39.886079648275015) velocity=(0.020755971796954646, -0.0784000015258789, 0.026243491121590842) limbSwing=2.975616
+[03Dec2026 20:51:59.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=220 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:52:00.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=240 type=entity.icys-better-horses.arabian_horse position=(-8.896224544879614, 197.0, -38.962331242126176) velocity=(0.022807680882024818, -0.0784000015258789, 0.0244882582751228) limbSwing=7.8773565
+[03Dec2026 20:52:00.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=240 type=entity.icys-better-horses.andalusian_horse position=(-4.75, 197.0, -40.5) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=0.0
+[03Dec2026 20:52:00.759] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 221): Saved screenshot as mythic_equines_harness_icy_walking_tick_220_1796341920709
+[03Dec2026 20:52:01.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=260 type=entity.icys-better-horses.arabian_horse position=(-8.051249158636663, 197.0, -38.074418939046645) velocity=(0.02340343582380039, -0.0784000015258789, 0.023919564315297195) limbSwing=12.78051
+[03Dec2026 20:52:01.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=260 type=entity.icys-better-horses.andalusian_horse position=(-4.543473818418572, 197.0, -40.40526305550814) velocity=(0.03346681824305384, -0.0784000015258789, 0.021925044105285205) limbSwing=0.58863044
+[03Dec2026 20:52:01.767] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Harness screenshot: Saved screenshot as mythic_equines_harness_icy_overlay_walking_1796341921711
+[03Dec2026 20:52:02.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=280 type=entity.icys-better-horses.arabian_horse position=(-7.32880862971079, 197.0, -37.885420431168704) velocity=(0.01055739798678886, -0.0784000015258789, 2.1285340251485862E-4) limbSwing=17.855692
+[03Dec2026 20:52:02.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=280 type=entity.icys-better-horses.andalusian_horse position=(-3.143212153265913, 197.0, -41.0120795435416) velocity=(0.03407393341786062, -0.0784000015258789, -0.028606403429801943) limbSwing=6.7945566
+[03Dec2026 20:52:02.758] [IO-Worker-17/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 260): Saved screenshot as mythic_equines_harness_icy_walking_tick_260_1796341922712
+[03Dec2026 20:52:03.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=300 type=entity.icys-better-horses.arabian_horse position=(-6.922464994823419, 197.0, -37.836870627134026) velocity=(0.017473545792069188, -0.0784000015258789, 0.013003004107962998) limbSwing=21.344845
+[03Dec2026 20:52:03.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=300 type=entity.icys-better-horses.andalusian_horse position=(-2.2208841336464844, 197.0, -42.27499623822934) velocity=(0.007878115655944321, -0.0784000015258789, -0.04369846685490472) limbSwing=13.283097
+[03Dec2026 20:52:04.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=320 type=entity.icys-better-horses.arabian_horse position=(-6.59879434163435, 197.0, -37.8236242715613) velocity=(0.015299316899052739, -0.0784000015258789, 0.016999065481084156) limbSwing=24.539978
+[03Dec2026 20:52:04.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=320 type=entity.icys-better-horses.andalusian_horse position=(-2.0721007483566423, 197.0, -43.89708570150003) velocity=(0.0012674069082580582, -0.0784000015258789, -0.044469531075924974) limbSwing=19.804216
+[03Dec2026 20:52:04.757] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 301): Saved screenshot as mythic_equines_harness_icy_walking_tick_300_1796341924709
+[03Dec2026 20:52:04.762] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Equipped Icy tack/wing clearance screenshot (tick 301): Saved screenshot as mythic_equines_harness_icy_real_tack_tick_300_1796341924712
+[03Dec2026 20:52:05.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=340 type=entity.icys-better-horses.arabian_horse position=(-6.331560484132794, 197.0, -37.849660231869564) velocity=(0.015392014086522994, -0.0784000015258789, -0.010556759553535473) limbSwing=27.563505
+[03Dec2026 20:52:05.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=340 type=entity.icys-better-horses.andalusian_horse position=(-1.4483578521484892, 197.0, -45.2627653302998) velocity=(0.006898766558941699, -0.0784000015258789, -0.01134917270938192) limbSwing=26.107288
+[03Dec2026 20:52:06.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=360 type=entity.icys-better-horses.arabian_horse position=(-5.371872171303408, 197.0, -37.849542163639846) velocity=(0.04210661271105128, -0.0784000015258789, -0.03122942658511125) limbSwing=32.032703
+[03Dec2026 20:52:06.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=360 type=entity.icys-better-horses.andalusian_horse position=(-1.43769235861085, 197.0, -45.283694522785666) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=26.50169
+[03Dec2026 20:52:06.748] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 340): Saved screenshot as mythic_equines_harness_icy_walking_tick_340_1796341926704
+[03Dec2026 20:52:07.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=380 type=entity.icys-better-horses.arabian_horse position=(-4.389368966358232, 197.0, -37.65666653134145) velocity=(-4.078119537221106E-4, -0.0784000015258789, 0.013194619337135699) limbSwing=37.729874
+[03Dec2026 20:52:07.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=380 type=entity.icys-better-horses.andalusian_horse position=(-1.43769235861085, 197.0, -45.283694522785666) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=26.501703
+[03Dec2026 20:52:08.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=400 type=entity.icys-better-horses.arabian_horse position=(-4.273617663643423, 197.0, -37.22945371752515) velocity=(-0.031184553661869202, -0.0784000015258789, -0.008476058518779823) limbSwing=41.148457
+[03Dec2026 20:52:08.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=400 type=entity.icys-better-horses.andalusian_horse position=(-1.43769235861085, 197.0, -45.283694522785666) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=26.501703
+[03Dec2026 20:52:08.750] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 380): Saved screenshot as mythic_equines_harness_icy_walking_tick_380_1796341928706
+[03Dec2026 20:52:09.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=420 type=entity.icys-better-horses.arabian_horse position=(-4.321463394060326, 197.0, -36.89970478735642) velocity=(-0.030239089776847573, -0.0784000015258789, 0.0012222708381867378) limbSwing=44.349453
+[03Dec2026 20:52:09.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=420 type=entity.icys-better-horses.andalusian_horse position=(-1.43769235861085, 197.0, -45.283694522785666) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=26.501703
+[03Dec2026 20:52:10.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=440 type=entity.icys-better-horses.arabian_horse position=(-4.339259331595205, 197.0, -36.49984037638321) velocity=(-0.03287072547995832, -0.0784000015258789, 0.011496330244160125) limbSwing=47.441788
+[03Dec2026 20:52:10.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=440 type=entity.icys-better-horses.andalusian_horse position=(-1.43769235861085, 197.0, -45.283694522785666) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=26.501703
+[03Dec2026 20:52:10.754] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 420): Saved screenshot as mythic_equines_harness_icy_walking_tick_420_1796341930712
+[03Dec2026 20:52:11.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=460 type=entity.icys-better-horses.arabian_horse position=(-4.313951495432635, 197.0, -36.049982009996114) velocity=(5.904895528929808E-4, -0.0784000015258789, 0.012479861244210416) limbSwing=50.616367
+[03Dec2026 20:52:11.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=460 type=entity.icys-better-horses.andalusian_horse position=(-1.43769235861085, 197.0, -45.283694522785666) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=26.501703
+[03Dec2026 20:52:12.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=480 type=entity.icys-better-horses.arabian_horse position=(-4.348196182022122, 197.0, -35.563892556579155) velocity=(-0.03201851298624608, -0.0784000015258789, 0.03424011080753692) limbSwing=53.97788
+[03Dec2026 20:52:12.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=480 type=entity.icys-better-horses.andalusian_horse position=(-1.43769235861085, 197.0, -45.283694522785666) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=26.501703
+[03Dec2026 20:52:12.753] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 460): Saved screenshot as mythic_equines_harness_icy_walking_tick_460_1796341932710
+[03Dec2026 20:52:13.447] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=500 type=entity.icys-better-horses.arabian_horse position=(-4.329893788258444, 197.0, -35.14782681082539) velocity=(-0.03107740005478299, -0.0784000015258789, 0.04241764235451073) limbSwing=57.4785
+[03Dec2026 20:52:13.447] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=500 type=entity.icys-better-horses.andalusian_horse position=(-0.4139795037810169, 197.0, -44.374460920143974) velocity=(0.032519557969653, -0.0784000015258789, 0.03044253765445999) limbSwing=31.49233
+[03Dec2026 20:52:14.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=520 type=entity.icys-better-horses.arabian_horse position=(-3.9638886252506236, 197.0, -35.13672576042786) velocity=(0.0029620750719942836, -0.0784000015258789, 0.008991619252192346) limbSwing=61.018368
+[03Dec2026 20:52:14.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=520 type=entity.icys-better-horses.andalusian_horse position=(0.7549763991737, 197.0, -43.23576453156697) velocity=(0.03165162898415621, -0.0784000015258789, 0.03135349362303848) limbSwing=38.019737
+[03Dec2026 20:52:14.751] [IO-Worker-19/INFO] [MythicEquinesHarness/]: Equipped Icy tack/wing clearance screenshot (tick 500): Saved screenshot as mythic_equines_harness_icy_real_tack_tick_500_1796341934707
+[03Dec2026 20:52:14.754] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 500): Saved screenshot as mythic_equines_harness_icy_walking_tick_500_1796341934704
+[03Dec2026 20:52:15.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=540 type=entity.icys-better-horses.arabian_horse position=(-3.639731105586478, 197.0, -35.138700392408744) velocity=(0.004635724103411355, -0.0784000015258789, 0.0063819053159506495) limbSwing=64.2264
+[03Dec2026 20:52:15.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=540 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.078896
+[03Dec2026 20:52:16.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=560 type=entity.icys-better-horses.arabian_horse position=(-3.3812977963278152, 197.0, -35.14829723478828) velocity=(-0.0037135592496856024, -0.0784000015258789, 0.03339779230382995) limbSwing=67.16305
+[03Dec2026 20:52:16.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=560 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:16.752] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 540): Saved screenshot as mythic_equines_harness_icy_walking_tick_540_1796341936708
+[03Dec2026 20:52:17.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=580 type=entity.icys-better-horses.arabian_horse position=(-3.2054904566121944, 197.0, -35.14083895319825) velocity=(0.003661881670078205, -0.0784000015258789, 0.0026690292183889014) limbSwing=69.854546
+[03Dec2026 20:52:17.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=580 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:18.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=600 type=entity.icys-better-horses.arabian_horse position=(-3.1229591931566416, 197.0, -35.21403756753177) velocity=(-0.002433491878765223, -0.0784000015258789, 0.034989581834973145) limbSwing=72.360275
+[03Dec2026 20:52:18.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=600 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:18.754] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 580): Saved screenshot as mythic_equines_harness_icy_walking_tick_580_1796341938712
+[03Dec2026 20:52:19.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=620 type=entity.icys-better-horses.arabian_horse position=(-3.0883325052173243, 197.0, -35.15166190944168) velocity=(0.0016325989271620748, -0.0784000015258789, 0.001963629604651809) limbSwing=74.82378
+[03Dec2026 20:52:19.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=620 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:20.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=640 type=entity.icys-better-horses.arabian_horse position=(-3.05970150233553, 197.0, -35.22428290852172) velocity=(-0.0011975705838172563, -0.0784000015258789, 0.02657834496998281) limbSwing=77.24362
+[03Dec2026 20:52:20.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=640 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:20.754] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 620): Saved screenshot as mythic_equines_harness_icy_walking_tick_620_1796341940707
+[03Dec2026 20:52:21.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=660 type=entity.icys-better-horses.arabian_horse position=(-3.035584688759015, 197.0, -35.18042831996876) velocity=(6.800031451551734E-4, -0.0784000015258789, -6.451907978861589E-4) limbSwing=79.66778
+[03Dec2026 20:52:21.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=660 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:22.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=680 type=entity.icys-better-horses.arabian_horse position=(-3.0176928028876455, 197.0, -35.15612790480931) velocity=(3.53920832193728E-4, -0.0784000015258789, 0.031118236672214663) limbSwing=82.08201
+[03Dec2026 20:52:22.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=680 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:22.748] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 660): Saved screenshot as mythic_equines_harness_icy_walking_tick_660_1796341942705
+[03Dec2026 20:52:23.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=700 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.185871029537964) velocity=(1.6459213349841016E-4, -0.0784000015258789, -0.015191956486968923) limbSwing=84.43677
+[03Dec2026 20:52:23.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=700 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:24.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=720 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.004640640448784) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=85.503174
+[03Dec2026 20:52:24.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=720 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:24.747] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 700): Saved screenshot as mythic_equines_harness_icy_walking_tick_700_1796341944704
+[03Dec2026 20:52:25.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=740 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.004640640448784) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=85.50336
+[03Dec2026 20:52:25.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=740 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:26.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=760 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.004640640448784) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=85.50336
+[03Dec2026 20:52:26.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=760 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:26.751] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 740): Saved screenshot as mythic_equines_harness_icy_walking_tick_740_1796341946709
+[03Dec2026 20:52:27.446] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=780 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.004640640448784) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=85.50336
+[03Dec2026 20:52:27.446] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=780 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:28.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=800 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.004640640448784) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=85.50336
+[03Dec2026 20:52:28.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=800 type=entity.icys-better-horses.andalusian_horse position=(1.5713479023242425, 197.0, -42.42555854247777) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:28.765] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Moving Icy overlay screenshot (tick 781): Saved screenshot as mythic_equines_harness_icy_walking_tick_780_1796341948712
+[03Dec2026 20:52:29.244] [Server thread/INFO] [MythicEquinesHarness/]: Icy clearance mount attempt=0 accepted=true vehicle=entity.icys-better-horses.andalusian_horse passengers=1 saddle=true
+[03Dec2026 20:52:29.453] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=820 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.004640640448784) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=85.50336
+[03Dec2026 20:52:29.454] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=820 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:30.212] [Render thread/INFO] [MythicEquinesHarness/]: Hid 12 non-mounted diagnostic horses for multi-angle clearance views
+[03Dec2026 20:52:30.250] [Server thread/INFO] [MythicEquinesHarness/]: Mounted clearance state stable: rider=Dev vehicle=entity.icys-better-horses.andalusian_horse passengers=1
+[03Dec2026 20:52:30.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=840 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.004640640448784) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=85.50336
+[03Dec2026 20:52:30.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=840 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:31.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=860 type=entity.icys-better-horses.arabian_horse position=(-3.008878940475535, 197.0, -35.004640640448784) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=85.50336
+[03Dec2026 20:52:31.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=860 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:32.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=880 type=entity.icys-better-horses.arabian_horse position=(-2.4375163373568496, 197.0, -35.16734270523317) velocity=(0.02930723908135092, -0.0784000015258789, 0.0036919237465752653) limbSwing=88.044586
+[03Dec2026 20:52:32.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=880 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:33.449] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=900 type=entity.icys-better-horses.arabian_horse position=(-1.5856537231356786, 197.0, -35.24651026074739) velocity=(0.018073751595990308, -0.0784000015258789, -0.0011091851060528756) limbSwing=92.72695
+[03Dec2026 20:52:33.450] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=900 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:34.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=920 type=entity.icys-better-horses.arabian_horse position=(-1.2553083494805728, 197.0, -36.31851859540474) velocity=(0.011737191808721811, -0.0784000015258789, -0.03133822622916573) limbSwing=97.20657
+[03Dec2026 20:52:34.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=920 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:35.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=940 type=entity.icys-better-horses.arabian_horse position=(-0.5314876456153287, 197.0, -37.30414174746703) velocity=(0.020311479724242555, -0.0784000015258789, -0.02659532382902814) limbSwing=102.101906
+[03Dec2026 20:52:35.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=940 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:36.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=960 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:36.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=960 type=entity.icys-better-horses.arabian_horse position=(0.2855096743199551, 197.0, -38.21737150469872) velocity=(0.02256112103631806, -0.0784000015258789, -0.024715658334431196) limbSwing=107.00442
+[03Dec2026 20:52:37.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=980 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:37.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=980 type=entity.icys-better-horses.arabian_horse position=(1.1299261493049968, 197.0, -39.10574626449568) velocity=(0.0233337979629417, -0.0784000015258789, -0.02398752991875831) limbSwing=111.90756
+[03Dec2026 20:52:38.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1000 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:38.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1000 type=entity.icys-better-horses.arabian_horse position=(1.9887632503144275, 197.0, -39.98036541462891) velocity=(0.02356255990008182, -0.0784000015258789, -0.023762861705422984) limbSwing=116.81081
+[03Dec2026 20:52:39.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1020 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:39.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1020 type=entity.icys-better-horses.arabian_horse position=(2.6823806302739146, 197.0, -40.95276819413019) velocity=(0.009864827062828544, -0.0784000015258789, -0.03194553376605846) limbSwing=121.694565
+[03Dec2026 20:52:40.447] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1040 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:40.447] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1040 type=entity.icys-better-horses.arabian_horse position=(3.2916852261740384, 197.0, -41.86197190458752) velocity=(0.01763659456566916, -0.0784000015258789, -0.02842523993712179) limbSwing=126.52614
+[03Dec2026 20:52:41.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1060 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:41.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1060 type=entity.icys-better-horses.arabian_horse position=(3.615684479657823, 197.0, -42.387323588548) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=129.36163
+[03Dec2026 20:52:42.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1080 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:42.442] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1080 type=entity.icys-better-horses.arabian_horse position=(3.615684479657823, 197.0, -42.387323588548) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=129.3646
+[03Dec2026 20:52:43.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1100 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:43.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1100 type=entity.icys-better-horses.arabian_horse position=(2.8556474149451074, 197.0, -42.209200612740126) velocity=(0.04498776477262578, -0.0784000015258789, 0.02118174909227092) limbSwing=132.2902
+[03Dec2026 20:52:44.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1120 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:44.444] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1120 type=entity.icys-better-horses.arabian_horse position=(2.9409566946082504, 197.0, -41.81518464543314) velocity=(0.014312014564404247, -0.0784000015258789, 0.007195054125957432) limbSwing=134.63446
+[03Dec2026 20:52:45.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1140 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:45.445] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1140 type=entity.icys-better-horses.arabian_horse position=(2.9673497115575227, 197.0, -41.8040610912981) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=134.92805
+[03Dec2026 20:52:46.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1160 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:46.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1160 type=entity.icys-better-horses.arabian_horse position=(2.9673497115575227, 197.0, -41.8040610912981) velocity=(0.0, -0.0784000015258789, 0.0) limbSwing=134.92805
+[03Dec2026 20:52:47.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1180 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:47.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1180 type=entity.icys-better-horses.arabian_horse position=(2.8786973521639347, 197.0, -41.66103769826965) velocity=(0.014765092705020726, -0.0784000015258789, 0.015308923864024557) limbSwing=136.4231
+[03Dec2026 20:52:48.010] [Render thread/INFO] [MythicEquinesHarness/]: Set Icy wing clearance pose=UPSTROKE_SWEEP_B for capture tick=1170
+[03Dec2026 20:52:48.112] [Render thread/INFO] [MythicEquinesHarness/]: Positioned local clearance camera angle=side at (1.5712890625, 198.0, -48.925537109375) looking toward (1.5712890625, 197.0, -42.425537109375) yaw=-7.6293945E-6 pitch=16.27382
+[03Dec2026 20:52:48.221] [Render thread/INFO] [MythicEquinesHarness/]: Rider mesh OBB audit sample=1170 pose=UPSTROKE_SWEEP_B horse=229 gameTime=25220 ageTicks=0 riderCubes=12 armorCubes=10 wingCubes=146 riderPairHits=0 armorPairHits=8 pairs=[wing_l//wing_l_shoulder/0 <> armor.feet.left_leg//0, wing_l//wing_l_shoulder/0 <> armor.legs.left_leg//0, wing_l//wing_l_shoulder/wing_l_covert_01/0 <> armor.feet.left_leg//0, wing_l//wing_l_shoulder/wing_l_covert_01/0 <> armor.legs.left_leg//0, wing_r//wing_r_shoulder/0 <> armor.feet.right_leg//0, wing_r//wing_r_shoulder/0 <> armor.legs.right_leg//0, wing_r//wing_r_shoulder/wing_r_covert_01/0 <> armor.feet.right_leg//0, wing_r//wing_r_shoulder/wing_r_covert_01/0 <> armor.legs.right_leg//0]
+[03Dec2026 20:52:48.260] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Mounted Icy clearance capture pose=UPSTROKE_SWEEP_B angle=rear tick=1170: Saved screenshot as mythic_equines_harness_clearance_upstroke_sweep_b_rider_armor_final_rear_tick_1170
+[03Dec2026 20:52:48.410] [Render thread/INFO] [MythicEquinesHarness/]: Set Icy wing clearance pose=UPSTROKE_SWEEP_B for capture tick=1178
+[03Dec2026 20:52:48.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1200 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:48.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1200 type=entity.icys-better-horses.arabian_horse position=(2.8911995933529493, 197.0, -41.46514157355186) velocity=(0.011974879144676844, -0.0784000015258789, 0.012657219362470223) limbSwing=138.50597
+[03Dec2026 20:52:48.511] [Render thread/INFO] [MythicEquinesHarness/]: Positioned local clearance camera angle=side at (-4.9287109375, 198.0, -42.425537109375) looking toward (1.5712890625, 197.0, -42.425537109375) yaw=-90.0 pitch=16.27382
+[03Dec2026 20:52:48.617] [Render thread/INFO] [MythicEquinesHarness/]: Rider mesh OBB audit sample=1178 pose=UPSTROKE_SWEEP_B horse=229 gameTime=25228 ageTicks=0 riderCubes=12 armorCubes=10 wingCubes=146 riderPairHits=0 armorPairHits=8 pairs=[wing_l//wing_l_shoulder/0 <> armor.feet.left_leg//0, wing_l//wing_l_shoulder/0 <> armor.legs.left_leg//0, wing_l//wing_l_shoulder/wing_l_covert_01/0 <> armor.feet.left_leg//0, wing_l//wing_l_shoulder/wing_l_covert_01/0 <> armor.legs.left_leg//0, wing_r//wing_r_shoulder/0 <> armor.feet.right_leg//0, wing_r//wing_r_shoulder/0 <> armor.legs.right_leg//0, wing_r//wing_r_shoulder/wing_r_covert_01/0 <> armor.feet.right_leg//0, wing_r//wing_r_shoulder/wing_r_covert_01/0 <> armor.legs.right_leg//0]
+[03Dec2026 20:52:48.656] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Mounted Icy clearance capture pose=UPSTROKE_SWEEP_B angle=left tick=1178: Saved screenshot as mythic_equines_harness_clearance_upstroke_sweep_b_rider_armor_final_left_tick_1178
+[03Dec2026 20:52:48.812] [Render thread/INFO] [MythicEquinesHarness/]: Set Icy wing clearance pose=UPSTROKE_SWEEP_B for capture tick=1186
+[03Dec2026 20:52:48.912] [Render thread/INFO] [MythicEquinesHarness/]: Positioned local clearance camera angle=elevated at (1.5712890625, 201.0, -47.425537109375) looking toward (1.5712890625, 197.0, -42.425537109375) yaw=-7.6293945E-6 pitch=44.406628
+[03Dec2026 20:52:49.010] [Render thread/INFO] [MythicEquinesHarness/]: Rider mesh OBB audit sample=1186 pose=UPSTROKE_SWEEP_B horse=229 gameTime=25236 ageTicks=0 riderCubes=12 armorCubes=10 wingCubes=146 riderPairHits=0 armorPairHits=8 pairs=[wing_l//wing_l_shoulder/0 <> armor.feet.left_leg//0, wing_l//wing_l_shoulder/0 <> armor.legs.left_leg//0, wing_l//wing_l_shoulder/wing_l_covert_01/0 <> armor.feet.left_leg//0, wing_l//wing_l_shoulder/wing_l_covert_01/0 <> armor.legs.left_leg//0, wing_r//wing_r_shoulder/0 <> armor.feet.right_leg//0, wing_r//wing_r_shoulder/0 <> armor.legs.right_leg//0, wing_r//wing_r_shoulder/wing_r_covert_01/0 <> armor.feet.right_leg//0, wing_r//wing_r_shoulder/wing_r_covert_01/0 <> armor.legs.right_leg//0]
+[03Dec2026 20:52:49.053] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Mounted Icy clearance capture pose=UPSTROKE_SWEEP_B angle=elevated tick=1186: Saved screenshot as mythic_equines_harness_clearance_upstroke_sweep_b_rider_armor_final_elevated_tick_1186
+[03Dec2026 20:52:49.207] [Render thread/INFO] [MythicEquinesHarness/]: Set Icy wing clearance pose=UPSTROKE_SWEEP_B for capture tick=1194
+[03Dec2026 20:52:49.307] [Render thread/INFO] [MythicEquinesHarness/]: Positioned local clearance camera angle=side at (8.0712890625, 198.0, -42.425537109375) looking toward (1.5712890625, 197.0, -42.425537109375) yaw=89.999985 pitch=16.27382
+[03Dec2026 20:52:49.413] [Render thread/INFO] [MythicEquinesHarness/]: Rider mesh OBB audit sample=1194 pose=UPSTROKE_SWEEP_B horse=229 gameTime=25244 ageTicks=0 riderCubes=12 armorCubes=10 wingCubes=146 riderPairHits=0 armorPairHits=8 pairs=[wing_l//wing_l_shoulder/0 <> armor.feet.left_leg//0, wing_l//wing_l_shoulder/0 <> armor.legs.left_leg//0, wing_l//wing_l_shoulder/wing_l_covert_01/0 <> armor.feet.left_leg//0, wing_l//wing_l_shoulder/wing_l_covert_01/0 <> armor.legs.left_leg//0, wing_r//wing_r_shoulder/0 <> armor.feet.right_leg//0, wing_r//wing_r_shoulder/0 <> armor.legs.right_leg//0, wing_r//wing_r_shoulder/wing_r_covert_01/0 <> armor.feet.right_leg//0, wing_r//wing_r_shoulder/wing_r_covert_01/0 <> armor.legs.right_leg//0]
+[03Dec2026 20:52:49.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1220 type=entity.icys-better-horses.andalusian_horse position=(1.5712890625, 197.0, -42.425537109375) velocity=(0.0, 0.0, 0.0) limbSwing=43.110023
+[03Dec2026 20:52:49.443] [Server thread/INFO] [MythicEquinesHarness/]: Icy motion sample tick=1220 type=entity.icys-better-horses.arabian_horse position=(2.879367419103169, 197.0, -41.36921847532793) velocity=(0.008165424322377319, -0.0784000015258789, 0.008355512794528046) limbSwing=140.51036
+[03Dec2026 20:52:49.450] [IO-Worker-16/INFO] [MythicEquinesHarness/]: Mounted Icy clearance capture pose=UPSTROKE_SWEEP_B angle=right tick=1194: Saved screenshot as mythic_equines_harness_clearance_upstroke_sweep_b_rider_armor_final_right_tick_1194
+[03Dec2026 20:52:49.458] [Render thread/INFO] [MythicEquinesHarness/]: Completed selected clearance-pose capture pose=UPSTROKE_SWEEP_B; stopping harness client
+[03Dec2026 20:52:49.465] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[03Dec2026 20:52:49.494] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Disconnected
+[03Dec2026 20:52:49.495] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev left the game
+[03Dec2026 20:52:49.505] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[03Dec2026 20:52:49.507] [Server thread/WARN] [MythicEquinesHarness/]: Cannot mount clearance rider; rider or mount target is not alive
+[03Dec2026 20:52:49.516] [Server thread/ERROR] [net.minecraft.util.thread.ProcessorMailbox/]: Cound not schedule mailbox
+java.util.concurrent.RejectedExecutionException: null
+	at java.util.concurrent.ForkJoinPool.externalPush(ForkJoinPool.java:2179) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.externalSubmit(ForkJoinPool.java:2196) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.execute(ForkJoinPool.java:2664) ~[?:?]
+	at net.minecraft.util.thread.ProcessorMailbox.registerForExecution(ProcessorMailbox.java:135) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.util.thread.ProcessorMailbox.tell(ProcessorMailbox.java:124) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ChunkTaskPriorityQueueSorter.onLevelChange(ChunkTaskPriorityQueueSorter.java:107) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.DistanceManager$PlayerTicketTracker.runAllUpdates(DistanceManager.java:526) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.DistanceManager.runAllUpdates(DistanceManager.java:112) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ServerChunkCache.runDistanceManagerUpdates(ServerChunkCache.java:273) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ServerChunkCache$MainThreadExecutor.pollTask(ServerChunkCache.java:545) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ServerChunkCache.pollTask(ServerChunkCache.java:269) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:758) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:747) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:115) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:732) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:665) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[03Dec2026 20:52:49.537] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[03Dec2026 20:52:49.537] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[03Dec2026 20:52:49.538] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[03Dec2026 20:52:49.547] [Server thread/ERROR] [net.minecraft.util.thread.ProcessorMailbox/]: Cound not schedule mailbox
+java.util.concurrent.RejectedExecutionException: null
+	at java.util.concurrent.ForkJoinPool.externalPush(ForkJoinPool.java:2179) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.externalSubmit(ForkJoinPool.java:2196) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.execute(ForkJoinPool.java:2664) ~[?:?]
+	at net.minecraft.util.thread.ProcessorMailbox.registerForExecution(ProcessorMailbox.java:135) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.util.thread.ProcessorMailbox.tell(ProcessorMailbox.java:124) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ChunkTaskPriorityQueueSorter.onLevelChange(ChunkTaskPriorityQueueSorter.java:107) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ChunkHolder.updateFutures(ChunkHolder.java:419) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.DistanceManager.lambda$runAllUpdates$0(DistanceManager.java:120) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at net.minecraft.server.level.DistanceManager.runAllUpdates(DistanceManager.java:119) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ServerChunkCache.runDistanceManagerUpdates(ServerChunkCache.java:273) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ServerChunkCache.tick(ServerChunkCache.java:309) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.stopServer(MinecraftServer.java:576) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.client.server.IntegratedServer.stopServer(IntegratedServer.java:187) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:689) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[03Dec2026 20:52:49.553] [Server thread/ERROR] [net.minecraft.util.thread.ProcessorMailbox/]: Cound not schedule mailbox
+java.util.concurrent.RejectedExecutionException: Task IOWorker-chunk 2 false rejected from java.util.concurrent.ThreadPoolExecutor@41dcec25[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 18556]
+	at java.util.concurrent.ThreadPoolExecutor$AbortPolicy.rejectedExecution(ThreadPoolExecutor.java:2065) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.reject(ThreadPoolExecutor.java:833) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor.execute(ThreadPoolExecutor.java:1365) ~[?:?]
+	at net.minecraft.util.thread.ProcessorMailbox.registerForExecution(ProcessorMailbox.java:135) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.util.thread.ProcessorMailbox.tell(ProcessorMailbox.java:124) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.util.thread.ProcessorHandle.askEither(ProcessorHandle.java:31) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.chunk.storage.IOWorker.submitTask(IOWorker.java:234) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.chunk.storage.IOWorker.store(IOWorker.java:172) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.world.level.chunk.storage.ChunkStorage.write(ChunkStorage.java:99) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ChunkMap.save(ChunkMap.java:831) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ChunkMap.lambda$scheduleUnload$14(ChunkMap.java:510) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.level.ChunkMap.processUnloads(ChunkMap.java:483) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ChunkMap.tick(ChunkMap.java:454) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.level.ServerChunkCache.tick(ServerChunkCache.java:316) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.stopServer(MinecraftServer.java:576) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.client.server.IntegratedServer.stopServer(IntegratedServer.java:187) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:689) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.4.28_mapped_official_1.20.1.jar%23191!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]

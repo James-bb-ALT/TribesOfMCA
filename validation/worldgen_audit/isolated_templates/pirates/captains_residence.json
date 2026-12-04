@@ -1,0 +1,157 @@
+{
+  "templateId": "tribesofmca:modular/pirates/captains_residence",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/captains_residence.nbt",
+  "sha256": "8d80868f4dbd6a30ac8088b10cf7159f6aba7eec690afa5c2e9414cf3f28f476",
+  "culture": "pirates",
+  "name": "captains_residence",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 27,
+  "height": 23,
+  "depth": 31,
+  "nonAirBlocks": 5364,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 22,
+  "topMaterials": "minecraft:stone_bricks(1742); minecraft:dark_oak_planks(1275); minecraft:spruce_planks(817); minecraft:calcite(542); minecraft:brick_stairs(510); minecraft:smooth_sandstone(175); minecraft:stripped_dark_oak_log(120); minecraft:brick_slab(68)",
+  "doorCount": 14,
+  "inferredEntranceSide": "EAST(x=W-1)",
+  "doorCoords": [
+    {
+      "x": 11,
+      "y": 5,
+      "z": 11,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 11,
+      "y": 5,
+      "z": 22,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 5,
+      "z": 7,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 15,
+      "y": 5,
+      "z": 11,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 15,
+      "y": 5,
+      "z": 22,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 11,
+      "y": 6,
+      "z": 11,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 11,
+      "y": 6,
+      "z": 22,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 6,
+      "z": 7,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 15,
+      "y": 6,
+      "z": 11,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 15,
+      "y": 6,
+      "z": 22,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 10,
+      "z": 15,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 11,
+      "z": 15,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 21,
+      "y": 14,
+      "z": 20,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 21,
+      "y": 15,
+      "z": 20,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "lighting": 1,
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/captains_residence_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/captains_residence",
+    "dimensions": [
+      27,
+      23,
+      31
+    ],
+    "nonAirCount": 5364,
+    "floorYInferred": 0,
+    "doorCount": 7,
+    "poiCount": 8,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/captains_residence_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

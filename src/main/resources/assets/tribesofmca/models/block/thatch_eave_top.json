@@ -1,0 +1,136 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "bottom": "tribesofmca:block/thatch",
+    "top": "tribesofmca:block/thatch",
+    "side": "tribesofmca:block/thatch",
+    "fringe": "tribesofmca:block/thatch_fringe",
+    "particle": "tribesofmca:block/thatch"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        8,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#side"
+        },
+        "down": {
+          "texture": "#side"
+        },
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        -0.03
+      ],
+      "to": [
+        16,
+        16,
+        -0.03
+      ],
+      "faces": {
+        "north": {
+          "texture": "#fringe",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        16.03
+      ],
+      "to": [
+        16,
+        16,
+        16.03
+      ],
+      "faces": {
+        "south": {
+          "texture": "#fringe",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        16.03,
+        4,
+        0
+      ],
+      "to": [
+        16.03,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#fringe",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        -0.03,
+        4,
+        0
+      ],
+      "to": [
+        -0.03,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#fringe",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

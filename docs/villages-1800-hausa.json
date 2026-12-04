@@ -1,0 +1,127 @@
+{
+  "templates": [
+    {
+      "id": "tribesofmca:modular/hausa/rev18_gida_small",
+      "size": [
+        11,
+        11,
+        13
+      ],
+      "residents": 1,
+      "connectors": [],
+      "sha256": "c1301919f608bd2ad72b2f7f40f3189b2e281f9beb0e2a26adaea84bc0d51b0d"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/rev18_gida_medium",
+      "size": [
+        15,
+        12,
+        17
+      ],
+      "residents": 2,
+      "connectors": [],
+      "sha256": "74d68c2ca7123cfa84f6672d913caf40f16acdbd305670963d02c735e2312399"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/rev18_gida_large",
+      "size": [
+        19,
+        14,
+        21
+      ],
+      "residents": 4,
+      "connectors": [],
+      "sha256": "62a682d9262afdbfb87de9191e6293803b484524fe1f93a2b31241802bf7aea6"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/rev18_mosque",
+      "size": [
+        17,
+        23,
+        15
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "fa68e97702c87fd279f2f0eb9a70133bfb4eb9f9cf5fb60d5d8ba5b33b3b82d0"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/rev18_royal_palace",
+      "size": [
+        19,
+        17,
+        17
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "71c3bf04a34a2f6cba52095bd184d35dd02abd90d042bcee61fe5f215a3a08f7"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/rev18_suq_market",
+      "size": [
+        15,
+        10,
+        13
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "9b425918f5d64fc2d4f1bd321c2e81abe7399abf0c8cc0f38cd9bbcddb0e1f8b"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/rev18_granary_court",
+      "size": [
+        13,
+        12,
+        13
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "d511105f696052bba284ca77bf50d4ee3d7e615e242620f63fab8d0d7e8c173f"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/rev18_city_gate",
+      "size": [
+        21,
+        15,
+        9
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "1ed3f35dd8c7b96621333a3b094254b2fa168482315a53ca023447fcf0c93bfe"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/rev18_adobe_plaza",
+      "size": [
+        15,
+        10,
+        15
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "6208715c45718dae2b184a7a7f9049c8ba5c8229aa67fb755f5f878e94cae61a"
+    }
+  ],
+  "workplaces": {
+    "suq_market": {
+      "loom": 2,
+      "smoker": 1
+    },
+    "granary_court": {
+      "composter": 4
+    }
+  },
+  "roles": {
+    "gida_small": [
+      "farmer"
+    ],
+    "gida_medium": [
+      "shepherd",
+      "shepherd"
+    ],
+    "gida_large": [
+      "butcher",
+      "farmer",
+      "farmer",
+      "farmer"
+    ]
+  }
+}

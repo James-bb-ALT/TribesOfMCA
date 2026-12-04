@@ -1,0 +1,823 @@
+{
+  "status": "PASS_SYNCHRONIZED_RENDER_TIME_OBB_AUDIT",
+  "run": "netherite_all_poses_current_geometry",
+  "scenario": "Mounted Icy Andalusian with full netherite rider armor; eight static wing poses \u00d7 four views",
+  "method": "Forge RenderPlayerEvent.Post captures actual posed player ModelPart cuboids; a Mixin captures visible HumanoidArmorLayer ModelPart cuboids; wing layer transforms exported GeoModel ModelParts in its live horse renderer stack; OBB SAT uses same-render-tick transformed cube corners.",
+  "engine": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "icy_better_horses": "2.1.8",
+    "java": "17"
+  },
+  "geometry": {
+    "path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+    "sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c"
+  },
+  "audit": {
+    "expected_samples": 32,
+    "actual_samples": 32,
+    "poses": [
+      "folded",
+      "glide",
+      "half_open",
+      "upstroke",
+      "downstroke",
+      "fully_open",
+      "upstroke_sweep_a",
+      "upstroke_sweep_b"
+    ],
+    "views_per_pose": 4,
+    "rider_pair_frame_hits": 0,
+    "armor_pair_frame_hits": 0,
+    "rider_cuboids_per_sample": [
+      12
+    ],
+    "armor_cuboids_per_sample": [
+      10
+    ],
+    "wing_cuboids_per_sample": [
+      146
+    ],
+    "rider_sample_age_ticks": [
+      0
+    ],
+    "pair_hits_are": "count of wing-cube/player-body-cube OBB pairs that intersect, not unique surfaces or severity; duplicate base/outer clothing layers are included",
+    "poses_summary": {
+      "folded": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "glide": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "half_open": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "upstroke": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "downstroke": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fully_open": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "upstroke_sweep_a": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "upstroke_sweep_b": {
+        "samples": 4,
+        "min_pair_hits": 0,
+        "median_pair_hits": 0,
+        "max_pair_hits": 0,
+        "pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Player cuboids include overlapping base and clothing overlay layers, so pair_hits are conservative and can count the same visible region more than once.",
+    "This checks full netherite rider armor only; other armor models/finishes are not included.",
+    "SAT proves cuboid volume overlap for captured static poses; it does not judge whether a contact is visually acceptable or test interpolation between these samples."
+  ],
+  "captures": [
+    {
+      "capture_tick": 820,
+      "pose": "folded",
+      "horse_id": 229,
+      "game_time": 24875,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_folded_netherite_all_poses_rear_tick_820.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_folded_netherite_all_poses_rear_tick_820",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "42f7d2fe68cd077a705d951ee9f1a64edec1932a720a8d4e613a8a48ef3588f3"
+    },
+    {
+      "capture_tick": 828,
+      "pose": "folded",
+      "horse_id": 229,
+      "game_time": 24883,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_folded_netherite_all_poses_left_tick_828.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_folded_netherite_all_poses_left_tick_828",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "5dbe211c826886bfb48384566e47256d814e6ebb332442f89193b10d220a139a"
+    },
+    {
+      "capture_tick": 836,
+      "pose": "folded",
+      "horse_id": 229,
+      "game_time": 24891,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_folded_netherite_all_poses_elevated_tick_836.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_folded_netherite_all_poses_elevated_tick_836",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "9c19fee21a034c1fca2fe47656d9e07ca26ae4ed9e572c7364d700b6fe508828"
+    },
+    {
+      "capture_tick": 844,
+      "pose": "folded",
+      "horse_id": 229,
+      "game_time": 24899,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_folded_netherite_all_poses_right_tick_844.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_folded_netherite_all_poses_right_tick_844",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "c4b2e0b6d72e6923d03b7affb86a3ac4e66f6dbc52b748b60574a92b94f58285"
+    },
+    {
+      "capture_tick": 870,
+      "pose": "glide",
+      "horse_id": 229,
+      "game_time": 24925,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_glide_netherite_all_poses_rear_tick_870.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_glide_netherite_all_poses_rear_tick_870",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "e8d0b90b10ff849ccdb30decc3510f91b535368083d8cb7e56e67915880b3398"
+    },
+    {
+      "capture_tick": 878,
+      "pose": "glide",
+      "horse_id": 229,
+      "game_time": 24933,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_glide_netherite_all_poses_left_tick_878.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_glide_netherite_all_poses_left_tick_878",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "415d95e03f068275982ffe90b5245991a9ff844bc09b3215083f3f2a94fc5ae9"
+    },
+    {
+      "capture_tick": 886,
+      "pose": "glide",
+      "horse_id": 229,
+      "game_time": 24941,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_glide_netherite_all_poses_elevated_tick_886.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_glide_netherite_all_poses_elevated_tick_886",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "b8232d442fa66b9e524047ff9aed0b066148a1189e0753451219fe84bc2a7a38"
+    },
+    {
+      "capture_tick": 894,
+      "pose": "glide",
+      "horse_id": 229,
+      "game_time": 24949,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_glide_netherite_all_poses_right_tick_894.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_glide_netherite_all_poses_right_tick_894",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "17626a67379ed1d34dde855f90539533550938bc7a3cb4ad552556c58057c944"
+    },
+    {
+      "capture_tick": 920,
+      "pose": "half_open",
+      "horse_id": 229,
+      "game_time": 24975,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_half_open_netherite_all_poses_rear_tick_920.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_half_open_netherite_all_poses_rear_tick_920",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "8578306328706acfcc69f7f842a1bc11ff7654212942bd722b5365851a48aa29"
+    },
+    {
+      "capture_tick": 928,
+      "pose": "half_open",
+      "horse_id": 229,
+      "game_time": 24983,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_half_open_netherite_all_poses_left_tick_928.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_half_open_netherite_all_poses_left_tick_928",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "a4825e47404f5941808d4b226838b8db972404b365285b704281b1ee13551250"
+    },
+    {
+      "capture_tick": 936,
+      "pose": "half_open",
+      "horse_id": 229,
+      "game_time": 24991,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_half_open_netherite_all_poses_elevated_tick_936.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_half_open_netherite_all_poses_elevated_tick_936",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "2f6bfff2f7b7def36d5d92a518827feecf42bf8d4c2459820d15df8e5b7182a2"
+    },
+    {
+      "capture_tick": 944,
+      "pose": "half_open",
+      "horse_id": 229,
+      "game_time": 24999,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_half_open_netherite_all_poses_right_tick_944.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_half_open_netherite_all_poses_right_tick_944",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "8142f81b488bf66c74ee47e1b3bd92bfd406962a58f76f771813808e8deecac8"
+    },
+    {
+      "capture_tick": 970,
+      "pose": "upstroke",
+      "horse_id": 229,
+      "game_time": 25025,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_netherite_all_poses_rear_tick_970.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_netherite_all_poses_rear_tick_970",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "6c0fabb67564d7d13cbe9f4dfa7b483e01beedb646ae154e3dabef5f68c6e112"
+    },
+    {
+      "capture_tick": 978,
+      "pose": "upstroke",
+      "horse_id": 229,
+      "game_time": 25033,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_netherite_all_poses_left_tick_978.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_netherite_all_poses_left_tick_978",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "24419c211f8e6b2d7bf02270aa5bfc196cf3e69cdec81684d7c349b10aa421ee"
+    },
+    {
+      "capture_tick": 986,
+      "pose": "upstroke",
+      "horse_id": 229,
+      "game_time": 25041,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_netherite_all_poses_elevated_tick_986.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_netherite_all_poses_elevated_tick_986",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "55368b8c58236b0979bb56f0c2bdd09917fb6d55cfc59889191db02c6aad5cc3"
+    },
+    {
+      "capture_tick": 994,
+      "pose": "upstroke",
+      "horse_id": 229,
+      "game_time": 25049,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_netherite_all_poses_right_tick_994.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_netherite_all_poses_right_tick_994",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "5d40e9e94e2ccee0ffca4afe415cbf7e4eaf2833b19747dcfd5148ca0e9ab65c"
+    },
+    {
+      "capture_tick": 1020,
+      "pose": "downstroke",
+      "horse_id": 229,
+      "game_time": 25075,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_downstroke_netherite_all_poses_rear_tick_1020.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_downstroke_netherite_all_poses_rear_tick_1020",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "1bed9c2c5d23a93c6200ed8a4fa652fc2102c1545e44ee87fefb969f8311a3b4"
+    },
+    {
+      "capture_tick": 1028,
+      "pose": "downstroke",
+      "horse_id": 229,
+      "game_time": 25083,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_downstroke_netherite_all_poses_left_tick_1028.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_downstroke_netherite_all_poses_left_tick_1028",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "4ba349f9dfd570d29be7e6d4d2939a1784412a8b1bb00e57858145a9884f40e1"
+    },
+    {
+      "capture_tick": 1036,
+      "pose": "downstroke",
+      "horse_id": 229,
+      "game_time": 25091,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_downstroke_netherite_all_poses_elevated_tick_1036.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_downstroke_netherite_all_poses_elevated_tick_1036",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "8115492b559888e5ca8726cf2594b63ac9ed29bcddee4cbc052fc516751c05b6"
+    },
+    {
+      "capture_tick": 1044,
+      "pose": "downstroke",
+      "horse_id": 229,
+      "game_time": 25099,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_downstroke_netherite_all_poses_right_tick_1044.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_downstroke_netherite_all_poses_right_tick_1044",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "8f0738b42a202a3a72d339ccbd8b25f47b873aa61db31a57b8e5811977c65a90"
+    },
+    {
+      "capture_tick": 1070,
+      "pose": "fully_open",
+      "horse_id": 229,
+      "game_time": 25125,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_fully_open_netherite_all_poses_rear_tick_1070.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_fully_open_netherite_all_poses_rear_tick_1070",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "8f419a331a8af4ea32c70f31feb4495d68faa9f02d64f9b390bf4b3e237f89fd"
+    },
+    {
+      "capture_tick": 1078,
+      "pose": "fully_open",
+      "horse_id": 229,
+      "game_time": 25133,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_fully_open_netherite_all_poses_left_tick_1078.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_fully_open_netherite_all_poses_left_tick_1078",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "ba11124179b698a9f4c1bbbbb02309ab5cdb41f41aaabf0ea850287c66407304"
+    },
+    {
+      "capture_tick": 1086,
+      "pose": "fully_open",
+      "horse_id": 229,
+      "game_time": 25141,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_fully_open_netherite_all_poses_elevated_tick_1086.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_fully_open_netherite_all_poses_elevated_tick_1086",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "7275490643a8c5ec744060fbcda26e6e10e7a913971c89ffc64064063ed63414"
+    },
+    {
+      "capture_tick": 1094,
+      "pose": "fully_open",
+      "horse_id": 229,
+      "game_time": 25149,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_fully_open_netherite_all_poses_right_tick_1094.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_fully_open_netherite_all_poses_right_tick_1094",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "369514a066b8a70b56eb14d484e3b1ec177b4fe51e24c47a9ab0c5f9f0a12957"
+    },
+    {
+      "capture_tick": 1120,
+      "pose": "upstroke_sweep_a",
+      "horse_id": 229,
+      "game_time": 25175,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_sweep_a_netherite_all_poses_rear_tick_1120.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_sweep_a_netherite_all_poses_rear_tick_1120",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "6936dd460a4a4564661d94695c7a791bc228b905652d4bfd53407bb295b33354"
+    },
+    {
+      "capture_tick": 1128,
+      "pose": "upstroke_sweep_a",
+      "horse_id": 229,
+      "game_time": 25183,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_sweep_a_netherite_all_poses_left_tick_1128.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_sweep_a_netherite_all_poses_left_tick_1128",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "21051b4a504f89fe396fa9bf2725007e3b36b3754b1f7b2d0bc62559bf33816c"
+    },
+    {
+      "capture_tick": 1136,
+      "pose": "upstroke_sweep_a",
+      "horse_id": 229,
+      "game_time": 25191,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_sweep_a_netherite_all_poses_elevated_tick_1136.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_sweep_a_netherite_all_poses_elevated_tick_1136",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "b6421b90bc95523268be81b51725e23396515a6090c71cfe5f9ab3f40e5703e7"
+    },
+    {
+      "capture_tick": 1144,
+      "pose": "upstroke_sweep_a",
+      "horse_id": 229,
+      "game_time": 25199,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_sweep_a_netherite_all_poses_right_tick_1144.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_sweep_a_netherite_all_poses_right_tick_1144",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "9b08f5d15bd17c5eac9457d3ca2e8efe0e1cc506319a474b93aca9f606d1cbe6"
+    },
+    {
+      "capture_tick": 1170,
+      "pose": "upstroke_sweep_b",
+      "horse_id": 229,
+      "game_time": 25225,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "rear",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_sweep_b_netherite_all_poses_rear_tick_1170.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_sweep_b_netherite_all_poses_rear_tick_1170",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "b592aeac28f325ed8634f7449604efcbf5a3d344a45e9b71e786a626316ab4e3"
+    },
+    {
+      "capture_tick": 1178,
+      "pose": "upstroke_sweep_b",
+      "horse_id": 229,
+      "game_time": 25233,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "left",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_sweep_b_netherite_all_poses_left_tick_1178.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_sweep_b_netherite_all_poses_left_tick_1178",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "e3d02c76d3d472ea0bde5259893eff4399af303b2534ff1ac44a12f5afc78ec6"
+    },
+    {
+      "capture_tick": 1186,
+      "pose": "upstroke_sweep_b",
+      "horse_id": 229,
+      "game_time": 25241,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "elevated",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_sweep_b_netherite_all_poses_elevated_tick_1186.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_sweep_b_netherite_all_poses_elevated_tick_1186",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "76c470b0cbde129ade6a9fe58fc5f66e971f8973fdabd58d56122cb6cb274d80"
+    },
+    {
+      "capture_tick": 1194,
+      "pose": "upstroke_sweep_b",
+      "horse_id": 229,
+      "game_time": 25249,
+      "rider_sample_age_ticks": 0,
+      "rider_cuboids": 12,
+      "armor_cuboids": 10,
+      "wing_cuboids": 146,
+      "pair_hits": 0,
+      "armor_pair_hits": 0,
+      "reported_pairs_first_24": [],
+      "angle": "right",
+      "screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\current_geometry_netherite_armor_all_poses\\mythic_equines_harness_clearance_upstroke_sweep_b_netherite_all_poses_right_tick_1194.png",
+      "source_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\screenshots\\mythic_equines_harness_clearance_upstroke_sweep_b_netherite_all_poses_right_tick_1194",
+      "resolution_px": [
+        1100,
+        720
+      ],
+      "screenshot_sha256": "e1ebdd0e0b249e33c5c7677539b307220fc0045adaced7f51752f2d29e031cd2"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/catalog_plantation",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/catalog_plantation.nbt",
+  "sha256": "e8f12f8fe0ba73874628fd3fcce8f3ab9cccdf813ac897dfd204d3311fb90ea3",
+  "culture": "haudenosaunee",
+  "name": "catalog_plantation",
+  "origin": "compat_catalog_66",
+  "category": "AGRICULTURAL",
+  "width": 15,
+  "height": 7,
+  "depth": 15,
+  "nonAirBlocks": 407,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 6,
+  "topMaterials": "minecraft:grass_block(102); minecraft:farmland(72); minecraft:carrots(72); minecraft:dark_oak_fence(48); minecraft:spruce_planks(21); tribesofmca:bark_panel(21); tribesofmca:bark_roof(21); minecraft:water(18)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "crops_or_saplings": 2,
+    "storage": 1,
+    "workstations_or_markers": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "croptopia"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/catalog_plantation",
+    "dimensions": [
+      15,
+      7,
+      15
+    ],
+    "nonAirCount": 407,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 2,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/catalog_plantation_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

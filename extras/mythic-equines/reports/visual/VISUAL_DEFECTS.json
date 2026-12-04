@@ -1,0 +1,233 @@
+{
+  "inspection_rounds": [
+    {
+      "round": 1,
+      "models": [
+        "unicorn_small",
+        "pegasus_medium"
+      ],
+      "angles": [
+        "iso",
+        "side",
+        "front",
+        "top"
+      ],
+      "poses": [
+        "bind",
+        "fully_open",
+        "folded"
+      ],
+      "findings": [
+        {
+          "id": "V1",
+          "issue": "Blender's default Z-up camera tracking swapped the model's Y-up vertical/depth axes",
+          "fix": "built camera basis from explicit Y-up right/up/back vectors",
+          "state": "fixed; all 20 renders regenerated"
+        },
+        {
+          "id": "V2",
+          "issue": "folded pose counter-rotated feathers into the extended global plane, leaving the far wing above the back",
+          "fix": "removed per-feather counter-rotation so the 52 feather bones inherit shoulder/elbow/wrist motion; regenerated the static poses and sampled sequences",
+          "state": "improved; isolated five-pose wing close-ups reviewed; SAT found zero cross-wing or unexpected original-body contacts across 301 samples; remaining same-wing hits map to intended feather/joint overlaps"
+        },
+        {
+          "id": "V3",
+          "issue": "default XY studio plane sliced through the Y-up horse body",
+          "fix": "rotated floor catcher into XZ and hid it for edge-on technical views",
+          "state": "fixed; all 20 renders regenerated"
+        },
+        {
+          "id": "V4",
+          "issue": "Cycles self-shadowing overemphasized dark regions on overlapping cuboids and hooves",
+          "fix": "final diagnostic renders use Blender Workbench studio lighting with cavity and a neutral viewport background; a separate no-self-shadow render confirmed the surfaces exist",
+          "state": "resolved for diagnostic visibility; in-engine shading remains unverified"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "status": "reviewed corrected Y-up Workbench renders at 1920x1080",
+      "findings": [
+        {
+          "id": "V5",
+          "issue": "prior camera framing cropped the folded wing in landscape output",
+          "fix": "explicit Y-up camera basis and 1.5 framing margin",
+          "state": "fixed; full wing and horse fit in the side render"
+        },
+        {
+          "id": "V6",
+          "issue": "fully-open shoulder had conspicuous scapula/upper-arm overlap in the isometric view",
+          "fix": "shifted upper arm start from 2.5 to 3.375 units and reduced its length to 6.125, preserving the 9.5-unit endpoint; overlap reduced from 1.0 to 0.125 units",
+          "state": "implemented and rerendered; the remaining root is a continuous joint and awaits GeckoLib clearance review"
+        },
+        {
+          "id": "V7",
+          "issue": "isolated clay close-ups show a dense stepped shingle surface and prominent cuboid leading-edge/joint forms",
+          "fix": "tested covert reductions, structural ablations, and thinner ribs; adopted 0.25 Y/Z structural cross-sections with lengths/pivots preserved",
+          "evidence": "renders/diagnostics/art_refinement_trials/structural_rib_poses/structural_rib_pose_comparison.png",
+          "state": "bar mass reduced and 36 pose views reviewed; dense shingle silhouette remains open for art-direction approval"
+        },
+        {
+          "id": "V8",
+          "issue": "removing support cubes altogether opened gaps between the joints and feather roots",
+          "fix": "rejected the all-structure ablation; retained all five support bones/cubes and narrowed their cross-sections",
+          "evidence": "renders/diagnostics/art_refinement_trials/structure_ablation/structure_ablation_comparison.png",
+          "state": "resolved with narrowed ribs; no structure was removed"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "status": "reviewed v18 and v21 direct Minecraft mounted-rider captures; current side-drape pose applied in v21",
+      "findings": [
+        {
+          "id": "V9",
+          "issue": "v18 clearance screenshots used a neutral-pose Java overlay even though the standalone GeckoLib model had folded-pose rotations; the images did not prove folded clearance",
+          "fix": "applied folded joint pose to the Icy ModelPart overlay and converted GeckoLib Y-up rotations to ModelPart Y-down with (-X,+Y,-Z); rebuilt and recaptured v21",
+          "evidence": "local_development/forge_harness/src/main/java/dev/arandu/mythicequineharness/IcyPegasusWingLayer.java; renders/in_game/ICY_MOUNTED_ANDALUSIAN_SIDE_TICK_860_v21.png; renders/in_game/ICY_MOUNTED_ANDALUSIAN_ELEVATED_TICK_870_v21.png",
+          "state": "method corrected; static projections show wings below the rider boot, but gait/flight clearance and 3D collision remain unverified"
+        },
+        {
+          "id": "V10",
+          "issue": "the previous folded Y sweep projected the wing fan across the mounted rider/saddle zone",
+          "fix": "replaced folded joint rotations with a mirrored lateral Z drape; regenerated static and 50 ms animation renders",
+          "evidence": "renders/diagnostics/folded_pose_orientation_trial/left_pose_comparison.png; renders/in_game/ICY_MOUNTED_ANDALUSIAN_SIDE_TICK_860_v21.png; reports/rigging/FOLDED_POSE_EXPERIMENT.json",
+          "state": "static pose SAT reports only body attachment contacts and no cross-wing contacts; art silhouette and multi-pose equipment clearance remain open"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "status": "reviewed current folded/open sheets and the 16-view feather-tip trial; tapered geometry recaptured in Forge v21",
+      "findings": [
+        {
+          "id": "V11",
+          "issue": "primary and secondary feather tips read as broad square blocks in close-up",
+          "fix": "narrowed intermediate and terminal cuboids while preserving feather lengths, roots, pivots and hierarchy",
+          "evidence": "renders/diagnostics/art_refinement_trials/feather_taper/current_wing_l/fully_open/top.png; renders/diagnostics/art_refinement_trials/feather_taper/tapered_wing_l/fully_open/top.png; renders/contact_sheets/05_pegasus_open_all_angles.png",
+          "state": "tip silhouette is narrower and current geometry passed 301-frame OBB SAT with 851 fewer feather-layer contacts; dense stepped voxel styling still needs art-direction review"
+        },
+        {
+          "id": "V12",
+          "issue": "runtime flap notes did not record whether the GeckoLib controller changed rendered poses",
+          "fix": "visually reviewed four Forge v21 screenshots and updated the dedicated flap review",
+          "evidence": "renders/in_game/GECKOLIB_FLAP_SEQUENCE_v21.png; reports/visual/GECKOLIB_FLAP_REVIEW.md",
+          "state": "Superseded by an active-geometry native GeckoLib capture: 17 direct frames at 50 ms show visible pose changes across all 16 adjacent intervals. This proves rendered variation on the current hash, not numeric bone interpolation quality, rider clearance during the loop, or retargeting of Icy procedural poses."
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "status": "re-rendered and visually reviewed current integrated unicorn horn detail views",
+      "findings": [
+        {
+          "id": "V13",
+          "issue": "the previous horn detail sheet showed full-body views and did not expose the segmented horn geometry clearly",
+          "fix": "rendered a head-only subset from the current unicorn composite at 1920x1080 using Blender 4.5.4 Workbench and replaced the stale sheet with five close orthographic views",
+          "evidence": "reports/visual/HORN_DETAIL_RENDER_MANIFEST.json; renders/contact_sheets/03_unicorn_horn_details.png",
+          "state": "fixed as a coverage defect; the horn remains visibly stepped and cuboid, so its final silhouette/art direction is still open"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "status": "captured and visually reviewed both horn-selection states beside Icy native C&C layer",
+      "findings": [
+        {
+          "id": "V14",
+          "issue": "the custom segmented horn and Icy C&C reference horn could render simultaneously at the same head anchor",
+          "fix": "added a diagnostic selection rule that prefers the explicitly equipped C&C horn and suppresses the custom overlay in that state; captured both C&C-item-preferred and custom-horn-only modes with copper armor",
+          "evidence": "reports/visual/ICY_HORN_ANCHOR_RUNTIME_REFERENCE.json; reports/visual/runtime_logs/ICY_ARABIAN_CUSTOM_GEO_RENDERER.log; reports/visual/runtime_logs/ICY_ARABIAN_CCHORN_PREFERRED_GEO_RENDERER.log; six current custom-only and C&C-preferred camera views under renders/in_game/",
+          "state": "both states render in isolated Forge 47.4.28: the custom segmented horn appears when C&C horn data is empty, and Icy native C&C horn appears alone when the real item is assigned. The diagnostic GeckoLib GeoObjectRenderer layer is attached to Icy's live Arabian head and its item-selection policy is exercised; production add-on packaging remains open. The current layer uses Icy's native 6 px lift. The exact 77-frame Small geometry audit reports zero horn contacts against copper rod, armor, and both saddle configurations; full-gait visual clearance and other armor finishes remain open."
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "status": "captured and visually reviewed native GeckoLib flap on active Pegasus geometry",
+      "findings": [
+        {
+          "id": "V15",
+          "issue": "The prior 17-frame native GeckoLib evidence used an earlier geometry hash while summary text could be read as current-hash proof.",
+          "fix": "Ran the nativeFlapOnly Forge 1.20.1 harness on the current model, captured indices 0–16 at 50 ms intervals, verified each file and geometry hash, and generated a contact sheet.",
+          "evidence": "reports/visual/NATIVE_GECKOLIB_ACTIVE_GEOMETRY_VALIDATION.json; renders/contact_sheets/26_native_geckolib_active_geometry_flap.png",
+          "state": "Resolved provenance gap. All 16 adjacent image intervals change above the crop threshold. Mounted numeric GeoBone rotations and OBB telemetry are now summarized in reports/rigging/NATIVE_GECKOLIB_BONE_TELEMETRY.json; parity with production source tracks and original Icy pose retargeting remain open."
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "status": "tuned and visually reviewed a static mounted upstroke candidate across four Forge views",
+      "findings": [
+        {
+          "id": "V16",
+          "issue": "The original UPSTROKE_SWEEP_B shoulder pose intersected the mounted rider (76–78 OBB pairs per view).",
+          "fix": "Swept shoulder yaw and sweep, then added symmetric 3-unit local-X offsets to inner secondary feathers 01 and 02. The default diagnostic candidate uses 5-degree inward yaw, 30-degree shoulder sweep and the paired feather translations.",
+          "evidence": "reports/rigging/UPSTROKE_SWEEP_B_RIDER_CLEARANCE_SWEEP.json; renders/contact_sheets/28_upstroke_sweep_b_rider_clearance.png; four current 1100x720 captures and source logs recorded in that report",
+          "state": "The candidate has zero rider OBB pairs in four views. Current-hash follow-up covers 32 rider-body and 32 full-diamond-armor views across eight poses, plus 21 dynamic flap samples with armor present; all report zero hits. Other armor finishes and interpolation remain open."
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "status": "recaptured current exported geometry in the Forge harness and visually reviewed rider clearance",
+      "findings": [
+        {
+          "id": "V17",
+          "issue": "The earlier 32-view rider suite and 21-frame rider-flap audit referenced an earlier Pegasus geometry hash; the active 2-pixel root-spread export lacked current-hash multi-pose rider evidence.",
+          "fix": "Rebuilt harness resources from current exported geometry, ran the isolated Forge client capture suite, and summarized synchronized render-time OBB telemetry plus the actual screenshots.",
+          "evidence": "reports/rigging/PHASE01_CURRENT_MOUNTED_CLEARANCE_20261204.json; reports/rigging/NATIVE_TEMP_FLAP_RIDER_CLEARANCE_DIAMOND.json; renders/contact_sheets/17_current_mounted_clearance_32_views.png; renders/contact_sheets/54_native_flap_promoted_geometry_diamond.png",
+          "state": "Resolved for current-hash rider body and full diamond armor: 32 synchronized Forge views across eight poses and four angles plus 21 native source-spec flap samples report zero OBB hits. Other armor finishes, Icy original pose retargeting and production integration remain open."
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "status": "completed and visually reviewed the missing unicorn turntable coverage",
+      "findings": [
+        {
+          "id": "V18",
+          "issue": "Visual coverage listed no 24-angle unicorn turntable despite full Pegasus turntable coverage.",
+          "fix": "Rendered the current unicorn geometry in Blender 4.5.4 at 24 angles in 15-degree increments and registered image hashes, geometry hash, coverage and contact sheet.",
+          "evidence": "renders/unicorn_small/turntable/; renders/contact_sheets/26_unicorn_turntable_360.png; reports/visual/VISUAL_COVERAGE.json",
+          "state": "Resolved as a render-coverage gap. The neutral Workbench turntable was visually inspected; horn silhouette remains stepped and final art-direction review is open."
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "status": "corrected and re-rendered the Pegasus landing-to-fold transition",
+      "findings": [
+        {
+          "id": "V19",
+          "issue": "The 1.6 s temporary landing sequence ended with a splayed, asymmetric wing pose and violated the initial shoulder Y envelope.",
+          "fix": "Adjusted the post-touchdown shoulder, elbow and wrist keys to converge on the reviewed folded reference pose, regenerated the 50 ms samples, and re-rendered all 33 frames across eight angles.",
+          "evidence": "validation/temporary_animations/pegasus_land.json; renders/contact_sheets/17_pegasus_land_sequence.png; renders/animation_previews/pegasus_land__isometric_front__50ms.gif; reports/rigging/POSE_COLLISION_REPORT.json; reports/rigging/JOINT_LIMITS.json",
+          "state": "The 1.6 s endpoint matches the validated folded pose and the 33-frame sequence has zero unclassified OBB contacts. Flap and dive source keys were corrected and audited in round 12; mirrored right-side envelopes are applied to the audit. Final pose/art-direction approval remains open."
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "status": "corrected flap/dive source keys and mirrored the right-side initial joint envelopes",
+      "findings": [
+        {
+          "id": "V20",
+          "issue": "The joint auditor applied left-side shoulder Y/Z limits unchanged to mirrored right-side rotations, producing a false shoulder-Y exceedance; flap and dive keys also differed from the supplied values.",
+          "fix": "Matched the supplied flap Y keys and dive Y keys, then mirrored right-side Y/Z envelope intervals to reflect the generated mirror(v) convention.",
+          "evidence": "tools/generate_pose_sequences.py; tools/finalize_reports.py; reports/rigging/JOINT_LIMITS.json; reports/rigging/FLAP_DIVE_LIMITS_REVIEW.json; renders/contact_sheets/10_pegasus_flap_sequence.png; renders/contact_sheets/14_pegasus_dive_sequence.png",
+          "state": "301 temporary frames are within the effective side-correct initial envelopes (WITHIN_INITIAL_LIMITS); 662 sampled Pegasus OBB frames have zero unclassified contacts. This does not validate production GeckoLib local-axis composition."
+        }
+      ]
+    }
+  ],
+  "blockers": [
+    "Current `.bbmodel` variants have not all been opened with GeckoLib in Blockbench against their present file hashes; current-file Blockbench import is unverified",
+    "Current Forge 1.20.1 + GeckoLib 4.8.6 captures cover current narrowed-rib geometry and a diagnostic GeckoLib GeoObjectRenderer layer on Icy; production add-on packaging remains unverified",
+    "Current-hash mounted clearance includes 32 static pose-angle views with diamond armor and the 21-frame native source-spec flap; other armor finishes and full production-sequence clearance remain open",
+    "The custom horn GeoObjectRenderer is validated only in the local Forge harness; production add-on renderer wiring and packaging remain open",
+    "Current-hash native GeckoLib mounted captures record numeric rotations for all six wing joints across 85 frames and five armor materials; comparison against production source tracks, local-axis retargeting, and original Icy procedural pose handling remain open",
+    "Final horn and wing silhouette/art-direction review remains open"
+  ],
+  "full_collision_classification": "Static pose and temporary animation checks are bound to the active geometry. The native source-spec flap has zero rider and diamond-armor OBB hits in 21 consecutive 50 ms frames. Full mounted-sequence coverage, other armor finishes, production packaging and Icy pose retargeting remain pending."
+}

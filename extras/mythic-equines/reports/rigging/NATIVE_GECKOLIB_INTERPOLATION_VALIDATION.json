@@ -1,0 +1,175 @@
+{
+  "status": "PASS_NATIVE_GECKOLIB_LINEAR_INTERPOLATION",
+  "environment": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "geckolib": "4.8.6",
+    "java": "17"
+  },
+  "geometry_sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c",
+  "animation": {
+    "resource": "animation.harness.wing_flap",
+    "length_seconds": 0.8,
+    "keyframes_per_bone": {
+      "wing_l_shoulder": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "wing_l_elbow": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "wing_l_wrist": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "wing_r_shoulder": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "wing_r_elbow": [
+        0.0,
+        0.4,
+        0.8
+      ],
+      "wing_r_wrist": [
+        0.0,
+        0.4,
+        0.8
+      ]
+    },
+    "source_path": "local_development/forge_harness/src/main/resources/assets/mythicequineharness/animations/harness.animation.json",
+    "source_sha256": "991f5d824adc6a564b4a7f3d4dfdcdea49cc78f3c38c2e964a51ee0cf373b2ba",
+    "built_resource_sha256": "991f5d824adc6a564b4a7f3d4dfdcdea49cc78f3c38c2e964a51ee0cf373b2ba",
+    "jar_sha256": "782e2096928e43bd04f9b6e5e0602672f71a085d0e9bb57a1c4cca103676612e",
+    "jar_resource_sha256": "991f5d824adc6a564b4a7f3d4dfdcdea49cc78f3c38c2e964a51ee0cf373b2ba"
+  },
+  "method": "For each of five separate mounted material captures, fit the clip's 0.8 s linear keyframe phase to 17 consecutive live GeoBone rotation samples. Convert radians to degrees and apply the X/Y sign conversion (-1,-1,+1) observed between GeckoLib GeoBone local rotations and Bedrock animation JSON values. The phase is independently fitted because capture runs begin at different points in the loop.",
+  "thresholds": {
+    "rmse_degrees_max": 1.0,
+    "maximum_absolute_error_degrees_max": 3.0,
+    "note": "Up to half-tick render sampling jitter can affect an individual component; phase is fitted per run from consecutive game ticks."
+  },
+  "resource_identity_checks": {
+    "source_and_build_resource_match": true,
+    "source_and_harness_jar_match": true
+  },
+  "runs": {
+    "leather": {
+      "source_report": "reports/rigging/NATIVE_GECKOLIB_RIDER_CLEARANCE_LEATHER_CURRENT_GEOMETRY.json",
+      "source_report_sha256": "51e67351c7bcb40394489ab3e241e3dd0ab50249868e8d3b5625086e5ae991b9",
+      "geometry_matches_current": true,
+      "samples": 17,
+      "fitted_clip_phase_seconds": 0.58906,
+      "rotation_axis_sign_applied_to_source_xyz": [
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "rotation_component_count": 306,
+      "rmse_degrees": 0.290765,
+      "p95_absolute_error_degrees": 0.6072,
+      "components_within_1_degree": 300,
+      "component_count": 306,
+      "maximum_absolute_error_degrees": 1.312801,
+      "rider_pair_hits": 0,
+      "armor_pair_hits": 0,
+      "status": "PASS"
+    },
+    "iron": {
+      "source_report": "reports/rigging/NATIVE_GECKOLIB_RIDER_CLEARANCE_IRON_CURRENT_GEOMETRY.json",
+      "source_report_sha256": "a41cd5524c7d9feb3fa251782a61004e012cb2cabf01a85bcd502c9fd5b5280c",
+      "geometry_matches_current": true,
+      "samples": 17,
+      "fitted_clip_phase_seconds": 0.72141,
+      "rotation_axis_sign_applied_to_source_xyz": [
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "rotation_component_count": 306,
+      "rmse_degrees": 0.155712,
+      "p95_absolute_error_degrees": 0.315426,
+      "components_within_1_degree": 306,
+      "component_count": 306,
+      "maximum_absolute_error_degrees": 0.430801,
+      "rider_pair_hits": 0,
+      "armor_pair_hits": 0,
+      "status": "PASS"
+    },
+    "gold": {
+      "source_report": "reports/rigging/NATIVE_GECKOLIB_RIDER_CLEARANCE_GOLD_CURRENT_GEOMETRY.json",
+      "source_report_sha256": "b8742229cff0314bb2d206b5d034dccd92ba785c2cbd345f2bc3bb24d6821379",
+      "geometry_matches_current": true,
+      "samples": 17,
+      "fitted_clip_phase_seconds": 0.55318,
+      "rotation_axis_sign_applied_to_source_xyz": [
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "rotation_component_count": 306,
+      "rmse_degrees": 0.546386,
+      "p95_absolute_error_degrees": 1.334849,
+      "components_within_1_degree": 286,
+      "component_count": 306,
+      "maximum_absolute_error_degrees": 2.738399,
+      "rider_pair_hits": 0,
+      "armor_pair_hits": 0,
+      "status": "PASS"
+    },
+    "diamond": {
+      "source_report": "reports/rigging/NATIVE_GECKOLIB_RIDER_CLEARANCE_DIAMOND_CURRENT_GEOMETRY.json",
+      "source_report_sha256": "1808cb0643e083ed71db6d5534484d7ea6b0d5b1f0d2fee18eebd8e4f657981f",
+      "geometry_matches_current": true,
+      "samples": 17,
+      "fitted_clip_phase_seconds": 0.59141,
+      "rotation_axis_sign_applied_to_source_xyz": [
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "rotation_component_count": 306,
+      "rmse_degrees": 0.444618,
+      "p95_absolute_error_degrees": 0.978024,
+      "components_within_1_degree": 290,
+      "component_count": 306,
+      "maximum_absolute_error_degrees": 2.470799,
+      "rider_pair_hits": 0,
+      "armor_pair_hits": 0,
+      "status": "PASS"
+    },
+    "netherite": {
+      "source_report": "reports/rigging/NATIVE_GECKOLIB_RIDER_CLEARANCE_NETHERITE_CURRENT_GEOMETRY.json",
+      "source_report_sha256": "928e359c7ea02d688a59651709411a66d0908655810ca2d23826f1441b6a5dfc",
+      "geometry_matches_current": true,
+      "samples": 17,
+      "fitted_clip_phase_seconds": 0.67535,
+      "rotation_axis_sign_applied_to_source_xyz": [
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "rotation_component_count": 306,
+      "rmse_degrees": 0.08809,
+      "p95_absolute_error_degrees": 0.162002,
+      "components_within_1_degree": 306,
+      "component_count": 306,
+      "maximum_absolute_error_degrees": 0.522,
+      "rider_pair_hits": 0,
+      "armor_pair_hits": 0,
+      "status": "PASS"
+    }
+  },
+  "checks": {
+    "all_five_material_runs_pass": true,
+    "current_geometry_hash_matches": true,
+    "clip_source_matches_built_resources": true,
+    "rider_and_armor_obb_contacts_zero": true
+  },
+  "scope_note": "This verifies GeckoLib interpolation and local rotation sign conversion for the diagnostic harness clip on the current geometry. The harness clip is not the generated temporary Pegasus sequence, and this does not validate production renderer integration or original Icy pose retargeting."
+}

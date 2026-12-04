@@ -1,0 +1,76 @@
+{
+  "templateId": "tribesofmca:modular/maya/rev19_pyramid_temple_medium",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/rev19_pyramid_temple_medium.nbt",
+  "sha256": "5639213933e20144f4fecfcadfa1992144e8a4222e12ce9826bd5302466a05d1",
+  "culture": "maya",
+  "name": "rev19_pyramid_temple_medium",
+  "origin": "hydrogen_rev19_active",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 19,
+  "height": 27,
+  "depth": 21,
+  "nonAirBlocks": 1741,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 2,
+  "maxNonAirY": 21,
+  "topMaterials": "tribesofmca:limestone_bricks(796); tribesofmca:weathered_limestone(594); tribesofmca:maya_decorated_cornice(106); tribesofmca:white_stucco(62); tribesofmca:limestone_stairs(50); tribesofmca:red_stucco(43); tribesofmca:maya_geometric_frieze(43); tribesofmca:maya_stair_balustrade(20)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 2
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "MayaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/rev19_pyramid_temple_medium",
+    "dimensions": [
+      19,
+      27,
+      21
+    ],
+    "nonAirCount": 1741,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 1,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 13, 'sample': [9, 13, 10], 'block': 'tribesofmca:maya_altar'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_pyramid_temple_medium_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

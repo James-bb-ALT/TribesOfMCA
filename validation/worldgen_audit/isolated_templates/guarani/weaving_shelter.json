@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/guarani/weaving_shelter",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/weaving_shelter.nbt",
+  "sha256": "62f6e3c6a0223e447a8ddcf0ec74add91e642b1276d4878334417240ffe4ee74",
+  "culture": "guarani",
+  "name": "weaving_shelter",
+  "origin": "base_or_legacy_modular",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 13,
+  "height": 14,
+  "depth": 16,
+  "nonAirBlocks": 805,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:jungle_planks(312); minecraft:packed_mud(278); minecraft:hay_block(169); minecraft:stripped_jungle_log(36); minecraft:green_wool(3); minecraft:oak_fence(2); minecraft:loom(1); minecraft:crafting_table(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 2,
+    "lighting": 1,
+    "storage": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/guarani/weaving_shelter_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/weaving_shelter",
+    "dimensions": [
+      13,
+      14,
+      16
+    ],
+    "nonAirCount": 805,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [6, 6, 6], 'block': 'minecraft:lantern'}]",
+        "count": 1
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[6, 6, 6, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/weaving_shelter_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

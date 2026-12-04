@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "variant_count": 4,
+  "note": "JSON/structure and geometry equivalence only; this does not claim each file was opened in Blockbench.",
+  "variants": [
+    {
+      "variant": "Ivory",
+      "model_file": "local_development/composed_models/unicorn_white.bbmodel",
+      "geometry_file": "local_development/composed_models/unicorn_white.geo.json",
+      "source_species_model": "unicorn_small",
+      "geometry_sha256": "7D6A97A4AD7426F9743E75162DBDDD867287594F5D3B5DBF753485A5DA4DEAC4",
+      "species_source_geometry_sha256": "3518D64C7B79E9D3E8A281434961D776555D21E7253E7B124F18CFCE187B98F9",
+      "bone_count": 27,
+      "cube_count": 34,
+      "checks": {
+        "variant_map_matches": true,
+        "bbmodel_is_geckolib": true,
+        "bbmodel_bone_order_matches_geo": true,
+        "bbmodel_cube_count_matches_geo": true,
+        "outliner_references_match": true,
+        "outliner_hierarchy_matches_geo": true,
+        "outliner_cube_ownership_matches_geo": true,
+        "variant_bones_match_species_export": true,
+        "variant_dimensions_match_species_export": true,
+        "variant_identifier_is_specific": true,
+        "bone_order_matches_species_source": true
+      },
+      "blockbench_open_verified": false
+    },
+    {
+      "variant": "Obsidian",
+      "model_file": "local_development/composed_models/unicorn_black.bbmodel",
+      "geometry_file": "local_development/composed_models/unicorn_black.geo.json",
+      "source_species_model": "unicorn_small",
+      "geometry_sha256": "4BC18F7545FB1EC0023BBCB541F3C02742CF514BDA2FC64F2D42A8DD254AF367",
+      "species_source_geometry_sha256": "3518D64C7B79E9D3E8A281434961D776555D21E7253E7B124F18CFCE187B98F9",
+      "bone_count": 27,
+      "cube_count": 34,
+      "checks": {
+        "variant_map_matches": true,
+        "bbmodel_is_geckolib": true,
+        "bbmodel_bone_order_matches_geo": true,
+        "bbmodel_cube_count_matches_geo": true,
+        "outliner_references_match": true,
+        "outliner_hierarchy_matches_geo": true,
+        "outliner_cube_ownership_matches_geo": true,
+        "variant_bones_match_species_export": true,
+        "variant_dimensions_match_species_export": true,
+        "variant_identifier_is_specific": true,
+        "bone_order_matches_species_source": true
+      },
+      "blockbench_open_verified": false
+    },
+    {
+      "variant": "Celestial",
+      "model_file": "local_development/composed_models/pegasus_white.bbmodel",
+      "geometry_file": "local_development/composed_models/pegasus_white.geo.json",
+      "source_species_model": "pegasus_medium",
+      "geometry_sha256": "C361F287D5483F827571E0D14D0D6CE13BC82C1E3EFBC5D33383734326FF69D5",
+      "species_source_geometry_sha256": "31113990BB4D25CDDD487D83AA03C6A6E717AC8157CCE86D43B37F08A0D2C2FA",
+      "bone_count": 88,
+      "cube_count": 169,
+      "checks": {
+        "variant_map_matches": true,
+        "bbmodel_is_geckolib": true,
+        "bbmodel_bone_order_matches_geo": true,
+        "bbmodel_cube_count_matches_geo": true,
+        "outliner_references_match": true,
+        "outliner_hierarchy_matches_geo": true,
+        "outliner_cube_ownership_matches_geo": true,
+        "variant_bones_match_species_export": true,
+        "variant_dimensions_match_species_export": true,
+        "variant_identifier_is_specific": true,
+        "bone_order_matches_species_source": true
+      },
+      "blockbench_open_verified": false
+    },
+    {
+      "variant": "Eclipse",
+      "model_file": "local_development/composed_models/pegasus_black.bbmodel",
+      "geometry_file": "local_development/composed_models/pegasus_black.geo.json",
+      "source_species_model": "pegasus_medium",
+      "geometry_sha256": "5823EBF6B73CF4E41DFBC39C9C6985B665FB87D876C1DB4B3D8B8B5FFE1DB3D8",
+      "species_source_geometry_sha256": "31113990BB4D25CDDD487D83AA03C6A6E717AC8157CCE86D43B37F08A0D2C2FA",
+      "bone_count": 88,
+      "cube_count": 169,
+      "checks": {
+        "variant_map_matches": true,
+        "bbmodel_is_geckolib": true,
+        "bbmodel_bone_order_matches_geo": true,
+        "bbmodel_cube_count_matches_geo": true,
+        "outliner_references_match": true,
+        "outliner_hierarchy_matches_geo": true,
+        "outliner_cube_ownership_matches_geo": true,
+        "variant_bones_match_species_export": true,
+        "variant_dimensions_match_species_export": true,
+        "variant_identifier_is_specific": true,
+        "bone_order_matches_species_source": true
+      },
+      "blockbench_open_verified": false
+    }
+  ],
+  "errors": []
+}

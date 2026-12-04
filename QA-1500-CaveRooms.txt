@@ -1,0 +1,161 @@
+Compiled from "CaveRooms.java"
+public final class com.aetherianartificer.townstead.recognition.CaveRooms {
+  static final double NATURAL_SHARE;
+
+  static final int DUG_IN_SIZE;
+
+  private static final int ROOF_REACH;
+
+  private static final net.minecraft.tags.TagKey<net.minecraft.world.level.block.Block> NATURAL_CEILING;
+
+  private com.aetherianartificer.townstead.recognition.CaveRooms();
+    Code:
+       0: aload_0
+       1: invokespecial #26                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean isCavern(net.minecraft.server.level.ServerLevel, net.minecraft.core.BlockPos, net.minecraft.core.BlockPos, int);
+    Code:
+       0: iload_3
+       1: sipush        512
+       4: if_icmpgt     9
+       7: iconst_0
+       8: ireturn
+       9: new           #7                  // class net/minecraft/core/BlockPos$MutableBlockPos
+      12: dup
+      13: invokespecial #31                 // Method net/minecraft/core/BlockPos$MutableBlockPos."<init>":()V
+      16: astore        4
+      18: iconst_0
+      19: istore        5
+      21: iconst_0
+      22: istore        6
+      24: aload_1
+      25: invokevirtual #35                 // Method net/minecraft/core/BlockPos.m_123341_:()I
+      28: istore        7
+      30: iload         7
+      32: aload_2
+      33: invokevirtual #35                 // Method net/minecraft/core/BlockPos.m_123341_:()I
+      36: if_icmpgt     239
+      39: aload_1
+      40: invokevirtual #40                 // Method net/minecraft/core/BlockPos.m_123343_:()I
+      43: istore        8
+      45: iload         8
+      47: aload_2
+      48: invokevirtual #40                 // Method net/minecraft/core/BlockPos.m_123343_:()I
+      51: if_icmpgt     233
+      54: ldc           #41                 // int -2147483648
+      56: istore        9
+      58: aload_2
+      59: invokevirtual #44                 // Method net/minecraft/core/BlockPos.m_123342_:()I
+      62: istore        10
+      64: iload         10
+      66: aload_1
+      67: invokevirtual #44                 // Method net/minecraft/core/BlockPos.m_123342_:()I
+      70: if_icmplt     127
+      73: aload         4
+      75: iload         7
+      77: iload         10
+      79: iload         8
+      81: invokevirtual #48                 // Method net/minecraft/core/BlockPos$MutableBlockPos.m_122178_:(III)Lnet/minecraft/core/BlockPos$MutableBlockPos;
+      84: pop
+      85: aload_0
+      86: aload         4
+      88: invokevirtual #52                 // Method net/minecraft/server/level/ServerLevel.m_46749_:(Lnet/minecraft/core/BlockPos;)Z
+      91: ifne          96
+      94: iconst_0
+      95: ireturn
+      96: aload_0
+      97: aload         4
+      99: invokevirtual #56                 // Method net/minecraft/server/level/ServerLevel.m_8055_:(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;
+     102: aload_0
+     103: aload         4
+     105: invokevirtual #62                 // Method net/minecraft/world/level/block/state/BlockState.m_60812_:(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+     108: invokevirtual #68                 // Method net/minecraft/world/phys/shapes/VoxelShape.m_83281_:()Z
+     111: ifeq          121
+     114: iload         10
+     116: istore        9
+     118: goto          127
+     121: iinc          10, -1
+     124: goto          64
+     127: iload         9
+     129: ldc           #41                 // int -2147483648
+     131: if_icmpne     137
+     134: goto          227
+     137: iload         9
+     139: iconst_1
+     140: iadd
+     141: istore        10
+     143: iload         10
+     145: iload         9
+     147: bipush        16
+     149: iadd
+     150: if_icmpgt     227
+     153: aload         4
+     155: iload         7
+     157: iload         10
+     159: iload         8
+     161: invokevirtual #48                 // Method net/minecraft/core/BlockPos$MutableBlockPos.m_122178_:(III)Lnet/minecraft/core/BlockPos$MutableBlockPos;
+     164: pop
+     165: aload_0
+     166: aload         4
+     168: invokevirtual #56                 // Method net/minecraft/server/level/ServerLevel.m_8055_:(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;
+     171: astore        11
+     173: aload         11
+     175: aload_0
+     176: aload         4
+     178: invokevirtual #62                 // Method net/minecraft/world/level/block/state/BlockState.m_60812_:(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+     181: invokevirtual #68                 // Method net/minecraft/world/phys/shapes/VoxelShape.m_83281_:()Z
+     184: ifne          221
+     187: aload         11
+     189: getstatic     #73                 // Field net/minecraft/tags/BlockTags.f_13035_:Lnet/minecraft/tags/TagKey;
+     192: invokevirtual #77                 // Method net/minecraft/world/level/block/state/BlockState.m_204336_:(Lnet/minecraft/tags/TagKey;)Z
+     195: ifeq          201
+     198: goto          221
+     201: iinc          6, 1
+     204: aload         11
+     206: getstatic     #79                 // Field NATURAL_CEILING:Lnet/minecraft/tags/TagKey;
+     209: invokevirtual #77                 // Method net/minecraft/world/level/block/state/BlockState.m_204336_:(Lnet/minecraft/tags/TagKey;)Z
+     212: ifeq          227
+     215: iinc          5, 1
+     218: goto          227
+     221: iinc          10, 1
+     224: goto          143
+     227: iinc          8, 1
+     230: goto          45
+     233: iinc          7, 1
+     236: goto          30
+     239: iload         5
+     241: iload         6
+     243: iload_3
+     244: invokestatic  #82                 // Method isCavern:(III)Z
+     247: ireturn
+
+  static boolean isCavern(int, int, int);
+    Code:
+       0: iload_2
+       1: sipush        512
+       4: if_icmple     27
+       7: iload_1
+       8: ifle          27
+      11: iload_0
+      12: i2d
+      13: ldc2_w        #13                 // double 0.9d
+      16: iload_1
+      17: i2d
+      18: dmul
+      19: dcmpl
+      20: iflt          27
+      23: iconst_1
+      24: goto          28
+      27: iconst_0
+      28: ireturn
+
+  static {};
+    Code:
+       0: getstatic     #107                // Field net/minecraft/core/registries/Registries.f_256747_:Lnet/minecraft/resources/ResourceKey;
+       3: ldc           #109                // String townstead:natural_ceiling
+       5: invokestatic  #115                // Method net/minecraft/resources/ResourceLocation.m_135820_:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+       8: invokestatic  #121                // Method net/minecraft/tags/TagKey.m_203882_:(Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/tags/TagKey;
+      11: putstatic     #79                 // Field NATURAL_CEILING:Lnet/minecraft/tags/TagKey;
+      14: return
+}

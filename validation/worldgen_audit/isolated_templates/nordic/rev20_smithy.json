@@ -1,0 +1,103 @@
+{
+  "templateId": "tribesofmca:modular/nordic/rev20_smithy",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/rev20_smithy.nbt",
+  "sha256": "582a2a54d88e88aa277d70adbf0bca653377aae9cfea899faf9a357a256f52b9",
+  "culture": "nordic",
+  "name": "rev20_smithy",
+  "origin": "hydrogen_rev20_prior",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 15,
+  "height": 13,
+  "depth": 17,
+  "nonAirBlocks": 837,
+  "uniqueBlockTypes": 28,
+  "minNonAirY": 0,
+  "maxNonAirY": 12,
+  "topMaterials": "tribesofmca:stone_foundation(240); minecraft:cobblestone(198); tribesofmca:wooden_shingle_stairs(122); tribesofmca:norse_vertical_planks(116); tribesofmca:norse_decorative_frieze(35); tribesofmca:wooden_shingle_eave(30); tribesofmca:norse_wooden_beam(24); tribesofmca:norse_carved_roof_end(20)",
+  "doorCount": 2,
+  "inferredEntranceSide": "SOUTH(z=D-1)",
+  "doorCoords": [
+    {
+      "x": 7,
+      "y": 3,
+      "z": 14,
+      "block": "minecraft:spruce_door"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 14,
+      "block": "minecraft:spruce_door"
+    }
+  ],
+  "poiCounts": {
+    "workstations_or_markers": 5,
+    "storage": 1,
+    "doors_gates": 2,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/rev20_smithy",
+    "dimensions": [
+      15,
+      13,
+      17
+    ],
+    "nonAirCount": 837,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 8,
+    "componentCount": 4,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INVALID_JIGSAW_ORIENTATION",
+        "severity": "P2_MEDIUM",
+        "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+        "count": 1
+      },
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "3 disconnected component(s): [{'size': 17, 'minY': 11, 'sample': [7, 11, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 7], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 12], 'block': 'minecraft:lantern'}]",
+        "count": 3
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[7, 5, 7, 'minecraft:lantern'], [7, 5, 12, 'minecraft:lantern']]",
+        "count": 2
+      }
+    ],
+    "defectCount": 3,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_smithy_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

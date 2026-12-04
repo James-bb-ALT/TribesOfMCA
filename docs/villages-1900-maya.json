@@ -1,0 +1,147 @@
+{
+  "templates": [
+    {
+      "id": "tribesofmca:modular/maya/rev19_pyramid_temple",
+      "size": [
+        23,
+        27,
+        25
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "b114d57870e8ce31d7d04446831beb540cec20c4b92bca5139bda0cbdb9b73b2"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_pyramid_temple_medium",
+      "size": [
+        19,
+        27,
+        21
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "5639213933e20144f4fecfcadfa1992144e8a4222e12ce9826bd5302466a05d1"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_pyramid_temple_small",
+      "size": [
+        15,
+        27,
+        17
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "16624fc59081ace50752c663c877cb6b0b8e3020ad6db7132569bf401e8b1a40"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_courtyard_palace",
+      "size": [
+        27,
+        16,
+        21
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "aec1393d583fd0ea34f51d102746b7eb7428c0d32fbc9078c40baf9d36ab13f0"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_ball_court",
+      "size": [
+        23,
+        11,
+        13
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "d487169c75efb393e594b3cfe2786cf7c48a4ae7b059637262b58c589859060c"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_round_observatory",
+      "size": [
+        17,
+        19,
+        17
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "6a6a31ebfcda69f3ee2d551fdd74bf917246fd280a4df174ad5aa5a46ada6d94"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_thatched_home_small",
+      "size": [
+        9,
+        12,
+        7
+      ],
+      "residents": 1,
+      "connectors": [],
+      "sha256": "22f45e5cb5a3aad4b5c34159599bc748f2c8e55fe14faa990724b8dcd2b6e0f6"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_thatched_home_medium",
+      "size": [
+        13,
+        12,
+        9
+      ],
+      "residents": 2,
+      "connectors": [],
+      "sha256": "cb655b01b7044e3c0bc376a6c0aaf859cb9953ccb587fb69a6effa594e1f7e24"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_thatched_home_large",
+      "size": [
+        17,
+        13,
+        11
+      ],
+      "residents": 4,
+      "connectors": [],
+      "sha256": "aef28758e08e0d124d102f585dbebb8826ab4a8573246c2c2180b608674647b3"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_ceremonial_square",
+      "size": [
+        17,
+        11,
+        17
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "576a706102b0f6bb1bdaa2dd86b9c8b1f86603610b7e5d2424cac507ddc88761"
+    },
+    {
+      "id": "tribesofmca:modular/maya/rev19_terrace_workyard",
+      "size": [
+        15,
+        10,
+        13
+      ],
+      "residents": 0,
+      "connectors": [],
+      "sha256": "45354d76085cf94ddf09ba9925aac671d344b716678f8e1cccc22fe807bde8ab"
+    }
+  ],
+  "workplaces": {
+    "terrace_workyard": {
+      "composter": 4,
+      "stonecutter": 2,
+      "loom": 1
+    }
+  },
+  "roles": {
+    "thatched_home_small": [
+      "farmer"
+    ],
+    "thatched_home_medium": [
+      "mason",
+      "mason"
+    ],
+    "thatched_home_large": [
+      "shepherd",
+      "farmer",
+      "farmer",
+      "farmer"
+    ]
+  }
+}

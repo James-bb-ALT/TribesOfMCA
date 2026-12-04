@@ -1,0 +1,69 @@
+{
+  "templateId": "tribesofmca:modular/pirates/rev22_ocean_sloop",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/rev22_ocean_sloop.nbt",
+  "sha256": "1aacfb2bcd4be3c0b849c23b0e5bfe43b54876f94f3743b774179f86eb1986d3",
+  "culture": "pirates",
+  "name": "rev22_ocean_sloop",
+  "origin": "hydrogen_rev22_active",
+  "category": "NAVAL_OR_DOCK",
+  "width": 9,
+  "height": 13,
+  "depth": 21,
+  "nonAirBlocks": 287,
+  "uniqueBlockTypes": 10,
+  "minNonAirY": 0,
+  "maxNonAirY": 12,
+  "topMaterials": "minecraft:dark_oak_planks(128); minecraft:spruce_planks(71); tribesofmca:dock_planks(38); minecraft:white_wool(28); minecraft:oak_fence(10); minecraft:spruce_log(8); tribesofmca:cargo_barrel(1); minecraft:oak_log(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "NavalIntegrationAdapter.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/rev22_ocean_sloop",
+    "dimensions": [
+      9,
+      13,
+      21
+    ],
+    "nonAirCount": 287,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 1,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_ocean_sloop_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X4",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

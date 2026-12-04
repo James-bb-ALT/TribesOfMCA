@@ -1,0 +1,84 @@
+{
+  "templateId": "tribesofmca:modular/hausa/rev18_royal_palace",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/rev18_royal_palace.nbt",
+  "sha256": "71c3bf04a34a2f6cba52095bd184d35dd02abd90d042bcee61fe5f215a3a08f7",
+  "culture": "hausa",
+  "name": "rev18_royal_palace",
+  "origin": "hydrogen_rev18_active",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 19,
+  "height": 17,
+  "depth": 17,
+  "nonAirBlocks": 1119,
+  "uniqueBlockTypes": 24,
+  "minNonAirY": 2,
+  "maxNonAirY": 14,
+  "topMaterials": "tribesofmca:adobe_block(409); minecraft:packed_mud(311); tribesofmca:adobe_bricks(116); tribesofmca:hausa_vertical_frieze(88); tribesofmca:adobe_roof_edge(82); tribesofmca:hausa_horizontal_frieze(32); tribesofmca:hausa_pinnacle(20); minecraft:dirt_path(12)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 2,
+    "lighting": 1,
+    "workstations_or_markers": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "HausaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/rev18_royal_palace",
+    "dimensions": [
+      19,
+      17,
+      17
+    ],
+    "nonAirCount": 1119,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 4,
+    "componentCount": 2,
+    "lowHeadroomCells": 2,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 7, 'sample': [9, 7, 6], 'block': 'minecraft:lantern'}]",
+        "count": 1
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[9, 7, 6, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_royal_palace_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

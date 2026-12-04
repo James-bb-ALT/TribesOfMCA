@@ -1,0 +1,165 @@
+{
+  "scope": "serialized geometry schema and hierarchy; preserves and flags inherited source degenerates; excludes winding/normal correctness, collision, production addon packaging, legacy Icy animation interaction and equipment clearance",
+  "models": {
+    "unicorn_small": {
+      "status": "PASS",
+      "file": "extras\\mythic-equines\\local_development\\models\\unicorn_small\\unicorn_small.geo.json",
+      "format_version": "1.12.0",
+      "identifier": "geometry.mythic_equines.unicorn_small",
+      "texture_size": [
+        256,
+        256
+      ],
+      "bones": 27,
+      "cubes": 34,
+      "uv_nets_out_of_bounds": 0,
+      "inherited_source_degenerate_cubes": [],
+      "new_degenerate_cubes": [],
+      "checks": [
+        "unique bone names",
+        "parent references",
+        "acyclic hierarchy",
+        "finite pivots/rotations/transforms",
+        "positive dimensions on new cubes",
+        "finite box UVs within atlas bounds"
+      ],
+      "errors": []
+    },
+    "pegasus_medium": {
+      "status": "PARTIAL",
+      "file": "extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+      "format_version": "1.12.0",
+      "identifier": "geometry.mythic_equines.pegasus_medium",
+      "texture_size": [
+        256,
+        256
+      ],
+      "bones": 88,
+      "cubes": 169,
+      "uv_nets_out_of_bounds": 0,
+      "inherited_source_degenerate_cubes": [
+        {
+          "bone": "mane3",
+          "element": "mane3_1",
+          "dimensions": [
+            0.0,
+            4.0,
+            3.0
+          ],
+          "source": "original"
+        },
+        {
+          "bone": "mane2",
+          "element": "mane2_1",
+          "dimensions": [
+            0.0,
+            11.0,
+            3.0
+          ],
+          "source": "original"
+        }
+      ],
+      "new_degenerate_cubes": [],
+      "checks": [
+        "unique bone names",
+        "parent references",
+        "acyclic hierarchy",
+        "finite pivots/rotations/transforms",
+        "positive dimensions on new cubes",
+        "finite box UVs within atlas bounds"
+      ],
+      "errors": []
+    }
+  },
+  "blockbench_editable_project_import": {
+    "status": "PASS_EDITABLE_BBMODEL_IMPORT",
+    "blockbench_version": "5.2.4",
+    "profile": "isolated temporary profile with GeckoLib plugin enabled; primary user profile and its unsaved documents left untouched",
+    "plugin_path": "C:\\Users\\victo\\AppData\\Local\\Temp\\mythic-equines-blockbench-isolated2\\plugins\\geckolib.js",
+    "plugin_sha256": "55d29fb29a888bcc60a8f1250c945e2835883add69f1aa4007ff7c7bf994b30f",
+    "models": {
+      "unicorn_small": {
+        "bbmodel_relative_path": "local_development/models/unicorn_small/unicorn_small.bbmodel",
+        "bbmodel_sha256": "85bb3c8a14c62fb53443ba265ecae84f91b94df5b92d2c4b963e6d12ba4b2fde",
+        "model_format": "geckolib_model",
+        "cuboids": 34,
+        "observed_outliner_cuboids": 34,
+        "opened_format_label": "GeckoLib Animated Model"
+      },
+      "pegasus_medium": {
+        "bbmodel_relative_path": "local_development/models/pegasus_medium/pegasus_medium.bbmodel",
+        "bbmodel_sha256": "a34bd66cb3b30e676e94382af2f8f4e40facffb06a69bb843731f63042c2c5fa",
+        "model_format": "geckolib_model",
+        "cuboids": 169,
+        "observed_outliner_cuboids": 169,
+        "opened_format_label": "GeckoLib Animated Model"
+      }
+    },
+    "variants": {
+      "unicorn_white": {
+        "bbmodel_relative_path": "local_development/composed_models/unicorn_white.bbmodel",
+        "model_format": "geckolib_model",
+        "cuboids": 34,
+        "opened_as_geckolib_tab": true,
+        "bbmodel_sha256": "2c375c816b6c61d09a36cc4247cb498f4121002cb02231b9b3ed1ac48eee79cb",
+        "opened_format_label": "GeckoLib Animated Model"
+      },
+      "unicorn_black": {
+        "bbmodel_relative_path": "local_development/composed_models/unicorn_black.bbmodel",
+        "model_format": "geckolib_model",
+        "cuboids": 34,
+        "opened_as_geckolib_tab": true,
+        "bbmodel_sha256": "bb6dc6944abc0fbfa222471eb13f5e01bfdfcdb48bc9f5539fcbaa5116acd485",
+        "opened_format_label": "GeckoLib Animated Model"
+      },
+      "pegasus_white": {
+        "bbmodel_relative_path": "local_development/composed_models/pegasus_white.bbmodel",
+        "model_format": "geckolib_model",
+        "cuboids": 169,
+        "opened_as_geckolib_tab": true,
+        "bbmodel_sha256": "7c95ca066338d1a911422a67547d36a3ae790b86a21e829ff69486c106714e75",
+        "opened_format_label": "GeckoLib Animated Model"
+      },
+      "pegasus_black": {
+        "bbmodel_relative_path": "local_development/composed_models/pegasus_black.bbmodel",
+        "model_format": "geckolib_model",
+        "cuboids": 169,
+        "opened_as_geckolib_tab": true,
+        "bbmodel_sha256": "c3eae763fd5059e0fb22c80b5cb5a8228d4c105444eb2f38665f1b47f190caee",
+        "opened_format_label": "GeckoLib Animated Model"
+      }
+    },
+    "variant_ui_observation": "All four variant names appeared as .bbmodel tabs in the isolated GeckoLib-enabled Blockbench profile; the selected pegasus_black project showed GeckoLib Animated Model and an outliner count of 0 / 169.",
+    "observations": [
+      "Both generated .bbmodel projects opened without an Invalid Format dialog and showed the GeckoLib Animated Model format label.",
+      "The unicorn outliner showed 34 cuboids, including the segmented horn and six ridge additions.",
+      "The Pegasus outliner showed 169 cuboids, including both articulated wing hierarchies.",
+      "Opening pegasus_medium.geo.json directly used Blockbench Bedrock Entity format; the editable GeckoLib project is the .bbmodel file.",
+      "Opening the projects marks them dirty because the plugin hydrates GeckoLib model metadata; no project was saved over the generated source files."
+    ],
+    "limitations": [
+      "This editor import confirms project parsing and visible outliner contents only; it does not verify interpolation, UV appearance, geometry export equivalence, production packaging, or in-game equipment clearance."
+    ],
+    "variants_opened_in_geckolib_profile": true
+  },
+  "runtime_evidence": {
+    "status": "PASS_IN_ISOLATED_HARNESS",
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "geckolib": "4.8.6",
+    "evidence": "The local GeckoLib GeoModel resolves the generated species .geo.json resources; four variants rendered in the isolated client; the harness wing controller was captured at ticks 100, 110, 120, and 130; and EntityRenderersEvent.AddLayers attached the Pegasus overlay to Icy 2.1.8 Arabian SmallHorseRenderer and Andalusian MediumHorseRenderer. See reports/visual/ICY_RENDERER_INTEGRATION.json.",
+    "integration_geometry_sha256": "495A54234DE0D1F67FADBF8659E893E57161056681767154B47C1F17CA30BDD5",
+    "current_geometry_sha256": "495a54234de0d1f67fadbf8659e893e57161056681767154b47c1f17ca30bdd5",
+    "current_geometry_recaptured_in_game": true,
+    "captured_harness_jar_sha256": "DD831E27DF4FBE8DF313D705130164806DB509F38040506A3CC35A4C5A928BD7",
+    "current_harness_jar_sha256": "7545763A81602553C9EDE99FA3E0462AC7F3E171ED305983BE967228C4E57E03",
+    "geckolib_jar_sha256": "6A7B96FAF47FF6F925A0934795A3A61FCA098FB82881F5BE5B48BB6E18AB4019",
+    "limitations": [
+      "production addon packaging",
+      "legacy animation transitions",
+      "real Icy tack/rider clearance",
+      "art-direction approval"
+    ]
+  },
+  "status": "PARTIAL"
+}

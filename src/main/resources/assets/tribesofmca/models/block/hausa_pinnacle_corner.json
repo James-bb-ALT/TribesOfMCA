@@ -1,0 +1,139 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "adobe": "tribesofmca:block/adobe_bricks",
+    "trim": "tribesofmca:block/adobe_plaster",
+    "relief": "tribesofmca:block/hausa_relief",
+    "particle": "tribesofmca:block/adobe_bricks"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        6,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#relief"
+        },
+        "down": {
+          "texture": "#relief"
+        },
+        "north": {
+          "texture": "#relief"
+        },
+        "south": {
+          "texture": "#relief"
+        },
+        "east": {
+          "texture": "#relief"
+        },
+        "west": {
+          "texture": "#relief"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        6,
+        4
+      ],
+      "to": [
+        12,
+        11,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#adobe"
+        },
+        "down": {
+          "texture": "#adobe"
+        },
+        "north": {
+          "texture": "#adobe"
+        },
+        "south": {
+          "texture": "#adobe"
+        },
+        "east": {
+          "texture": "#adobe"
+        },
+        "west": {
+          "texture": "#adobe"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        11,
+        5
+      ],
+      "to": [
+        11,
+        14,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#adobe"
+        },
+        "down": {
+          "texture": "#adobe"
+        },
+        "north": {
+          "texture": "#adobe"
+        },
+        "south": {
+          "texture": "#adobe"
+        },
+        "east": {
+          "texture": "#adobe"
+        },
+        "west": {
+          "texture": "#adobe"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        14,
+        7
+      ],
+      "to": [
+        9,
+        16,
+        9
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        },
+        "north": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        }
+      }
+    }
+  ]
+}

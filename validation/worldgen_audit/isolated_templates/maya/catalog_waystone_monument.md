@@ -1,0 +1,27 @@
+# Template Card: `tribesofmca:modular/maya/catalog_waystone_monument`
+
+- **Culture:** `maya`
+- **Origin:** `compat_catalog_66`
+- **Category:** `RELIGIOUS_OR_MONUMENT`
+- **File:** `src/main/resources/data/tribesofmca/structures/modular/maya/catalog_waystone_monument.nbt`
+- **Dimensions (W×H×D):** `7×7×7`
+- **Non-Air Blocks:** `67` (`6` unique)
+- **Doors:** `0` (Inferred entrance side: `NONE_DETECTED`)
+- **POIs detected:** `{}`
+- **Dependencies:** `waystones`
+- **Active in Worldgen:** `True` (Used by: `CompatStructureRegistry.java`)
+- **Validation Status:** `VISUALLY_INSPECTED`
+
+## Perspectives Rendered
+1_Fachada_Frontal, 2_Fachada_Traseira, 3_Lateral_Esquerda, 4_Lateral_Direita, 5_Vista_Superior, 6_Iso_Frontal, 7_Iso_Traseira, 8_Interior_Corte_Y2, 9_Corte_Vertical_X3, 10_Fundacao_Y0_2, 11_Acesso_Frontal_Zoom, 12_Equipamentos_POIs
+
+## Automated Block & Geometry Checks
+- Connected components: `1`
+- Inferred floor Y: `0`
+- Low headroom cells (<3): `3`
+- Roof gaps: `0`
+
+## Detected Issues
+- None detected by automated 3D geometry validator.
+
+![Template Sheet](catalog_waystone_monument_sheet.png)

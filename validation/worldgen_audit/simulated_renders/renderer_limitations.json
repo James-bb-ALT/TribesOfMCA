@@ -1,0 +1,40 @@
+{
+  "rendererName": "TribesWorldgenAuditRenderer3D",
+  "version": "1.0",
+  "textureSources": [
+    "src/main/resources/assets/tribesofmca/textures/block/*.png",
+    "%APPDATA%/ModrinthApp/meta/versions/1.20.1-47.4.28/1.20.1-47.4.28.jar!/assets/minecraft/textures/block/*.png"
+  ],
+  "documentedSimplifications": [
+    {
+      "blockType": "Fences, Walls, Iron Bars, Glass Panes (dynamic neighbor connections)",
+      "simplification": "Rendered as centered vertical post/column silhouettes without dynamic neighbor arms.",
+      "distinctionFromWorldgenDefect": "Do not treat missing dynamic side-arms in simulated renders as disconnected fences unless real Minecraft screenshots confirm a physical gap."
+    },
+    {
+      "blockType": "Stairs & Slabs (half/facing/shape)",
+      "simplification": "Rendered with directional height-stepped / half-height color-shaded voxel prisms (corner inner/outer stair shapes approximated as straight directional steps).",
+      "distinctionFromWorldgenDefect": "Orientation and height continuity are preserved; fine corner miters require real Minecraft inspection."
+    },
+    {
+      "blockType": "Doors & Trapdoors (hinge/open/half)",
+      "simplification": "Rendered as thin slab planes on the attached block face or half-height leaf; open/closed state preserved in metadata/validator.",
+      "distinctionFromWorldgenDefect": "Door completeness (lower+upper halves) and unobstructed 2-block clearance are verified strictly by block_validator.py."
+    },
+    {
+      "blockType": "Multipart & Double Blocks (Beds, Tall Flowers, Waystones, Banners)",
+      "simplification": "Beds rendered as low half-height colored blocks; tall/custom shapes rendered with distinct silhouette and color key.",
+      "distinctionFromWorldgenDefect": "Bed HEAD+FOOT pairing and Waystone LOWER+UPPER halves are checked in block_validator.py and live Forge probe."
+    },
+    {
+      "blockType": "Block Entities (Chests, Barrels, Signs, Lecterns, Skillets, Cooking Pots, Bounty Boards)",
+      "simplification": "Rendered as slightly inset/low-profile textured/tinted boxes rather than full custom BER meshes.",
+      "distinctionFromWorldgenDefect": "Functional state, loot tables, heat sources, and interaction clearance are verified by block_validator.py and live Forge probe."
+    },
+    {
+      "blockType": "Custom Modded Blocks & Vegetation (Branched branches, Regions Unexplored foliage, Waystones, Bountiful, Farmer's/Chef's Delight, Friends & Foes)",
+      "simplification": "Blocks from external mods without vanilla/Tribes PNGs use deterministic semantic category colors keyed by modid:blockname.",
+      "distinctionFromWorldgenDefect": "Cross-mod visual fidelity and model rendering are verified in real Minecraft 1920x1080 screenshots."
+    }
+  ]
+}

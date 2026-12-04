@@ -1,0 +1,1453 @@
+{
+  "method": "AABB broad-phase + OBB SAT pairwise over generated wing cuboids; fold/unfold/land recomputed after forward-sweep correction; excludes source body/equipment.",
+  "sample_interval_seconds": 0.05,
+  "sequences": {
+    "pegasus_bank_left": {
+      "frame_count": 7,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 295,
+        "structure_or_joint": 8
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 290,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 295,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 292,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 294,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 288,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 289,
+          "structure_or_joint": 8
+        }
+      ]
+    },
+    "pegasus_bank_right": {
+      "frame_count": 7,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 292,
+        "structure_or_joint": 8
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 271,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 278,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 286,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 291,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 292,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 287,
+          "structure_or_joint": 8
+        }
+      ]
+    },
+    "pegasus_brake": {
+      "frame_count": 11,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 314,
+        "structure_or_joint": 8
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.35,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.4,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.45,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.5,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        }
+      ]
+    },
+    "pegasus_dive": {
+      "frame_count": 13,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 314,
+        "structure_or_joint": 10
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 302,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 296,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 298,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.35,
+          "cross_wing": 0,
+          "same_wing_feather": 296,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.4,
+          "cross_wing": 0,
+          "same_wing_feather": 292,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.45,
+          "cross_wing": 0,
+          "same_wing_feather": 296,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.5,
+          "cross_wing": 0,
+          "same_wing_feather": 292,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.55,
+          "cross_wing": 0,
+          "same_wing_feather": 296,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.6,
+          "cross_wing": 0,
+          "same_wing_feather": 296,
+          "structure_or_joint": 10
+        }
+      ]
+    },
+    "pegasus_flap": {
+      "frame_count": 21,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 326,
+        "structure_or_joint": 10
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 292,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 298,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 318,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 282,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 260,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.35,
+          "cross_wing": 0,
+          "same_wing_feather": 264,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.4,
+          "cross_wing": 0,
+          "same_wing_feather": 280,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.45,
+          "cross_wing": 0,
+          "same_wing_feather": 280,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.5,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.55,
+          "cross_wing": 0,
+          "same_wing_feather": 270,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.6,
+          "cross_wing": 0,
+          "same_wing_feather": 276,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.65,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.7,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.75,
+          "cross_wing": 0,
+          "same_wing_feather": 276,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.8,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.85,
+          "cross_wing": 0,
+          "same_wing_feather": 326,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.9,
+          "cross_wing": 0,
+          "same_wing_feather": 320,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.95,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 1.0,
+          "cross_wing": 0,
+          "same_wing_feather": 292,
+          "structure_or_joint": 10
+        }
+      ]
+    },
+    "pegasus_fold": {
+      "frame_count": 22,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 322,
+        "structure_or_joint": 114
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 56
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 242,
+          "structure_or_joint": 62
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 256,
+          "structure_or_joint": 68
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 246,
+          "structure_or_joint": 74
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 278,
+          "structure_or_joint": 82
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 314,
+          "structure_or_joint": 82
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 298,
+          "structure_or_joint": 82
+        },
+        {
+          "time_seconds": 0.35,
+          "cross_wing": 0,
+          "same_wing_feather": 254,
+          "structure_or_joint": 82
+        },
+        {
+          "time_seconds": 0.4,
+          "cross_wing": 0,
+          "same_wing_feather": 216,
+          "structure_or_joint": 84
+        },
+        {
+          "time_seconds": 0.45,
+          "cross_wing": 0,
+          "same_wing_feather": 228,
+          "structure_or_joint": 86
+        },
+        {
+          "time_seconds": 0.5,
+          "cross_wing": 0,
+          "same_wing_feather": 246,
+          "structure_or_joint": 90
+        },
+        {
+          "time_seconds": 0.55,
+          "cross_wing": 0,
+          "same_wing_feather": 266,
+          "structure_or_joint": 92
+        },
+        {
+          "time_seconds": 0.6,
+          "cross_wing": 0,
+          "same_wing_feather": 286,
+          "structure_or_joint": 102
+        },
+        {
+          "time_seconds": 0.65,
+          "cross_wing": 0,
+          "same_wing_feather": 292,
+          "structure_or_joint": 108
+        },
+        {
+          "time_seconds": 0.7,
+          "cross_wing": 0,
+          "same_wing_feather": 304,
+          "structure_or_joint": 106
+        },
+        {
+          "time_seconds": 0.75,
+          "cross_wing": 0,
+          "same_wing_feather": 322,
+          "structure_or_joint": 112
+        },
+        {
+          "time_seconds": 0.8,
+          "cross_wing": 0,
+          "same_wing_feather": 288,
+          "structure_or_joint": 108
+        },
+        {
+          "time_seconds": 0.85,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 114
+        },
+        {
+          "time_seconds": 0.9,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 114
+        },
+        {
+          "time_seconds": 0.95,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 114
+        },
+        {
+          "time_seconds": 1.0,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 114
+        },
+        {
+          "time_seconds": 1.05,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 114
+        }
+      ]
+    },
+    "pegasus_glide": {
+      "frame_count": 61,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 312,
+        "structure_or_joint": 8
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.35,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.4,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.45,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.5,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.55,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.6,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.65,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.7,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.75,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.8,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.85,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.9,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.95,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.0,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.05,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.1,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.15,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.2,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.25,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.3,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.35,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.4,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.45,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.5,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.55,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.6,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.65,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.7,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.75,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.8,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.85,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.9,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.95,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.0,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.05,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.1,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.15,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.2,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.25,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.3,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.35,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.4,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.45,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.5,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.55,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.6,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.65,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.7,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.75,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.8,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.85,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.9,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 2.95,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 3.0,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        }
+      ]
+    },
+    "pegasus_land": {
+      "frame_count": 33,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 330,
+        "structure_or_joint": 128
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 260,
+          "structure_or_joint": 56
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 260,
+          "structure_or_joint": 58
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 264,
+          "structure_or_joint": 58
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 264,
+          "structure_or_joint": 56
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 266,
+          "structure_or_joint": 58
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 260,
+          "structure_or_joint": 56
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 262,
+          "structure_or_joint": 58
+        },
+        {
+          "time_seconds": 0.35,
+          "cross_wing": 0,
+          "same_wing_feather": 264,
+          "structure_or_joint": 60
+        },
+        {
+          "time_seconds": 0.4,
+          "cross_wing": 0,
+          "same_wing_feather": 268,
+          "structure_or_joint": 60
+        },
+        {
+          "time_seconds": 0.45,
+          "cross_wing": 0,
+          "same_wing_feather": 262,
+          "structure_or_joint": 60
+        },
+        {
+          "time_seconds": 0.5,
+          "cross_wing": 0,
+          "same_wing_feather": 258,
+          "structure_or_joint": 56
+        },
+        {
+          "time_seconds": 0.55,
+          "cross_wing": 0,
+          "same_wing_feather": 244,
+          "structure_or_joint": 56
+        },
+        {
+          "time_seconds": 0.6,
+          "cross_wing": 0,
+          "same_wing_feather": 234,
+          "structure_or_joint": 56
+        },
+        {
+          "time_seconds": 0.65,
+          "cross_wing": 0,
+          "same_wing_feather": 266,
+          "structure_or_joint": 58
+        },
+        {
+          "time_seconds": 0.7,
+          "cross_wing": 0,
+          "same_wing_feather": 258,
+          "structure_or_joint": 68
+        },
+        {
+          "time_seconds": 0.75,
+          "cross_wing": 0,
+          "same_wing_feather": 250,
+          "structure_or_joint": 72
+        },
+        {
+          "time_seconds": 0.8,
+          "cross_wing": 0,
+          "same_wing_feather": 280,
+          "structure_or_joint": 82
+        },
+        {
+          "time_seconds": 0.85,
+          "cross_wing": 0,
+          "same_wing_feather": 316,
+          "structure_or_joint": 82
+        },
+        {
+          "time_seconds": 0.9,
+          "cross_wing": 0,
+          "same_wing_feather": 298,
+          "structure_or_joint": 82
+        },
+        {
+          "time_seconds": 0.95,
+          "cross_wing": 0,
+          "same_wing_feather": 254,
+          "structure_or_joint": 82
+        },
+        {
+          "time_seconds": 1.0,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 86
+        },
+        {
+          "time_seconds": 1.05,
+          "cross_wing": 0,
+          "same_wing_feather": 228,
+          "structure_or_joint": 86
+        },
+        {
+          "time_seconds": 1.1,
+          "cross_wing": 0,
+          "same_wing_feather": 246,
+          "structure_or_joint": 90
+        },
+        {
+          "time_seconds": 1.15,
+          "cross_wing": 0,
+          "same_wing_feather": 262,
+          "structure_or_joint": 92
+        },
+        {
+          "time_seconds": 1.2,
+          "cross_wing": 0,
+          "same_wing_feather": 288,
+          "structure_or_joint": 100
+        },
+        {
+          "time_seconds": 1.25,
+          "cross_wing": 0,
+          "same_wing_feather": 288,
+          "structure_or_joint": 104
+        },
+        {
+          "time_seconds": 1.3,
+          "cross_wing": 0,
+          "same_wing_feather": 290,
+          "structure_or_joint": 110
+        },
+        {
+          "time_seconds": 1.35,
+          "cross_wing": 0,
+          "same_wing_feather": 304,
+          "structure_or_joint": 114
+        },
+        {
+          "time_seconds": 1.4,
+          "cross_wing": 0,
+          "same_wing_feather": 330,
+          "structure_or_joint": 124
+        },
+        {
+          "time_seconds": 1.45,
+          "cross_wing": 0,
+          "same_wing_feather": 326,
+          "structure_or_joint": 128
+        },
+        {
+          "time_seconds": 1.5,
+          "cross_wing": 0,
+          "same_wing_feather": 290,
+          "structure_or_joint": 116
+        },
+        {
+          "time_seconds": 1.55,
+          "cross_wing": 0,
+          "same_wing_feather": 264,
+          "structure_or_joint": 116
+        },
+        {
+          "time_seconds": 1.6,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 114
+        }
+      ]
+    },
+    "pegasus_takeoff": {
+      "frame_count": 31,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 312,
+        "structure_or_joint": 10
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 292,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 312,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 308,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 302,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.35,
+          "cross_wing": 0,
+          "same_wing_feather": 284,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.4,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.45,
+          "cross_wing": 0,
+          "same_wing_feather": 280,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.5,
+          "cross_wing": 0,
+          "same_wing_feather": 296,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.55,
+          "cross_wing": 0,
+          "same_wing_feather": 296,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.6,
+          "cross_wing": 0,
+          "same_wing_feather": 304,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.65,
+          "cross_wing": 0,
+          "same_wing_feather": 302,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.7,
+          "cross_wing": 0,
+          "same_wing_feather": 288,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 0.75,
+          "cross_wing": 0,
+          "same_wing_feather": 280,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.8,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.85,
+          "cross_wing": 0,
+          "same_wing_feather": 270,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.9,
+          "cross_wing": 0,
+          "same_wing_feather": 274,
+          "structure_or_joint": 10
+        },
+        {
+          "time_seconds": 0.95,
+          "cross_wing": 0,
+          "same_wing_feather": 272,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.0,
+          "cross_wing": 0,
+          "same_wing_feather": 276,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.05,
+          "cross_wing": 0,
+          "same_wing_feather": 278,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.1,
+          "cross_wing": 0,
+          "same_wing_feather": 302,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.15,
+          "cross_wing": 0,
+          "same_wing_feather": 302,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.2,
+          "cross_wing": 0,
+          "same_wing_feather": 310,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.25,
+          "cross_wing": 0,
+          "same_wing_feather": 304,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.3,
+          "cross_wing": 0,
+          "same_wing_feather": 302,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.35,
+          "cross_wing": 0,
+          "same_wing_feather": 298,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.4,
+          "cross_wing": 0,
+          "same_wing_feather": 286,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.45,
+          "cross_wing": 0,
+          "same_wing_feather": 280,
+          "structure_or_joint": 8
+        },
+        {
+          "time_seconds": 1.5,
+          "cross_wing": 0,
+          "same_wing_feather": 276,
+          "structure_or_joint": 8
+        }
+      ]
+    },
+    "pegasus_unfold": {
+      "frame_count": 18,
+      "max_candidates": {
+        "cross_wing": 0,
+        "same_wing_feather": 334,
+        "structure_or_joint": 130
+      },
+      "frames": [
+        {
+          "time_seconds": 0.0,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 114
+        },
+        {
+          "time_seconds": 0.05,
+          "cross_wing": 0,
+          "same_wing_feather": 290,
+          "structure_or_joint": 116
+        },
+        {
+          "time_seconds": 0.1,
+          "cross_wing": 0,
+          "same_wing_feather": 334,
+          "structure_or_joint": 130
+        },
+        {
+          "time_seconds": 0.15,
+          "cross_wing": 0,
+          "same_wing_feather": 286,
+          "structure_or_joint": 122
+        },
+        {
+          "time_seconds": 0.2,
+          "cross_wing": 0,
+          "same_wing_feather": 300,
+          "structure_or_joint": 106
+        },
+        {
+          "time_seconds": 0.25,
+          "cross_wing": 0,
+          "same_wing_feather": 270,
+          "structure_or_joint": 96
+        },
+        {
+          "time_seconds": 0.3,
+          "cross_wing": 0,
+          "same_wing_feather": 232,
+          "structure_or_joint": 92
+        },
+        {
+          "time_seconds": 0.35,
+          "cross_wing": 0,
+          "same_wing_feather": 210,
+          "structure_or_joint": 86
+        },
+        {
+          "time_seconds": 0.4,
+          "cross_wing": 0,
+          "same_wing_feather": 196,
+          "structure_or_joint": 78
+        },
+        {
+          "time_seconds": 0.45,
+          "cross_wing": 0,
+          "same_wing_feather": 176,
+          "structure_or_joint": 78
+        },
+        {
+          "time_seconds": 0.5,
+          "cross_wing": 0,
+          "same_wing_feather": 212,
+          "structure_or_joint": 80
+        },
+        {
+          "time_seconds": 0.55,
+          "cross_wing": 0,
+          "same_wing_feather": 282,
+          "structure_or_joint": 84
+        },
+        {
+          "time_seconds": 0.6,
+          "cross_wing": 0,
+          "same_wing_feather": 316,
+          "structure_or_joint": 86
+        },
+        {
+          "time_seconds": 0.65,
+          "cross_wing": 0,
+          "same_wing_feather": 284,
+          "structure_or_joint": 84
+        },
+        {
+          "time_seconds": 0.7,
+          "cross_wing": 0,
+          "same_wing_feather": 250,
+          "structure_or_joint": 70
+        },
+        {
+          "time_seconds": 0.75,
+          "cross_wing": 0,
+          "same_wing_feather": 264,
+          "structure_or_joint": 68
+        },
+        {
+          "time_seconds": 0.8,
+          "cross_wing": 0,
+          "same_wing_feather": 256,
+          "structure_or_joint": 60
+        },
+        {
+          "time_seconds": 0.85,
+          "cross_wing": 0,
+          "same_wing_feather": 224,
+          "structure_or_joint": 56
+        }
+      ]
+    }
+  },
+  "total_frames": 224,
+  "total_pair_candidates": 67515,
+  "policy": "left/right wing collisions are invalid candidates; feather layer overlaps are expected but high counts are visual-review warnings; structural joints may overlap intentionally"
+}

@@ -1,0 +1,1872 @@
+{
+  "unicorn_small": {
+    "hierarchy_valid": true,
+    "all_parent_names_resolve": true,
+    "finite_pivots": true,
+    "bone_count": 27,
+    "tree": {
+      "name": "root",
+      "parent": null,
+      "pivot": [
+        0,
+        24,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "cube_count": 0,
+      "children": [
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0.0,
+            18.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 1,
+          "children": [
+            {
+              "name": "neck2",
+              "parent": "body",
+              "pivot": [
+                0.0,
+                19.0,
+                -9.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": [
+                {
+                  "name": "neck3",
+                  "parent": "neck2",
+                  "pivot": [
+                    0.0,
+                    19.0,
+                    -9.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    0.0,
+                    -0.0
+                  ],
+                  "cube_count": 1,
+                  "children": []
+                },
+                {
+                  "name": "head2",
+                  "parent": "neck2",
+                  "pivot": [
+                    0.0,
+                    27.0,
+                    -11.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    0.0,
+                    -0.0
+                  ],
+                  "cube_count": 2,
+                  "children": [
+                    {
+                      "name": "snout2",
+                      "parent": "head2",
+                      "pivot": [
+                        0.0,
+                        31.0,
+                        -15.0
+                      ],
+                      "rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0
+                      ],
+                      "cube_count": 1,
+                      "children": []
+                    },
+                    {
+                      "name": "left_ear2",
+                      "parent": "head2",
+                      "pivot": [
+                        1.0,
+                        33.0,
+                        -8.01
+                      ],
+                      "rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0
+                      ],
+                      "cube_count": 1,
+                      "children": []
+                    },
+                    {
+                      "name": "right_ear2",
+                      "parent": "head2",
+                      "pivot": [
+                        -1.0,
+                        33.0,
+                        -8.01
+                      ],
+                      "rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0
+                      ],
+                      "cube_count": 1,
+                      "children": []
+                    },
+                    {
+                      "name": "mane3",
+                      "parent": "head2",
+                      "pivot": [
+                        0.0,
+                        30.0,
+                        -8.0
+                      ],
+                      "rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0
+                      ],
+                      "cube_count": 1,
+                      "children": []
+                    },
+                    {
+                      "name": "horn_root",
+                      "parent": "head2",
+                      "pivot": [
+                        0.0,
+                        34.0,
+                        -10.76
+                      ],
+                      "rotation": [
+                        -10.0,
+                        0,
+                        0
+                      ],
+                      "cube_count": 13,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "mane2",
+                  "parent": "neck2",
+                  "pivot": [
+                    0.0,
+                    19.0,
+                    -6.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    0.0,
+                    -0.0
+                  ],
+                  "cube_count": 1,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "tail2",
+              "parent": "body",
+              "pivot": [
+                0.0,
+                22.0,
+                9.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "front_right_leg",
+          "parent": "root",
+          "pivot": [
+            -2.5,
+            1.0,
+            -9.4
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 2,
+          "children": []
+        },
+        {
+          "name": "front_left_leg",
+          "parent": "root",
+          "pivot": [
+            2.5,
+            1.0,
+            -9.4
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 2,
+          "children": []
+        },
+        {
+          "name": "back_right_leg",
+          "parent": "root",
+          "pivot": [
+            -2.5,
+            1.0,
+            8.5
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 3,
+          "children": []
+        },
+        {
+          "name": "back_left_leg",
+          "parent": "root",
+          "pivot": [
+            2.5,
+            1.0,
+            8.5
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 3,
+          "children": []
+        },
+        {
+          "name": "tail",
+          "parent": "root",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 0,
+          "children": [
+            {
+              "name": "saddle",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "right_saddle",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "left_saddle",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "headpiece_neck",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "headpiece_head",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "headpiece_snout",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "left_rein2",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "left_rein3",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "right_rein2",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "right_rein3",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pegasus_medium": {
+    "hierarchy_valid": true,
+    "all_parent_names_resolve": true,
+    "finite_pivots": true,
+    "bone_count": 88,
+    "tree": {
+      "name": "root",
+      "parent": null,
+      "pivot": [
+        0,
+        24,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "cube_count": 0,
+      "children": [
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [
+            0.0,
+            18.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 1,
+          "children": [
+            {
+              "name": "neck2",
+              "parent": "body",
+              "pivot": [
+                0.0,
+                21.0,
+                -9.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": [
+                {
+                  "name": "neck3",
+                  "parent": "neck2",
+                  "pivot": [
+                    0.0,
+                    21.0,
+                    -9.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    0.0,
+                    -0.0
+                  ],
+                  "cube_count": 1,
+                  "children": []
+                },
+                {
+                  "name": "head2",
+                  "parent": "neck2",
+                  "pivot": [
+                    0.0,
+                    29.0,
+                    -11.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    0.0,
+                    -0.0
+                  ],
+                  "cube_count": 2,
+                  "children": [
+                    {
+                      "name": "snout2",
+                      "parent": "head2",
+                      "pivot": [
+                        0.0,
+                        33.0,
+                        -15.0
+                      ],
+                      "rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0
+                      ],
+                      "cube_count": 1,
+                      "children": []
+                    },
+                    {
+                      "name": "left_ear2",
+                      "parent": "head2",
+                      "pivot": [
+                        1.0,
+                        35.0,
+                        -8.01
+                      ],
+                      "rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0
+                      ],
+                      "cube_count": 1,
+                      "children": []
+                    },
+                    {
+                      "name": "right_ear2",
+                      "parent": "head2",
+                      "pivot": [
+                        -1.0,
+                        35.0,
+                        -8.01
+                      ],
+                      "rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0
+                      ],
+                      "cube_count": 1,
+                      "children": []
+                    },
+                    {
+                      "name": "mane3",
+                      "parent": "head2",
+                      "pivot": [
+                        0.0,
+                        32.0,
+                        -8.0
+                      ],
+                      "rotation": [
+                        -0.0,
+                        0.0,
+                        -0.0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "mane2",
+                  "parent": "neck2",
+                  "pivot": [
+                    0.0,
+                    21.0,
+                    -6.0
+                  ],
+                  "rotation": [
+                    -0.0,
+                    0.0,
+                    -0.0
+                  ],
+                  "cube_count": 2,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "tail2",
+              "parent": "body",
+              "pivot": [
+                0.0,
+                23.0,
+                11.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 2,
+              "children": []
+            },
+            {
+              "name": "wing_l_anchor",
+              "parent": "body",
+              "pivot": [
+                8.25,
+                21.0,
+                -6.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "cube_count": 0,
+              "children": [
+                {
+                  "name": "wing_l_shoulder",
+                  "parent": "wing_l_anchor",
+                  "pivot": [
+                    8.25,
+                    21.0,
+                    -6.6
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "cube_count": 2,
+                  "children": [
+                    {
+                      "name": "wing_l_elbow",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        17.25,
+                        22.0,
+                        -4.6
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": [
+                        {
+                          "name": "wing_l_wrist",
+                          "parent": "wing_l_elbow",
+                          "pivot": [
+                            26.25,
+                            22.0,
+                            -2.5999999999999996
+                          ],
+                          "rotation": [
+                            0,
+                            0,
+                            0
+                          ],
+                          "cube_count": 1,
+                          "children": [
+                            {
+                              "name": "wing_l_primary_01",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                26.5,
+                                20.375,
+                                -1.5999999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                14,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_primary_02",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                27.75,
+                                20.5,
+                                -1.5999999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                20,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_primary_03",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                29.0,
+                                20.375,
+                                -1.4749999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                27,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_primary_04",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                30.25,
+                                20.5,
+                                -1.3499999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                34,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_primary_05",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                31.5,
+                                20.375,
+                                -1.2249999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                42,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_primary_06",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                32.75,
+                                20.5,
+                                -1.0999999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                50,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_primary_07",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                33.75,
+                                20.375,
+                                -0.9749999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                58,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_primary_08",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                34.75,
+                                20.5,
+                                -0.8499999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                66,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_covert_08",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                26.25,
+                                21.75,
+                                -2.8499999999999996
+                              ],
+                              "rotation": [
+                                8,
+                                30,
+                                0
+                              ],
+                              "cube_count": 2,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_covert_09",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                29.25,
+                                21.625,
+                                -2.3499999999999996
+                              ],
+                              "rotation": [
+                                8,
+                                39,
+                                0
+                              ],
+                              "cube_count": 2,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_covert_10",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                32.25,
+                                21.5,
+                                -1.8499999999999996
+                              ],
+                              "rotation": [
+                                8,
+                                48,
+                                0
+                              ],
+                              "cube_count": 2,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_l_tip_locator",
+                              "parent": "wing_l_wrist",
+                              "pivot": [
+                                35.25,
+                                21.5,
+                                -0.5999999999999996
+                              ],
+                              "rotation": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "cube_count": 0,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "name": "wing_l_secondary_05",
+                          "parent": "wing_l_elbow",
+                          "pivot": [
+                            18.25,
+                            20.5,
+                            -3.0999999999999996
+                          ],
+                          "rotation": [
+                            3,
+                            11,
+                            0
+                          ],
+                          "cube_count": 3,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_l_secondary_06",
+                          "parent": "wing_l_elbow",
+                          "pivot": [
+                            20.25,
+                            20.375,
+                            -2.8499999999999996
+                          ],
+                          "rotation": [
+                            3,
+                            13,
+                            0
+                          ],
+                          "cube_count": 3,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_l_secondary_07",
+                          "parent": "wing_l_elbow",
+                          "pivot": [
+                            22.25,
+                            20.5,
+                            -2.5999999999999996
+                          ],
+                          "rotation": [
+                            3,
+                            16,
+                            0
+                          ],
+                          "cube_count": 3,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_l_secondary_08",
+                          "parent": "wing_l_elbow",
+                          "pivot": [
+                            24.5,
+                            20.375,
+                            -2.0999999999999996
+                          ],
+                          "rotation": [
+                            3,
+                            20,
+                            0
+                          ],
+                          "cube_count": 3,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_l_covert_05",
+                          "parent": "wing_l_elbow",
+                          "pivot": [
+                            18.75,
+                            22.125,
+                            -4.35
+                          ],
+                          "rotation": [
+                            8,
+                            16,
+                            0
+                          ],
+                          "cube_count": 2,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_l_covert_06",
+                          "parent": "wing_l_elbow",
+                          "pivot": [
+                            21.25,
+                            22.0,
+                            -3.8499999999999996
+                          ],
+                          "rotation": [
+                            8,
+                            20,
+                            0
+                          ],
+                          "cube_count": 2,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_l_covert_07",
+                          "parent": "wing_l_elbow",
+                          "pivot": [
+                            23.75,
+                            21.875,
+                            -3.3499999999999996
+                          ],
+                          "rotation": [
+                            8,
+                            24,
+                            0
+                          ],
+                          "cube_count": 2,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "name": "wing_l_secondary_01",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        14.75,
+                        20.5,
+                        -4.35
+                      ],
+                      "rotation": [
+                        3,
+                        3,
+                        0
+                      ],
+                      "cube_count": 3,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_l_secondary_02",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        16.75,
+                        20.375,
+                        -4.1
+                      ],
+                      "rotation": [
+                        3,
+                        5,
+                        0
+                      ],
+                      "cube_count": 3,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_l_secondary_03",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        18.75,
+                        20.5,
+                        -3.8499999999999996
+                      ],
+                      "rotation": [
+                        3,
+                        7,
+                        0
+                      ],
+                      "cube_count": 3,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_l_secondary_04",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        20.75,
+                        20.375,
+                        -3.3499999999999996
+                      ],
+                      "rotation": [
+                        3,
+                        9,
+                        0
+                      ],
+                      "cube_count": 3,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_l_covert_01",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        14.75,
+                        21.625,
+                        -5.85
+                      ],
+                      "rotation": [
+                        8,
+                        5,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_l_covert_02",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        16.75,
+                        21.75,
+                        -5.35
+                      ],
+                      "rotation": [
+                        8,
+                        7,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_l_covert_03",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        19.25,
+                        21.875,
+                        -4.85
+                      ],
+                      "rotation": [
+                        8,
+                        10,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_l_covert_04",
+                      "parent": "wing_l_shoulder",
+                      "pivot": [
+                        21.0,
+                        22.0,
+                        -4.6
+                      ],
+                      "rotation": [
+                        8,
+                        13,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "wing_r_anchor",
+              "parent": "body",
+              "pivot": [
+                -8.25,
+                21.0,
+                -6.6
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "cube_count": 0,
+              "children": [
+                {
+                  "name": "wing_r_shoulder",
+                  "parent": "wing_r_anchor",
+                  "pivot": [
+                    -8.25,
+                    21.0,
+                    -6.6
+                  ],
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "cube_count": 2,
+                  "children": [
+                    {
+                      "name": "wing_r_elbow",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -17.25,
+                        22.0,
+                        -4.6
+                      ],
+                      "rotation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": [
+                        {
+                          "name": "wing_r_wrist",
+                          "parent": "wing_r_elbow",
+                          "pivot": [
+                            -26.25,
+                            22.0,
+                            -2.5999999999999996
+                          ],
+                          "rotation": [
+                            0,
+                            0,
+                            0
+                          ],
+                          "cube_count": 1,
+                          "children": [
+                            {
+                              "name": "wing_r_primary_01",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -26.5,
+                                20.375,
+                                -1.5999999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                -14,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_primary_02",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -27.75,
+                                20.5,
+                                -1.5999999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                -20,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_primary_03",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -29.0,
+                                20.375,
+                                -1.4749999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                -27,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_primary_04",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -30.25,
+                                20.5,
+                                -1.3499999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                -34,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_primary_05",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -31.5,
+                                20.375,
+                                -1.2249999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                -42,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_primary_06",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -32.75,
+                                20.5,
+                                -1.0999999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                -50,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_primary_07",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -33.75,
+                                20.375,
+                                -0.9749999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                -58,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_primary_08",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -34.75,
+                                20.5,
+                                -0.8499999999999996
+                              ],
+                              "rotation": [
+                                2,
+                                -66,
+                                0
+                              ],
+                              "cube_count": 3,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_covert_08",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -26.25,
+                                21.75,
+                                -2.8499999999999996
+                              ],
+                              "rotation": [
+                                8,
+                                -30,
+                                0
+                              ],
+                              "cube_count": 2,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_covert_09",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -29.25,
+                                21.625,
+                                -2.3499999999999996
+                              ],
+                              "rotation": [
+                                8,
+                                -39,
+                                0
+                              ],
+                              "cube_count": 2,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_covert_10",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -32.25,
+                                21.5,
+                                -1.8499999999999996
+                              ],
+                              "rotation": [
+                                8,
+                                -48,
+                                0
+                              ],
+                              "cube_count": 2,
+                              "children": []
+                            },
+                            {
+                              "name": "wing_r_tip_locator",
+                              "parent": "wing_r_wrist",
+                              "pivot": [
+                                -35.25,
+                                21.5,
+                                -0.5999999999999996
+                              ],
+                              "rotation": [
+                                0,
+                                0,
+                                0
+                              ],
+                              "cube_count": 0,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "name": "wing_r_secondary_05",
+                          "parent": "wing_r_elbow",
+                          "pivot": [
+                            -18.25,
+                            20.5,
+                            -3.0999999999999996
+                          ],
+                          "rotation": [
+                            3,
+                            -11,
+                            0
+                          ],
+                          "cube_count": 3,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_r_secondary_06",
+                          "parent": "wing_r_elbow",
+                          "pivot": [
+                            -20.25,
+                            20.375,
+                            -2.8499999999999996
+                          ],
+                          "rotation": [
+                            3,
+                            -13,
+                            0
+                          ],
+                          "cube_count": 3,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_r_secondary_07",
+                          "parent": "wing_r_elbow",
+                          "pivot": [
+                            -22.25,
+                            20.5,
+                            -2.5999999999999996
+                          ],
+                          "rotation": [
+                            3,
+                            -16,
+                            0
+                          ],
+                          "cube_count": 3,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_r_secondary_08",
+                          "parent": "wing_r_elbow",
+                          "pivot": [
+                            -24.5,
+                            20.375,
+                            -2.0999999999999996
+                          ],
+                          "rotation": [
+                            3,
+                            -20,
+                            0
+                          ],
+                          "cube_count": 3,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_r_covert_05",
+                          "parent": "wing_r_elbow",
+                          "pivot": [
+                            -18.75,
+                            22.125,
+                            -4.35
+                          ],
+                          "rotation": [
+                            8,
+                            -16,
+                            0
+                          ],
+                          "cube_count": 2,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_r_covert_06",
+                          "parent": "wing_r_elbow",
+                          "pivot": [
+                            -21.25,
+                            22.0,
+                            -3.8499999999999996
+                          ],
+                          "rotation": [
+                            8,
+                            -20,
+                            0
+                          ],
+                          "cube_count": 2,
+                          "children": []
+                        },
+                        {
+                          "name": "wing_r_covert_07",
+                          "parent": "wing_r_elbow",
+                          "pivot": [
+                            -23.75,
+                            21.875,
+                            -3.3499999999999996
+                          ],
+                          "rotation": [
+                            8,
+                            -24,
+                            0
+                          ],
+                          "cube_count": 2,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "name": "wing_r_secondary_01",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -14.75,
+                        20.5,
+                        -4.35
+                      ],
+                      "rotation": [
+                        3,
+                        -3,
+                        0
+                      ],
+                      "cube_count": 3,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_r_secondary_02",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -16.75,
+                        20.375,
+                        -4.1
+                      ],
+                      "rotation": [
+                        3,
+                        -5,
+                        0
+                      ],
+                      "cube_count": 3,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_r_secondary_03",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -18.75,
+                        20.5,
+                        -3.8499999999999996
+                      ],
+                      "rotation": [
+                        3,
+                        -7,
+                        0
+                      ],
+                      "cube_count": 3,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_r_secondary_04",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -20.75,
+                        20.375,
+                        -3.3499999999999996
+                      ],
+                      "rotation": [
+                        3,
+                        -9,
+                        0
+                      ],
+                      "cube_count": 3,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_r_covert_01",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -14.75,
+                        21.625,
+                        -5.85
+                      ],
+                      "rotation": [
+                        8,
+                        -5,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_r_covert_02",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -16.75,
+                        21.75,
+                        -5.35
+                      ],
+                      "rotation": [
+                        8,
+                        -7,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_r_covert_03",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -19.25,
+                        21.875,
+                        -4.85
+                      ],
+                      "rotation": [
+                        8,
+                        -10,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    },
+                    {
+                      "name": "wing_r_covert_04",
+                      "parent": "wing_r_shoulder",
+                      "pivot": [
+                        -21.0,
+                        22.0,
+                        -4.6
+                      ],
+                      "rotation": [
+                        8,
+                        -13,
+                        0
+                      ],
+                      "cube_count": 2,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "front_right_leg",
+          "parent": "root",
+          "pivot": [
+            -3.0,
+            1.0,
+            -8.9
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 2,
+          "children": []
+        },
+        {
+          "name": "front_left_leg",
+          "parent": "root",
+          "pivot": [
+            3.0,
+            1.0,
+            -8.9
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 2,
+          "children": []
+        },
+        {
+          "name": "back_right_leg",
+          "parent": "root",
+          "pivot": [
+            -3.0,
+            1.0,
+            10.0
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 3,
+          "children": []
+        },
+        {
+          "name": "back_left_leg",
+          "parent": "root",
+          "pivot": [
+            3.0,
+            1.0,
+            10.0
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 3,
+          "children": []
+        },
+        {
+          "name": "tail",
+          "parent": "root",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "cube_count": 0,
+          "children": [
+            {
+              "name": "saddle",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "right_saddle",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "left_saddle",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "headpiece_neck",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "headpiece_head",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "headpiece_snout",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "left_rein2",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "left_rein3",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "right_rein2",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            },
+            {
+              "name": "right_rein3",
+              "parent": "tail",
+              "pivot": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                -0.0,
+                0.0,
+                -0.0
+              ],
+              "cube_count": 0,
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

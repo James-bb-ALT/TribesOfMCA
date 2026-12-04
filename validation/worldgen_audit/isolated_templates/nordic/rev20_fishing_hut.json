@@ -1,0 +1,103 @@
+{
+  "templateId": "tribesofmca:modular/nordic/rev20_fishing_hut",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/rev20_fishing_hut.nbt",
+  "sha256": "4d57fd18bd40514f47d3361eea8a882a701ff175754bd107a6b8b6f35e27cebd",
+  "culture": "nordic",
+  "name": "rev20_fishing_hut",
+  "origin": "hydrogen_rev20_prior",
+  "category": "RESIDENTIAL",
+  "width": 11,
+  "height": 10,
+  "depth": 13,
+  "nonAirBlocks": 383,
+  "uniqueBlockTypes": 22,
+  "minNonAirY": 0,
+  "maxNonAirY": 9,
+  "topMaterials": "tribesofmca:stone_foundation(128); tribesofmca:wooden_shingle_stairs(48); tribesofmca:norse_vertical_planks(37); minecraft:cobblestone(35); minecraft:spruce_planks(35); tribesofmca:wooden_shingle_eave(22); tribesofmca:norse_decorative_frieze(19); tribesofmca:norse_wooden_beam(12)",
+  "doorCount": 2,
+  "inferredEntranceSide": "SOUTH(z=D-1)",
+  "doorCoords": [
+    {
+      "x": 5,
+      "y": 3,
+      "z": 10,
+      "block": "minecraft:spruce_door"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 10,
+      "block": "minecraft:spruce_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1,
+    "workstations_or_markers": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/rev20_fishing_hut",
+    "dimensions": [
+      11,
+      10,
+      13
+    ],
+    "nonAirCount": 383,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 2,
+    "componentCount": 3,
+    "lowHeadroomCells": 2,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INVALID_JIGSAW_ORIENTATION",
+        "severity": "P2_MEDIUM",
+        "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+        "count": 1
+      },
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "2 disconnected component(s): [{'size': 13, 'minY': 8, 'sample': [5, 8, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 4, 'sample': [5, 4, 5], 'block': 'minecraft:lantern'}]",
+        "count": 2
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[5, 4, 5, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 3,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev20_fishing_hut_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

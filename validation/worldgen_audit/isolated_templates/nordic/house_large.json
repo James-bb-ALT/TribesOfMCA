@@ -1,0 +1,86 @@
+{
+  "templateId": "tribesofmca:modular/nordic/house_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/house_large.nbt",
+  "sha256": "0eb173fb826ed855290dd4e9ac39b0627ca17a1ae5c3df8a2bd32937235d5460",
+  "culture": "nordic",
+  "name": "house_large",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 15,
+  "height": 16,
+  "depth": 21,
+  "nonAirBlocks": 1360,
+  "uniqueBlockTypes": 13,
+  "minNonAirY": 0,
+  "maxNonAirY": 15,
+  "topMaterials": "minecraft:spruce_planks(483); minecraft:stone_bricks(435); minecraft:dark_oak_stairs(242); minecraft:stripped_spruce_log(108); minecraft:dark_oak_planks(64); minecraft:dark_oak_fence(11); minecraft:blue_bed(6); minecraft:ladder(4)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 7,
+      "y": 3,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "storage": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/nordic/house_large_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/house_large",
+    "dimensions": [
+      15,
+      16,
+      21
+    ],
+    "nonAirCount": 1360,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 7,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/house_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

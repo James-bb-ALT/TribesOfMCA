@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/arched_council_house",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/arched_council_house.nbt",
+  "sha256": "45e1faaccda60a10823564920d04387360d62a9ed3b8c6225ee57e026fac8d29",
+  "culture": "haudenosaunee",
+  "name": "arched_council_house",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 15,
+  "height": 13,
+  "depth": 25,
+  "nonAirBlocks": 1631,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 12,
+  "topMaterials": "minecraft:spruce_planks(853); minecraft:dark_oak_log(348); minecraft:stripped_spruce_log(143); minecraft:packed_mud(135); minecraft:dark_oak_planks(60); minecraft:coarse_dirt(45); minecraft:spruce_slab(29); minecraft:bookshelf(4)",
+  "doorCount": 2,
+  "inferredEntranceSide": "EAST(x=W-1)",
+  "doorCoords": [
+    {
+      "x": 10,
+      "y": 3,
+      "z": 8,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 10,
+      "y": 4,
+      "z": 8,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "lighting": 2,
+    "doors_gates": 1,
+    "jigsaw": 1,
+    "workstations_or_markers": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/haudenosaunee/arched_council_house_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/arched_council_house",
+    "dimensions": [
+      15,
+      13,
+      25
+    ],
+    "nonAirCount": 1631,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 1,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/arched_council_house_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

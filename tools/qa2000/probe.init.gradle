@@ -1,0 +1,15 @@
+allprojects {
+ afterEvaluate { p ->
+  p.sourceSets.create('qa2000') {
+   java.srcDir p.file('tools/qa2000/java')
+   resources.srcDir p.file('tools/qa2000/resources')
+   compileClasspath += p.sourceSets.main.compileClasspath + p.sourceSets.main.output
+  }
+  p.tasks.register('qa2000Jar', Jar) {
+   from p.sourceSets.qa2000.output
+   archiveBaseName = 'qa2000-probe'
+   archiveVersion = '1.0'
+  }
+  p.reobf { qa2000Jar {} }
+ }
+}

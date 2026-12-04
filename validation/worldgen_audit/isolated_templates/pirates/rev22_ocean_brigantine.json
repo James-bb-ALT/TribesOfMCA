@@ -1,0 +1,77 @@
+{
+  "templateId": "tribesofmca:modular/pirates/rev22_ocean_brigantine",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/rev22_ocean_brigantine.nbt",
+  "sha256": "e5cbe9d1ab48b5053058c2053ba4c6ce592f4d360fcce347e6c681a2a7401f9f",
+  "culture": "pirates",
+  "name": "rev22_ocean_brigantine",
+  "origin": "hydrogen_rev22_active",
+  "category": "NAVAL_OR_DOCK",
+  "width": 11,
+  "height": 17,
+  "depth": 33,
+  "nonAirBlocks": 651,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 16,
+  "topMaterials": "minecraft:dark_oak_planks(262); minecraft:spruce_planks(169); minecraft:white_wool(86); tribesofmca:dock_planks(62); minecraft:oak_fence(24); minecraft:spruce_log(23); tribesofmca:fort_cannon_mount(16); minecraft:black_wall_banner(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 2,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "NavalIntegrationAdapter.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/rev22_ocean_brigantine",
+    "dimensions": [
+      11,
+      17,
+      33
+    ],
+    "nonAirCount": 651,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 4,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "3 disconnected component(s): [{'size': 15, 'minY': 3, 'sample': [4, 3, 28], 'block': 'minecraft:spruce_planks'}, {'size': 4, 'minY': 4, 'sample': [3, 4, 28], 'block': 'tribesofmca:dock_planks'}, {'size': 4, 'minY': 4, 'sample': [7, 4, 28], 'block': 'tribesofmca:dock_planks'}]",
+        "count": 3
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_ocean_brigantine_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

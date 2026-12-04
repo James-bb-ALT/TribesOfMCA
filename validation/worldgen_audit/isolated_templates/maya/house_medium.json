@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/maya/house_medium",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/house_medium.nbt",
+  "sha256": "e49ccd0e60c5fff0b15ff9f08c82f72bd482730c1723a24a1895f5a6abfd32ab",
+  "culture": "maya",
+  "name": "house_medium",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 13,
+  "height": 10,
+  "depth": 16,
+  "nonAirBlocks": 820,
+  "uniqueBlockTypes": 10,
+  "minNonAirY": 0,
+  "maxNonAirY": 9,
+  "topMaterials": "minecraft:smooth_sandstone(717); minecraft:cut_sandstone(56); minecraft:chiseled_sandstone(26); minecraft:jungle_planks(7); minecraft:cyan_bed(4); minecraft:lantern(3); minecraft:jungle_slab(2); minecraft:jungle_door(2)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 6,
+      "y": 3,
+      "z": 4,
+      "block": "minecraft:jungle_door"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 4,
+      "block": "minecraft:jungle_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/maya/house_medium_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/house_medium",
+    "dimensions": [
+      13,
+      10,
+      16
+    ],
+    "nonAirCount": 820,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 4,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/house_medium_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

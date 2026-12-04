@@ -1,0 +1,38 @@
+{
+  "structures": [
+    {
+      "structure": "tribesofmca:nordic_village",
+      "weight": 1
+    },
+    {
+      "structure": "tribesofmca:guarani_village",
+      "weight": 1
+    },
+    {
+      "structure": "tribesofmca:maya_village",
+      "weight": 1
+    },
+    {
+      "structure": "tribesofmca:hausa_village",
+      "weight": 1
+    },
+    {
+      "structure": "tribesofmca:haudenosaunee_village",
+      "weight": 1
+    },
+    {
+      "structure": "tribesofmca:pirates_village",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 670031,
+    "spacing": 32,
+    "separation": 12,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 6
+    }
+  }
+}

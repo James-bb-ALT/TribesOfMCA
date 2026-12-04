@@ -1,0 +1,76 @@
+{
+  "templateId": "tribesofmca:modular/pirates/rev21_harbor_square",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/rev21_harbor_square.nbt",
+  "sha256": "621aec76f2eed550c5ad554b5f09288f4f67a4f82dd0b74000927d1606e0a2c8",
+  "culture": "pirates",
+  "name": "rev21_harbor_square",
+  "origin": "hydrogen_rev21_prior",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 17,
+  "height": 6,
+  "depth": 17,
+  "nonAirBlocks": 908,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "tribesofmca:colonial_stone_base(297); minecraft:cobblestone(289); minecraft:packed_mud(247); minecraft:stone_bricks(41); minecraft:spruce_fence(12); minecraft:lantern(4); tribesofmca:fabric_awning(4); minecraft:spruce_planks(4)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 2,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/rev21_harbor_square",
+    "dimensions": [
+      17,
+      6,
+      17
+    ],
+    "nonAirCount": 908,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 6,
+    "componentCount": 1,
+    "lowHeadroomCells": 4,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INVALID_JIGSAW_ORIENTATION",
+        "severity": "P2_MEDIUM",
+        "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_harbor_square_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

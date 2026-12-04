@@ -1,0 +1,88 @@
+# Geometry Validation Report (check_sample)
+- Hulls Passed: 0/23
+- Sails Passed: 5/8
+
+## Hull Summary
+- **guarani_igara_large** [FAIL] max_seam_gap=4.4253px seam_gaps=105 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=4.424px (center_delta=4.426px)
+  - port_strake_0 1->2: gap=4.317px (center_delta=4.259px)
+- **guarani_igara_medium** [FAIL] max_seam_gap=5.6373px seam_gaps=63 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=5.637px (center_delta=5.603px)
+  - port_strake_0 1->2: gap=5.029px (center_delta=4.947px)
+- **guarani_igara_small** [FAIL] max_seam_gap=2.8888px seam_gaps=63 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=2.255px (center_delta=2.092px)
+  - port_strake_0 1->2: gap=2.322px (center_delta=2.148px)
+- **haudenosaunee_bark_canoe_small** [FAIL] max_seam_gap=4.8508px seam_gaps=63 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=4.803px (center_delta=4.653px)
+  - port_strake_0 1->2: gap=3.938px (center_delta=3.743px)
+- **haudenosaunee_collective_canoe** [FAIL] max_seam_gap=4.2855px seam_gaps=105 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=4.260px (center_delta=4.181px)
+  - port_strake_0 1->2: gap=3.910px (center_delta=3.816px)
+- **haudenosaunee_travel_canoe** [FAIL] max_seam_gap=4.7555px seam_gaps=77 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=4.730px (center_delta=4.603px)
+  - port_strake_0 1->2: gap=4.088px (center_delta=3.951px)
+- **hausa_abara** [FAIL] max_seam_gap=2.7252px seam_gaps=91 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=1.873px (center_delta=1.751px)
+  - port_strake_0 1->2: gap=1.913px (center_delta=1.796px)
+- **hausa_kwale_kwale** [FAIL] max_seam_gap=4.68px seam_gaps=63 vert_gaps=0 bow_stern=1 clearance=0 uv=0
+  - port_strake_0 0->1: gap=4.680px (center_delta=4.558px)
+  - port_strake_0 1->2: gap=4.275px (center_delta=4.146px)
+  - bow strake z_min=1.83px does not reach z=0 or overlap stem/transom
+- **hausa_river_merchant** [FAIL] max_seam_gap=4.9947px seam_gaps=119 vert_gaps=0 bow_stern=1 clearance=0 uv=0
+  - port_strake_0 0->1: gap=4.995px (center_delta=4.944px)
+  - port_strake_0 1->2: gap=4.909px (center_delta=4.859px)
+  - bow strake z_min=1.99px does not reach z=0 or overlap stem/transom
+- **maya_covered_merchant_canoe** [FAIL] max_seam_gap=2.8981px seam_gaps=153 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=1.801px (center_delta=1.717px)
+  - port_strake_0 1->2: gap=1.838px (center_delta=1.758px)
+- **maya_fishing_canoe** [FAIL] max_seam_gap=4.9678px seam_gaps=63 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=4.949px (center_delta=4.817px)
+  - port_strake_0 1->2: gap=4.378px (center_delta=4.235px)
+- **maya_merchant_canoe** [FAIL] max_seam_gap=4.8869px seam_gaps=119 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=4.873px (center_delta=4.813px)
+  - port_strake_0 1->2: gap=4.744px (center_delta=4.684px)
+- **maya_transport_canoe** [FAIL] max_seam_gap=5.1152px seam_gaps=77 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=5.094px (center_delta=4.992px)
+  - port_strake_0 1->2: gap=4.740px (center_delta=4.635px)
+- **nordic_fishing_boat** [FAIL] max_seam_gap=6.7625px seam_gaps=63 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=6.720px (center_delta=6.584px)
+  - port_strake_0 1->2: gap=5.884px (center_delta=5.711px)
+- **nordic_karvi** [FAIL] max_seam_gap=2.5613px seam_gaps=105 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=1.638px (center_delta=1.474px)
+  - port_strake_0 1->2: gap=1.789px (center_delta=1.571px)
+  - shield_p_1 overlaps oar_l_loom_2
+  - shield_s_1 overlaps oar_r_loom_2
+- **nordic_knarr** [FAIL] max_seam_gap=6.4687px seam_gaps=153 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=6.453px (center_delta=6.407px)
+  - port_strake_0 1->2: gap=6.393px (center_delta=6.338px)
+- **nordic_longship** [FAIL] max_seam_gap=6.2038px seam_gaps=153 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=6.129px (center_delta=6.068px)
+  - port_strake_0 1->2: gap=5.667px (center_delta=5.601px)
+- **nordic_snekkja** [FAIL] max_seam_gap=5.8255px seam_gaps=153 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=5.769px (center_delta=5.736px)
+  - port_strake_0 1->2: gap=5.374px (center_delta=5.297px)
+- **pirate_boat** [FAIL] max_seam_gap=5.6955px seam_gaps=63 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=5.695px (center_delta=5.596px)
+  - port_strake_0 1->2: gap=5.091px (center_delta=4.999px)
+- **pirate_brigantine** [FAIL] max_seam_gap=6.7444px seam_gaps=153 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=6.468px (center_delta=6.423px)
+  - port_strake_0 1->2: gap=6.272px (center_delta=6.224px)
+- **pirate_frigate** [FAIL] max_seam_gap=3.4758px seam_gaps=153 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=1.830px (center_delta=1.725px)
+  - port_strake_0 1->2: gap=1.866px (center_delta=1.765px)
+- **pirate_schooner** [FAIL] max_seam_gap=5.9946px seam_gaps=153 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=5.719px (center_delta=5.673px)
+  - port_strake_0 1->2: gap=5.521px (center_delta=5.473px)
+- **pirate_sloop** [FAIL] max_seam_gap=5.8518px seam_gaps=135 vert_gaps=0 bow_stern=0 clearance=0 uv=0
+  - port_strake_0 0->1: gap=5.546px (center_delta=5.495px)
+  - port_strake_0 1->2: gap=5.333px (center_delta=5.278px)
+
+## Sail Summary
+- **nordic_karvi_sail** [PASS] panels=11 rotated=11 issues=[]
+- **nordic_knarr_sail** [PASS] panels=12 rotated=12 issues=[]
+- **nordic_longship_sail** [PASS] panels=12 rotated=12 issues=[]
+- **nordic_snekkja_sail** [PASS] panels=12 rotated=12 issues=[]
+- **pirate_brigantine_sail** [FAIL] panels=37 rotated=34 issues=['3 unrotated thick stair-step sail blocks']
+- **pirate_frigate_sail** [PASS] panels=58 rotated=58 issues=[]
+- **pirate_schooner_sail** [FAIL] panels=36 rotated=30 issues=['6 unrotated thick stair-step sail blocks']
+- **pirate_sloop_sail** [FAIL] panels=20 rotated=17 issues=['3 unrotated thick stair-step sail blocks']

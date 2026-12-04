@@ -1,0 +1,3 @@
+# Tarefa Codex — Tribes of MCA 0.6.3-alpha.1
+
+Abra este projeto inteiro, leia `CODEX_HANDOFF_063.md`, `FIXES_063.md` e `QA-STATUS.md`; execute os comandos e finalize a compilação JavaFML Forge 47.3.0 para Minecraft 1.20.1, MCA 7.7.1-beta.5 e Townstead 0.8.0. Corrija erros reais de APIs/mapeamento sem remover sistemas existentes e sem converter o JAR para lowcodefml. Rode 21 suítes Java, verificação de 6 culturas/48 roupas, compile/reobf, inspeção de JAR e QA em jogo. Entregue JAR real, código fonte e relatório PASS/FAIL/NOT RUN. Priorize vestir piratas após promoção, proteção de roupa personalizada, saves inválidos, MCA Conversations e política Kingdoms/Capitals; sem afirmar que validação estática equivale a testar Minecraft.

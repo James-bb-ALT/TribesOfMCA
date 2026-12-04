@@ -1,0 +1,90 @@
+{
+  "templateId": "tribesofmca:modular/pirates/rev21_coastal_fort",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/rev21_coastal_fort.nbt",
+  "sha256": "66e9f24f020af11efb700e6b46db7ff4e316e8ee9a5922d050b21017b6dfb37e",
+  "culture": "pirates",
+  "name": "rev21_coastal_fort",
+  "origin": "hydrogen_rev21_prior",
+  "category": "DEFENSIVE",
+  "width": 25,
+  "height": 10,
+  "depth": 25,
+  "nonAirBlocks": 2456,
+  "uniqueBlockTypes": 19,
+  "minNonAirY": 0,
+  "maxNonAirY": 9,
+  "topMaterials": "tribesofmca:coastal_fort_stone(1865); minecraft:cobblestone(441); tribesofmca:fort_parapet(54); tribesofmca:dock_planks(36); tribesofmca:fort_embrasure(26); tribesofmca:colonial_wooden_column(9); minecraft:stone_brick_stairs(6); tribesofmca:fort_cannon_mount(4)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 3,
+    "beds_or_platforms": 1,
+    "lighting": 1,
+    "doors_gates": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/rev21_coastal_fort",
+    "dimensions": [
+      25,
+      10,
+      25
+    ],
+    "nonAirCount": 2456,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 7,
+    "componentCount": 7,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INVALID_JIGSAW_ORIENTATION",
+        "severity": "P2_MEDIUM",
+        "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+        "count": 1
+      },
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "6 disconnected component(s): [{'size': 1, 'minY': 4, 'sample': [5, 4, 8], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 5, 'sample': [5, 5, 9], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 6, 'sample': [5, 6, 10], 'block': 'minecraft:stone_brick_stairs'}, {'size': 1, 'minY': 7, 'sample': [5, 7, 11], 'block': 'minecraft:stone_brick_stairs'}]",
+        "count": 6
+      },
+      {
+        "type": "INACCESSIBLE_POI_OR_BED",
+        "severity": "P1_HIGH",
+        "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [12, 3, 12], 'block': 'tribesofmca:cargo_barrel'}, {'pos': [13, 3, 12], 'block': 'tribesofmca:wooden_crate'}, {'pos': [18, 3, 6], 'block': 'minecraft:chest'}, {'pos': [19, 3, 7], 'block': 'minecraft:red_bed'}, {'pos': [19, 3, 8], 'block': 'minecraft:red_bed'}]",
+        "count": 5
+      }
+    ],
+    "defectCount": 3,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_coastal_fort_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X12",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

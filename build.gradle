@@ -1,0 +1,147 @@
+plugins {
+    id 'eclipse'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = '16.0.13'
+group = 'dev.arandu.tribes'
+base { archivesName = 'TribesOfMCA-Forge-1.20.1' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods { tribesofmca { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods { tribesofmca { source sourceSets.main } }
+        }
+        configureEach {
+            System.properties.each { k, v ->
+                if (k.toString().startsWith('tribes.')) {
+                    property k.toString(), v.toString()
+                }
+            }
+        }
+    }
+}
+
+repositories { mavenCentral() }
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
+    // MCA Reborn is required; Townstead is optional and detected at runtime.
+    // All their reflective API calls are isolated in McaCultureBridge; no Fabric JAR here.
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 17 }
+
+// Execute EVERY standalone regression under Gradle `check`. Prior releases
+// registered a fixed subset and silently omitted newly added suites. Names are
+// deterministic, so the build cannot accidentally leave 0.6.x regressions out.
+// Separate Python/Java CLI QA also runs these suites without ForgeGradle.
+def testRoot = file('src/test/java')
+def domainSuites = fileTree('src/test/java/dev/arandu/tribes') {
+    include '**/*Test.java'
+}.files.toList().sort { it.name }.collect { File testSource ->
+    def rel = testRoot.toPath().relativize(testSource.toPath()).toString().replace('\\', '/')
+    def fqcn = rel.substring(0, rel.length() - '.java'.length()).replace('/', '.')
+    def testClass = testSource.name.substring(0, testSource.name.length() - '.java'.length())
+    tasks.register('regression' + testClass, JavaExec) {
+        group = 'verification'
+        description = 'Standalone Java 17 regression ' + testClass
+        dependsOn tasks.named('testClasses')
+        classpath = sourceSets.test.runtimeClasspath
+        mainClass = fqcn
+        jvmArgs '-ea'
+    }
+}
+tasks.register('worldgenIntegrityCheck') {
+    group = 'verification'
+    description = 'Fast headless CI gate checking per-culture biome tags and worldgen structure configs'
+    doLast {
+        def cultures = ['guarani', 'haudenosaunee', 'hausa', 'maya', 'nordic', 'pirates']
+        def slurper = new groovy.json.JsonSlurper()
+        cultures.each { c ->
+            def tagFile = file("src/main/resources/data/tribesofmca/tags/worldgen/biome/has_${c}_village.json")
+            if (!tagFile.exists()) {
+                throw new GradleException("Missing per-culture biome tag: ${tagFile}")
+            }
+            def tagJson = slurper.parse(tagFile)
+            if (!tagJson.values || tagJson.values.contains('#minecraft:is_overworld')) {
+                throw new GradleException("Culture tag ${tagFile.name} must not depend on #minecraft:is_overworld")
+            }
+            def structFile = file("src/main/resources/data/tribesofmca/worldgen/structure/${c}_village.json")
+            if (!structFile.exists()) {
+                throw new GradleException("Missing structure definition: ${structFile}")
+            }
+            def structJson = slurper.parse(structFile)
+            def expectedTag = "#tribesofmca:has_${c}_village"
+            if (structJson.biomes != expectedTag) {
+                throw new GradleException("${structFile.name} must use biomes=${expectedTag}, found ${structJson.biomes}")
+            }
+        }
+    }
+}
+tasks.named('check') {
+    dependsOn domainSuites
+    dependsOn tasks.named('worldgenIntegrityCheck')
+}
+
+tasks.register('simulationLab', JavaExec) {
+    group = 'verification'
+    description = 'Runs Tribes Living World Headless Simulation Lab'
+    dependsOn tasks.named('classes')
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'dev.arandu.tribes.simlab.SimulationRunner'
+    jvmArgs '-ea'
+    System.properties.each { k, v ->
+        if (k.toString().startsWith('sim.')) {
+            systemProperty k.toString(), v.toString()
+        }
+    }
+}
+
+tasks.register('simulationGui', JavaExec) {
+    group = 'application'
+    description = 'Opens the interactive Tribes Living World live simulation window'
+    dependsOn tasks.named('classes')
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'dev.arandu.tribes.simlab.SimulationWindowLauncher'
+    System.properties.each { k, v ->
+        if (k.toString().startsWith('sim.')) {
+            systemProperty k.toString(), v.toString()
+        }
+    }
+}
+
+tasks.register('writeSimArgs') {
+    dependsOn tasks.named('classes')
+    doLast {
+        def argFile = file('build/sim_gui.args')
+        argFile.parentFile.mkdirs()
+        argFile.setText("-cp\n\"" + sourceSets.main.runtimeClasspath.asPath.replace('\\', '/') + "\"\n", 'UTF-8')
+    }
+}
+
+tasks.named('jar', Jar) {
+    manifest.attributes([
+        'Specification-Title': 'Tribes of MCA',
+        'Specification-Version': project.version,
+        'Implementation-Title': 'tribesofmca',
+        'Implementation-Version': project.version,
+        'MixinConfigs': 'tribesofmca.mixins.json'
+    ])
+    finalizedBy 'reobfJar'
+}

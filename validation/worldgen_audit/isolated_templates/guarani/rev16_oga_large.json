@@ -1,0 +1,100 @@
+{
+  "templateId": "tribesofmca:modular/guarani/rev16_oga_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/rev16_oga_large.nbt",
+  "sha256": "490b2649c09fbcbe0862338c7ec0e73974e3a5a03a1a7c854216008199be2624",
+  "culture": "guarani",
+  "name": "rev16_oga_large",
+  "origin": "hydrogen_rev16_active",
+  "category": "RESIDENTIAL",
+  "width": 15,
+  "height": 17,
+  "depth": 21,
+  "nonAirBlocks": 1017,
+  "uniqueBlockTypes": 23,
+  "minNonAirY": 2,
+  "maxNonAirY": 16,
+  "topMaterials": "tribesofmca:thatch_stairs(221); minecraft:jungle_planks(218); minecraft:bamboo_planks(143); minecraft:red_terracotta(123); tribesofmca:round_log(63); tribesofmca:woven_panel(61); tribesofmca:thatch_eave(56); tribesofmca:bound_log(48)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 7,
+      "y": 3,
+      "z": 6,
+      "block": "minecraft:bamboo_door"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 6,
+      "block": "minecraft:bamboo_door"
+    }
+  ],
+  "poiCounts": {
+    "workstations_or_markers": 1,
+    "storage": 2,
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "GuaraniSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/rev16_oga_large",
+    "dimensions": [
+      15,
+      17,
+      21
+    ],
+    "nonAirCount": 1017,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 11,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 6, 'sample': [7, 6, 10], 'block': 'minecraft:lantern'}]",
+        "count": 1
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[7, 6, 10, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_oga_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

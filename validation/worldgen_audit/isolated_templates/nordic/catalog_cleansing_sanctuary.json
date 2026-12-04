@@ -1,0 +1,80 @@
+{
+  "templateId": "tribesofmca:modular/nordic/catalog_cleansing_sanctuary",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/catalog_cleansing_sanctuary.nbt",
+  "sha256": "819206f2aed6cf8bc7ca2b02a4a06ac23f8bdc8641aa78246e1fcd31561ceb14",
+  "culture": "nordic",
+  "name": "catalog_cleansing_sanctuary",
+  "origin": "compat_catalog_66",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 11,
+  "height": 9,
+  "depth": 13,
+  "nonAirBlocks": 438,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "tribesofmca:wooden_shingle_block(143); tribesofmca:norse_vertical_planks(112); minecraft:spruce_planks(99); minecraft:cobblestone(44); minecraft:stripped_spruce_log(18); tribesofmca:norse_wooden_bench(12); minecraft:chain(4); minecraft:chest(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1,
+    "lighting": 2,
+    "workstations_or_markers": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "vampirism"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/catalog_cleansing_sanctuary",
+    "dimensions": [
+      11,
+      9,
+      13
+    ],
+    "nonAirCount": 438,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 15,
+    "componentCount": 8,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "7 disconnected component(s): [{'size': 44, 'minY': 3, 'sample': [4, 8, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 13, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 13, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:wooden_shingle_block'}, {'size': 13, 'minY': 7, 'sample': [3, 7, 0], 'block': 'tribesofmca:wooden_shingle_block'}]",
+        "count": 7
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/catalog_cleansing_sanctuary_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

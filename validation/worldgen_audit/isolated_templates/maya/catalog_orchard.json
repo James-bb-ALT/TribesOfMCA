@@ -1,0 +1,74 @@
+{
+  "templateId": "tribesofmca:modular/maya/catalog_orchard",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/catalog_orchard.nbt",
+  "sha256": "d1ab88e099fc1f2714aaf45d590acf10531b4a28e7e7d067d812304d5545731e",
+  "culture": "maya",
+  "name": "catalog_orchard",
+  "origin": "compat_catalog_66",
+  "category": "AGRICULTURAL",
+  "width": 17,
+  "height": 7,
+  "depth": 17,
+  "nonAirBlocks": 391,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 6,
+  "topMaterials": "minecraft:grass_block(240); tribesofmca:limestone_wall(56); tribesofmca:limestone_block(30); tribesofmca:limestone_bricks(15); tribesofmca:white_stucco(15); tribesofmca:palm_thatch_roof(12); tribesofmca:limestone_column(6); minecraft:dirt(4)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "crops_or_saplings": 1,
+    "storage": 1,
+    "workstations_or_markers": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "croptopia"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/catalog_orchard",
+    "dimensions": [
+      17,
+      7,
+      17
+    ],
+    "nonAirCount": 391,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 2,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/catalog_orchard_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

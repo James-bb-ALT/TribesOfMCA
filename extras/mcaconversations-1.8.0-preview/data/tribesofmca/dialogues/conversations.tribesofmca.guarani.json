@@ -1,0 +1,46 @@
+{
+  "answers": [
+    {
+      "name": "community_garden",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.guarani.community_garden"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    },
+    {
+      "name": "crafts",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.guarani.crafts"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    },
+    {
+      "name": "gathering",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.guarani.gathering"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    }
+  ]
+}

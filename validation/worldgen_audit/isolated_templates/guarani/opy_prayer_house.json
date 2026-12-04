@@ -1,0 +1,84 @@
+{
+  "templateId": "tribesofmca:modular/guarani/opy_prayer_house",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/opy_prayer_house.nbt",
+  "sha256": "e8c2f22e657e028692e239451b9ff5310635dca5170769fc5847060c161c2847",
+  "culture": "guarani",
+  "name": "opy_prayer_house",
+  "origin": "base_or_legacy_modular",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 13,
+  "height": 15,
+  "depth": 16,
+  "nonAirBlocks": 733,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 14,
+  "topMaterials": "minecraft:packed_mud(423); minecraft:hay_block(99); minecraft:orange_terracotta(75); minecraft:stripped_jungle_log(55); minecraft:terracotta(23); minecraft:bamboo_trapdoor(22); minecraft:bamboo_slab(22); minecraft:white_terracotta(10)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 2,
+    "doors_gates": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/guarani/opy_prayer_house_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/opy_prayer_house",
+    "dimensions": [
+      13,
+      15,
+      16
+    ],
+    "nonAirCount": 733,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 12,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "11 disconnected component(s): [{'size': 22, 'minY': 13, 'sample': [6, 13, 4], 'block': 'minecraft:bamboo_slab'}, {'size': 11, 'minY': 9, 'sample': [2, 9, 4], 'block': 'minecraft:bamboo_slab'}, {'size': 11, 'minY': 9, 'sample': [10, 9, 4], 'block': 'minecraft:bamboo_slab'}, {'size': 11, 'minY': 10, 'sample': [3, 10, 4], 'block': 'minecraft:bamboo_slab'}]",
+        "count": 11
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[4, 7, 8, 'minecraft:lantern'], [8, 7, 8, 'minecraft:lantern']]",
+        "count": 2
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/opy_prayer_house_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

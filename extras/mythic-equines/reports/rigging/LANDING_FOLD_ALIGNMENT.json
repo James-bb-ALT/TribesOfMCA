@@ -1,0 +1,102 @@
+{
+  "status": "REVIEWED_TEMPORARY_LANDING_POSE_NO_UNCLASSIFIED_OBB_CONTACTS",
+  "sequence": "pegasus_land",
+  "sample_interval_seconds": 0.05,
+  "frame_count": 33,
+  "render_count": 264,
+  "views": [
+    "front",
+    "left",
+    "right",
+    "rear",
+    "top",
+    "bottom",
+    "isometric_front",
+    "isometric_rear"
+  ],
+  "sequence_sha256": "7b46d7de83e3a3e38ed3bc58a8b87a5906d1852ce8f0370feecc70e6a4c00d91",
+  "geometry_sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c",
+  "issue": {
+    "prior_endpoint_left_shoulder_xyz_degrees": [
+      -5,
+      72,
+      -45
+    ],
+    "prior_endpoint_left_elbow_xyz_degrees": [
+      0,
+      18,
+      -20.25
+    ],
+    "prior_endpoint_left_wrist_xyz_degrees": [
+      5,
+      -6,
+      15.75
+    ],
+    "observation": "At 1600 ms the old landing sequence left one wing splayed and had a shoulder Y value beyond the supplied initial envelope."
+  },
+  "correction": {
+    "endpoint_left_shoulder_xyz_degrees": [
+      -5.0,
+      8.0,
+      -65.0
+    ],
+    "endpoint_left_elbow_xyz_degrees": [
+      0.0,
+      0.0,
+      -15.0
+    ],
+    "endpoint_left_wrist_xyz_degrees": [
+      5.0,
+      0.0,
+      -10.0
+    ],
+    "endpoint_right_shoulder_xyz_degrees": [
+      -5.0,
+      -8.0,
+      65.0
+    ],
+    "endpoint_right_elbow_xyz_degrees": [
+      0.0,
+      -0.0,
+      15.0
+    ],
+    "endpoint_right_wrist_xyz_degrees": [
+      5.0,
+      -0.0,
+      10.0
+    ],
+    "matches_reviewed_folded_reference": {
+      "wing_l_shoulder": true,
+      "wing_l_elbow": true,
+      "wing_l_wrist": true,
+      "wing_r_shoulder": true,
+      "wing_r_elbow": true,
+      "wing_r_wrist": true
+    },
+    "all_six_wing_joint_endpoints_match": true
+  },
+  "collision_audit": {
+    "status": "PASS",
+    "sample_count": 33,
+    "unexpected_pair_count": 0,
+    "contact_counts": {
+      "intentional_joint_overlap": 66,
+      "allowed_feather_structure_attachment": 1024,
+      "intentional_segment_overlap": 2772,
+      "intentional_feather_layer_overlap": 6390
+    },
+    "source_report": "reports/rigging/POSE_COLLISION_REPORT.json"
+  },
+  "visual_review": {
+    "contact_sheet": "renders/contact_sheets/17_pegasus_land_sequence.png",
+    "contact_sheet_sha256": "a720bb9781b0548c0dc8be1ae06979d61e48cd8a8b3d85553f0d70d5e3268d12",
+    "animation_preview": "renders/animation_previews/pegasus_land__isometric_front__50ms.gif",
+    "animation_preview_sha256": "94de7fd0746c5fa1e09a575bbc7f8165cf008702c4b587c49e1bae6047ffea7d",
+    "render_files_exist": true,
+    "observed": "Landing recovery eases into the tucked, side-draped folded reference pose by the last frame."
+  },
+  "limitations": [
+    "Temporary Blender pose validation only; not production animation approval or GeckoLib interpolation proof.",
+    "The JOINT_LIMITS audit still flags shoulder Y envelope review in pegasus_flap and pegasus_dive."
+  ]
+}

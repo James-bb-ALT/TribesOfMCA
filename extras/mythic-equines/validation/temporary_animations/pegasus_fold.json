@@ -1,0 +1,9854 @@
+{
+  "sequence": "pegasus_fold",
+  "duration_seconds": 1.05,
+  "sample_interval_seconds": 0.05,
+  "frame_count": 22,
+  "views_required": [
+    "front",
+    "left",
+    "right",
+    "rear",
+    "top",
+    "bottom",
+    "isometric_front",
+    "isometric_rear"
+  ],
+  "status": "TEMPORARY_APPROXIMATION_NOT_ENGINE_VALIDATED",
+  "assumptions": "Linear interpolation; mirror side rotations; body visual Y is a render-only channel; verify local Euler composition in GeckoLib.",
+  "frames": [
+    {
+      "time_seconds": 0.0,
+      "time_ms": 0,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_elbow": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_wrist": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_elbow": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_wrist": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.05,
+      "time_ms": 50,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -0.5,
+          0.5,
+          -4.5
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -1.25
+        ],
+        "wing_l_wrist": [
+          0.0,
+          0.0,
+          -0.5
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -0.5,
+          -0.5,
+          4.5
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          1.25
+        ],
+        "wing_r_wrist": [
+          0.0,
+          -0.0,
+          0.5
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.1,
+      "time_ms": 100,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -1.0,
+          1.0,
+          -9.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -2.5
+        ],
+        "wing_l_wrist": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -1.0,
+          -1.0,
+          9.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          2.5
+        ],
+        "wing_r_wrist": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.15,
+      "time_ms": 150,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -1.4999999999999998,
+          1.4999999999999998,
+          -13.499999999999998
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -3.7499999999999996
+        ],
+        "wing_l_wrist": [
+          0.0,
+          0.0,
+          -1.4999999999999998
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -1.4999999999999998,
+          -1.4999999999999998,
+          13.499999999999998
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          3.7499999999999996
+        ],
+        "wing_r_wrist": [
+          0.0,
+          -0.0,
+          1.4999999999999998
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.2,
+      "time_ms": 200,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -2.0,
+          2.0,
+          -18.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -5.0
+        ],
+        "wing_l_wrist": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -2.0,
+          -2.0,
+          18.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          5.0
+        ],
+        "wing_r_wrist": [
+          0.0,
+          -0.0,
+          2.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.25,
+      "time_ms": 250,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -2.25,
+          2.5,
+          -22.25
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -6.0
+        ],
+        "wing_l_wrist": [
+          0.0,
+          0.0,
+          -2.75
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -2.25,
+          -2.5,
+          22.25
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          6.0
+        ],
+        "wing_r_wrist": [
+          0.0,
+          -0.0,
+          2.75
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.3,
+      "time_ms": 300,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -2.5,
+          3.0,
+          -26.5
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -7.0
+        ],
+        "wing_l_wrist": [
+          0.0,
+          0.0,
+          -3.4999999999999996
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -2.5,
+          -3.0,
+          26.5
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          7.0
+        ],
+        "wing_r_wrist": [
+          0.0,
+          -0.0,
+          3.4999999999999996
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.35,
+      "time_ms": 350,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -2.75,
+          3.4999999999999996,
+          -30.749999999999996
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -7.999999999999999
+        ],
+        "wing_l_wrist": [
+          0.0,
+          0.0,
+          -4.249999999999999
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -2.75,
+          -3.4999999999999996,
+          30.749999999999996
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          7.999999999999999
+        ],
+        "wing_r_wrist": [
+          0.0,
+          -0.0,
+          4.249999999999999
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.4,
+      "time_ms": 400,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -3.0,
+          4.0,
+          -35.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -9.0
+        ],
+        "wing_l_wrist": [
+          0.0,
+          0.0,
+          -5.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -3.0,
+          -4.0,
+          35.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          9.0
+        ],
+        "wing_r_wrist": [
+          0.0,
+          -0.0,
+          5.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.45,
+      "time_ms": 450,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -3.4,
+          4.4,
+          -38.4
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -9.6
+        ],
+        "wing_l_wrist": [
+          0.9999999999999998,
+          0.0,
+          -5.6
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -3.4,
+          -4.4,
+          38.4
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          9.6
+        ],
+        "wing_r_wrist": [
+          0.9999999999999998,
+          -0.0,
+          5.6
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.5,
+      "time_ms": 500,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -3.8,
+          4.8,
+          -41.8
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -10.2
+        ],
+        "wing_l_wrist": [
+          1.9999999999999996,
+          0.0,
+          -6.199999999999999
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -3.8,
+          -4.8,
+          41.8
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          10.2
+        ],
+        "wing_r_wrist": [
+          1.9999999999999996,
+          -0.0,
+          6.199999999999999
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.55,
+      "time_ms": 550,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -4.2,
+          5.2,
+          -45.2
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -10.8
+        ],
+        "wing_l_wrist": [
+          3.0000000000000004,
+          0.0,
+          -6.800000000000001
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -4.2,
+          -5.2,
+          45.2
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          10.8
+        ],
+        "wing_r_wrist": [
+          3.0000000000000004,
+          -0.0,
+          6.800000000000001
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.6,
+      "time_ms": 600,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -4.6,
+          5.6,
+          -48.599999999999994
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -11.399999999999999
+        ],
+        "wing_l_wrist": [
+          3.999999999999999,
+          0.0,
+          -7.3999999999999995
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -4.6,
+          -5.6,
+          48.599999999999994
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          11.399999999999999
+        ],
+        "wing_r_wrist": [
+          3.999999999999999,
+          -0.0,
+          7.3999999999999995
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.65,
+      "time_ms": 650,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          6.0,
+          -52.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -12.0
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -8.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -6.0,
+          52.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          12.0
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          8.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.7,
+      "time_ms": 700,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          6.499999999999999,
+          -55.25
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -12.75
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -8.5
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -6.499999999999999,
+          55.25
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          12.75
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          8.5
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.75,
+      "time_ms": 750,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          7.0,
+          -58.5
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -13.5
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -9.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -7.0,
+          58.5
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          13.5
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          9.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.8,
+      "time_ms": 800,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          7.500000000000001,
+          -61.75
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -14.25
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -9.5
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -7.500000000000001,
+          61.75
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          14.25
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          9.5
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.85,
+      "time_ms": 850,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          8.0,
+          -65.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -15.0
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -10.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -8.0,
+          65.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          15.0
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          10.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.9,
+      "time_ms": 900,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          8.0,
+          -65.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -15.0
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -10.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -8.0,
+          65.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          15.0
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          10.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 0.95,
+      "time_ms": 950,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          8.0,
+          -65.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -15.0
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -10.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -8.0,
+          65.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          15.0
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          10.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 1.0,
+      "time_ms": 1000,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          8.0,
+          -65.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -15.0
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -10.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -8.0,
+          65.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          15.0
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          10.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    },
+    {
+      "time_seconds": 1.05,
+      "time_ms": 1050,
+      "bone_rotations": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "body": [
+          0,
+          0,
+          0
+        ],
+        "neck2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "neck3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "head2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "snout2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_ear2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "mane2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "front_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_right_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "back_left_leg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "tail": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_saddle": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_neck": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_head": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "headpiece_snout": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "left_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein2": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "right_rein3": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "wing_l_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_l_shoulder": [
+          -5.0,
+          8.0,
+          -65.0
+        ],
+        "wing_l_elbow": [
+          0.0,
+          0.0,
+          -15.0
+        ],
+        "wing_l_wrist": [
+          5.0,
+          0.0,
+          -10.0
+        ],
+        "wing_l_secondary_01": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "wing_l_secondary_02": [
+          3.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_secondary_03": [
+          3.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_secondary_04": [
+          3.0,
+          9.0,
+          0.0
+        ],
+        "wing_l_secondary_05": [
+          3.0,
+          11.0,
+          0.0
+        ],
+        "wing_l_secondary_06": [
+          3.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_secondary_07": [
+          3.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_secondary_08": [
+          3.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_01": [
+          2.0,
+          14.0,
+          0.0
+        ],
+        "wing_l_primary_02": [
+          2.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_primary_03": [
+          2.0,
+          27.0,
+          0.0
+        ],
+        "wing_l_primary_04": [
+          2.0,
+          34.0,
+          0.0
+        ],
+        "wing_l_primary_05": [
+          2.0,
+          42.0,
+          0.0
+        ],
+        "wing_l_primary_06": [
+          2.0,
+          50.0,
+          0.0
+        ],
+        "wing_l_primary_07": [
+          2.0,
+          58.0,
+          0.0
+        ],
+        "wing_l_primary_08": [
+          2.0,
+          66.0,
+          0.0
+        ],
+        "wing_l_covert_01": [
+          8.0,
+          5.0,
+          0.0
+        ],
+        "wing_l_covert_02": [
+          8.0,
+          7.0,
+          0.0
+        ],
+        "wing_l_covert_03": [
+          8.0,
+          10.0,
+          0.0
+        ],
+        "wing_l_covert_04": [
+          8.0,
+          13.0,
+          0.0
+        ],
+        "wing_l_covert_05": [
+          8.0,
+          16.0,
+          0.0
+        ],
+        "wing_l_covert_06": [
+          8.0,
+          20.0,
+          0.0
+        ],
+        "wing_l_covert_07": [
+          8.0,
+          24.0,
+          0.0
+        ],
+        "wing_l_covert_08": [
+          8.0,
+          30.0,
+          0.0
+        ],
+        "wing_l_covert_09": [
+          8.0,
+          39.0,
+          0.0
+        ],
+        "wing_l_covert_10": [
+          8.0,
+          48.0,
+          0.0
+        ],
+        "wing_l_tip_locator": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_anchor": [
+          0,
+          0,
+          0
+        ],
+        "wing_r_shoulder": [
+          -5.0,
+          -8.0,
+          65.0
+        ],
+        "wing_r_elbow": [
+          0.0,
+          -0.0,
+          15.0
+        ],
+        "wing_r_wrist": [
+          5.0,
+          -0.0,
+          10.0
+        ],
+        "wing_r_secondary_01": [
+          3.0,
+          -3.0,
+          0.0
+        ],
+        "wing_r_secondary_02": [
+          3.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_secondary_03": [
+          3.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_secondary_04": [
+          3.0,
+          -9.0,
+          0.0
+        ],
+        "wing_r_secondary_05": [
+          3.0,
+          -11.0,
+          0.0
+        ],
+        "wing_r_secondary_06": [
+          3.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_secondary_07": [
+          3.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_secondary_08": [
+          3.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_01": [
+          2.0,
+          -14.0,
+          0.0
+        ],
+        "wing_r_primary_02": [
+          2.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_primary_03": [
+          2.0,
+          -27.0,
+          0.0
+        ],
+        "wing_r_primary_04": [
+          2.0,
+          -34.0,
+          0.0
+        ],
+        "wing_r_primary_05": [
+          2.0,
+          -42.0,
+          0.0
+        ],
+        "wing_r_primary_06": [
+          2.0,
+          -50.0,
+          0.0
+        ],
+        "wing_r_primary_07": [
+          2.0,
+          -58.0,
+          0.0
+        ],
+        "wing_r_primary_08": [
+          2.0,
+          -66.0,
+          0.0
+        ],
+        "wing_r_covert_01": [
+          8.0,
+          -5.0,
+          0.0
+        ],
+        "wing_r_covert_02": [
+          8.0,
+          -7.0,
+          0.0
+        ],
+        "wing_r_covert_03": [
+          8.0,
+          -10.0,
+          0.0
+        ],
+        "wing_r_covert_04": [
+          8.0,
+          -13.0,
+          0.0
+        ],
+        "wing_r_covert_05": [
+          8.0,
+          -16.0,
+          0.0
+        ],
+        "wing_r_covert_06": [
+          8.0,
+          -20.0,
+          0.0
+        ],
+        "wing_r_covert_07": [
+          8.0,
+          -24.0,
+          0.0
+        ],
+        "wing_r_covert_08": [
+          8.0,
+          -30.0,
+          0.0
+        ],
+        "wing_r_covert_09": [
+          8.0,
+          -39.0,
+          0.0
+        ],
+        "wing_r_covert_10": [
+          8.0,
+          -48.0,
+          0.0
+        ],
+        "wing_r_tip_locator": [
+          0,
+          0,
+          0
+        ]
+      },
+      "visual_offset_y": 0
+    }
+  ]
+}

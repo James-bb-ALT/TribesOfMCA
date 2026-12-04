@@ -1,0 +1,1926 @@
+{
+  "mode": "natural_scan",
+  "seed": 2024,
+  "worldgenLabel": "vanilla",
+  "loadedMods": [
+    "minecraft:1.20.1",
+    "forge:47.4.28",
+    "tribesworldgenaudit:1.0",
+    "mca:7.7.1-beta.5+1.20.1",
+    "tribesofmca:16.0.8",
+    "architectury:9.2.14"
+  ],
+  "regionalCultureCensus": {
+    "totalRegions": 441,
+    "caveSurfaceBiomesCount": 0,
+    "countsByCulture": {
+      "guarani": 53,
+      "haudenosaunee": 114,
+      "hausa": 75,
+      "maya": 41,
+      "nordic": 88,
+      "pirates": 70
+    },
+    "countsByClimate": {
+      "TEMPERATE": 82,
+      "FOREST": 102,
+      "DRY": 75,
+      "TROPICAL": 40,
+      "COLD": 72,
+      "COAST": 70
+    },
+    "sampleCenterBiomesByCulture": {
+      "guarani": [
+        "minecraft:swamp",
+        "minecraft:ocean",
+        "minecraft:plains",
+        "minecraft:forest",
+        "minecraft:dark_forest",
+        "minecraft:grove",
+        "minecraft:warm_ocean",
+        "minecraft:old_growth_birch_forest"
+      ],
+      "haudenosaunee": [
+        "minecraft:plains",
+        "minecraft:cold_ocean",
+        "minecraft:forest",
+        "minecraft:river",
+        "minecraft:windswept_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:bamboo_jungle",
+        "minecraft:meadow"
+      ],
+      "hausa": [
+        "minecraft:forest",
+        "minecraft:savanna",
+        "minecraft:plains",
+        "minecraft:lukewarm_ocean",
+        "minecraft:stony_shore",
+        "minecraft:ocean",
+        "minecraft:desert",
+        "minecraft:river"
+      ],
+      "maya": [
+        "minecraft:ocean",
+        "minecraft:forest",
+        "minecraft:plains",
+        "minecraft:beach",
+        "minecraft:river",
+        "minecraft:sparse_jungle",
+        "minecraft:meadow",
+        "minecraft:snowy_slopes"
+      ],
+      "nordic": [
+        "minecraft:beach",
+        "minecraft:frozen_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:forest",
+        "minecraft:grove",
+        "minecraft:snowy_slopes",
+        "minecraft:snowy_taiga",
+        "minecraft:river"
+      ],
+      "pirates": [
+        "minecraft:lukewarm_ocean",
+        "minecraft:ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_ocean",
+        "minecraft:plains",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:river",
+        "minecraft:forest"
+      ]
+    }
+  },
+  "hausaLocateBenchmark": {
+    "anchorX": -512,
+    "anchorZ": -512,
+    "r3ColdMs": 3594.3043,
+    "r3WarmMs": 0.3783,
+    "r3Found": true,
+    "r16ColdMs": 3442.3351,
+    "r16WarmMs": 0.1911,
+    "r16Found": true,
+    "r16PosX": 624,
+    "r16PosZ": -1024
+  },
+  "settlements": [
+    {
+      "settlementId": "haudenosaunee_seed2024_35_258",
+      "culture": "haudenosaunee",
+      "startX": 560,
+      "startZ": 4128,
+      "chunkGenMs": 9973.5078,
+      "boundingBox": [
+        472,
+        51,
+        4040,
+        664,
+        123,
+        4232
+      ],
+      "centerBiome": "minecraft:plains",
+      "centerSurfaceY": 82,
+      "pieces": [
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_ceremonial_plaza",
+          "rotation": "NONE",
+          "originX": 561,
+          "originY": 78,
+          "originZ": 4129,
+          "boundingBox": [
+            561,
+            70,
+            4129,
+            575,
+            88,
+            4143
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_large",
+          "rotation": "CLOCKWISE_90",
+          "originX": 612,
+          "originY": 72,
+          "originZ": 4106,
+          "boundingBox": [
+            578,
+            64,
+            4106,
+            612,
+            84,
+            4118
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_large",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": 524,
+          "originY": 78,
+          "originZ": 4132,
+          "boundingBox": [
+            524,
+            70,
+            4120,
+            558,
+            90,
+            4132
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_small",
+          "rotation": "CLOCKWISE_180",
+          "originX": 550,
+          "originY": 78,
+          "originZ": 4160,
+          "boundingBox": [
+            542,
+            70,
+            4144,
+            550,
+            88,
+            4160
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_small",
+          "rotation": "CLOCKWISE_180",
+          "originX": 596,
+          "originY": 81,
+          "originZ": 4168,
+          "boundingBox": [
+            588,
+            73,
+            4152,
+            596,
+            91,
+            4168
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_stilt_granary",
+          "rotation": "CLOCKWISE_180",
+          "originX": 561,
+          "originY": 79,
+          "originZ": 4168,
+          "boundingBox": [
+            553,
+            71,
+            4158,
+            561,
+            90,
+            4168
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": 577,
+          "originY": 79,
+          "originZ": 4133,
+          "boundingBox": [
+            577,
+            71,
+            4133,
+            583,
+            86,
+            4139
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_palisade_gate",
+          "rotation": "NONE",
+          "originX": 560,
+          "originY": 78,
+          "originZ": 4188,
+          "boundingBox": [
+            560,
+            70,
+            4188,
+            576,
+            91,
+            4196
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneeModulePiece",
+          "templateId": "tribesofmca:modular/haudenosaunee/rev17_three_sisters_field",
+          "rotation": "NONE",
+          "originX": 537,
+          "originY": 73,
+          "originZ": 4200,
+          "boundingBox": [
+            537,
+            65,
+            4200,
+            551,
+            81,
+            4214
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneePalisadePiece",
+          "boundingBox": [
+            501,
+            63,
+            4077,
+            635,
+            103,
+            4195
+          ]
+        },
+        {
+          "pieceClass": "HaudenosauneePathPiece",
+          "boundingBox": [
+            484,
+            63,
+            4052,
+            652,
+            111,
+            4220
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            486,
+            63,
+            4054,
+            650,
+            111,
+            4218
+          ]
+        }
+      ],
+      "bedCount": 10,
+      "chestCount": 3,
+      "barrelCount": 1,
+      "compatFunctionalBlocks": [],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "minecraft:chicken": 14,
+        "minecraft:cow": 12,
+        "minecraft:horse": 6,
+        "minecraft:pig": 16,
+        "minecraft:sheep": 4
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": true,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    },
+    {
+      "settlementId": "hausa_seed2024_39_-64",
+      "culture": "hausa",
+      "startX": 624,
+      "startZ": -1024,
+      "chunkGenMs": 8126.4358,
+      "boundingBox": [
+        536,
+        41,
+        -1112,
+        728,
+        113,
+        -920
+      ],
+      "centerBiome": "minecraft:desert",
+      "centerSurfaceY": 74,
+      "pieces": [
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_adobe_plaza",
+          "rotation": "NONE",
+          "originX": 625,
+          "originY": 69,
+          "originZ": -1023,
+          "boundingBox": [
+            625,
+            61,
+            -1023,
+            639,
+            80,
+            -1009
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_mosque",
+          "rotation": "CLOCKWISE_90",
+          "originX": 621,
+          "originY": 70,
+          "originZ": -1026,
+          "boundingBox": [
+            607,
+            62,
+            -1026,
+            621,
+            94,
+            -1010
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_suq_market",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": 650,
+          "originY": 71,
+          "originZ": -983,
+          "boundingBox": [
+            650,
+            63,
+            -997,
+            662,
+            82,
+            -983
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_suq_market",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": 644,
+          "originY": 68,
+          "originZ": -1011,
+          "boundingBox": [
+            644,
+            60,
+            -1025,
+            656,
+            79,
+            -1011
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_gida_medium",
+          "rotation": "CLOCKWISE_180",
+          "originX": 649,
+          "originY": 73,
+          "originZ": -989,
+          "boundingBox": [
+            635,
+            65,
+            -1005,
+            649,
+            86,
+            -989
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_gida_small",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": 658,
+          "originY": 67,
+          "originZ": -1023,
+          "boundingBox": [
+            658,
+            59,
+            -1033,
+            670,
+            79,
+            -1023
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_gida_small",
+          "rotation": "CLOCKWISE_90",
+          "originX": 606,
+          "originY": 73,
+          "originZ": -1037,
+          "boundingBox": [
+            594,
+            65,
+            -1037,
+            606,
+            85,
+            -1027
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_gida_small",
+          "rotation": "NONE",
+          "originX": 644,
+          "originY": 67,
+          "originZ": -1042,
+          "boundingBox": [
+            644,
+            59,
+            -1042,
+            654,
+            79,
+            -1030
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_granary_court",
+          "rotation": "NONE",
+          "originX": 609,
+          "originY": 71,
+          "originZ": -1043,
+          "boundingBox": [
+            609,
+            63,
+            -1043,
+            621,
+            84,
+            -1031
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": 629,
+          "originY": 68,
+          "originZ": -1031,
+          "boundingBox": [
+            629,
+            60,
+            -1031,
+            635,
+            75,
+            -1025
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_city_gate",
+          "rotation": "NONE",
+          "originX": 622,
+          "originY": 74,
+          "originZ": -986,
+          "boundingBox": [
+            622,
+            66,
+            -986,
+            642,
+            90,
+            -978
+          ]
+        },
+        {
+          "pieceClass": "HausaWallPiece",
+          "boundingBox": [
+            575,
+            53,
+            -1071,
+            689,
+            93,
+            -961
+          ]
+        },
+        {
+          "pieceClass": "HausaPathPiece",
+          "boundingBox": [
+            548,
+            53,
+            -1100,
+            716,
+            101,
+            -932
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            561,
+            53,
+            -1087,
+            703,
+            101,
+            -945
+          ]
+        }
+      ],
+      "bedCount": 5,
+      "chestCount": 0,
+      "barrelCount": 3,
+      "compatFunctionalBlocks": [],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "minecraft:rabbit": 20
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": true,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    },
+    {
+      "settlementId": "hausa_seed2024_-78_-48",
+      "culture": "hausa",
+      "startX": -1248,
+      "startZ": -768,
+      "chunkGenMs": 8723.3897,
+      "boundingBox": [
+        -1336,
+        37,
+        -856,
+        -1144,
+        109,
+        -664
+      ],
+      "centerBiome": "minecraft:savanna",
+      "centerSurfaceY": 70,
+      "pieces": [
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_adobe_plaza",
+          "rotation": "NONE",
+          "originX": -1247,
+          "originY": 65,
+          "originZ": -767,
+          "boundingBox": [
+            -1247,
+            57,
+            -767,
+            -1233,
+            76,
+            -753
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_mosque",
+          "rotation": "CLOCKWISE_90",
+          "originX": -1251,
+          "originY": 66,
+          "originZ": -770,
+          "boundingBox": [
+            -1265,
+            58,
+            -770,
+            -1251,
+            90,
+            -754
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_suq_market",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": -1228,
+          "originY": 65,
+          "originZ": -755,
+          "boundingBox": [
+            -1228,
+            57,
+            -769,
+            -1216,
+            76,
+            -755
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_suq_market",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": -1226,
+          "originY": 65,
+          "originZ": -727,
+          "boundingBox": [
+            -1226,
+            57,
+            -741,
+            -1214,
+            76,
+            -727
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_gida_large",
+          "rotation": "CLOCKWISE_180",
+          "originX": -1250,
+          "originY": 64,
+          "originZ": -733,
+          "boundingBox": [
+            -1268,
+            56,
+            -753,
+            -1250,
+            79,
+            -733
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_gida_small",
+          "rotation": "CLOCKWISE_90",
+          "originX": -1266,
+          "originY": 67,
+          "originZ": -781,
+          "boundingBox": [
+            -1278,
+            59,
+            -781,
+            -1266,
+            79,
+            -771
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_gida_small",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": -1214,
+          "originY": 66,
+          "originZ": -767,
+          "boundingBox": [
+            -1214,
+            58,
+            -777,
+            -1202,
+            78,
+            -767
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_gida_small",
+          "rotation": "NONE",
+          "originX": -1228,
+          "originY": 66,
+          "originZ": -786,
+          "boundingBox": [
+            -1228,
+            58,
+            -786,
+            -1218,
+            78,
+            -774
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_granary_court",
+          "rotation": "NONE",
+          "originX": -1263,
+          "originY": 66,
+          "originZ": -787,
+          "boundingBox": [
+            -1263,
+            58,
+            -787,
+            -1251,
+            79,
+            -775
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": -1243,
+          "originY": 63,
+          "originZ": -751,
+          "boundingBox": [
+            -1243,
+            55,
+            -751,
+            -1237,
+            70,
+            -745
+          ]
+        },
+        {
+          "pieceClass": "HausaModulePiece",
+          "templateId": "tribesofmca:modular/hausa/rev18_city_gate",
+          "rotation": "NONE",
+          "originX": -1250,
+          "originY": 67,
+          "originZ": -730,
+          "boundingBox": [
+            -1250,
+            59,
+            -730,
+            -1230,
+            83,
+            -722
+          ]
+        },
+        {
+          "pieceClass": "HausaWallPiece",
+          "boundingBox": [
+            -1295,
+            49,
+            -812,
+            -1185,
+            89,
+            -708
+          ]
+        },
+        {
+          "pieceClass": "HausaPathPiece",
+          "boundingBox": [
+            -1324,
+            49,
+            -844,
+            -1156,
+            97,
+            -676
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            -1309,
+            49,
+            -829,
+            -1171,
+            97,
+            -691
+          ]
+        }
+      ],
+      "bedCount": 7,
+      "chestCount": 0,
+      "barrelCount": 3,
+      "compatFunctionalBlocks": [],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "minecraft:chicken": 4,
+        "minecraft:pig": 4,
+        "minecraft:rabbit": 1
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": true,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    },
+    {
+      "settlementId": "maya_seed2024_235_-191",
+      "culture": "maya",
+      "startX": 3760,
+      "startZ": -3056,
+      "chunkGenMs": 8102.7824,
+      "boundingBox": [
+        3680,
+        34,
+        -3136,
+        3856,
+        106,
+        -2960
+      ],
+      "centerBiome": "minecraft:bamboo_jungle",
+      "centerSurfaceY": 68,
+      "pieces": [
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_ceremonial_square",
+          "rotation": "NONE",
+          "originX": 3760,
+          "originY": 62,
+          "originZ": -3056,
+          "boundingBox": [
+            3760,
+            46,
+            -3056,
+            3776,
+            74,
+            -3040
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_pyramid_temple_small",
+          "rotation": "NONE",
+          "originX": 3761,
+          "originY": 65,
+          "originZ": -3080,
+          "boundingBox": [
+            3761,
+            49,
+            -3080,
+            3775,
+            93,
+            -3064
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_large",
+          "rotation": "NONE",
+          "originX": 3734,
+          "originY": 66,
+          "originZ": -3077,
+          "boundingBox": [
+            3734,
+            50,
+            -3077,
+            3750,
+            80,
+            -3067
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_medium",
+          "rotation": "NONE",
+          "originX": 3788,
+          "originY": 62,
+          "originZ": -3076,
+          "boundingBox": [
+            3788,
+            46,
+            -3076,
+            3800,
+            75,
+            -3068
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+          "rotation": "CLOCKWISE_90",
+          "originX": 3743,
+          "originY": 65,
+          "originZ": -3040,
+          "boundingBox": [
+            3737,
+            49,
+            -3040,
+            3743,
+            78,
+            -3032
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+          "rotation": "CLOCKWISE_180",
+          "originX": 3800,
+          "originY": 64,
+          "originZ": -3017,
+          "boundingBox": [
+            3792,
+            48,
+            -3023,
+            3800,
+            77,
+            -3017
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+          "rotation": "CLOCKWISE_180",
+          "originX": 3786,
+          "originY": 63,
+          "originZ": -3021,
+          "boundingBox": [
+            3778,
+            47,
+            -3027,
+            3786,
+            76,
+            -3021
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_terrace_workyard",
+          "rotation": "CLOCKWISE_180",
+          "originX": 3773,
+          "originY": 66,
+          "originZ": -3006,
+          "boundingBox": [
+            3759,
+            50,
+            -3018,
+            3773,
+            77,
+            -3006
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": 3753,
+          "originY": 64,
+          "originZ": -3051,
+          "boundingBox": [
+            3753,
+            48,
+            -3051,
+            3759,
+            71,
+            -3045
+          ]
+        },
+        {
+          "pieceClass": "MayaPathPiece",
+          "boundingBox": [
+            3692,
+            46,
+            -3124,
+            3844,
+            94,
+            -2972
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            3708,
+            46,
+            -3108,
+            3828,
+            94,
+            -2988
+          ]
+        }
+      ],
+      "bedCount": 2,
+      "chestCount": 0,
+      "barrelCount": 1,
+      "compatFunctionalBlocks": [],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "minecraft:chicken": 5,
+        "minecraft:cow": 8,
+        "minecraft:panda": 1,
+        "minecraft:turtle": 1
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": false,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    },
+    {
+      "settlementId": "maya_seed2024_295_-57",
+      "culture": "maya",
+      "startX": 4720,
+      "startZ": -912,
+      "chunkGenMs": 7941.0109,
+      "boundingBox": [
+        4640,
+        35,
+        -992,
+        4816,
+        108,
+        -816
+      ],
+      "centerBiome": "minecraft:plains",
+      "centerSurfaceY": 69,
+      "pieces": [
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_ceremonial_square",
+          "rotation": "NONE",
+          "originX": 4720,
+          "originY": 63,
+          "originZ": -912,
+          "boundingBox": [
+            4720,
+            47,
+            -912,
+            4736,
+            75,
+            -896
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_large",
+          "rotation": "NONE",
+          "originX": 4694,
+          "originY": 63,
+          "originZ": -933,
+          "boundingBox": [
+            4694,
+            47,
+            -933,
+            4710,
+            77,
+            -923
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+          "rotation": "CLOCKWISE_90",
+          "originX": 4703,
+          "originY": 68,
+          "originZ": -896,
+          "boundingBox": [
+            4697,
+            52,
+            -896,
+            4703,
+            81,
+            -888
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+          "rotation": "CLOCKWISE_180",
+          "originX": 4760,
+          "originY": 64,
+          "originZ": -873,
+          "boundingBox": [
+            4752,
+            48,
+            -879,
+            4760,
+            77,
+            -873
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_terrace_workyard",
+          "rotation": "CLOCKWISE_180",
+          "originX": 4711,
+          "originY": 67,
+          "originZ": -862,
+          "boundingBox": [
+            4697,
+            51,
+            -874,
+            4711,
+            78,
+            -862
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": 4713,
+          "originY": 65,
+          "originZ": -907,
+          "boundingBox": [
+            4713,
+            49,
+            -907,
+            4719,
+            72,
+            -901
+          ]
+        },
+        {
+          "pieceClass": "MayaPathPiece",
+          "boundingBox": [
+            4652,
+            48,
+            -980,
+            4804,
+            96,
+            -828
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            4668,
+            48,
+            -964,
+            4788,
+            96,
+            -844
+          ]
+        }
+      ],
+      "bedCount": 0,
+      "chestCount": 0,
+      "barrelCount": 1,
+      "compatFunctionalBlocks": [],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "minecraft:chicken": 7,
+        "minecraft:cow": 10,
+        "minecraft:pig": 12,
+        "minecraft:sheep": 4
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": false,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    },
+    {
+      "settlementId": "nordic_seed2024_339_96",
+      "culture": "nordic",
+      "startX": 5424,
+      "startZ": 1536,
+      "chunkGenMs": 8502.7134,
+      "boundingBox": [
+        5333,
+        37,
+        1445,
+        5531,
+        115,
+        1643
+      ],
+      "centerBiome": "minecraft:taiga",
+      "centerSurfaceY": 75,
+      "pieces": [
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_moot_square",
+          "rotation": "NONE",
+          "originX": 5424,
+          "originY": 70,
+          "originZ": 1536,
+          "boundingBox": [
+            5424,
+            54,
+            1536,
+            5440,
+            79,
+            1552
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_barn_stable",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": 5387,
+          "originY": 67,
+          "originZ": 1523,
+          "boundingBox": [
+            5387,
+            51,
+            1509,
+            5405,
+            81,
+            1523
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_turf_house",
+          "rotation": "CLOCKWISE_180",
+          "originX": 5454,
+          "originY": 68,
+          "originZ": 1581,
+          "boundingBox": [
+            5442,
+            52,
+            1567,
+            5454,
+            80,
+            1581
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_timber_longhouse_large",
+          "rotation": "CLOCKWISE_90",
+          "originX": 5479,
+          "originY": 70,
+          "originZ": 1563,
+          "boundingBox": [
+            5457,
+            54,
+            1563,
+            5479,
+            86,
+            1577
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev20_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": 5441,
+          "originY": 71,
+          "originZ": 1541,
+          "boundingBox": [
+            5441,
+            55,
+            1541,
+            5447,
+            79,
+            1547
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_timber_gate",
+          "rotation": "NONE",
+          "originX": 5425,
+          "originY": 65,
+          "originZ": 1599,
+          "boundingBox": [
+            5425,
+            49,
+            1599,
+            5439,
+            82,
+            1609
+          ]
+        },
+        {
+          "pieceClass": "NordicPalisadePiece",
+          "boundingBox": [
+            5359,
+            55,
+            1480,
+            5505,
+            95,
+            1608
+          ]
+        },
+        {
+          "pieceClass": "NordicPathPiece",
+          "boundingBox": [
+            5348,
+            55,
+            1460,
+            5516,
+            103,
+            1628
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            5345,
+            55,
+            1457,
+            5519,
+            103,
+            1631
+          ]
+        }
+      ],
+      "bedCount": 2,
+      "chestCount": 0,
+      "barrelCount": 0,
+      "compatFunctionalBlocks": [],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "minecraft:chicken": 9,
+        "minecraft:cow": 2,
+        "minecraft:fox": 4,
+        "minecraft:pig": 5,
+        "minecraft:rabbit": 3,
+        "minecraft:sheep": 7,
+        "minecraft:wolf": 6
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": true,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    }
+  ],
+  "searchAttempts": [
+    {
+      "culture": "guarani",
+      "anchorX": 512,
+      "anchorZ": 512,
+      "matchedRegionsInCensus": 53,
+      "locateMs": 70.5033,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": 3584,
+      "anchorZ": -1536,
+      "matchedRegionsInCensus": 53,
+      "locateMs": 417.8438,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": 512,
+      "anchorZ": -4608,
+      "matchedRegionsInCensus": 53,
+      "locateMs": 153.905,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": -4608,
+      "anchorZ": 1536,
+      "matchedRegionsInCensus": 53,
+      "locateMs": 201.2523,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": 4608,
+      "anchorZ": -1536,
+      "matchedRegionsInCensus": 53,
+      "locateMs": 635.9554,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": 4608,
+      "anchorZ": 2560,
+      "matchedRegionsInCensus": 53,
+      "locateMs": 639.0068,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": -5632,
+      "anchorZ": 512,
+      "matchedRegionsInCensus": 53,
+      "locateMs": 55.3015,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": 512,
+      "anchorZ": -5632,
+      "matchedRegionsInCensus": 53,
+      "locateMs": 31.1643,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -512,
+      "anchorZ": 512,
+      "matchedRegionsInCensus": 114,
+      "locateMs": 1347.1321,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -1536,
+      "anchorZ": 512,
+      "matchedRegionsInCensus": 114,
+      "locateMs": 33.3415,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -2560,
+      "anchorZ": 2560,
+      "matchedRegionsInCensus": 114,
+      "locateMs": 2796.1651,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -512,
+      "anchorZ": -3584,
+      "matchedRegionsInCensus": 114,
+      "locateMs": 1662.6812,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": 512,
+      "anchorZ": 3584,
+      "matchedRegionsInCensus": 114,
+      "locateMs": 3155.789,
+      "budgetCapped": false,
+      "found": true,
+      "posX": 560,
+      "posZ": 4128,
+      "duplicate": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": 3584,
+      "anchorZ": -512,
+      "matchedRegionsInCensus": 114,
+      "locateMs": 2293.4938,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -1536,
+      "anchorZ": 3584,
+      "matchedRegionsInCensus": 114,
+      "locateMs": 1602.1493,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": 1536,
+      "anchorZ": -3584,
+      "matchedRegionsInCensus": 114,
+      "locateMs": 343.711,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "hausa",
+      "anchorX": 624,
+      "anchorZ": -1024,
+      "matchedRegionsInCensus": 75,
+      "locateMs": 0.0654,
+      "budgetCapped": false,
+      "found": true,
+      "posX": 624,
+      "posZ": -1024,
+      "duplicate": false
+    },
+    {
+      "culture": "hausa",
+      "anchorX": -512,
+      "anchorZ": -512,
+      "matchedRegionsInCensus": 75,
+      "locateMs": 2.5067,
+      "budgetCapped": false,
+      "found": true,
+      "posX": -1248,
+      "posZ": -768,
+      "duplicate": false
+    },
+    {
+      "culture": "maya",
+      "anchorX": -2560,
+      "anchorZ": 512,
+      "matchedRegionsInCensus": 41,
+      "locateMs": 340.7857,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "maya",
+      "anchorX": 3584,
+      "anchorZ": -2560,
+      "matchedRegionsInCensus": 41,
+      "locateMs": 1349.2964,
+      "budgetCapped": false,
+      "found": true,
+      "posX": 3760,
+      "posZ": -3056,
+      "duplicate": false
+    },
+    {
+      "culture": "maya",
+      "anchorX": 4608,
+      "anchorZ": -512,
+      "matchedRegionsInCensus": 41,
+      "locateMs": 1358.8563,
+      "budgetCapped": false,
+      "found": true,
+      "posX": 4720,
+      "posZ": -912,
+      "duplicate": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": -512,
+      "anchorZ": 2560,
+      "matchedRegionsInCensus": 88,
+      "locateMs": 1028.6366,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": 512,
+      "anchorZ": 2560,
+      "matchedRegionsInCensus": 88,
+      "locateMs": 27.2869,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": -2560,
+      "anchorZ": 1536,
+      "matchedRegionsInCensus": 88,
+      "locateMs": 697.2572,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": -1536,
+      "anchorZ": 2560,
+      "matchedRegionsInCensus": 88,
+      "locateMs": 0.6962,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": -512,
+      "anchorZ": 3584,
+      "matchedRegionsInCensus": 88,
+      "locateMs": 109.5012,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": 3584,
+      "anchorZ": 512,
+      "matchedRegionsInCensus": 88,
+      "locateMs": 3689.7247,
+      "budgetCapped": false,
+      "found": true,
+      "posX": 5424,
+      "posZ": 1536,
+      "duplicate": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": 2560,
+      "anchorZ": -3584,
+      "matchedRegionsInCensus": 88,
+      "locateMs": 1155.9256,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": 4608,
+      "anchorZ": 512,
+      "matchedRegionsInCensus": 88,
+      "locateMs": 0.2928,
+      "budgetCapped": false,
+      "found": true,
+      "posX": 5424,
+      "posZ": 1536,
+      "duplicate": true
+    },
+    {
+      "culture": "pirates",
+      "anchorX": -512,
+      "anchorZ": 1536,
+      "matchedRegionsInCensus": 70,
+      "locateMs": 3341.4373,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "pirates",
+      "anchorX": -1536,
+      "anchorZ": 1536,
+      "matchedRegionsInCensus": 70,
+      "locateMs": 4.6969,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "pirates",
+      "anchorX": -2560,
+      "anchorZ": -512,
+      "matchedRegionsInCensus": 70,
+      "locateMs": 10583.5081,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "pirates",
+      "anchorX": 1536,
+      "anchorZ": -2560,
+      "matchedRegionsInCensus": 70,
+      "locateMs": 75.9659,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "pirates",
+      "anchorX": 1536,
+      "anchorZ": 2560,
+      "matchedRegionsInCensus": 70,
+      "locateMs": 3529.6836,
+      "budgetCapped": true,
+      "found": false
+    }
+  ],
+  "countsByCulture": {
+    "guarani": 0,
+    "haudenosaunee": 1,
+    "hausa": 2,
+    "maya": 2,
+    "nordic": 1,
+    "pirates": 0
+  },
+  "navigationControls": [
+    {
+      "settlementId": "__CONTROL__",
+      "routeType": "CONTROL_POS_FLAT_VILLAGER",
+      "entityKind": "mca:male_villager",
+      "from": "129, 221, 129",
+      "to": "138, 221, 129",
+      "reachable": true,
+      "pathNodes": 10,
+      "endNode": "138,221,129",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 2.0722
+    },
+    {
+      "settlementId": "__CONTROL__",
+      "routeType": "CONTROL_POS_FLAT_HORSE",
+      "entityKind": "minecraft:horse",
+      "from": "129, 221, 129",
+      "to": "138, 221, 129",
+      "reachable": true,
+      "pathNodes": 10,
+      "endNode": "138,221,129",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 3.7463
+    },
+    {
+      "settlementId": "__CONTROL__",
+      "routeType": "CONTROL_NEG_SEALED_VILLAGER",
+      "entityKind": "mca:male_villager",
+      "from": "148, 221, 129",
+      "to": "154, 221, 129",
+      "reachable": false,
+      "pathNodes": 1,
+      "endNode": "148,221,129",
+      "distToTarget": 153.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 0.3027
+    }
+  ],
+  "navigationResults": [
+    {
+      "settlementId": "haudenosaunee_seed2024_35_258",
+      "routeType": "bed_to_plaza",
+      "entityKind": "mca:male_villager",
+      "from": "531, 81, 4123",
+      "to": "571, 81, 4139",
+      "reachable": true,
+      "pathNodes": 49,
+      "endNode": "571,81,4139",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 5.5682
+    },
+    {
+      "settlementId": "haudenosaunee_seed2024_35_258",
+      "routeType": "plaza_to_gate",
+      "entityKind": "mca:male_villager",
+      "from": "571, 81, 4139",
+      "to": "567, 79, 4197",
+      "reachable": false,
+      "pathNodes": -1,
+      "endNode": "none",
+      "distToTarget": -1.0,
+      "movedBlocks": 2.23606797749979,
+      "navComputeMs": 0.0179
+    },
+    {
+      "settlementId": "haudenosaunee_seed2024_35_258",
+      "routeType": "horse_plaza_to_gate",
+      "entityKind": "minecraft:horse",
+      "from": "571, 81, 4139",
+      "to": "567, 79, 4197",
+      "reachable": true,
+      "pathNodes": 59,
+      "endNode": "567,79,4197",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 7.7428
+    },
+    {
+      "settlementId": "hausa_seed2024_39_-64",
+      "routeType": "bed_to_plaza",
+      "entityKind": "mca:male_villager",
+      "from": "599, 76, -1035",
+      "to": "635, 72, -1013",
+      "reachable": true,
+      "pathNodes": 54,
+      "endNode": "635,72,-1013",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 4.1129
+    },
+    {
+      "settlementId": "hausa_seed2024_39_-64",
+      "routeType": "plaza_to_gate",
+      "entityKind": "mca:male_villager",
+      "from": "635, 72, -1013",
+      "to": "632, 76, -977",
+      "reachable": true,
+      "pathNodes": 38,
+      "endNode": "632,76,-977",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 2.1942
+    },
+    {
+      "settlementId": "hausa_seed2024_39_-64",
+      "routeType": "horse_plaza_to_gate",
+      "entityKind": "minecraft:horse",
+      "from": "635, 72, -1013",
+      "to": "632, 76, -977",
+      "reachable": true,
+      "pathNodes": 37,
+      "endNode": "632,76,-977",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 3.449
+    },
+    {
+      "settlementId": "hausa_seed2024_-78_-48",
+      "routeType": "bed_to_plaza",
+      "entityKind": "mca:male_villager",
+      "from": "-1273, 70, -779",
+      "to": "-1237, 68, -757",
+      "reachable": true,
+      "pathNodes": 43,
+      "endNode": "-1237,68,-757",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 1.8723
+    },
+    {
+      "settlementId": "hausa_seed2024_-78_-48",
+      "routeType": "plaza_to_gate",
+      "entityKind": "mca:male_villager",
+      "from": "-1237, 68, -757",
+      "to": "-1240, 69, -721",
+      "reachable": false,
+      "pathNodes": 34,
+      "endNode": "-1240,69,-731",
+      "distToTarget": 10.0,
+      "movedBlocks": 1.4142135623730951,
+      "navComputeMs": 13.1309
+    },
+    {
+      "settlementId": "hausa_seed2024_-78_-48",
+      "routeType": "horse_plaza_to_gate",
+      "entityKind": "minecraft:horse",
+      "from": "-1237, 68, -757",
+      "to": "-1240, 69, -721",
+      "reachable": true,
+      "pathNodes": 37,
+      "endNode": "-1240,69,-721",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 3.3188
+    },
+    {
+      "settlementId": "maya_seed2024_235_-191",
+      "routeType": "bed_to_plaza",
+      "entityKind": "mca:male_villager",
+      "from": "3790, 65, -3073",
+      "to": "3770, 67, -3046",
+      "reachable": false,
+      "pathNodes": 4,
+      "endNode": "3790,65,-3070",
+      "distToTarget": 46.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 0.7956
+    },
+    {
+      "settlementId": "maya_seed2024_235_-191",
+      "routeType": "plaza_to_workshop",
+      "entityKind": "mca:male_villager",
+      "from": "3770, 67, -3046",
+      "to": "3766, 68, -3005",
+      "reachable": true,
+      "pathNodes": 52,
+      "endNode": "3766,68,-3005",
+      "distToTarget": 0.0,
+      "movedBlocks": 1.0,
+      "navComputeMs": 6.8032
+    },
+    {
+      "settlementId": "maya_seed2024_295_-57",
+      "routeType": "plaza_to_workshop",
+      "entityKind": "mca:male_villager",
+      "from": "4730, 68, -902",
+      "to": "4704, 69, -861",
+      "reachable": true,
+      "pathNodes": 51,
+      "endNode": "4704,69,-861",
+      "distToTarget": 0.0,
+      "movedBlocks": 0.0,
+      "navComputeMs": 2.7508
+    },
+    {
+      "settlementId": "nordic_seed2024_339_96",
+      "routeType": "bed_to_plaza",
+      "entityKind": "mca:male_villager",
+      "from": "5475, 73, 1566",
+      "to": "5435, 73, 1547",
+      "reachable": true,
+      "pathNodes": 47,
+      "endNode": "5435,73,1547",
+      "distToTarget": 0.0,
+      "movedBlocks": 2.0,
+      "navComputeMs": 1.6541
+    },
+    {
+      "settlementId": "nordic_seed2024_339_96",
+      "routeType": "plaza_to_gate",
+      "entityKind": "mca:male_villager",
+      "from": "5435, 73, 1547",
+      "to": "5431, 68, 1609",
+      "reachable": true,
+      "pathNodes": 64,
+      "endNode": "5431,68,1609",
+      "distToTarget": 0.0,
+      "movedBlocks": 3.0,
+      "navComputeMs": 2.9452
+    },
+    {
+      "settlementId": "nordic_seed2024_339_96",
+      "routeType": "horse_plaza_to_gate",
+      "entityKind": "minecraft:horse",
+      "from": "5435, 73, 1547",
+      "to": "5431, 68, 1609",
+      "reachable": false,
+      "pathNodes": 65,
+      "endNode": "5437,67,1609",
+      "distToTarget": 7.0,
+      "movedBlocks": 1.0,
+      "navComputeMs": 11.1801
+    }
+  ]
+}

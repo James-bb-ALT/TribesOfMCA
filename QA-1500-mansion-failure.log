@@ -1,0 +1,261 @@
+2026-11-27 14:02:35,415 main WARN Advanced terminal features are not available in this environment
+[14:02:35] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[14:02:35] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[14:02:35] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\qa1500-minimal-20261127-140233\config\fml.toml is not correct. Correcting
+[14:02:35] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[14:02:35] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true
+[14:02:35] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[14:02:35] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[14:02:35] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[14:02:35] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-stack/qa1500-minimal-20261127-140233/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[14:02:35] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\qa1500-minimal-20261127-140233\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.28\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[14:02:35] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\qa1500-minimal-20261127-140233\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.28\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[14:02:35] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\qa1500-minimal-20261127-140233\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.28\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[14:02:35] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\qa1500-minimal-20261127-140233\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.28\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[14:02:36] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[14:02:37] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[14:02:37] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[14:02:38] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[14:02:42] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[14:02:42] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[14:02:42] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[14:02:42] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-stack\qa1500-minimal-20261127-140233\config\tribesofmca-common.toml is not correct. Correcting
+[14:02:42] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key onlyTribesCulturesForNewMcaVillagers was corrected from null to its default, true. 
+[14:02:42] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regionalCultures was corrected from null to its default, true. 
+[14:02:43] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[14:02:43] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[14:02:43] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
+[14:02:43] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-stack/qa1500-minimal-20261127-140233/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23109!/assets/.mcassetsroot' uses unexpected schema
+[14:02:43] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-stack/qa1500-minimal-20261127-140233/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23109!/data/.mcassetsroot' uses unexpected schema
+[14:02:45] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[14:02:45] [main/INFO] [minecraft/AdvancementList]: Loaded 1492 advancements
+[14:02:45] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[14:02:45] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[14:02:45] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[14:02:45] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[14:02:45] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25577
+[14:02:45] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[14:02:45] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:02:45] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[14:02:45] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:02:45] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file .\world\serverconfig\forge-server.toml is not correct. Correcting
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. 
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. 
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[14:02:45] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.useItemWithDurationZero was corrected from null to its default, false. 
+[14:02:45] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[14:02:48] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[14:02:48] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[14:02:48] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[14:02:49] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[14:02:49] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 1%
+[14:02:50] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 3%
+[14:02:50] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 6%
+[14:02:51] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 10%
+[14:02:51] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[14:02:52] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 21%
+[14:02:52] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 25%
+[14:02:53] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 31%
+[14:02:53] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 36%
+[14:02:54] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 43%
+[14:02:54] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 48%
+[14:02:55] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 55%
+[14:02:55] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 62%
+[14:02:56] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 68%
+[14:02:56] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 75%
+[14:02:57] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 83%
+[14:02:57] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 87%
+[14:02:58] [Worker-Main-5/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 95%
+[14:02:58] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 10202 ms
+[14:02:58] [Server thread/INFO] [minecraft/DedicatedServer]: Done (12.587s)! For help, type "help"
+[14:02:58] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[TribesOfMCA] Politics loaded (Forge 1.20.1, data isolated from other addons)
+[QA1500] MODULES jigsaw_nordic [Single[Left[tribesofmca:modular/nordic/moot_square]], Single[Left[tribesofmca:modular/nordic/timber_longhouse_medium]], Single[Left[tribesofmca:modular/nordic/watchtower]], Single[Left[tribesofmca:modular/nordic/smithy]], Single[Left[tribesofmca:modular/nordic/timber_longhouse_small]], Single[Left[tribesofmca:modular/nordic/barn_stable]], Single[Left[tribesofmca:modular/nordic/chieftain_hall]], Single[Left[tribesofmca:modular/nordic/timber_longhouse_large]], Single[Left[tribesofmca:modular/nordic/timber_gate]], Single[Left[tribesofmca:modular/nordic/timber_corner]], Single[Left[tribesofmca:modular/nordic/timber_corner]], Single[Left[tribesofmca:modular/nordic/timber_corner]], Single[Left[tribesofmca:modular/nordic/timber_corner]]]
+[QA1500] PASS jigsaw_nordic components 13/13
+[QA1500] PASS jigsaw_nordic moot_square
+[QA1500] PASS jigsaw_nordic timber_longhouse_small
+[QA1500] PASS jigsaw_nordic timber_longhouse_medium
+[QA1500] PASS jigsaw_nordic timber_longhouse_large
+[QA1500] PASS jigsaw_nordic chieftain_hall
+[QA1500] PASS jigsaw_nordic smithy
+[QA1500] PASS jigsaw_nordic barn_stable
+[QA1500] PASS jigsaw_nordic watchtower
+[QA1500] PASS jigsaw_nordic timber_gate
+[QA1500] PASS jigsaw_nordic timber_corner
+[QA1500] PASS jigsaw_nordic four_corners
+[QA1500] MODULES jigsaw_guarani [Single[Left[tribesofmca:modular/guarani/tekoa_plaza]], Single[Left[tribesofmca:modular/guarani/tekoa_street_3]], Single[Left[tribesofmca:modular/guarani/tekoa_street_4]], Single[Left[tribesofmca:modular/guarani/tekoa_street_1]], Single[Left[tribesofmca:modular/guarani/tekoa_street_2]], Single[Left[tribesofmca:modular/guarani/oga_medium]], Single[Left[tribesofmca:modular/guarani/raised_granary]], Single[Left[tribesofmca:modular/guarani/farm_shelter]], Single[Left[tribesofmca:modular/guarani/opy_prayer_house]], Single[Left[tribesofmca:modular/guarani/oga_small]], Single[Left[tribesofmca:modular/guarani/oga_large]], Single[Left[tribesofmca:modular/guarani/kitchen_work_shelter]], Single[Left[tribesofmca:modular/guarani/tatyi_communal_house]]]
+[QA1500] PASS jigsaw_guarani components 13/13
+[QA1500] PASS jigsaw_guarani tekoa_plaza
+[QA1500] PASS jigsaw_guarani oga_small
+[QA1500] PASS jigsaw_guarani oga_medium
+[QA1500] PASS jigsaw_guarani oga_large
+[QA1500] PASS jigsaw_guarani tatyi_communal_house
+[QA1500] PASS jigsaw_guarani opy_prayer_house
+[QA1500] PASS jigsaw_guarani kitchen_work_shelter
+[QA1500] PASS jigsaw_guarani raised_granary
+[QA1500] PASS jigsaw_guarani farm_shelter
+[QA1500] MODULES jigsaw_maya [Single[Left[tribesofmca:modular/maya/ceremonial_square]], Single[Left[tribesofmca:modular/maya/thatched_home_medium]], Single[Left[tribesofmca:modular/maya/round_observatory]], Single[Left[tribesofmca:modular/maya/terrace_workyard]], Single[Left[tribesofmca:modular/maya/thatched_home_large]], Single[Left[tribesofmca:modular/maya/thatched_home_small]], Single[Left[tribesofmca:modular/maya/courtyard_palace]], Single[Left[tribesofmca:modular/maya/pyramid_temple]], Single[Left[tribesofmca:modular/maya/ball_court]], Single[Left[tribesofmca:modular/maya/jungle_garden]], Single[Left[tribesofmca:modular/maya/jungle_garden]], Single[Left[tribesofmca:modular/maya/jungle_garden]], Single[Left[tribesofmca:modular/maya/jungle_garden]]]
+[QA1500] PASS jigsaw_maya components 13/13
+[QA1500] PASS jigsaw_maya ceremonial_square
+[QA1500] PASS jigsaw_maya pyramid_temple
+[QA1500] PASS jigsaw_maya courtyard_palace
+[QA1500] PASS jigsaw_maya ball_court
+[QA1500] PASS jigsaw_maya round_observatory
+[QA1500] PASS jigsaw_maya thatched_home_small
+[QA1500] PASS jigsaw_maya thatched_home_medium
+[QA1500] PASS jigsaw_maya thatched_home_large
+[QA1500] PASS jigsaw_maya terrace_workyard
+[QA1500] PASS jigsaw_maya jungle_garden
+[QA1500] PASS jigsaw_maya four_corners
+[QA1500] MODULES jigsaw_hausa [Single[Left[tribesofmca:modular/hausa/adobe_plaza]], Single[Left[tribesofmca:modular/hausa/gida_medium]], Single[Left[tribesofmca:modular/hausa/mosque]], Single[Left[tribesofmca:modular/hausa/suq_market]], Single[Left[tribesofmca:modular/hausa/gida_small]], Single[Left[tribesofmca:modular/hausa/granary_court]], Single[Left[tribesofmca:modular/hausa/royal_palace]], Single[Left[tribesofmca:modular/hausa/gida_large]], Single[Left[tribesofmca:modular/hausa/city_gate]], Single[Left[tribesofmca:modular/hausa/wall_corner]], Single[Left[tribesofmca:modular/hausa/wall_corner]], Single[Left[tribesofmca:modular/hausa/wall_corner]], Single[Left[tribesofmca:modular/hausa/wall_corner]]]
+[QA1500] PASS jigsaw_hausa components 13/13
+[QA1500] PASS jigsaw_hausa adobe_plaza
+[QA1500] PASS jigsaw_hausa gida_small
+[QA1500] PASS jigsaw_hausa gida_medium
+[QA1500] PASS jigsaw_hausa gida_large
+[QA1500] PASS jigsaw_hausa mosque
+[QA1500] PASS jigsaw_hausa royal_palace
+[QA1500] PASS jigsaw_hausa suq_market
+[QA1500] PASS jigsaw_hausa granary_court
+[QA1500] PASS jigsaw_hausa city_gate
+[QA1500] PASS jigsaw_hausa wall_corner
+[QA1500] PASS jigsaw_hausa four_corners
+[QA1500] MODULES jigsaw_haudenosaunee [Single[Left[tribesofmca:modular/haudenosaunee/ceremonial_plaza]], Single[Left[tribesofmca:modular/haudenosaunee/bark_longhouse_medium]], Single[Left[tribesofmca:modular/haudenosaunee/stilt_granary]], Single[Left[tribesofmca:modular/haudenosaunee/open_workshop]], Single[Left[tribesofmca:modular/haudenosaunee/bark_longhouse_small]], Single[Left[tribesofmca:modular/haudenosaunee/three_sisters_field]], Single[Left[tribesofmca:modular/haudenosaunee/arched_council_house]], Single[Left[tribesofmca:modular/haudenosaunee/bark_longhouse_large]], Single[Left[tribesofmca:modular/haudenosaunee/palisade_gate]], Single[Left[tribesofmca:modular/haudenosaunee/palisade_corner]], Single[Left[tribesofmca:modular/haudenosaunee/palisade_corner]], Single[Left[tribesofmca:modular/haudenosaunee/palisade_corner]], Single[Left[tribesofmca:modular/haudenosaunee/palisade_corner]]]
+[QA1500] PASS jigsaw_haudenosaunee components 13/13
+[QA1500] PASS jigsaw_haudenosaunee ceremonial_plaza
+[QA1500] PASS jigsaw_haudenosaunee bark_longhouse_small
+[QA1500] PASS jigsaw_haudenosaunee bark_longhouse_medium
+[QA1500] PASS jigsaw_haudenosaunee bark_longhouse_large
+[QA1500] PASS jigsaw_haudenosaunee arched_council_house
+[QA1500] PASS jigsaw_haudenosaunee stilt_granary
+[QA1500] PASS jigsaw_haudenosaunee open_workshop
+[QA1500] PASS jigsaw_haudenosaunee three_sisters_field
+[QA1500] PASS jigsaw_haudenosaunee palisade_gate
+[QA1500] PASS jigsaw_haudenosaunee palisade_corner
+[QA1500] PASS jigsaw_haudenosaunee four_corners
+[QA1500] MODULES jigsaw_pirates [Single[Left[tribesofmca:modular/pirates/caribbean_square]], Single[Left[tribesofmca:modular/pirates/caribbean_house_medium]], Single[Left[tribesofmca:modular/pirates/coastal_watchtower]], Single[Left[tribesofmca:modular/pirates/coastal_fort]], Single[Left[tribesofmca:modular/pirates/caribbean_house_small]], Single[Left[tribesofmca:modular/pirates/crane_warehouse]], Single[Left[tribesofmca:modular/pirates/caribbean_tavern]], Single[Left[tribesofmca:modular/pirates/captains_residence]], Single[Left[tribesofmca:modular/pirates/covered_shipyard]], Single[Left[tribesofmca:modular/pirates/caribbean_quay_corner]], Single[Left[tribesofmca:modular/pirates/caribbean_quay_corner]], Single[Left[tribesofmca:modular/pirates/caribbean_quay_corner]], Single[Left[tribesofmca:modular/pirates/caribbean_quay_corner]]]
+[QA1500] PASS jigsaw_pirates components 13/13
+[QA1500] PASS jigsaw_pirates caribbean_square
+[QA1500] PASS jigsaw_pirates caribbean_house_small
+[QA1500] PASS jigsaw_pirates caribbean_house_medium
+[QA1500] PASS jigsaw_pirates caribbean_tavern
+[QA1500] PASS jigsaw_pirates captains_residence
+[QA1500] PASS jigsaw_pirates crane_warehouse
+[QA1500] PASS jigsaw_pirates covered_shipyard
+[QA1500] PASS jigsaw_pirates coastal_watchtower
+[QA1500] PASS jigsaw_pirates coastal_fort
+[QA1500] PASS jigsaw_pirates caribbean_quay_corner
+[QA1500] PASS jigsaw_pirates four_corners
+[QA1500] PASS locate pirates BlockPos{x=-992, y=0, z=1728}
+[QA1500] SAMPLE pirates -1050 60 1670 -935 85 1785
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=e53c69ff-6782-4d94-94b8-953c02019f85
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=f374329d-34b2-46c7-8e46-603a100b01df
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=fb7df5d0-23fe-468f-a966-ce2655582270
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=bf2199b3-5abd-4d4c-9104-a5747426145b
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=0c23071d-df67-4ae9-9c96-3aebf08e7b09
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=17fcb859-36c5-487a-9a6b-21f54728ce04
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=9fb9198a-7a41-4505-9ebc-bdf894d2f6f1
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=d1d09dd1-e6bb-46af-a05b-a8a16f5d7dd7
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=f696f3cd-9052-4357-ab7e-af833e586b93
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=7b1316fa-9feb-43a2-9a96-b35762eb348f
+[QA1500] MODULES natural_pirates [Single[Left[tribesofmca:modular/pirates/caribbean_square]], Single[Left[tribesofmca:modular/pirates/crane_warehouse]], Single[Left[tribesofmca:modular/pirates/coastal_fort]], Single[Left[tribesofmca:modular/pirates/caribbean_house_small]], Single[Left[tribesofmca:modular/pirates/coastal_watchtower]], Single[Left[tribesofmca:modular/pirates/covered_shipyard]], Single[Left[tribesofmca:modular/pirates/caribbean_house_medium]], Single[Left[tribesofmca:modular/pirates/captains_residence]], Single[Left[tribesofmca:modular/pirates/caribbean_tavern]], Single[Left[tribesofmca:modular/pirates/caribbean_quay_corner]], Single[Left[tribesofmca:modular/pirates/caribbean_quay_corner]], Single[Left[tribesofmca:modular/pirates/caribbean_quay_corner]], Single[Left[tribesofmca:modular/pirates/caribbean_quay_corner]]]
+[QA1500] PASS natural_pirates components 13/13
+[QA1500] PASS natural_pirates caribbean_square
+[QA1500] PASS natural_pirates caribbean_house_small
+[QA1500] PASS natural_pirates caribbean_house_medium
+[QA1500] PASS natural_pirates caribbean_tavern
+[QA1500] PASS natural_pirates captains_residence
+[QA1500] PASS natural_pirates crane_warehouse
+[QA1500] PASS natural_pirates covered_shipyard
+[QA1500] PASS natural_pirates coastal_watchtower
+[QA1500] PASS natural_pirates coastal_fort
+[QA1500] PASS natural_pirates caribbean_quay_corner
+[QA1500] PASS natural_pirates four_corners
+[QA1500] PASS target_pirates
+[QA1500] CAMERA -992 85 1727 pirates
+[QA1500] CLOSEUP caribbean_square -992 60 72 1727 NONE
+[QA1500] CLOSEUP crane_warehouse -1035 60 76 1741 CLOCKWISE_90
+[QA1500] CLOSEUP coastal_fort -1006 60 75 1770 NONE
+[QA1500] CLOSEUP caribbean_house_small -1035 60 72 1714 CLOCKWISE_90
+[QA1500] CLOSEUP coastal_watchtower -950 60 85 1741 COUNTERCLOCKWISE_90
+[QA1500] CLOSEUP covered_shipyard -950 60 77 1714 COUNTERCLOCKWISE_90
+[QA1500] CLOSEUP caribbean_house_medium -979 60 73 1770 NONE
+[QA1500] CLOSEUP captains_residence -1006 60 82 1685 CLOCKWISE_180
+[QA1500] CLOSEUP caribbean_tavern -979 60 78 1685 CLOCKWISE_180
+[QA1500] CLOSEUP caribbean_quay_corner -1035 60 65 1770 CLOCKWISE_90
+[QA1500] CLOSEUP caribbean_quay_corner -950 60 65 1685 COUNTERCLOCKWISE_90
+[QA1500] CLOSEUP caribbean_quay_corner -950 60 65 1770 NONE
+[QA1500] CLOSEUP caribbean_quay_corner -1035 60 65 1685 CLOCKWISE_180
+[14:03:04] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4361ms or 87 ticks behind
+[QA1500] PASS locate sloop BlockPos{x=-1088, y=0, z=1216}
+[QA1500] PASS ship_single_piece sloop
+[QA1500] PASS waterline sloop 60
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=bad71cd6-b928-4b1c-bf72-b58028c2d06e
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=5fbe7893-9bd6-4351-a9e8-100884ca3755
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=3e05ace9-f27e-40f3-ad2f-aa39281936c3
+[QA1500] PASS surrounding_water sloop
+[QA1500] CLOSEUP sloop -1100 60 82 1221 CLOCKWISE_90
+[QA1500] SAMPLE sloop -1112 60 1216 -1088 82 1226
+[QA1500] PASS locate brigantine BlockPos{x=-768, y=0, z=816}
+[QA1500] PASS ship_single_piece brigantine
+[QA1500] PASS waterline brigantine 60
+[QA1500] PASS surrounding_water brigantine
+[QA1500] CLOSEUP brigantine -761 60 90 835 NONE
+[QA1500] SAMPLE brigantine -768 60 816 -754 90 854
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=db56b212-579e-4d3e-af08-8e95509128d5
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=0b1b5624-98f8-4c46-ac33-169a83206885
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=74d391a2-1ff0-45b0-81ef-3de41837f4ef
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=9745f2ae-3696-4079-809f-0b7027071ed0
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=d53a9819-c65e-45ea-9ed5-c83af7056598
+[QA1500] PASS locate galleon BlockPos{x=-368, y=0, z=1632}
+[QA1500] PASS ship_single_piece galleon
+[QA1500] PASS waterline galleon 60
+[QA1500] PASS surrounding_water galleon
+[QA1500] CLOSEUP galleon -359 60 98 1657 NONE
+[QA1500] SAMPLE galleon -368 60 1632 -350 98 1682
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=d843beef-f697-451e-81b3-fbb4e70fc80f
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=66a01477-1958-4432-a734-700048f2ead3
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=c46711bc-003d-473c-8d14-1443293ee13f
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=c8796933-da89-4f82-ab32-fb6bb14b0d35
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=a4734e7e-6a18-4721-a94d-6287d5a70c81
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=117471d1-3a8e-4134-9aec-7ab21be04c3b
+[TribesOfMCA] New villager culture=tribesofmca:pirates npc=9a107b1a-f2a9-48b9-9698-456f7bca5e9c
+[QA1500] VERIFY pirates
+[QA1500] PASS native_workplaces 3 2 2
+[QA1500] PASS natural_population pirates 7
+[QA1500] PASS natural_identity_and_clothing
+[QA1500] PASS crew_onboard_and_active pirates 0c23071d-df67-4ae9-9c96-3aebf08e7b09
+[QA1500] PASS assigned_profession minecraft:fisherman 0c23071d-df67-4ae9-9c96-3aebf08e7b09
+[QA1500] PASS unique_home_and_job BlockPos{x=-1015, y=65, z=1680} BlockPos{x=-1039, y=63, z=1734}
+[QA1500] PASS matching_native_pois
+[QA1500] PASS mca_home_and_workplace
+[QA1500] FAILURE java.lang.IllegalStateException: mca_registered_residence 0c23071d-df67-4ae9-9c96-3aebf08e7b09
+java.lang.IllegalStateException: mca_registered_residence 0c23071d-df67-4ae9-9c96-3aebf08e7b09
+	at TRANSFORMER/tribesqa1500@1.0/qa.Probe.check(Probe.java:73)
+	at TRANSFORMER/tribesqa1500@1.0/qa.Probe.tick(Probe.java:202)
+	at TRANSFORMER/tribesqa1500@1.0/qa.__Probe_tick_ServerTickEvent.invoke(.dynamic)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.ASMEventHandler.invoke(ASMEventHandler.java:55)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.EventBus.post(EventBus.java:312)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.EventBus.post(EventBus.java:298)
+	at TRANSFORMER/forge@47.4.28/net.minecraftforge.event.ForgeEventFactory.onPostServerTick(ForgeEventFactory.java:975)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_5705_(MinecraftServer.java:835)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:661)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[14:04:13] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[14:04:14] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:04:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[14:04:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:04:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:04:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:04:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:04:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,50 @@
+Compiled from "CultureRules.java"
+public final class com.aetherianartificer.townstead.culture.CultureRules {
+  private com.aetherianartificer.townstead.culture.CultureRules();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean enabled(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokestatic  #17                 // Method canonical:(Ljava/lang/String;)Ljava/lang/String;
+       4: invokestatic  #22                 // Method com/aetherianartificer/townstead/switchboard/WorldKeys.cultureOn:(Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #28                 // Method com/aetherianartificer/townstead/switchboard/Switchboard.content:(Ljava/lang/String;)Ljava/lang/Object;
+      10: checkcast     #30                 // class java/lang/Boolean
+      13: invokevirtual #34                 // Method java/lang/Boolean.booleanValue:()Z
+      16: ireturn
+
+  public static double rate(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokestatic  #17                 // Method canonical:(Ljava/lang/String;)Ljava/lang/String;
+       4: invokestatic  #41                 // Method com/aetherianartificer/townstead/switchboard/WorldKeys.cultureRate:(Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #28                 // Method com/aetherianartificer/townstead/switchboard/Switchboard.content:(Ljava/lang/String;)Ljava/lang/Object;
+      10: checkcast     #43                 // class java/lang/Double
+      13: invokevirtual #47                 // Method java/lang/Double.doubleValue:()D
+      16: dreturn
+
+  private static java.lang.String canonical(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokestatic  #53                 // Method net/minecraft/resources/ResourceLocation.m_135820_:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+       4: invokestatic  #59                 // Method com/aetherianartificer/townstead/culture/Cultures.canonicalId:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+       7: astore_1
+       8: aload_1
+       9: invokestatic  #62                 // Method com/aetherianartificer/townstead/culture/Cultures.rootOf:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/resources/ResourceLocation;
+      12: astore_2
+      13: aload_2
+      14: ifnull        24
+      17: aload_2
+      18: invokevirtual #66                 // Method net/minecraft/resources/ResourceLocation.toString:()Ljava/lang/String;
+      21: goto          36
+      24: aload_1
+      25: ifnonnull     32
+      28: aload_0
+      29: goto          36
+      32: aload_1
+      33: invokevirtual #66                 // Method net/minecraft/resources/ResourceLocation.toString:()Ljava/lang/String;
+      36: areturn
+}

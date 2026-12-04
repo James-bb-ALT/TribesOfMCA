@@ -1,0 +1,197 @@
+{
+  "status": "CAPTURED_NATIVE_GECKOLIB_ANIMATION; VISUAL_INTERPOLATION_REVIEWED",
+  "captured_at_local": "2026-12-03",
+  "environment": "Forge 1.20.1 / 47.4.28, GeckoLib 4.8.6, current Mythic Equines GeoModel and GeoEntityRenderer in isolated visual harness",
+  "model": "pegasus_white (Celestial)",
+  "geometry_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+  "animation": "animation.harness.wing_flap",
+  "animation_sha256": "991f5d824adc6a564b4a7f3d4dfdcdea49cc78f3c38c2e964a51ee0cf373b2ba",
+  "controller": "GeckoLib AnimationController on MythicEquineEntity; standard GeoEntityRenderer",
+  "sequence_length_seconds": 0.8,
+  "capture_interval_seconds": 0.05,
+  "frame_count": 17,
+  "capture_source": "Direct Minecraft Screenshot.grab on each client tick from ticks 146 through 162; 17 frames cover both keyframe endpoints and one full loop.",
+  "visual_review": "Animated wing pose visibly changes across the sampled frames. Frame 16 returns to the same authored endpoint as frame 0, consistent with the 0.8 s loop. This validates the local temporary GeckoLib animation and current exported GeoModel only; it does not validate Icy original animation retargeting, the production add-on renderer, or mounted clearance during the continuous sequence.",
+  "consecutive_frame_changed_pixel_percent_model_crop": [
+    59.454,
+    59.311,
+    47.683,
+    30.182,
+    18.831,
+    10.512,
+    7.735,
+    5.024,
+    4.0,
+    3.01,
+    3.236,
+    3.389,
+    3.788,
+    4.347,
+    4.171,
+    5.132
+  ],
+  "contact_sheet": "renders/contact_sheets/20_native_geckolib_flap_sequence.png",
+  "captures": [
+    {
+      "frame": 0,
+      "time_ms": 0,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_00_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 386687,
+      "sha256": "3b009699d7ff202330ac1f885c4602e1880a790a7710f28741c16b8d55f4b9c8"
+    },
+    {
+      "frame": 1,
+      "time_ms": 50,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_01_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 392106,
+      "sha256": "d02fb3f49778459f0f3ab0986ae113f00eca9cf63ebff9cfec1a62f582d8cb6d"
+    },
+    {
+      "frame": 2,
+      "time_ms": 100,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_02_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 395673,
+      "sha256": "01293821ee6fc0b8792d3df2c623fe871614d8dba472c83dc5bb1c7cef4aac65"
+    },
+    {
+      "frame": 3,
+      "time_ms": 150,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_03_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 394776,
+      "sha256": "d002de90a94c6aa2891ba83f50e6f428a7df508bd2c33cb6ad51f131d2c72ff6"
+    },
+    {
+      "frame": 4,
+      "time_ms": 200,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_04_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 394703,
+      "sha256": "9ca83c6d6457c2c6094439df471dfdc86a6485be5c04ccda5f610c9ded74379c"
+    },
+    {
+      "frame": 5,
+      "time_ms": 250,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_05_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 394827,
+      "sha256": "a9d49a3f5397b06ebd403dc83bfdd413265bc9e7eb36bab9fccda91867fd3db6"
+    },
+    {
+      "frame": 6,
+      "time_ms": 300,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_06_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 392433,
+      "sha256": "6c81480397911c977a6453046f7755beb7e8ee5fdaf212ac4d05d1bdf51b28ca"
+    },
+    {
+      "frame": 7,
+      "time_ms": 350,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_07_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 387677,
+      "sha256": "88cf37d1c2c6eddcfbd64de9215a19cbb96213d9affd4da049fed19495fe9611"
+    },
+    {
+      "frame": 8,
+      "time_ms": 400,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_08_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 386193,
+      "sha256": "c1981b15f58d31f1912754f725b561d5c657a9779a35a4f895fbcd19755303f5"
+    },
+    {
+      "frame": 9,
+      "time_ms": 450,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_09_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 386517,
+      "sha256": "6a4a96b8bc25249e7a07e7fef84fc3cdeeac2e9d12801346dad8399ac20ed1fa"
+    },
+    {
+      "frame": 10,
+      "time_ms": 500,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_10_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 388993,
+      "sha256": "3988d6cf0b66bfbb547b36b45c49fb83f75598a7def837e2744c4d8836665c34"
+    },
+    {
+      "frame": 11,
+      "time_ms": 550,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_11_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 385700,
+      "sha256": "a7d78d95f205ea6daf9852faea801f9e2962c7e7d928f88d7f95ba1ec0df8cb7"
+    },
+    {
+      "frame": 12,
+      "time_ms": 600,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_12_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 387076,
+      "sha256": "eeb3954c718894295230092cc1215efd348276dbe6d376160e1cdfa9eeb7d60e"
+    },
+    {
+      "frame": 13,
+      "time_ms": 650,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_13_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 388574,
+      "sha256": "95ed3d8f66673b9bf7515bd754f1a37315365b4111f1898e34f2da21d16a9829"
+    },
+    {
+      "frame": 14,
+      "time_ms": 700,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_14_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 391784,
+      "sha256": "00b023b539d19b0ffd910a89f3366e0e8d42831b160f37a452a5d41bc50778b9"
+    },
+    {
+      "frame": 15,
+      "time_ms": 750,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_15_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 395557,
+      "sha256": "0d8bdec853dd321603293fea1c2cda9e48c866873765c98132b888c22b5aba67"
+    },
+    {
+      "frame": 16,
+      "time_ms": 800,
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_NATIVE_16_v24.png",
+      "resolution_px": "1100x720",
+      "bytes": 394822,
+      "sha256": "6c09776d35c51571745cf7487a147c05f8fe2166db4baa5f5c6938f021bef81a"
+    }
+  ],
+  "geometry_provenance": {
+    "status": "HISTORICAL_CAPTURE_NOT_ACTIVE_GEOMETRY",
+    "captured_geometry_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+    "active_geometry_sha256": "8ba1251a541ed75a51a6f7e300d9b5a11725dd35ab94a972b3ff390343f253ef",
+    "matches_active": false,
+    "note": "The 17-frame native GeckoLib capture remains valid for its captured hash. The 4.5-unit inner-feather geometry is byte-different, so this record does not prove native animation on the active model."
+  },
+  "active_geometry_follow_up_build": {
+    "status": "CAPTURED_CURRENT_GEOMETRY",
+    "gradle": "8.8",
+    "task": "build",
+    "jar": "local_development/forge_harness/build/libs/mythic-equines-visual-harness-0.1.0-local.jar",
+    "jar_sha256": "b8cfbab15498bafc4fbb63e552fedefab4faebc68e2139e7983d75e9f077f4be",
+    "active_geometry_sha256": "8ba1251a541ed75a51a6f7e300d9b5a11725dd35ab94a972b3ff390343f253ef",
+    "jar_model_resources_match_active": {
+      "assets/mythicequineharness/geo/pegasus_white.geo.json": true,
+      "assets/mythicequineharness/geo/pegasus_black.geo.json": true
+    },
+    "note": "The harness now packages the active model for both Pegasus color variants. This build does not itself prove native animation or produce runtime screenshots.",
+    "capture_report": "reports/visual/NATIVE_GECKOLIB_ACTIVE_GEOMETRY_VALIDATION.json",
+    "captured_geometry_sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c",
+    "captured_frame_count": 17,
+    "contact_sheet": "renders/contact_sheets/26_native_geckolib_active_geometry_flap.png",
+    "runclient_exit_code": 0
+  }
+}

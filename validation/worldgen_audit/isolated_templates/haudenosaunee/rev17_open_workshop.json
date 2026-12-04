@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/rev17_open_workshop",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/rev17_open_workshop.nbt",
+  "sha256": "34bf616feb7b9ac3dd8e181af6ca69e9763cb3b5122a4ceecd304a7aba939ab4",
+  "culture": "haudenosaunee",
+  "name": "rev17_open_workshop",
+  "origin": "hydrogen_rev17_active",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 13,
+  "height": 9,
+  "depth": 11,
+  "nonAirBlocks": 216,
+  "uniqueBlockTypes": 20,
+  "minNonAirY": 2,
+  "maxNonAirY": 7,
+  "topMaterials": "minecraft:packed_mud(50); tribesofmca:bark_roof(42); tribesofmca:bound_wooden_beam(34); minecraft:coarse_dirt(26); tribesofmca:bark_roof_slope_45(14); tribesofmca:bark_roof_slope_22(14); tribesofmca:bark_roof_cap(7); minecraft:dirt_path(6)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 4,
+    "storage": 2,
+    "lighting": 2
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "HaudenosauneeSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/rev17_open_workshop",
+    "dimensions": [
+      13,
+      9,
+      11
+    ],
+    "nonAirCount": 216,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 7,
+    "componentCount": 3,
+    "lowHeadroomCells": 16,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "2 disconnected component(s): [{'size': 63, 'minY': 7, 'sample': [3, 7, 2], 'block': 'tribesofmca:bark_roof'}, {'size': 1, 'minY': 5, 'sample': [6, 5, 5], 'block': 'tribesofmca:hanging_maize'}]",
+        "count": 2
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[6, 5, 5, 'tribesofmca:hanging_maize']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_open_workshop_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

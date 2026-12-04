@@ -1,0 +1,15 @@
+allprojects {
+    afterEvaluate { p ->
+        p.sourceSets.create('worldgenAuditProbe') {
+            java.srcDir p.file('tools/worldgen_audit/probe/java')
+            resources.srcDir p.file('tools/worldgen_audit/probe/resources')
+            compileClasspath += p.sourceSets.main.compileClasspath + p.sourceSets.main.output
+        }
+        p.tasks.register('worldgenAuditProbeJar', Jar) {
+            from p.sourceSets.worldgenAuditProbe.output
+            archiveBaseName = 'worldgen-audit-probe'
+            archiveVersion = '1.0'
+        }
+        p.reobf { worldgenAuditProbeJar {} }
+    }
+}

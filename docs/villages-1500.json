@@ -1,0 +1,478 @@
+{
+  "templates": [
+    {
+      "id": "tribesofmca:modular/pirates/caribbean_house_small",
+      "size": [
+        27,
+        13,
+        31
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "fceb38fe51dd6f6f2c75602fdffceef2c7bd4d4ef0ef6e4a88ad7a685431dcc8"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/caribbean_house_medium",
+      "size": [
+        27,
+        14,
+        31
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            26,
+            3,
+            30
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/caribbean_corner_lot",
+          "final_state": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "64f4f7977543853fc60155b30be395db62c50aabf271c496611e0189ac2a0b5c"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/captains_residence",
+      "size": [
+        27,
+        23,
+        31
+      ],
+      "residents": 4,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            26,
+            3,
+            30
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/caribbean_corner_lot",
+          "final_state": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "599f71df2a3d79d4ec24aff3498e75698d1b275363b3d2ebff9c1b76c22b7beb"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/caribbean_tavern",
+      "size": [
+        27,
+        19,
+        31
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "0a3b4eaf4c3551f0196f9a55a71daf1cdf3173a2037d02def22c3ffb801695d7"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/crane_warehouse",
+      "size": [
+        27,
+        17,
+        31
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            26,
+            3,
+            30
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/caribbean_corner_lot",
+          "final_state": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "0cc2a90b5b9ddb5bf6146f82bc5efd6b8cf84d4c56b9da36103a3994e8f84b2a"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/covered_shipyard",
+      "size": [
+        27,
+        18,
+        31
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            26,
+            3,
+            30
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/caribbean_corner_lot",
+          "final_state": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "c16729892d105c6150d3327ba85cb79d5f1df4bb938a405b567fa57b23c9708e"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/coastal_fort",
+      "size": [
+        27,
+        16,
+        31
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "c987b356a5041ac5a1d9006702a2997894ebf30bc15c037a1c7e2c29acd29b0d"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/coastal_watchtower",
+      "size": [
+        27,
+        26,
+        31
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "ac54f3b4ad933986156202a947c7c1b0f39a3dd99cc29d0fd34d05baa5e76eb5"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/caribbean_quay_corner",
+      "size": [
+        31,
+        6,
+        31
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            0,
+            3,
+            30
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "fc612661f149d8c64658b299e32f3d66f331ec07d3732026c262b8bb16bb368c"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/caribbean_square",
+      "size": [
+        54,
+        13,
+        54
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            13,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/captains_residence_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            40,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/caribbean_tavern_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            53,
+            3,
+            13
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/covered_shipyard_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            53,
+            3,
+            40
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/coastal_watchtower_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            40,
+            3,
+            53
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/caribbean_house_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            13,
+            3,
+            53
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/coastal_fort_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            40
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/crane_warehouse_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            13
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/caribbean_house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            27,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "9d38aba02bdbd0331b027ae1a70ef012ab8c204394d46e451dcc51035b18e711"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/ocean_sloop",
+      "size": [
+        11,
+        23,
+        25
+      ],
+      "residents": 3,
+      "connectors": [],
+      "sha256": "3077949dc3c6b3ca4c50f6215e951244eda30cc4d3afb9ca600fcd55b1552ddb"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/ocean_brigantine",
+      "size": [
+        15,
+        31,
+        39
+      ],
+      "residents": 5,
+      "connectors": [],
+      "sha256": "fd7a331c74a54536aed51dd0da261c85beaaf794a1789733dd39de6a82820547"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/ocean_galleon",
+      "size": [
+        19,
+        39,
+        51
+      ],
+      "residents": 7,
+      "connectors": [],
+      "sha256": "98f1c4edd27e116eb51101696b51eebd7608265ce3b07aba277113a9d5d92524"
+    }
+  ],
+  "roles": {
+    "caribbean_house_small": [
+      "fisherman"
+    ],
+    "caribbean_house_medium": [
+      "shepherd",
+      "shepherd"
+    ],
+    "captains_residence": [
+      "butcher",
+      "butcher",
+      "fisherman",
+      "fisherman"
+    ]
+  },
+  "ships": {
+    "sloop": [
+      11,
+      25,
+      3,
+      20
+    ],
+    "brigantine": [
+      15,
+      39,
+      5,
+      28
+    ],
+    "galleon": [
+      19,
+      51,
+      7,
+      36
+    ]
+  }
+}

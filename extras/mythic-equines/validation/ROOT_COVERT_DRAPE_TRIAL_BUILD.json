@@ -1,0 +1,38 @@
+{
+  "production_geo_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+  "source_java_sha256": "d3c02690e6bd3497a1457cf4a2281b02f243aa80876348c1512e9a565906d304",
+  "production_geometry_modified": false,
+  "poses": [
+    "fully_open",
+    "half_open",
+    "downstroke"
+  ],
+  "views": [
+    "front",
+    "left",
+    "top",
+    "isometric_front_left"
+  ],
+  "render_count": 36,
+  "render_spec": "validation/root_covert_drape_trial_render_spec.json",
+  "variants": [
+    {
+      "name": "current",
+      "covert_bone_x_rotation_degrees": 8,
+      "candidate_geo": null,
+      "candidate_geo_sha256": null
+    },
+    {
+      "name": "drape_x32",
+      "covert_bone_x_rotation_degrees": 32.0,
+      "candidate_geo": "validation/pegasus_root_covert_drape_x32.geo.json",
+      "candidate_geo_sha256": "062b06b5e785b6c194d6c0411783706a0a20493a6e118a5678ac47e29f6cf45a"
+    },
+    {
+      "name": "drape_x40",
+      "covert_bone_x_rotation_degrees": 40.0,
+      "candidate_geo": "validation/pegasus_root_covert_drape_x40.geo.json",
+      "candidate_geo_sha256": "93bc5aa85dff926db9beb841cbf791f44e9cff8d5e383733c1add90d5f27cfee"
+    }
+  ]
+}

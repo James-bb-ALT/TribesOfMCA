@@ -1,0 +1,14 @@
+# WORLDGEN_REWORK_PLAN
+
+Plano de execução sistêmica do rework do TribesOfMCA (`16.0.8`, Forge 1.20.1) preservando integralmente `validation/worldgen_audit/` e os relatórios `WORLDGEN_AUDIT_*` como baseline histórica.
+
+- [x] **Baseline & Controle** — Verificação de `build/libs/TribesOfMCA-Forge-1.20.1-16.0.8.jar` baseline (`SHA-256: C5F061417FADA1F8FB8059854089DD5ECE40E58D9C1DD748C0F891807C3FE897`) e preservação integral da auditoria original.
+- [x] **Fase A — Busca Worldgen & Travamentos Hauçá (`DEF-001`, `CORR-01`)** — Tags de bioma específicas por cultura, `RegionalCultures` pré-superfície em `CulturalVillageStructure`, cache de altura/umidade e envelope ajustado em `HausaSettlement`.
+- [x] **Fase B — Seleção Regional 3x3 em Superfície (`DEF-004`, `CORR-03`)** — Amostragem 3x3 centrada na superfície evitando biomas subterrâneos (`0` cave biomes nos 7 probes).
+- [x] **Fase C — Posicionamento Territorial Unificado, Fundações, Compat & Rotação (`DEF-007`, `DEF-010`, `DEF-014`, `CORR-05`, `CORR-08`)** — Teto apertado de pedestal (`deltaY <= 2`), saias de contenção naturais, deduplicação real e rotação voltada à via.
+- [x] **Fase D — Entradas Explícitas, Caminhos 3D & Navegação (`DEF-002`, `DEF-003`, `CORR-02`)** — `floorYs` explícitos nos 5 `PathPiece`, escadarias cardeais na praça e vão livre de 4 blocos de altura nas vias (`39/55` rotas vivas; `14/14` controles pos., `7/7` controles neg.).
+- [x] **Fase E — Muralhas Dinâmicas & Continuidade Fluvial (`DEF-005`, `DEF-006`, `CORR-04`)** — `WalledVillageZone.expandEllipseAxes(...)`, portões nórdicos abertos, portões resilientes ao sul e rejeição de rios seccionando núcleos (`0/720` outliers/conflitos hídricos no Mass Sim).
+- [x] **Fase F — Remoção Integral de Árvores, Padding & Determinismo NS/EW (`DEF-013`, `DEF-015`, `CORR-07`)** — Resolvedor de árvores estritamente recortado ao `clip`, padding vegetal `-4 -> -6` em `PirateVegetationPiece`, `0` divergências arquitetônicas Tribes entre carregamentos NS vs EW em `446,400` coordenadas.
+- [x] **Fase G — Rework Arquitetônico dos 66 `catalog_*` & 337 Templates (`DEF-008`, `DEF-009`, `DEF-011`, `DEF-012`, `DEF-016`, `CORR-06`, `CORR-09`, `CORR-10`)** — Zero IDs não registrados (`wooden_bench` remapeado), zero portas bloqueadas, zero colmeias/lanternas flutuantes, zero vazios de telhado/terraço (`0` ativos em 337 templates).
+- [x] **Fase H — Living Settlements & Gates Permanentes de CI** — Task Gradle `worldgenIntegrityCheck` integrada ao `check`, `WorldgenReworkRegressionSuite`, `WorldgenMassSimAudit` e `run_rework_regressions.py` (`16/16` checks).
+- [x] **Fase I — Build Forge 1.20.1, Validação Híbrida Real (Sem Shaders) & Relatórios Finais** — Build final SHA-256 `6e5c2e25d88101b4d678a3bb1e593d3f15a04fe55abfc77868b0f4900a288336`, 7 execuções ao vivo nos 6 perfis de worldgen, 8 capturas flat-world, 6 pranchas comparativas antes/depois, `dashboard.html` e relatórios finais.

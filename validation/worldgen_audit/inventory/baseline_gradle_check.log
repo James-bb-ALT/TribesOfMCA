@@ -1,0 +1,372 @@
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "Windows_NT" == "Windows_NT" setlocal
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DIRNAME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\" == "" set DIRNAME=. 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_BASE_NAME=gradlew 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>for %i in ("C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\") do set APP_HOME=%~fi 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_HOME=C:\Users\victo\.jdks\temurin-17 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_EXE=C:\Users\victo\.jdks\temurin-17/bin/java.exe 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if exist "C:\Users\victo\.jdks\temurin-17/bin/java.exe" goto execute 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set CLASSPATH=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>"C:\Users\victo\.jdks\temurin-17/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain check --no-daemon 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava UP-TO-DATE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+
+> Task :regressionAmbientationDiversityTest
+AmbientationDiversityTest: 120 settlements (20x6 cultures), determinism, archetypes, capacity and zones OK
+
+> Task :regressionAuditCorrectionsTest
+AuditCorrectionsTest: 83 checks passed
+
+> Task :regressionAutonomousWorldTest
+AutonomousWorldTest: 157 checks OK; all 6 cultures, bilateral opt-in, NPC consent, persistent crash markers, 18 approved sites, legacy save and fail-closed corruption
+
+> Task :regressionBranchedIntegrationTest
+2026-12-01 15:07:08,135 main WARN Advanced terminal features are not available in this environment
+BranchedIntegrationTest: optional Branched adapter and species mapping OK
+
+> Task :regressionCapitalJurisdictionReaderTest
+CapitalJurisdictionReaderTest: 19 checks OK; MCA Capitals public read-only contract
+
+> Task :regressionCatalogArchitectureTest
+PASS CatalogArchitectureTest: 66/66 cultural catalog structures verified (dimensions, functional coords, zero floating lanterns)
+
+> Task :regressionChronicleRegressionTest
+2026-12-01 15:07:10,318 main WARN Advanced terminal features are not available in this environment
+PASS ChronicleRegressionTest (confirmed-only/diegetic/books/compaction/NBT)
+
+> Task :regressionCivicDevelopmentTest
+CivicDevelopmentTest: 192 assertions OK; 6 cultures, 18 projects, load/reload, corruption checks
+
+> Task :regressionCivicProfessionAlignmentTest
+CivicProfessionAlignmentTest: 95 assertions OK; 6 cultures, native jobs, rest/needs gate, non-destructive fallback
+
+> Task :regressionCivicSmallSettlementsTest
+CivicSmallSettlementsTest: 38 checks, all six cultures
+
+> Task :regressionClaimRumorsTest
+PASS: 19 claim/rumor checks
+
+> Task :regressionCommunityLedgerTest
+PASS: 29 assertions on membership, mutiny, events, succession, data durability, rejection
+
+> Task :regressionCompatIntegrationMatrixTest
+2026-12-01 15:07:13,942 main WARN Advanced terminal features are not available in this environment
+PASS CompatIntegrationMatrixTest: 9 mod configs x 6 cultures x seeds 713/2024 (108 runs), Inspector, Vampirism separation, NBT roundtrip & Living Settlements OK
+
+> Task :regressionConstructionProtectionPolicyTest
+ConstructionProtectionPolicyTest: 99 assertions OK, six cultures and claims/terrain gates
+
+> Task :regressionCulturalDialogueCatalogTest
+CulturalDialogueCatalogTest: 179 checks OK; 54 topics / 6 cultures
+
+> Task :regressionCulturalHeadgearCatalogTest
+CulturalHeadgearCatalogTest: 44 checks OK
+
+> Task :regressionCulturalParityTest
+PASS: 163 cultural parity checks across all six cultures
+
+> Task :regressionCulturalPropCatalogTest
+CulturalPropCatalogTest: 26 checks OK; six unambiguous cosmetic items
+
+> Task :regressionCultureIdentityPolicyTest
+CultureIdentityPolicyTest: 33 checks passed
+
+> Task :regressionCultureSecurityTest
+PASS: 9 cultural isolation and security checks
+
+> Task :regressionCutFillOptimizerTest
+CutFillOptimizerTest: 6 checks passed
+
+> Task :regressionDiplomacyChronicleTest
+DiplomacyChronicleTest: emissary gifts, bilateral cap, chronicle summary and lang keys OK
+
+> Task :regressionDwarfDiplomacyTest
+DwarfDiplomacyTest PASS
+
+> Task :regressionDwarfRelationsStoreTest
+DwarfRelationsStoreTest PASS: restart, PENDING, receipt, corruption and NPC whitelist
+
+> Task :regressionEventBusRegressionTest
+PASS EventBusRegressionTest (6 scenarios)
+
+> Task :regressionFestivalAttendanceTest
+FestivalAttendanceTest: 504 checks OK; 6 cultures, 24-person cap, OP kill switch, save/reload, legacy migration, AI coexistence
+
+> Task :regressionGuaraniCompositionTest
+GuaraniCompositionTest: deterministic counts, required housing and optional kitchens OK
+
+> Task :regressionGuardDefenseTest
+PASS: 32 guard defense assertions
+
+> Task :regressionInspectorRegressionTest
+2026-12-01 15:07:24,156 main WARN Advanced terminal features are not available in this environment
+PASS InspectorRegressionTest (overview/economy/events/perf/overlay)
+
+> Task :regressionInterculturalEncounterTest
+InterculturalEncounterTest: 30 ordered pairs, 3 stances, and 108 localized dialogue keys OK
+
+> Task :regressionInterculturalGovernanceTest
+PASS: 26 intercultural governance checks
+
+> Task :regressionInteriorAccessibilityTest
+InteriorAccessibilityTest: 6 checks passed
+
+> Task :regressionJurisdictionPolicyTest
+JurisdictionPolicyTest: 11 checks OK, external authority classification
+
+> Task :regressionKingdomsCivicActionBridgeTest
+KingdomsCivicActionBridgeTest: 14 checks OK; native civic actions, native permissions, no foreign governance writes
+
+> Task :regressionKingdomsCivicReaderTest
+KingdomsCivicReaderTest: 14 checks OK
+
+> Task :regressionKingdomsPoliticalOperationsTest
+KingdomsPoliticalOperationsTest: 15 checks OK; native revision and permission semantics
+
+> Task :regressionLandscapeSamplerTest
+LandscapeSamplerTest: deterministic seed, volume clearance, spacing and bounded attempts OK
+
+> Task :regressionLandscapeVolumeTest
+LandscapeVolumeTest: roof, headroom and empty tree checks OK
+
+> Task :regressionLeaderOutfitPolicyTest
+LeaderOutfitPolicyTest: ownership and opt-out checks passed
+
+> Task :regressionLivingSettlementsRegressionTest
+2026-12-01 15:07:28,159 main WARN Advanced terminal features are not available in this environment
+BENCH settlements=1 avg_ms=0.234 p95_ms=0.468 active_orders=4
+BENCH settlements=5 avg_ms=0.916 p95_ms=2.114 active_orders=22
+BENCH settlements=10 avg_ms=0.970 p95_ms=2.533 active_orders=44
+BENCH settlements=25 avg_ms=1.691 p95_ms=3.114 active_orders=108
+BENCH settlements=50 avg_ms=3.105 p95_ms=6.559 active_orders=218
+PASS LivingSettlementsRegressionTest: Growth, Logistics, Repair, Perimeters, Defense A-M, Persistence, LOD2 & 1-50 Benchmarks verified.
+
+> Task :regressionLivingShipsScenariosTest
+2026-12-01 15:07:29,684 main WARN Advanced terminal features are not available in this environment
+PASS LivingShipsScenariosTest: Scenarios A-P, Optional SmallShips SPI, Modules, Artillery & Persistence verified.
+
+> Task :regressionLivingWorldIntegrationRegressionTest
+2026-12-01 15:07:31,001 main WARN Advanced terminal features are not available in this environment
+PASS LivingWorldIntegrationRegressionTest (bridges=3, caravans=15, migrations=6, chronicle=320)
+
+> Task :regressionMcaCrimeBridgeTest
+McaCrimeBridgeTest PASS: absent, free, detained, refused, allowed and incompatible API
+
+> Task :regressionMcaPersonalityReaderTest
+McaPersonalityReaderTest: 18 assertions OK
+
+> Task :regressionMcaRelationshipReaderTest
+PASS: 12 MCA reflection contract assertions
+
+> Task :regressionMcaStandardFunctionsTest
+PASS McaStandardFunctionsTest (total-order comparator + multi-seed TimSort over all outfits)
+
+> Task :regressionMigrationAndRuinsRegressionTest
+2026-12-01 15:07:34,455 main WARN Advanced terminal features are not available in this environment
+PASS MigrationAndRuinsRegressionTest (exodus/conservation/multicultural/ruins/reoccupation)
+
+> Task :regressionMutinyRebellionTest
+PASS: 29 mutiny/rebellion tests
+
+> Task :regressionNativeConversationsIntegrationTest
+NativeConversationsIntegrationTest: 134 assertions OK
+
+> Task :regressionNativeDialogueResourceProbeTest
+NativeDialogueResourceProbeTest: 13 checks OK; 6 native questions, 18 answer keys, negative cases
+
+> Task :regressionNaturalTreeSnapshotTest
+NaturalTreeSnapshotTest: branching logs, crown, persistent leaves, neighbors and bounds OK
+
+> Task :regressionNaturalTreeTransactionTest
+NaturalTreeTransactionTest: complete, stale, rejected and incomplete cases OK
+
+> Task :regressionNewVillagerCulturePolicyTest
+NewVillagerCulturePolicyTest PASS
+
+> Task :regressionOptionalConversationGuardTest
+OptionalConversationGuardTest: 18 checks passed
+
+> Task :regressionOutfitOwnershipPolicyTest
+OutfitOwnershipPolicyTest: 155 checks passed
+
+> Task :regressionPersistenceDuplicateTest
+PersistenceDuplicateTest: 13 checks passed
+
+> Task :regressionPersistenceIntegrityTest
+PersistenceIntegrityTest: 13 checks passed
+
+> Task :regressionPersistenceStressTest
+PersistenceStressTest: 251 checks passed; 2208442 bytes / 120 villages / 1200 NPCs / 1100 bonds / 220 relations
+
+> Task :regressionPhysicalBarterTest
+PhysicalBarterTest: 43 checks OK; six cultures, real-item quote, warehouses, pending crash marker, consent, legacy migration, corrupted save
+
+> Task :regressionPhysicalProductionTest
+PhysicalProductionTest: 127 checks OK; 6 cultures, recipes, opt-in, PENDING, reload, corruption, legacy saves
+
+> Task :regressionRegionalCulturePolicyTest
+RegionalCulturePolicyTest PASS: 2400 regions, six cultures, negative coordinates and stable interiors
+
+> Task :regressionReleaseDoctorTest
+ReleaseDoctorTest: 16 checks passed
+
+> Task :regressionSeapostIntegrationTest
+SeapostIntegrationTest: 58 assertions OK
+
+> Task :regressionSeapostKeyBoundsTest
+SeapostKeyBoundsTest: 33 checks passed
+
+> Task :regressionSettlementCompositionPlannerTest
+SettlementCompositionPlannerTest: deterministic, bounded capacity, budget, dependencies and diversity OK
+
+> Task :regressionShipCrewsTest
+PASS: 53 tagged ship crew assertions
+
+> Task :regressionSimulationLabRegressionTest
+2026-12-01 15:07:44,511 main WARN Advanced terminal features are not available in this environment
+PASS SimulationLabRegressionTest (2 suites)
+
+> Task :regressionSocialConversationTest
+SocialConversationTest: 87 assertions OK
+
+> Task :regressionSocialDiplomacyTest
+PASS: 52 social/diplomacy regression assertions
+
+> Task :regressionSocialTargetPolicyTest
+SocialTargetPolicyTest: 13 checks passed
+
+> Task :regressionTerrainBiomeCompatTest
+TerrainBiomeCompatTest: biome tags and optional compat for BOP/BYG/BWG/RU/Terralith/Tectonic/Continents OK
+
+> Task :regressionTerritorialReworkTest
+PASS TerritorialReworkTest: slope optimization, foundation cap<=3, hydrology BFS, port validation, shared and coastal terraces, seeds 713/2024 verified
+
+> Task :regressionTownsteadWorkerBridgeTest
+TownsteadWorkerBridgeTest: 18 checks OK
+
+> Task :regressionTradeCorridorTest
+TradeCorridorTest: 55 checks OK; true physical checkpoints, NPC identity, six-community compatibility, reload and anti-duplication
+
+> Task :regressionTransportRegressionTest
+2026-12-01 15:07:49,736 main WARN Advanced terminal features are not available in this environment
+PASS TransportRegressionTest (profiles/mutex/animal-care)
+
+> Task :regressionTravelAndInfrastructureRegressionTest
+2026-12-01 15:07:50,876 main WARN Advanced terminal features are not available in this environment
+PASS TravelAndInfrastructureRegressionTest (Sec 106 full river-bridge-forestry-caravan pipeline)
+
+> Task :regressionVillageAlertPolicyTest
+VillageAlertPolicyTest: curfew, breach alerts, defense credit, gate watch and lang keys OK
+
+> Task :regressionVillageCrewsTest
+PASS: 26 village & officer checks
+
+> Task :regressionVillageSecurityScalingTest
+2026-12-01 15:07:52,909 main WARN Advanced terminal features are not available in this environment
+PASS VillageSecurityScalingTest: 8 beds -> 2 guards -> 3 on death -> NBT roundtrip -> 2 on peace
+
+> Task :regressionVisitPolicyTest
+VisitPolicyTest PASS: locality, cooldown boundary, inactivity, unknown cultures and four reactions
+
+> Task :regressionWalledVillageProtectionSurfaceTest
+WalledVillageProtectionSurfaceTest: surface threshold OK
+
+> Task :regressionWalledVillageZoneTest
+WalledVillageZoneTest: 13 checks passed
+
+> Task :regressionWardrobe400Test
+Wardrobe400Test: genders, six cultures, 70 civilian choices, three leaders and 21 native professions passed
+
+> Task :regressionWardrobeRegressionTest
+WardrobeRegressionTest: 67 checks passed
+
+> Task :regressionWorksitePolicyTest
+WorksitePolicyTest: 72 checks OK; 6 cultures, NPC AI coexistence and bounded worksite targeting
+
+> Task :regressionWorldDynamicsTest
+WorldDynamicsTest: 90 checks OK; 6 cultures, trade conservation, NPC contact, event scheduling, build reservation/reload, malformed save
+
+> Task :regressionWorldEventVarietyTest
+WorldEventVarietyTest: 117 checks OK; 18 outcomes, six cultures, reload, corruption and offline caps
+
+> Task :test UP-TO-DATE
+> Task :check
+> Task :culturalships:prepareCompileShim
+> Task :culturalships:compileJava UP-TO-DATE
+> Task :culturalships:processResources UP-TO-DATE
+> Task :culturalships:classes UP-TO-DATE
+> Task :culturalships:compileTestJava UP-TO-DATE
+> Task :culturalships:processTestResources NO-SOURCE
+> Task :culturalships:testClasses UP-TO-DATE
+
+> Task :culturalships:regressionCulturalShipsCatalogTest
+PASS CulturalShipsCatalogTest: 26 vessels, 23 custom entity classes, strict proportions & propulsion verified.
+
+> Task :culturalships:regressionLivingShipsSpiBridgeTest
+2026-12-01 15:07:58,232 main WARN Advanced terminal features are not available in this environment
+PASS LivingShipsSpiBridgeTest: Delegated AI and discovery metadata roundtrip clean.
+
+> Task :culturalships:regressionNavalNavigationTest
+2026-12-01 15:07:59,618 main WARN Advanced terminal features are not available in this environment
+PASS NavalNavigationTest: Scenarios H (narrow stream), I (low bridge), J (berth mutex), HPA* island detour & RVO verified.
+
+> Task :culturalships:regressionNavalProfessionsScenarioTest
+2026-12-01 15:08:00,769 main WARN Advanced terminal features are not available in this environment
+PASS NavalProfessionsScenarioTest: All 10 career scenarios, datapacks, age guards & scale benchmarks verified.
+
+> Task :culturalships:regressionNavalScenariosAndBenchmarkTest
+2026-12-01 15:08:02,299 main WARN Advanced terminal features are not available in this environment
+BENCH active_rvo=10 ms_per_tick=0.040
+BENCH active_rvo=25 ms_per_tick=0.021
+BENCH active_rvo=50 ms_per_tick=0.079
+BENCH active_rvo=100 ms_per_tick=0.285
+BENCH level2_abstract_500 ms_per_tick=0.0035
+BENCH hpa_star_avg_ms=1.305 avg_expanded_nodes=63
+PASS NavalScenariosAndBenchmarkTest: Scenarios domain invariants & 10/25/50/100/500 benchmarks passed.
+
+> Task :culturalships:regressionNavalSteeringControllerTest
+PASS NavalSteeringControllerTest: heading/PD/reef/braking + 26 vessel profiles verified.
+
+> Task :culturalships:regressionNavalStrategyAndProfileTest
+2026-12-01 15:08:04,405 main WARN Advanced terminal features are not available in this environment
+PASS NavalStrategyAndProfileTest: 6 datapack profiles, hard gatekeeping, personality, idempotent manifest & fishing pool verified.
+
+> Task :culturalships:test UP-TO-DATE
+> Task :culturalships:check
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 15s
+103 actionable tasks: 95 executed, 8 up-to-date
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if 0 EQU 0 goto mainEnd 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "Windows_NT" == "Windows_NT" endlocal

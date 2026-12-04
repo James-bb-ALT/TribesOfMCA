@@ -1,0 +1,72 @@
+{
+  "templateId": "tribesofmca:modular/maya/stone_yard",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/stone_yard.nbt",
+  "sha256": "81bc1177cab6647119ce1fb6b5188b6202110af5c2ad327799a953eaf1c11d20",
+  "culture": "maya",
+  "name": "stone_yard",
+  "origin": "base_or_legacy_modular",
+  "category": "OTHER",
+  "width": 13,
+  "height": 9,
+  "depth": 16,
+  "nonAirBlocks": 773,
+  "uniqueBlockTypes": 12,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:smooth_sandstone(689); minecraft:cut_sandstone(40); minecraft:chiseled_sandstone(26); minecraft:stone_bricks(5); minecraft:jungle_planks(3); minecraft:andesite(3); minecraft:glass_pane(2); minecraft:stonecutter(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 2,
+    "lighting": 1,
+    "storage": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/maya/stone_yard_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/stone_yard",
+    "dimensions": [
+      13,
+      9,
+      16
+    ],
+    "nonAirCount": 773,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 2,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/stone_yard_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

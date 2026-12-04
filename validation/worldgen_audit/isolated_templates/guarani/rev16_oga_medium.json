@@ -1,0 +1,88 @@
+{
+  "templateId": "tribesofmca:modular/guarani/rev16_oga_medium",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/rev16_oga_medium.nbt",
+  "sha256": "3a5be7ae22a4e3edb4209287e084d461c643426dc72c96adcc37d1ea7398758a",
+  "culture": "guarani",
+  "name": "rev16_oga_medium",
+  "origin": "hydrogen_rev16_active",
+  "category": "RESIDENTIAL",
+  "width": 11,
+  "height": 14,
+  "depth": 16,
+  "nonAirBlocks": 493,
+  "uniqueBlockTypes": 23,
+  "minNonAirY": 2,
+  "maxNonAirY": 13,
+  "topMaterials": "tribesofmca:thatch_stairs(108); minecraft:jungle_planks(100); minecraft:bamboo_planks(56); minecraft:red_terracotta(48); tribesofmca:thatch_eave(38); tribesofmca:round_log(36); tribesofmca:bound_log(27); tribesofmca:woven_panel(25)",
+  "doorCount": 2,
+  "inferredEntranceSide": "WEST(x=0)",
+  "doorCoords": [
+    {
+      "x": 3,
+      "y": 3,
+      "z": 6,
+      "block": "minecraft:bamboo_door"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 6,
+      "block": "minecraft:bamboo_door"
+    }
+  ],
+  "poiCounts": {
+    "workstations_or_markers": 1,
+    "storage": 2,
+    "doors_gates": 1,
+    "beds_or_platforms": 1,
+    "lighting": 2,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "GuaraniSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/rev16_oga_medium",
+    "dimensions": [
+      11,
+      14,
+      16
+    ],
+    "nonAirCount": 493,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 7,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_oga_medium_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

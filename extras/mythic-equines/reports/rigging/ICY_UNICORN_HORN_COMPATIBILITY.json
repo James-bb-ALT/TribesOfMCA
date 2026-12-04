@@ -1,0 +1,212 @@
+{
+  "status": "PARTIAL_GEOMETRY_AND_RUNTIME_SELECTION_VALIDATED",
+  "custom_horn_geometry": {
+    "report": "reports/rigging/SMALL_UNICORN_HORN_GEAR_CLEARANCE.json",
+    "geometry_sha256": "3518d64c7b79e9d3e8a281434961d776555d21e7253e7b124f18cfce187b98f9",
+    "current_geometry": true,
+    "equipment_results": {
+      "small_armor": {
+        "pair_frame_hits": 0,
+        "unique_pair_count": 0,
+        "pairs": [],
+        "first_contact": null
+      },
+      "small_saddle": {
+        "pair_frame_hits": 0,
+        "unique_pair_count": 0,
+        "pairs": [],
+        "first_contact": null
+      },
+      "small_saddle_with_copper_plates": {
+        "pair_frame_hits": 0,
+        "unique_pair_count": 0,
+        "pairs": [],
+        "first_contact": null
+      },
+      "small_copper_armor_rod": {
+        "pair_frame_hits": 0,
+        "unique_pair_count": 0,
+        "pairs": [],
+        "first_contact": null
+      }
+    },
+    "visual_surface_clearance_through_full_gait": "NOT_VALIDATED"
+  },
+  "icy_native_horn": {
+    "mod_version": "Caverns & Chasms 2.1.3",
+    "item": "caverns_and_chasms:unicorn_horn",
+    "real_renderer_layer": "icy.betterhorses.net.client.render.BhUnicornHornLayer",
+    "custom_layer_suppressed_when_native_item_equipped": true,
+    "head_anchor_and_views_verified": true,
+    "capture_views": [
+      {
+        "condition": "custom_horn_only",
+        "view": "positive_x",
+        "minecraft_tick": 174,
+        "camera_offset_from_horse_blocks": [
+          4.2,
+          0.0,
+          0.0
+        ],
+        "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_ONLY_GEO_RENDERER_POSITIVE_X_TICK174.png",
+        "sha256": "4a77557c807074a9ebb8fda655829f770c6265b5891e321210672b10b5d1fe16",
+        "dimensions_px": [
+          1100,
+          720
+        ],
+        "detail_crop": {
+          "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_ONLY_GEO_RENDERER_POSITIVE_X_TICK174_DETAIL.png",
+          "sha256": "2dfba22c4116e330f2a4874abb571d6fa09919c05e3006904abea86bc1c7f46b",
+          "crop_box_px": [
+            390,
+            90,
+            750,
+            440
+          ]
+        },
+        "method": "Minecraft Screenshot.grab in isolated Forge runClient (custom_horn_only); logger callback confirms this view and tick."
+      },
+      {
+        "condition": "custom_horn_only",
+        "view": "positive_z",
+        "minecraft_tick": 177,
+        "camera_offset_from_horse_blocks": [
+          0.0,
+          0.0,
+          4.2
+        ],
+        "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_ONLY_GEO_RENDERER_POSITIVE_Z_TICK177.png",
+        "sha256": "17f84e2a7cf7edfc3a7cd20692423bb36b7f6bb85cafe9fb9c93458dc32fbb8f",
+        "dimensions_px": [
+          1100,
+          720
+        ],
+        "detail_crop": {
+          "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_ONLY_GEO_RENDERER_POSITIVE_Z_TICK177_DETAIL.png",
+          "sha256": "95d00a1cede55ab408a42003f308649f79938ebd6e87fbce873c686532322bbc",
+          "crop_box_px": [
+            350,
+            90,
+            750,
+            440
+          ]
+        },
+        "method": "Minecraft Screenshot.grab in isolated Forge runClient (custom_horn_only); logger callback confirms this view and tick."
+      },
+      {
+        "condition": "custom_horn_only",
+        "view": "negative_x",
+        "minecraft_tick": 180,
+        "camera_offset_from_horse_blocks": [
+          -4.2,
+          0.0,
+          0.0
+        ],
+        "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_ONLY_GEO_RENDERER_NEGATIVE_X_TICK180.png",
+        "sha256": "c51daa2c9d785f593446c97c025bfa6e6e1d5b4288ab149c706d4dec3ec81e5b",
+        "dimensions_px": [
+          1100,
+          720
+        ],
+        "detail_crop": {
+          "path": "renders/in_game/ICY_ARABIAN_CUSTOM_HORN_ONLY_GEO_RENDERER_NEGATIVE_X_TICK180_DETAIL.png",
+          "sha256": "8f0ba4e7ba0d56f2db003957810a1ea3963a03aa27b96201a211ff0f1694fd91",
+          "crop_box_px": [
+            390,
+            90,
+            750,
+            440
+          ]
+        },
+        "method": "Minecraft Screenshot.grab in isolated Forge runClient (custom_horn_only); logger callback confirms this view and tick."
+      },
+      {
+        "condition": "cc_item_preferred",
+        "view": "positive_x",
+        "minecraft_tick": 174,
+        "camera_offset_from_horse_blocks": [
+          4.2,
+          0.0,
+          0.0
+        ],
+        "path": "renders/in_game/ICY_ARABIAN_CC_ITEM_PREFERRED_GEO_RENDERER_POSITIVE_X_TICK174.png",
+        "sha256": "a7c2b301f4e0389417609abb639afca5fd0cc711b2afac52584201858b7d96b5",
+        "dimensions_px": [
+          1100,
+          720
+        ],
+        "detail_crop": {
+          "path": "renders/in_game/ICY_ARABIAN_CC_ITEM_PREFERRED_GEO_RENDERER_POSITIVE_X_TICK174_DETAIL.png",
+          "sha256": "bc5b726f0b50cb4fddf54f894c190ada6a2748c403ab4b715288b12d250062b8",
+          "crop_box_px": [
+            390,
+            90,
+            750,
+            440
+          ]
+        },
+        "method": "Minecraft Screenshot.grab in isolated Forge runClient (cc_item_preferred); logger callback confirms this view and tick."
+      },
+      {
+        "condition": "cc_item_preferred",
+        "view": "positive_z",
+        "minecraft_tick": 177,
+        "camera_offset_from_horse_blocks": [
+          0.0,
+          0.0,
+          4.2
+        ],
+        "path": "renders/in_game/ICY_ARABIAN_CC_ITEM_PREFERRED_GEO_RENDERER_POSITIVE_Z_TICK177.png",
+        "sha256": "9d344c8763ee76c5d7538da5cfd742a73710db4478f9a0694347e8d4cd08e300",
+        "dimensions_px": [
+          1100,
+          720
+        ],
+        "detail_crop": {
+          "path": "renders/in_game/ICY_ARABIAN_CC_ITEM_PREFERRED_GEO_RENDERER_POSITIVE_Z_TICK177_DETAIL.png",
+          "sha256": "a6411cfc3bc2c88ef97aab1ad8696ff6883ea370617988861e99131f4d8b8a1a",
+          "crop_box_px": [
+            350,
+            90,
+            750,
+            440
+          ]
+        },
+        "method": "Minecraft Screenshot.grab in isolated Forge runClient (cc_item_preferred); logger callback confirms this view and tick."
+      },
+      {
+        "condition": "cc_item_preferred",
+        "view": "negative_x",
+        "minecraft_tick": 180,
+        "camera_offset_from_horse_blocks": [
+          -4.2,
+          0.0,
+          0.0
+        ],
+        "path": "renders/in_game/ICY_ARABIAN_CC_ITEM_PREFERRED_GEO_RENDERER_NEGATIVE_X_TICK180.png",
+        "sha256": "3bad075c1ef45e06df62f5ed02b93d5efac0e7294d79976183724f80bc4cec13",
+        "dimensions_px": [
+          1100,
+          720
+        ],
+        "detail_crop": {
+          "path": "renders/in_game/ICY_ARABIAN_CC_ITEM_PREFERRED_GEO_RENDERER_NEGATIVE_X_TICK180_DETAIL.png",
+          "sha256": "949ebe9aeb80b906714ae0447cd1f5313a2c8248845d9556b2cbd929138cf2c2",
+          "crop_box_px": [
+            390,
+            90,
+            750,
+            440
+          ]
+        },
+        "method": "Minecraft Screenshot.grab in isolated Forge runClient (cc_item_preferred); logger callback confirms this view and tick."
+      }
+    ]
+  },
+  "runtime_harness": {
+    "jar_sha256": "782E2096928E43BD04F9B6E5E0602672F71A085D0E9BB57A1C4CCA103676612E",
+    "capture_hash_matches_jar": true,
+    "custom_geo_object_renderer_layer_is_diagnostic_only": true
+  },
+  "remaining": "Production add-on packaging, full head/gait visible-surface clearance for all tack configurations, and final Blockbench UI import remain unverified."
+}

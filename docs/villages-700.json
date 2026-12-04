@@ -1,0 +1,2760 @@
+{
+  "templates": [
+    {
+      "id": "tribesofmca:modular/nordic/house_small",
+      "size": [
+        9,
+        12,
+        12
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            4,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "8f928bcefe6ffe8bc4eea475d4d37349a8cf06befb34b57b0a0b6972d60a1bf5"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/house_medium",
+      "size": [
+        13,
+        15,
+        16
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "5e4a222af8e90db87d5be166dc1b115ec2be0bcc6ad29e92399a9b24c451b484"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/house_large",
+      "size": [
+        15,
+        16,
+        21
+      ],
+      "residents": 3,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "bba5ae58b8bef64bc79f5844867a468355eb99b15f53459e7041352c3c21ac45"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/forge",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "1cafd80a307e147d83ca9b9b0f129bb58e40014893d730c1bc578849c071ebe4"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/hunter_lodge",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "45e6edf43e49a0d267d86d4601d0c51b7d90856008933a98a2190b69cf4e33f1"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/winter_store",
+      "size": [
+        13,
+        8,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "a8bcb470a7ea8ef1673fc412a7aa81111d663f52cbf2f4c299ecb9936ae470ea"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/moot_hall",
+      "size": [
+        17,
+        17,
+        20
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            8,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "836a6297f96c3d39bf5d907850f545c974058fccff2de526e66eebb8b9e71520"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/street_1",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/house_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "cdd209498c8944e6affb6f9d4dcc5b2a2d51abd463c5fda6174bfe10f618a8f3"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/street_2",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/forge_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/hunter_lodge_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "1c113364c026180888a6c80dbd1f7125450f05148177e4403ed3819d6fc42114"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/street_3",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/house_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/winter_store_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "57480c0a1237bb06015951f1c0cc7a127465ba2205e862b9db95e112562c4daf"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/street_4",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/moot_hall_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "dd7ae70cab001de8806bf6cc9681929814857dbd004bd808c00edae94c5e66e3"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/plaza",
+      "size": [
+        23,
+        7,
+        23
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            11,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/street_1_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            22,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/street_2_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            22
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/street_3_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/street_4_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "690321cc536e2d6e0a912bcc9935c1232a6b032b8568a673709b7d3611b94f96"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/house_small",
+      "size": [
+        9,
+        12,
+        12
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            4,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "1911a8c68d16315fbcf90221083c5a044f88b2a83eb06bc4c409c9054f99fe3e"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/house_medium",
+      "size": [
+        13,
+        15,
+        16
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "667f22c43b8d851a534d405929bf2e0a29b6306237cfbd0fc6e0121b5efa9147"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/house_large",
+      "size": [
+        15,
+        16,
+        21
+      ],
+      "residents": 3,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "13d29af009ad6d8adc1fd26a4895581837ad81203dd494f27a75b88bfccfda63"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/weaving_shelter",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "62f6e3c6a0223e447a8ddcf0ec74add91e642b1276d4878334417240ffe4ee74"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/community_garden",
+      "size": [
+        13,
+        8,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "b554ee12645110cd203aca5a072b271b22163594a4b0fcfa5a1f56260fc145ae"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/woodcraft",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "b37a2dbb6f5e0388c7350c6ebdf0abe11a5163fe7582b0d1de7c6463ce7de4af"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/craft_courtyard",
+      "size": [
+        17,
+        15,
+        20
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            8,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "07c87bbd99f285205f3c5fcc625e510c903831401a43a435a3e4bb1aa41af0d1"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/street_1",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/house_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "37000143e2b746f622e1e08d6f179a8683b578ae79d5b385df236b957ec254de"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/street_2",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/weaving_shelter_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/community_garden_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "c5febcd67145c9e15b33fdcc9bbc92fcd5eccc2cdf3fc74b805b06279380a588"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/street_3",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/house_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/woodcraft_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "75b9d7fda28aeb5f9d87498ac7627eba46802a374a20fecdad78cd3daf20d61c"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/street_4",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/craft_courtyard_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "c786104ef5b892bb16d3c389f6ca31a053a45746b106b3a2e78764a19ce83317"
+    },
+    {
+      "id": "tribesofmca:modular/guarani/plaza",
+      "size": [
+        23,
+        7,
+        23
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            11,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/street_1_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            22,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/street_2_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            22
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/street_3_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/guarani/street_4_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "3ecedad1be2a43054eccd715b6a83ff3c845c40180d3ba58aaf7556cba192443"
+    },
+    {
+      "id": "tribesofmca:modular/maya/house_small",
+      "size": [
+        9,
+        9,
+        12
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            4,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "3d9593668521d3fde9227beb2a8b545e1da9a4e112f82692003bdf0d4ac38f9d"
+    },
+    {
+      "id": "tribesofmca:modular/maya/house_medium",
+      "size": [
+        13,
+        10,
+        16
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "75f8dcb278090534ad897b9477a9534bd99541c6a0b542bb404dc3f2dfb66ef1"
+    },
+    {
+      "id": "tribesofmca:modular/maya/house_large",
+      "size": [
+        15,
+        10,
+        21
+      ],
+      "residents": 3,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "83d98db4986b03ed7b80ea07b7d9ffd4c8d4b2c2681568aa05e67ce7907f4ccd"
+    },
+    {
+      "id": "tribesofmca:modular/maya/scribe_house",
+      "size": [
+        13,
+        9,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "146a566a588633c3842ab9e65ecb9829c144f11ad647ff60d4267edd41fe334b"
+    },
+    {
+      "id": "tribesofmca:modular/maya/terrace_farm",
+      "size": [
+        13,
+        8,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "d2f139e896adaa0d08da11daa4813632fc7e2a502dd26a6367d36e48028e6b35"
+    },
+    {
+      "id": "tribesofmca:modular/maya/stone_yard",
+      "size": [
+        13,
+        9,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "81bc1177cab6647119ce1fb6b5188b6202110af5c2ad327799a953eaf1c11d20"
+    },
+    {
+      "id": "tribesofmca:modular/maya/terraced_temple",
+      "size": [
+        17,
+        15,
+        20
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            8,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "1216bdbdf77a2bb2ad64fefa84db0fd7650c56cd9739bb3872848ce216e80b70"
+    },
+    {
+      "id": "tribesofmca:modular/maya/street_1",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/house_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "c4d2c2c23becec531bd38b96a7d18e4f65ed2854c251b4f964a1ee97db2b1872"
+    },
+    {
+      "id": "tribesofmca:modular/maya/street_2",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/scribe_house_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/terrace_farm_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "33063117ce3fce9e2814cbda31760358b7671e8b6dc500980f202ff60d3e5f82"
+    },
+    {
+      "id": "tribesofmca:modular/maya/street_3",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/house_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/stone_yard_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "200fbc7c46acd62dcb8999778fb3835bc01ca8f143e05dcb49d580d920b63325"
+    },
+    {
+      "id": "tribesofmca:modular/maya/street_4",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/terraced_temple_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "dee43c4d1ad7bd9d5760f0141d57527366142cfa73b3fdb42f181cf4d2cedb86"
+    },
+    {
+      "id": "tribesofmca:modular/maya/plaza",
+      "size": [
+        23,
+        7,
+        23
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            11,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/street_1_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            22,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/street_2_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            22
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/street_3_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/maya/street_4_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "3715084c4980b5b5ddaf803b81f2b076ec845a4dad3ec1fde34dcbf8a56e5bf6"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/house_small",
+      "size": [
+        9,
+        9,
+        12
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            4,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "666bfc0a81fd08c7db6afff73387768d409f9eff027dbea487041c15be550565"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/house_medium",
+      "size": [
+        13,
+        10,
+        16
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "77ebd5466b81fe2ea31f78e6a235c503c5f994971fff587b7035c48d7b3d781f"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/house_large",
+      "size": [
+        15,
+        10,
+        21
+      ],
+      "residents": 3,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "8209b54a47fa5be8af063c84a301c54717a7ccfd77416ec00ca43df98f1629cb"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/dyer_workshop",
+      "size": [
+        13,
+        9,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "20f8d7199143bda5e6fcc9d67caf242f3e6ef7865012dcbcf1b00a49510d09da"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/leather_court",
+      "size": [
+        13,
+        9,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "602eb6ab02d204bf946665ca403ad890f4cc1a58e0301a9870bedcae09f9693b"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/grain_store",
+      "size": [
+        13,
+        8,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "6fbd1335dbd9773744c34bb2892b0a9bfe6415b275b5aba1ac4fe93c3b9389ff"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/market_court",
+      "size": [
+        17,
+        8,
+        20
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            8,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "721d7128ddf1e292ac5db7967e1af62f56835ea736715169d5766a7d363ebdfe"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/street_1",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/house_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "7df959f6163b65c7f202acb1aa9484b7676285cbae35be79eb596eb964a2fe80"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/street_2",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/dyer_workshop_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/leather_court_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "2c802f9c222953928f3efaa6cab641b1e5d5a53fa2629a5620438f041cd55830"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/street_3",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/house_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/grain_store_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "b0c22a1128888738dd73ff9a82dc3b9544047ca044a88248ba3cdb0e724dc306"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/street_4",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/market_court_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "a76d3d4c9721be217243b5e5346ef4e40d9b0de3999c410e18db9510aeb3ba89"
+    },
+    {
+      "id": "tribesofmca:modular/hausa/plaza",
+      "size": [
+        23,
+        7,
+        23
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            11,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/street_1_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            22,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/street_2_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            22
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/street_3_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/hausa/street_4_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "4cafe6a354d6766503a1f41c3d5dd223c8a881458787146de177951cb4d27d7e"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/house_small",
+      "size": [
+        9,
+        12,
+        12
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            4,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "9ece990352651ccf4262aa158371a186d80a9ecfacb623e0aa6805268791dee3"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/house_medium",
+      "size": [
+        13,
+        15,
+        16
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "5f7bf4411b0e1f0d33ec24952a25f9df7c0cb8829b44b42b3590887a6a5f6eb1"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/house_large",
+      "size": [
+        15,
+        16,
+        21
+      ],
+      "residents": 3,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "25651804641dd519bfe41c990265d870650e9731b3eb40c614f80e05f36115fc"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/carver_shelter",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "188dc922c40fe81dbfdcecdc21d53508ef75a0167ed0e93894079e71b2406bf9"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/three_sisters_garden",
+      "size": [
+        13,
+        8,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "e6613b535c3f80b11d84770d5d145e08ef5d2ad9e9874848aea212c4eb283632"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/fiber_workshop",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "837e8c82fea17c71aeb1e54a9c4ce9f277738f524843e1f167e8e79cda03fe91"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/council_longhouse",
+      "size": [
+        17,
+        17,
+        20
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            8,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "eb0febc06510cf60d9cfc67170a5f53e5ddf31d2fd988bdfd44a6f1265597947"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/street_1",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/house_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "bcde9b52c495b74e8c59a8a46a38fac9c1546cc7e79e35524b13ab67299cefd1"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/street_2",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/carver_shelter_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/three_sisters_garden_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "f8ec7813f312846931d4729e5f1cd6c33eaff3e6b5899ebc30101659231a12d1"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/street_3",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/house_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/fiber_workshop_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "988dfe265d9b3a8f627e428e5d432c15f801b675ac60873a18bb3c93221d029c"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/street_4",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/council_longhouse_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "fea43c51d588c921c25e5582f2028b4eda8b89a9120a5947898531b5dbfa5873"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/plaza",
+      "size": [
+        23,
+        7,
+        23
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            11,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/street_1_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            22,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/street_2_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            22
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/street_3_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/street_4_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "009f8610b9c0e0cfe30ef3c142c14b01d24b68414946e60ec671515cef9de360"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/house_small",
+      "size": [
+        9,
+        12,
+        12
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            4,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "846a355d8d3b577b52d17e951f1af721bad865062e3f23bd7773eb5a61ce45aa"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/house_medium",
+      "size": [
+        13,
+        15,
+        16
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "5436a0446d729ab8b21a6e939d17763f3d0a33114444e0d41fbc3a655fed3954"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/house_large",
+      "size": [
+        15,
+        16,
+        21
+      ],
+      "residents": 3,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "19fa6923236496aaae3d929e5a66a58dc43ca844fc1e85e31290a71075724bf8"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/net_loft",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "0ba634e02e7aa8f24e296cbab05fc0918075f6f199b3922a528f705c65cc5e16"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/ropewalk",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "6cae1fab9f2319b58e8c2f72e03b50c32aa90219d18bedeff1ec493f21e99eea"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/supply_warehouse",
+      "size": [
+        13,
+        14,
+        16
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            6,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "df921335ad16d716eaff64462983c43e4f649715aa1ef99bf41a1d3b3e508b14"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/harbor_tavern",
+      "size": [
+        17,
+        21,
+        20
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            8,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "ff8de254f8fb01b28b87e769d385c8fbd0c1eedd25fc31ba9218a2e8f14a887b"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/street_1",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/house_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "14600911c93ae2d96936253e1531677c030146f51c5f6d71ed3ed30792b1c77a"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/street_2",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/net_loft_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/ropewalk_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "82e937c6aee49e87d282b9c9f50b61df051b01e64c20cf512968c51b9c8191cf"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/street_3",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/house_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/supply_warehouse_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "dd738f5d51857f39f6245224d2bc85d4071e82582dc03349c43295078815d3a8"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/street_4",
+      "size": [
+        5,
+        6,
+        35
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            2,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/house_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            27
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/harbor_tavern_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "7948427e29f7c357b7433722116271b9b84cc43fc6efedd6fa33e27b420dbbe9"
+    },
+    {
+      "id": "tribesofmca:modular/pirates/plaza",
+      "size": [
+        23,
+        7,
+        23
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            11,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/street_1_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            22,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/street_2_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            11,
+            3,
+            22
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/street_3_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            11
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/pirates/street_4_pool",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "d73b4f7f0af29eb0151083b7eb87ead1bd83fa412bcd0ce51fdc417782510ae9"
+    }
+  ],
+  "jobs": {
+    "forge": "blast_furnace",
+    "hunter_lodge": "fletching_table",
+    "winter_store": "composter",
+    "weaving_shelter": "loom",
+    "community_garden": "composter",
+    "woodcraft": "fletching_table",
+    "scribe_house": "lectern",
+    "terrace_farm": "composter",
+    "stone_yard": "stonecutter",
+    "dyer_workshop": "loom",
+    "leather_court": "cauldron",
+    "grain_store": "composter",
+    "carver_shelter": "fletching_table",
+    "three_sisters_garden": "composter",
+    "fiber_workshop": "loom",
+    "net_loft": "barrel",
+    "ropewalk": "loom",
+    "supply_warehouse": "smoker"
+  }
+}

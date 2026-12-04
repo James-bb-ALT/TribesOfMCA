@@ -1,0 +1,407 @@
+{
+  "status": "PASS_STATIC_UPSTROKE_SWEEP_B_TUNED_RIDER_CLEARANCE",
+  "captured_date": "2026-12-03",
+  "model": "pegasus_medium; Icy Andalusian live renderer with local Pegasus wing overlay",
+  "geometry_sha256": "8ba1251a541ed75a51a6f7e300d9b5a11725dd35ab94a972b3ff390343f253ef",
+  "method": "Forge RenderPlayerEvent.Post captures live rider ModelPart cuboids; the wing layer captures the same-tick transformed wing cuboids; 15-axis OBB SAT. Each sample had rider age 0, 12 rider cuboids, 146 wing cuboids, and 1100x720 screenshot.",
+  "baseline_reference": "reports/rigging/RIDER_MESH_CLEARANCE_CANDIDATE4_5_POSE_REFINED_V2.json",
+  "candidate_runs": [
+    {
+      "id": "baseline_yaw_35_shoulder_58",
+      "capture_tag": "sweep_b",
+      "shoulder_yaw_inward_degrees": 35,
+      "shoulder_sweep_degrees": 58,
+      "inner_feather_local_x_offset": 0,
+      "pair_hits_by_view_or_available_sample": [
+        78,
+        78,
+        78,
+        76
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "reports/rigging/RIDER_MESH_CLEARANCE_CANDIDATE4_5_POSE_REFINED_V2.json",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_10_shoulder_58",
+      "capture_tag": "sweep_b_inward_10",
+      "shoulder_yaw_inward_degrees": 10,
+      "shoulder_sweep_degrees": 58,
+      "inner_feather_local_x_offset": 0,
+      "pair_hits_by_view_or_available_sample": [
+        28
+      ],
+      "sample_ticks": [
+        1170
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-11.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_58",
+      "capture_tag": "sweep_b_inward_05",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 58,
+      "inner_feather_local_x_offset": 0,
+      "pair_hits_by_view_or_available_sample": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-10.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_80",
+      "capture_tag": "sweep_b_yaw05_pitch80",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 80,
+      "inner_feather_local_x_offset": 0,
+      "pair_hits_by_view_or_available_sample": [
+        34,
+        34,
+        34,
+        36
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-9.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_30",
+      "capture_tag": "sweep_b_yaw05_pitch30",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 30,
+      "inner_feather_local_x_offset": 0,
+      "pair_hits_by_view_or_available_sample": [
+        8,
+        8,
+        4,
+        4
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-1.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_0",
+      "capture_tag": "sweep_b_yaw05_pitch00",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 0,
+      "inner_feather_local_x_offset": 0,
+      "pair_hits_by_view_or_available_sample": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-5.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "boundary_yaw_0_shoulder_0",
+      "capture_tag": "sweep_b_yaw00_pitch00",
+      "shoulder_yaw_inward_degrees": 0,
+      "shoulder_sweep_degrees": 0,
+      "inner_feather_local_x_offset": 0,
+      "pair_hits_by_view_or_available_sample": [
+        8,
+        10,
+        8,
+        4
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-6.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_0_row01_offset_2",
+      "capture_tag": "sweep_b_yaw05_pitch00_feather02",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 0,
+      "inner_feather_local_x_offset": 2,
+      "pair_hits_by_view_or_available_sample": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-5.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_58_row01_offset_2",
+      "capture_tag": "sweep_b_yaw05_pitch58_feather02",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 58,
+      "inner_feather_local_x_offset": 2,
+      "pair_hits_by_view_or_available_sample": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-4.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_58_row01_splay_2",
+      "capture_tag": "sweep_b_yaw05_pitch58_splay02",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 58,
+      "inner_feather_local_x_offset": 0,
+      "pair_hits_by_view_or_available_sample": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-3.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_30_rows01_02_offset_2",
+      "capture_tag": "sweep_b_yaw05_pitch30_fan02",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 30,
+      "inner_feather_local_x_offset": 2,
+      "pair_hits_by_view_or_available_sample": [
+        8,
+        8,
+        4,
+        4
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-2.log.gz",
+      "result": "still intersects rider"
+    },
+    {
+      "id": "inward_yaw_5_shoulder_30_rows01_02_offset_3",
+      "capture_tag": "sweep_b_yaw05_pitch30_fan03",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 30,
+      "inner_feather_local_x_offset": 3,
+      "pair_hits_by_view_or_available_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "local_development/forge_harness/run/logs/2026-12-03-1.log.gz",
+      "result": "no OBB contacts in tested views"
+    },
+    {
+      "id": "default_inward_yaw_5_shoulder_30_rows01_02_offset_3",
+      "capture_tag": "sweep_b_default_5_30_3",
+      "shoulder_yaw_inward_degrees": 5,
+      "shoulder_sweep_degrees": 30,
+      "inner_feather_local_x_offset": 3,
+      "pair_hits_by_view_or_available_sample": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sample_ticks": [
+        1170,
+        1178,
+        1186,
+        1194
+      ],
+      "log_source": "reports/visual/runtime_logs/UPSTROKE_SWEEP_B_DEFAULT_5_30_3.log",
+      "result": "no OBB contacts in tested views"
+    }
+  ],
+  "best_tested_candidate": "default_inward_yaw_5_shoulder_30_rows01_02_offset_3",
+  "best_tested_contacts_by_view": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "remaining_pairs": [],
+  "captures": [
+    {
+      "view": "rear",
+      "tick": 1170,
+      "rider_sample_age_ticks": 0,
+      "baseline_pair_hits": 78,
+      "best_tested_pair_hits": 0,
+      "baseline": {
+        "file": "renders/diagnostics/upstroke_sweep_b_clearance/baseline_yaw35_pitch58_rear.png",
+        "source_capture": "renders/in_game/obb_rider_clearance/candidate4_5_pose_refined_v2/mythic_equines_harness_clearance_upstroke_sweep_b_rear_tick_1170.png",
+        "resolution_px": [
+          1100,
+          720
+        ],
+        "sha256": "f06ea50b9eba668bd79dc8b371f0ffe73aaeb27e6200f4ae8a22059c5e78a5ee",
+        "bytes": 206631
+      },
+      "tuned_default_candidate": {
+        "file": "renders/diagnostics/upstroke_sweep_b_clearance/candidate_default_yaw05_pitch30_fan03_rear.png",
+        "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_harness_clearance_upstroke_sweep_b_sweep_b_default_5_30_3_rear_tick_1170",
+        "resolution_px": [
+          1100,
+          720
+        ],
+        "sha256": "a07bdb9c8e4f6feebf296411252cd562ad5b99b0e93ec226942c4e16ec5d1e35",
+        "bytes": 197484
+      }
+    },
+    {
+      "view": "left",
+      "tick": 1178,
+      "rider_sample_age_ticks": 0,
+      "baseline_pair_hits": 78,
+      "best_tested_pair_hits": 0,
+      "baseline": {
+        "file": "renders/diagnostics/upstroke_sweep_b_clearance/baseline_yaw35_pitch58_left.png",
+        "source_capture": "renders/in_game/obb_rider_clearance/candidate4_5_pose_refined_v2/mythic_equines_harness_clearance_upstroke_sweep_b_left_tick_1178.png",
+        "resolution_px": [
+          1100,
+          720
+        ],
+        "sha256": "fc35288a95fb4f9e2556902a8eb5304d9326380540980bf73e543522f96497b2",
+        "bytes": 205322
+      },
+      "tuned_default_candidate": {
+        "file": "renders/diagnostics/upstroke_sweep_b_clearance/candidate_default_yaw05_pitch30_fan03_left.png",
+        "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_harness_clearance_upstroke_sweep_b_sweep_b_default_5_30_3_left_tick_1178",
+        "resolution_px": [
+          1100,
+          720
+        ],
+        "sha256": "5f7e9257bda61d88d52397d2e437650d1d1596493245c65f67ccebc4f40d13e7",
+        "bytes": 199785
+      }
+    },
+    {
+      "view": "elevated",
+      "tick": 1186,
+      "rider_sample_age_ticks": 0,
+      "baseline_pair_hits": 78,
+      "best_tested_pair_hits": 0,
+      "baseline": {
+        "file": "renders/diagnostics/upstroke_sweep_b_clearance/baseline_yaw35_pitch58_elevated.png",
+        "source_capture": "renders/in_game/obb_rider_clearance/candidate4_5_pose_refined_v2/mythic_equines_harness_clearance_upstroke_sweep_b_elevated_tick_1186.png",
+        "resolution_px": [
+          1100,
+          720
+        ],
+        "sha256": "6fb9bed8b59862db313cf4b9d26b4a67f562294e393edc39636daa6792e21bc6",
+        "bytes": 337807
+      },
+      "tuned_default_candidate": {
+        "file": "renders/diagnostics/upstroke_sweep_b_clearance/candidate_default_yaw05_pitch30_fan03_elevated.png",
+        "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_harness_clearance_upstroke_sweep_b_sweep_b_default_5_30_3_elevated_tick_1186",
+        "resolution_px": [
+          1100,
+          720
+        ],
+        "sha256": "9df748990553c1080b9846fbb525d308502b4c3628a8117839145131a90bdc45",
+        "bytes": 333672
+      }
+    },
+    {
+      "view": "right",
+      "tick": 1194,
+      "rider_sample_age_ticks": 0,
+      "baseline_pair_hits": 76,
+      "best_tested_pair_hits": 0,
+      "baseline": {
+        "file": "renders/diagnostics/upstroke_sweep_b_clearance/baseline_yaw35_pitch58_right.png",
+        "source_capture": "renders/in_game/obb_rider_clearance/candidate4_5_pose_refined_v2/mythic_equines_harness_clearance_upstroke_sweep_b_right_tick_1194.png",
+        "resolution_px": [
+          1100,
+          720
+        ],
+        "sha256": "ad3283adedb4706c5dadea82bc5786a02b90111cdce3f149dad83108fb82d666",
+        "bytes": 201565
+      },
+      "tuned_default_candidate": {
+        "file": "renders/diagnostics/upstroke_sweep_b_clearance/candidate_default_yaw05_pitch30_fan03_right.png",
+        "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_harness_clearance_upstroke_sweep_b_sweep_b_default_5_30_3_right_tick_1194",
+        "resolution_px": [
+          1100,
+          720
+        ],
+        "sha256": "0c9600eb8d46961df29dae74380ff0eb5f2dfc758539f6d4b540ddadbac04770",
+        "bytes": 201332
+      }
+    }
+  ],
+  "default_run": {
+    "gradle_output": "reports/visual/runtime_logs/UPSTROKE_SWEEP_B_DEFAULT_5_30_3_GRADLE.log",
+    "runclient_exit_code": 0,
+    "smoke": "Four selected-pose screenshots and same-tick OBB audits were captured with only clearancePoseOnly and capture tag overrides; yaw, sweep and feather translation used Gradle defaults."
+  },
+  "comparison_sheet": "renders/contact_sheets/28_upstroke_sweep_b_rider_clearance.png",
+  "conclusion": "The original 35-degree inward sweep produced 76\u201378 pair hits per view. A controlled pose sweep identified a visually reviewed static candidate: 5-degree inward shoulder yaw, 30-degree shoulder sweep, and a 3-unit local-X translation of inner secondary feathers 01 and 02 away from the rider on each wing. It produced zero rider OBB contacts in rear, left, elevated, and right views at same-tick captures, while keeping the root feather fan visually connected. The default selected-pose run repeated the same zero-contact result with no explicit angle/offset overrides. The geometry hash did not change. This validates a static diagnostic pose only; production animation keyframes must carry these joint/translation values and continuous mounted clearance still needs sampling.",
+  "limitations": [
+    "Player base and sleeve overlay cuboids can count the same visible arm region twice.",
+    "This is a static pose clearance audit, not continuous interpolation clearance.",
+    "The local Icy renderer overlay is diagnostic; it does not prove production rider rendering behavior."
+  ]
+}

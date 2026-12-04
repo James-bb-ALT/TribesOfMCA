@@ -1,0 +1,20 @@
+Substituição local — 1.0.0-rc.1 — 2026-11-24
+
+PASS: conteúdo anterior movido integralmente para C:\Users\victo\Downloads\TribesOfMCA-backup-pre-1.0-20261124-144814.
+PASS: 474 entradas do ZIP extraídas e arquivos comparados byte a byte, sem diferenças.
+PASS: 48 suítes Java com JDK Temurin 17.0.21; recursos culturais; sintaxe de 95 arquivos Java.
+PASS estático: preflight com dependências do backup, Kingdoms 0.3.0, Capitals 1.3.7, Conversations 1.8.0.
+FAIL: ForgeGradle clean check build reobfJar, exit 1. Ver BUILD-100.log.
+Cinco erros de tipos em src/main/java/dev/arandu/tribes/TribesOfMCA.java:
+- linha 1206: player.pick recebe float no segundo argumento, fornecido double.
+- linhas 1439, 1464, 1620 e 1644: getSize retorna Vec3i, usado onde se exige BlockPos.
+NOT_RUN: gate do JAR, cliente, servidor, multiplayer e TPS; não foi produzido JAR novo.
+
+Escopo: substituição pelo ZIP fornecido, sem alterações nas fontes importadas.
+O anexo foi tratado como referência técnica, sem ampliar a substituição para correções de código.
+A pasta atual conserva seu nome antigo para preservar o caminho do workspace; seu conteúdo é 1.0.0-rc.1.
+Caches, builds, mods externos e arquivos exclusivos da pasta antiga ficaram no backup.
+Documentos históricos que já constam no ZIP 1.0 foram preservados como parte da distribuição.
+Não existe .git nem remoto nesta pasta: commit, push, tag e release não executados.
+
+Estado atual: a pasta recebeu correções incrementais 1.0.1-rc.1 após esta substituição. Consulte QA-101-STATUS.md para os resultados atuais. As afirmações acima descrevem somente a importação inicial do ZIP.

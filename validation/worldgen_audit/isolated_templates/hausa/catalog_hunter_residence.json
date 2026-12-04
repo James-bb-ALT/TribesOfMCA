@@ -1,0 +1,75 @@
+{
+  "templateId": "tribesofmca:modular/hausa/catalog_hunter_residence",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/catalog_hunter_residence.nbt",
+  "sha256": "06582b1f76801df5ef2d005f72d92ecc2af6970bb5433f66039a21ef18847369",
+  "culture": "hausa",
+  "name": "catalog_hunter_residence",
+  "origin": "compat_catalog_66",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 13,
+  "height": 10,
+  "depth": 15,
+  "nonAirBlocks": 533,
+  "uniqueBlockTypes": 18,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "tribesofmca:adobe_block(130); tribesofmca:adobe_bricks(104); minecraft:smooth_sandstone(100); minecraft:terracotta(45); tribesofmca:adobe_parapet(42); minecraft:grass_block(26); minecraft:acacia_fence(21); tribesofmca:adobe_pillar(18)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 2,
+    "crops_or_saplings": 2,
+    "workstations_or_markers": 3,
+    "lighting": 1,
+    "beds_or_platforms": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "vampirism"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/catalog_hunter_residence",
+    "dimensions": [
+      13,
+      10,
+      15
+    ],
+    "nonAirCount": 533,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 9,
+    "componentCount": 1,
+    "lowHeadroomCells": 1,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/catalog_hunter_residence_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

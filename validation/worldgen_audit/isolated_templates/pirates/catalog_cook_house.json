@@ -1,0 +1,82 @@
+{
+  "templateId": "tribesofmca:modular/pirates/catalog_cook_house",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/catalog_cook_house.nbt",
+  "sha256": "882b96ee8cf3342b326f79e13980e6d0907374513d3523c9074224c1c3b005a1",
+  "culture": "pirates",
+  "name": "catalog_cook_house",
+  "origin": "compat_catalog_66",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 9,
+  "height": 9,
+  "depth": 11,
+  "nonAirBlocks": 320,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "tribesofmca:white_plaster_wall(88); tribesofmca:clay_roof_tile(88); minecraft:oak_planks(69); minecraft:stone_bricks(30); tribesofmca:colonial_wooden_column(18); tribesofmca:clay_roof_ridge(11); minecraft:chain(4); minecraft:dark_oak_planks(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 3,
+    "lighting": 1,
+    "storage": 1,
+    "beds_or_platforms": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "chefsdelight",
+    "farmersdelight"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/catalog_cook_house",
+    "dimensions": [
+      9,
+      9,
+      11
+    ],
+    "nonAirCount": 320,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 8,
+    "componentCount": 6,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "5 disconnected component(s): [{'size': 38, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 11, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 11, 'minY': 6, 'sample': [2, 6, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 11, 'minY': 6, 'sample': [6, 6, 0], 'block': 'tribesofmca:clay_roof_tile'}]",
+        "count": 5
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_cook_house_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X4",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/pirates/caribbean_house_medium",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/caribbean_house_medium.nbt",
+  "sha256": "ff5ea1dc64152529bd4581c684e3739c12c960e6ef927b2efff1c9b7c3cf38c2",
+  "culture": "pirates",
+  "name": "caribbean_house_medium",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 27,
+  "height": 14,
+  "depth": 31,
+  "nonAirBlocks": 3512,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:stone_bricks(1674); minecraft:spruce_planks(567); minecraft:dark_oak_planks(528); minecraft:brick_stairs(340); minecraft:calcite(252); minecraft:stripped_dark_oak_log(60); minecraft:dark_oak_fence(30); minecraft:oak_slab(21)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 13,
+      "y": 3,
+      "z": 7,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 4,
+      "z": 7,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/caribbean_house_medium_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/caribbean_house_medium",
+    "dimensions": [
+      27,
+      14,
+      31
+    ],
+    "nonAirCount": 3512,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 4,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/caribbean_house_medium_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

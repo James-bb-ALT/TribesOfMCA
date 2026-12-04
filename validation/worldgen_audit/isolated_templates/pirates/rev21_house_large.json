@@ -1,0 +1,109 @@
+{
+  "templateId": "tribesofmca:modular/pirates/rev21_house_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/rev21_house_large.nbt",
+  "sha256": "073b084c37f9dbcd0206c67d5ca974dd60b28c68cc9fd2d39603ad5d10718b48",
+  "culture": "pirates",
+  "name": "rev21_house_large",
+  "origin": "hydrogen_rev21_prior",
+  "category": "RESIDENTIAL",
+  "width": 19,
+  "height": 18,
+  "depth": 17,
+  "nonAirBlocks": 1443,
+  "uniqueBlockTypes": 28,
+  "minNonAirY": 0,
+  "maxNonAirY": 17,
+  "topMaterials": "tribesofmca:colonial_stone_base(299); minecraft:oak_planks(282); minecraft:cobblestone(143); tribesofmca:clay_roof_tile_stairs(140); tribesofmca:weathered_plaster_wall(126); tribesofmca:white_plaster_wall(125); tribesofmca:colonial_cornice(88); tribesofmca:clay_roof_eave(56)",
+  "doorCount": 4,
+  "inferredEntranceSide": "SOUTH(z=D-1)",
+  "doorCoords": [
+    {
+      "x": 9,
+      "y": 3,
+      "z": 12,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 12,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 7,
+      "z": 12,
+      "block": "minecraft:oak_door"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "z": 12,
+      "block": "minecraft:oak_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 2,
+    "doors_gates": 2,
+    "lighting": 2,
+    "beds_or_platforms": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/rev21_house_large",
+    "dimensions": [
+      19,
+      18,
+      17
+    ],
+    "nonAirCount": 1443,
+    "floorYInferred": 2,
+    "doorCount": 2,
+    "poiCount": 13,
+    "componentCount": 6,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INVALID_JIGSAW_ORIENTATION",
+        "severity": "P2_MEDIUM",
+        "detail": "1 jigsaw block(s) with invalid 1.20.1 orientation",
+        "count": 1
+      },
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "5 disconnected component(s): [{'size': 40, 'minY': 13, 'sample': [3, 13, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 32, 'minY': 14, 'sample': [4, 14, 4], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 29, 'minY': 9, 'sample': [9, 9, 7], 'block': 'minecraft:lantern'}, {'size': 24, 'minY': 15, 'sample': [5, 15, 5], 'block': 'tribesofmca:clay_roof_corner'}]",
+        "count": 5
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev21_house_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

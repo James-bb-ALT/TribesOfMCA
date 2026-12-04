@@ -1,0 +1,7 @@
+Captured oga_small_front_iso
+Traceback (most recent call last):
+  File "F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\tools\qa1600\photo.py", line 80, in <module>
+    wait(lambda:content().count('Teleported TribesVqa2 to')>old,25)
+  File "F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\tools\qa1600\photo.py", line 49, in wait
+    raise TimeoutError('Capture timed out; inspect client.log')
+TimeoutError: Capture timed out; inspect client.log

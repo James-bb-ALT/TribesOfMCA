@@ -1,0 +1,86 @@
+{
+  "templateId": "tribesofmca:modular/guarani/farm_shelter",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/farm_shelter.nbt",
+  "sha256": "af29baef4ce425bbc3dd5227aaadcc212dab039169665ff65d6cfc7c1f3a1af2",
+  "culture": "guarani",
+  "name": "farm_shelter",
+  "origin": "base_or_legacy_modular",
+  "category": "AGRICULTURAL",
+  "width": 13,
+  "height": 12,
+  "depth": 19,
+  "nonAirBlocks": 722,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 11,
+  "topMaterials": "minecraft:packed_mud(473); minecraft:hay_block(56); minecraft:farmland(42); minecraft:bamboo_fence(35); minecraft:stripped_jungle_log(23); minecraft:bamboo_slab(22); minecraft:wheat(14); minecraft:carrots(14)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "crops_or_saplings": 4,
+    "workstations_or_markers": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/guarani/farm_shelter_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/farm_shelter",
+    "dimensions": [
+      13,
+      12,
+      19
+    ],
+    "nonAirCount": 722,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 7,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "6 disconnected component(s): [{'size': 14, 'minY': 8, 'sample': [2, 8, 11], 'block': 'minecraft:bamboo_slab'}, {'size': 14, 'minY': 8, 'sample': [9, 8, 11], 'block': 'minecraft:bamboo_slab'}, {'size': 14, 'minY': 9, 'sample': [4, 9, 11], 'block': 'minecraft:bamboo_slab'}, {'size': 14, 'minY': 9, 'sample': [7, 9, 11], 'block': 'minecraft:bamboo_slab'}]",
+        "count": 6
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[6, 6, 14, 'minecraft:lantern']]",
+        "count": 1
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/farm_shelter_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

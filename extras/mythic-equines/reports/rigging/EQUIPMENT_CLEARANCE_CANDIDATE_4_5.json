@@ -1,0 +1,705 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "model": "pegasus_medium",
+  "geometry_path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\validation\\pegasus_inner_feathers_outward_4_5.geo.json",
+  "geometry_sha256": "8ba1251a541ed75a51a6f7e300d9b5a11725dd35ab94a972b3ff390343f253ef",
+  "method": "AABB broad-phase + OBB SAT against Icy's actual Java ModelPart adult Andalusian armor and saddle cuboids; CubeDeformation included for equipment; wing-body coordinates share MediumHorseGeometry's 24-pixel model basis",
+  "scope_limitations": [
+    "Only medium Andalusian equipment layers were audited; Arabian/Small layers, passenger geometry, and equipment inventory combinations require separate checks.",
+    "SAT tests cuboid volumes; small intended wing-root attachments are reported for review rather than auto-exempted.",
+    "Rendered layer offsets/draw order are not included; the source model-part cuboids are used in their authored coordinates."
+  ],
+  "equipment_sources": {
+    "medium_armor": {
+      "relative_source": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\MediumArmorGeometry.java",
+      "sha256": "69654660bf59498d1e32ad6ad0caf858ae986b43509cc8c3a8de98ccf6f890ab",
+      "cube_count": 6,
+      "bones": 13
+    },
+    "medium_saddle": {
+      "relative_source": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\MediumSaddleGeometry.java",
+      "sha256": "8d8181da585f6a1ad936c8ea3a2b92b5b3058a58489202955ed069010a1c4363",
+      "cube_count": 7,
+      "bones": 14
+    }
+  },
+  "static_poses": {
+    "fully_open": {
+      "medium_armor": {
+        "candidate_count": 2,
+        "pairs": [
+          {
+            "wing_element": "wing_l_shoulder_0",
+            "wing_bone": "wing_l_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_shoulder_0",
+            "wing_bone": "wing_r_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          }
+        ]
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    },
+    "folded": {
+      "medium_armor": {
+        "candidate_count": 2,
+        "pairs": [
+          {
+            "wing_element": "wing_l_shoulder_0",
+            "wing_bone": "wing_l_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_shoulder_0",
+            "wing_bone": "wing_r_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          }
+        ]
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    },
+    "half_open": {
+      "medium_armor": {
+        "candidate_count": 10,
+        "pairs": [
+          {
+            "wing_element": "wing_l_shoulder_0",
+            "wing_bone": "wing_l_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_1",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_2",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_05_1",
+            "wing_bone": "wing_l_secondary_05",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_05_2",
+            "wing_bone": "wing_l_secondary_05",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_shoulder_0",
+            "wing_bone": "wing_r_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_1",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_2",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_05_1",
+            "wing_bone": "wing_r_secondary_05",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_05_2",
+            "wing_bone": "wing_r_secondary_05",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          }
+        ]
+      },
+      "medium_saddle": {
+        "candidate_count": 6,
+        "pairs": [
+          {
+            "wing_element": "wing_l_secondary_01_0",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_1",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_2",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_0",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_1",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_2",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          }
+        ]
+      }
+    },
+    "upstroke": {
+      "medium_armor": {
+        "candidate_count": 18,
+        "pairs": [
+          {
+            "wing_element": "wing_l_shoulder_0",
+            "wing_bone": "wing_l_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_0",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_1",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_2",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_02_1",
+            "wing_bone": "wing_l_secondary_02",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_02_2",
+            "wing_bone": "wing_l_secondary_02",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_secondary_03_2",
+            "wing_bone": "wing_l_secondary_03",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_covert_01_0",
+            "wing_bone": "wing_l_covert_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_l_covert_01_1",
+            "wing_bone": "wing_l_covert_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_shoulder_0",
+            "wing_bone": "wing_r_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_0",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_1",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_2",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_02_1",
+            "wing_bone": "wing_r_secondary_02",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_02_2",
+            "wing_bone": "wing_r_secondary_02",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_secondary_03_2",
+            "wing_bone": "wing_r_secondary_03",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_covert_01_0",
+            "wing_bone": "wing_r_covert_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_covert_01_1",
+            "wing_bone": "wing_r_covert_01",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          }
+        ]
+      },
+      "medium_saddle": {
+        "candidate_count": 12,
+        "pairs": [
+          {
+            "wing_element": "wing_l_secondary_01_0",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_1",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_2",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_l_secondary_02_1",
+            "wing_bone": "wing_l_secondary_02",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_l_covert_01_0",
+            "wing_bone": "wing_l_covert_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_l_covert_01_1",
+            "wing_bone": "wing_l_covert_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_0",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_1",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_2",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_02_1",
+            "wing_bone": "wing_r_secondary_02",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_covert_01_0",
+            "wing_bone": "wing_r_covert_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_covert_01_1",
+            "wing_bone": "wing_r_covert_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          }
+        ]
+      }
+    },
+    "downstroke": {
+      "medium_armor": {
+        "candidate_count": 2,
+        "pairs": [
+          {
+            "wing_element": "wing_l_shoulder_0",
+            "wing_bone": "wing_l_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_shoulder_0",
+            "wing_bone": "wing_r_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          }
+        ]
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    },
+    "glide": {
+      "medium_armor": {
+        "candidate_count": 2,
+        "pairs": [
+          {
+            "wing_element": "wing_l_shoulder_0",
+            "wing_bone": "wing_l_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_shoulder_0",
+            "wing_bone": "wing_r_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          }
+        ]
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    }
+  },
+  "dynamic_sequences": {
+    "medium_armor": {
+      "sampled_frames": 224,
+      "sample_interval_seconds": 0.05,
+      "pair_frame_hits": 532,
+      "unique_pair_count": 24,
+      "unique_pairs": [
+        [
+          "wing_l_covert_01_0",
+          "body_0"
+        ],
+        [
+          "wing_l_covert_01_1",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_01_0",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_01_1",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_01_2",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_02_1",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_02_2",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_03_2",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_05_1",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_05_2",
+          "body_0"
+        ],
+        [
+          "wing_l_secondary_06_1",
+          "body_0"
+        ],
+        [
+          "wing_l_shoulder_0",
+          "body_0"
+        ],
+        [
+          "wing_r_covert_01_0",
+          "body_0"
+        ],
+        [
+          "wing_r_covert_01_1",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_01_0",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_01_1",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_01_2",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_02_1",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_02_2",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_03_2",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_05_1",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_05_2",
+          "body_0"
+        ],
+        [
+          "wing_r_secondary_06_1",
+          "body_0"
+        ],
+        [
+          "wing_r_shoulder_0",
+          "body_0"
+        ]
+      ],
+      "sequences_with_contacts": {
+        "pegasus_bank_left": 2,
+        "pegasus_bank_right": 2,
+        "pegasus_brake": 2,
+        "pegasus_dive": 18,
+        "pegasus_flap": 18,
+        "pegasus_fold": 2,
+        "pegasus_glide": 2,
+        "pegasus_land": 2,
+        "pegasus_takeoff": 2,
+        "pegasus_unfold": 2
+      },
+      "first_contact": {
+        "sequence": "pegasus_bank_left",
+        "frame_index": 0,
+        "time_seconds": 0.0,
+        "pairs": [
+          {
+            "wing_element": "wing_l_shoulder_0",
+            "wing_bone": "wing_l_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          },
+          {
+            "wing_element": "wing_r_shoulder_0",
+            "wing_bone": "wing_r_shoulder",
+            "equipment_element": "body_0",
+            "equipment_bone": "body"
+          }
+        ],
+        "sequence_file": "validation\\temporary_animations\\pegasus_bank_left.json"
+      }
+    },
+    "medium_saddle": {
+      "sampled_frames": 224,
+      "sample_interval_seconds": 0.05,
+      "pair_frame_hits": 58,
+      "unique_pair_count": 12,
+      "unique_pairs": [
+        [
+          "wing_l_covert_01_0",
+          "saddle2_0"
+        ],
+        [
+          "wing_l_covert_01_1",
+          "saddle2_0"
+        ],
+        [
+          "wing_l_secondary_01_0",
+          "saddle2_0"
+        ],
+        [
+          "wing_l_secondary_01_1",
+          "saddle2_0"
+        ],
+        [
+          "wing_l_secondary_01_2",
+          "saddle2_0"
+        ],
+        [
+          "wing_l_secondary_02_1",
+          "saddle2_0"
+        ],
+        [
+          "wing_r_covert_01_0",
+          "saddle2_0"
+        ],
+        [
+          "wing_r_covert_01_1",
+          "saddle2_0"
+        ],
+        [
+          "wing_r_secondary_01_0",
+          "saddle2_0"
+        ],
+        [
+          "wing_r_secondary_01_1",
+          "saddle2_0"
+        ],
+        [
+          "wing_r_secondary_01_2",
+          "saddle2_0"
+        ],
+        [
+          "wing_r_secondary_02_1",
+          "saddle2_0"
+        ]
+      ],
+      "sequences_with_contacts": {
+        "pegasus_dive": 6,
+        "pegasus_flap": 12
+      },
+      "first_contact": {
+        "sequence": "pegasus_dive",
+        "frame_index": 9,
+        "time_seconds": 0.45,
+        "pairs": [
+          {
+            "wing_element": "wing_l_secondary_01_1",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_l_secondary_01_2",
+            "wing_bone": "wing_l_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_1",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          },
+          {
+            "wing_element": "wing_r_secondary_01_2",
+            "wing_bone": "wing_r_secondary_01",
+            "equipment_element": "saddle2_0",
+            "equipment_bone": "saddle2"
+          }
+        ],
+        "sequence_file": "validation\\temporary_animations\\pegasus_dive.json"
+      }
+    }
+  },
+  "highlight_renders": [
+    {
+      "equipment": "medium_armor",
+      "source": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\MediumArmorGeometry.java",
+      "time_seconds": 0.0,
+      "file": "renders/diagnostics/equipment_clearance_review_4_5_sat/medium_armor_pegasus_bank_left_0000.png",
+      "pairs": [
+        {
+          "wing_element": "wing_l_shoulder_0",
+          "wing_bone": "wing_l_shoulder",
+          "equipment_element": "body_0",
+          "equipment_bone": "body"
+        },
+        {
+          "wing_element": "wing_r_shoulder_0",
+          "wing_bone": "wing_r_shoulder",
+          "equipment_element": "body_0",
+          "equipment_bone": "body"
+        }
+      ]
+    },
+    {
+      "equipment": "medium_saddle",
+      "source": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\MediumSaddleGeometry.java",
+      "time_seconds": 0.45,
+      "file": "renders/diagnostics/equipment_clearance_review_4_5_sat/medium_saddle_pegasus_dive_0009.png",
+      "pairs": [
+        {
+          "wing_element": "wing_l_secondary_01_1",
+          "wing_bone": "wing_l_secondary_01",
+          "equipment_element": "saddle2_0",
+          "equipment_bone": "saddle2"
+        },
+        {
+          "wing_element": "wing_l_secondary_01_2",
+          "wing_bone": "wing_l_secondary_01",
+          "equipment_element": "saddle2_0",
+          "equipment_bone": "saddle2"
+        },
+        {
+          "wing_element": "wing_r_secondary_01_1",
+          "wing_bone": "wing_r_secondary_01",
+          "equipment_element": "saddle2_0",
+          "equipment_bone": "saddle2"
+        },
+        {
+          "wing_element": "wing_r_secondary_01_2",
+          "wing_bone": "wing_r_secondary_01",
+          "equipment_element": "saddle2_0",
+          "equipment_bone": "saddle2"
+        }
+      ]
+    }
+  ],
+  "overall_dynamic_sample_count": 224
+}

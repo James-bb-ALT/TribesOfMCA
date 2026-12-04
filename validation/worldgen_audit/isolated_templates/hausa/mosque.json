@@ -1,0 +1,96 @@
+{
+  "templateId": "tribesofmca:modular/hausa/mosque",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/mosque.nbt",
+  "sha256": "5e6fb65e6a31f6a78eb2d45a0eaae1abdb04018f9f72fedf346fb2d2aff6a045",
+  "culture": "hausa",
+  "name": "mosque",
+  "origin": "base_or_legacy_modular",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 19,
+  "height": 24,
+  "depth": 25,
+  "nonAirBlocks": 2721,
+  "uniqueBlockTypes": 13,
+  "minNonAirY": 0,
+  "maxNonAirY": 23,
+  "topMaterials": "minecraft:sandstone(1425); minecraft:orange_terracotta(585); minecraft:smooth_sandstone(424); minecraft:cut_sandstone(148); minecraft:orange_carpet(77); minecraft:sandstone_wall(31); minecraft:ladder(15); minecraft:white_terracotta(4)",
+  "doorCount": 4,
+  "inferredEntranceSide": "EAST(x=W-1)",
+  "doorCoords": [
+    {
+      "x": 9,
+      "y": 3,
+      "z": 7,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 14,
+      "y": 3,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 7,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 14,
+      "y": 4,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/hausa/mosque_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/mosque",
+    "dimensions": [
+      19,
+      24,
+      25
+    ],
+    "nonAirCount": 2721,
+    "floorYInferred": 0,
+    "doorCount": 2,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/mosque_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

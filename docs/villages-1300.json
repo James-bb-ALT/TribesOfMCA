@@ -1,0 +1,425 @@
+{
+  "templates": [
+    {
+      "id": "tribesofmca:modular/nordic/timber_longhouse_small",
+      "size": [
+        19,
+        16,
+        29
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "fb20cb0146f6b447c5c41f04050a1c44aea681d5faa8b572677a25eb126b7123"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/timber_longhouse_medium",
+      "size": [
+        19,
+        17,
+        29
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            18,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/timber_corner_lot",
+          "final_state": "minecraft:spruce_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "10e6896749244ddf8e1607c3444b3d452989749191c62db1b94f8d177f0ca48e"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/timber_longhouse_large",
+      "size": [
+        19,
+        18,
+        29
+      ],
+      "residents": 4,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            18,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/timber_corner_lot",
+          "final_state": "minecraft:spruce_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "c324b4584b4a58334dabe7f01adf54ea68d1e755b10566ceef01df4de62ba65e"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/chieftain_hall",
+      "size": [
+        19,
+        20,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "f6af03067f7fafe5341053267a1a27bfa89b87fbb96ad957db573dd736d7f186"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/smithy",
+      "size": [
+        19,
+        18,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "a097e3e09dc3910a01bef7c6119e071e38319bc12885e8e7b366ee8dd519b785"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/barn_stable",
+      "size": [
+        19,
+        17,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            18,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/timber_corner_lot",
+          "final_state": "minecraft:spruce_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "d2d4691169648eb6acde37bc0345399e52a884926b8d51569293945d4593f1c6"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/watchtower",
+      "size": [
+        19,
+        26,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "30ace71f61e86703a7392ef41a31893cf1e3490273752cb8c37d0920102284d8"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/timber_gate",
+      "size": [
+        19,
+        19,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            18,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/timber_corner_lot",
+          "final_state": "minecraft:spruce_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "8421d2a3aad01282f10d8654042c4d76e1f33e88f10c7b89fe26a85c7c5d6e4f"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/timber_corner",
+      "size": [
+        29,
+        9,
+        29
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            0,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:spruce_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "0af30538e85c4c1e721fe59b5be5cd58a0c66ce52829cb4f6ad4cffea7685b25"
+    },
+    {
+      "id": "tribesofmca:modular/nordic/moot_square",
+      "size": [
+        38,
+        8,
+        38
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            9,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/timber_longhouse_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            28,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/chieftain_hall_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            37,
+            3,
+            9
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/timber_gate_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            37,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/watchtower_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            28,
+            3,
+            37
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/timber_longhouse_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            9,
+            3,
+            37
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/smithy_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            28
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/barn_stable_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            9
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/nordic/timber_longhouse_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            19,
+            3,
+            19
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "ad0ae604a740cf4b069b6f6b25abe14c491d47d75b2e3ae8cbbf8d774e971c60"
+    }
+  ],
+  "roles": {
+    "timber_longhouse_small": [
+      "farmer"
+    ],
+    "timber_longhouse_medium": [
+      "armorer",
+      "armorer"
+    ],
+    "timber_longhouse_large": [
+      "armorer",
+      "farmer",
+      "farmer",
+      "farmer"
+    ]
+  }
+}

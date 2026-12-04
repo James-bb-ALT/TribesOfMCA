@@ -1,0 +1,72 @@
+{
+  "production_geo_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+  "source_java_sha256": "d3c02690e6bd3497a1457cf4a2281b02f243aa80876348c1512e9a565906d304",
+  "production_geometry_modified": false,
+  "poses": [
+    "fully_open",
+    "half_open",
+    "downstroke"
+  ],
+  "views": [
+    "front",
+    "left",
+    "top",
+    "isometric_front_left"
+  ],
+  "render_count": 24,
+  "render_spec": "validation/scapular_mantle_trial_render_spec.json",
+  "mantle_parameters": [
+    [
+      -0.25,
+      1.75,
+      -1.25,
+      3.0,
+      0.625,
+      5.0,
+      55
+    ],
+    [
+      0.5,
+      1.875,
+      -0.5,
+      3.25,
+      0.625,
+      5.5,
+      62
+    ],
+    [
+      1.25,
+      1.875,
+      0.25,
+      3.25,
+      0.625,
+      5.5,
+      68
+    ],
+    [
+      2.0,
+      1.75,
+      1.0,
+      3.0,
+      0.625,
+      5.0,
+      74
+    ]
+  ],
+  "variants": [
+    {
+      "name": "current",
+      "scapular_mantle_bones": 0,
+      "scapular_mantle_cubes": 0,
+      "candidate_geo": null,
+      "candidate_geo_sha256": null
+    },
+    {
+      "name": "scapular_mantle",
+      "scapular_mantle_bones": 8,
+      "scapular_mantle_cubes": 16,
+      "candidate_geo": "validation/pegasus_scapular_mantle.geo.json",
+      "candidate_geo_sha256": "e19074ba41f5aaae7f87b361cbd64eaaecc68fae87e3aec3035a3c25e465abae"
+    }
+  ]
+}

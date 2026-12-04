@@ -1,0 +1,29 @@
+Compiled from "MixinServerWorld.java"
+abstract class forge.net.conczin.mca.mixin.MixinServerWorld extends net.minecraft.world.level.Level implements net.minecraft.world.level.WorldGenLevel {
+  forge.net.conczin.mca.mixin.MixinServerWorld();
+    Code:
+       0: aload_0
+       1: aconst_null
+       2: aconst_null
+       3: aconst_null
+       4: aconst_null
+       5: aconst_null
+       6: iconst_1
+       7: iconst_0
+       8: lconst_0
+       9: iconst_0
+      10: invokespecial #15                 // Method net/minecraft/world/level/Level."<init>":(Lnet/minecraft/world/level/storage/WritableLevelData;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/core/RegistryAccess;Lnet/minecraft/core/Holder;Ljava/util/function/Supplier;ZZJI)V
+      13: return
+
+  private void onAddEntity(net.minecraft.world.entity.Entity, org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<java.lang.Boolean>);
+    Code:
+       0: invokestatic  #34                 // Method forge/net/conczin/mca/server/SpawnQueue.getInstance:()Lforge/net/conczin/mca/server/SpawnQueue;
+       3: aload_1
+       4: invokevirtual #38                 // Method forge/net/conczin/mca/server/SpawnQueue.addVillager:(Lnet/minecraft/world/entity/Entity;)Z
+       7: ifeq          18
+      10: aload_2
+      11: iconst_0
+      12: invokestatic  #44                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      15: invokevirtual #50                 // Method org/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable.setReturnValue:(Ljava/lang/Object;)V
+      18: return
+}

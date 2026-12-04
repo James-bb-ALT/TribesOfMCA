@@ -1,0 +1,37 @@
+{
+  "baselineVersion": "16.0.8",
+  "baselineJarPath": "build/libs/TribesOfMCA-Forge-1.20.1-16.0.8.jar",
+  "baselineJarSha256": "C5F061417FADA1F8FB8059854089DD5ECE40E58D9C1DD748C0F891807C3FE897",
+  "timestamp": "2026-12-01T15:08:05-03:00",
+  "checks": {
+    "gradlew_check": {
+      "command": ".\\gradlew.bat check --no-daemon",
+      "javaVersion": "Temurin 17",
+      "exitCode": 0,
+      "summary": "BUILD SUCCESSFUL in 1m 15s (103 actionable tasks)",
+      "log": "validation/worldgen_audit/inventory/baseline_gradle_check.log"
+    },
+    "verificar_recursos": {
+      "command": "python Verificar-Recursos.py",
+      "exitCode": 0,
+      "reportedErrors": [
+        "Expected 1393 PNGs, found 1405",
+        "20 profession skins (cartographer.png, traveler.png across 5 civs x 2 genders) are 64x64 vs expected 128x128",
+        "mods.toml version mismatch check failed against script expected version"
+      ],
+      "log": "validation/worldgen_audit/inventory/baseline_verificar_recursos.log"
+    },
+    "verificar_guarani_1600": {
+      "command": "python tools\\Verificar-Guarani-1600.py",
+      "exitCode": 1,
+      "reportedError": "AssertionError: tribesofmca:modular/nordic/house_small SHA-256 mismatch vs docs/guarani-1600.json",
+      "log": "validation/worldgen_audit/inventory/baseline_guarani_1600.log"
+    },
+    "verificar_vilas_2400": {
+      "command": "python tools\\Verificar-Vilas-2400.py",
+      "exitCode": 0,
+      "summary": "PASS 28 revised templates; 25 Jigsaw orientations fixed; interiors, entities, block geometry and prior revisions preserved",
+      "log": "validation/worldgen_audit/inventory/baseline_vilas_2400.log"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "templateId": "tribesofmca:modular/pirates/coastal_fort",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/coastal_fort.nbt",
+  "sha256": "c987b356a5041ac5a1d9006702a2997894ebf30bc15c037a1c7e2c29acd29b0d",
+  "culture": "pirates",
+  "name": "coastal_fort",
+  "origin": "base_or_legacy_modular",
+  "category": "DEFENSIVE",
+  "width": 27,
+  "height": 16,
+  "depth": 31,
+  "nonAirBlocks": 4030,
+  "uniqueBlockTypes": 14,
+  "minNonAirY": 0,
+  "maxNonAirY": 15,
+  "topMaterials": "minecraft:stone_bricks(2797); minecraft:mossy_stone_bricks(650); minecraft:brick_stairs(196); minecraft:spruce_planks(187); minecraft:stone_brick_wall(52); minecraft:ladder(36); minecraft:brick_slab(28); minecraft:dark_oak_fence(27)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/coastal_fort_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/coastal_fort",
+    "dimensions": [
+      27,
+      16,
+      31
+    ],
+    "nonAirCount": 4030,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/coastal_fort_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

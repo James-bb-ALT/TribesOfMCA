@@ -1,0 +1,71 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/three_sisters_field",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/three_sisters_field.nbt",
+  "sha256": "cb937915ddcaa1cc2b9e630642edc61b663dd174f80d37f961806bda239d2218",
+  "culture": "haudenosaunee",
+  "name": "three_sisters_field",
+  "origin": "base_or_legacy_modular",
+  "category": "AGRICULTURAL",
+  "width": 15,
+  "height": 9,
+  "depth": 25,
+  "nonAirBlocks": 1144,
+  "uniqueBlockTypes": 12,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:coarse_dirt(686); minecraft:packed_mud(150); minecraft:farmland(80); minecraft:dark_oak_log(64); minecraft:spruce_fence(43); minecraft:wheat(40); minecraft:beetroots(32); minecraft:water(20)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "crops_or_saplings": 3,
+    "workstations_or_markers": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/haudenosaunee/three_sisters_field_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/three_sisters_field",
+    "dimensions": [
+      15,
+      9,
+      25
+    ],
+    "nonAirCount": 1144,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/three_sisters_field_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "townstead:founding_profile/v1",
+  "name": "Aldeia Maias (terras baixas clássicas)",
+  "culture": "tribesofmca:maya",
+  "weight": 1,
+  "spawn_bias": {
+    "default": 0.2,
+    "biomes": {
+      "minecraft:jungle": 30,
+      "minecraft:sparse_jungle": 23,
+      "minecraft:bamboo_jungle": 26,
+      "minecraft:mangrove_swamp": 5,
+      "minecraft:savanna": 2
+    },
+    "biome_tags": {
+      "#minecraft:is_jungle": 21,
+      "#tribesofmca:climate_maya": 20
+    },
+    "dimensions": {
+      "minecraft:the_nether": 0,
+      "minecraft:the_end": 0
+    }
+  },
+  "population": {
+    "strategy": "townstead:cultural_affinity",
+    "outsider_baseline": 0.12,
+    "adjustments": []
+  }
+}

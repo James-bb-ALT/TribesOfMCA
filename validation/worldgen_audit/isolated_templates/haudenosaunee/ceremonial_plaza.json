@@ -1,0 +1,70 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/ceremonial_plaza",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/ceremonial_plaza.nbt",
+  "sha256": "ef8f6f854ac076b01bf4074413e232ace5b61e68527ac60b8e2a9f896c28aee8",
+  "culture": "haudenosaunee",
+  "name": "ceremonial_plaza",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 30,
+  "height": 9,
+  "depth": 30,
+  "nonAirBlocks": 2781,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:packed_mud(1368); minecraft:coarse_dirt(1296); minecraft:stripped_spruce_log(32); minecraft:mossy_cobblestone(20); minecraft:cobblestone(16); minecraft:cobblestone_wall(12); minecraft:spruce_slab(12); minecraft:jigsaw(9)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 2,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/haudenosaunee/palisaded_start.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/ceremonial_plaza",
+    "dimensions": [
+      30,
+      9,
+      30
+    ],
+    "nonAirCount": 2781,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/ceremonial_plaza_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X15",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

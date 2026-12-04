@@ -1,0 +1,33 @@
+{
+  "schema": "townstead:founding_profile/v1",
+  "name": "Aldeia Hausa (cidades sahelianas)",
+  "culture": "tribesofmca:hausa",
+  "weight": 1,
+  "spawn_bias": {
+    "default": 0.27,
+    "biomes": {
+      "minecraft:savanna": 30,
+      "minecraft:savanna_plateau": 30,
+      "minecraft:windswept_savanna": 20,
+      "minecraft:desert": 26,
+      "minecraft:badlands": 20,
+      "minecraft:wooded_badlands": 14,
+      "minecraft:eroded_badlands": 17,
+      "minecraft:plains": 1.2
+    },
+    "biome_tags": {
+      "#minecraft:is_savanna": 22,
+      "#minecraft:is_badlands": 18,
+      "#tribesofmca:climate_hausa": 20
+    },
+    "dimensions": {
+      "minecraft:the_nether": 0,
+      "minecraft:the_end": 0
+    }
+  },
+  "population": {
+    "strategy": "townstead:cultural_affinity",
+    "outsider_baseline": 0.12,
+    "adjustments": []
+  }
+}

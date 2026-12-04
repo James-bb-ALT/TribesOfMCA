@@ -1,0 +1,92 @@
+{
+  "templateId": "tribesofmca:modular/nordic/rev21_watchtower",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/rev21_watchtower.nbt",
+  "sha256": "1a8db0d21da936fc99b8f04a1e11448ae67946dda570a884a8382e0a451c5c0a",
+  "culture": "nordic",
+  "name": "rev21_watchtower",
+  "origin": "hydrogen_rev21_active",
+  "category": "DEFENSIVE",
+  "width": 11,
+  "height": 17,
+  "depth": 11,
+  "nonAirBlocks": 550,
+  "uniqueBlockTypes": 16,
+  "minNonAirY": 0,
+  "maxNonAirY": 16,
+  "topMaterials": "tribesofmca:stone_foundation(143); minecraft:spruce_planks(78); tribesofmca:wooden_shingle_block(75); minecraft:cobblestone(50); tribesofmca:norse_wooden_beam(49); tribesofmca:norse_vertical_planks(40); tribesofmca:wooden_shingle_eave(32); tribesofmca:norse_wooden_railing(28)",
+  "doorCount": 2,
+  "inferredEntranceSide": "SOUTH(z=D-1)",
+  "doorCoords": [
+    {
+      "x": 5,
+      "y": 3,
+      "z": 8,
+      "block": "minecraft:spruce_door"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 8,
+      "block": "minecraft:spruce_door"
+    }
+  ],
+  "poiCounts": {
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "NordicSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/rev21_watchtower",
+    "dimensions": [
+      11,
+      17,
+      11
+    ],
+    "nonAirCount": 550,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 0,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "1 disconnected component(s): [{'size': 1, 'minY': 2, 'sample': [5, 2, 10], 'block': 'minecraft:jigsaw'}]",
+        "count": 1
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_watchtower_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

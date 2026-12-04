@@ -1,0 +1,77 @@
+{
+  "templateId": "tribesofmca:modular/pirates/quay_corner",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/quay_corner.nbt",
+  "sha256": "b7ab3b1733a2515b1a7f860a6a8197344f89a1281ab8e7120c9411582d6b2508",
+  "culture": "pirates",
+  "name": "quay_corner",
+  "origin": "base_or_legacy_modular",
+  "category": "INFRASTRUCTURE_OR_JIGSAW",
+  "width": 29,
+  "height": 7,
+  "depth": 29,
+  "nonAirBlocks": 564,
+  "uniqueBlockTypes": 6,
+  "minNonAirY": 0,
+  "maxNonAirY": 6,
+  "topMaterials": "minecraft:cobblestone(330); minecraft:spruce_planks(165); minecraft:spruce_fence(56); minecraft:spruce_log(9); minecraft:lantern(3); minecraft:jigsaw(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/quay_corner_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/quay_corner",
+    "dimensions": [
+      29,
+      7,
+      29
+    ],
+    "nonAirCount": 564,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 4,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "3 disconnected component(s): [{'size': 4, 'minY': 3, 'sample': [3, 3, 25], 'block': 'minecraft:spruce_log'}, {'size': 4, 'minY': 3, 'sample': [25, 3, 3], 'block': 'minecraft:spruce_log'}, {'size': 4, 'minY': 3, 'sample': [25, 3, 25], 'block': 'minecraft:spruce_log'}]",
+        "count": 3
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/quay_corner_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X14",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

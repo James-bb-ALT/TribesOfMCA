@@ -1,0 +1,146 @@
+name: Compile Tribes of MCA (Forge 1.20.1)
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      FORGE_VERSION: '1.20.1-47.3.0'
+      FORGE_MDK_SHA1: 'debdc4cb1e51f46bc50e814e9c7dc0ff92efc56c'
+    steps:
+      - uses: actions/checkout@v4
+      - name: JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Verify standalone domain regression suites and Java 17 syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/standalone-classes
+          javac --release 17 -encoding UTF-8 -d build/standalone-classes \
+            src/main/java/dev/arandu/tribes/politics/*.java \
+            src/test/java/dev/arandu/tribes/politics/*.java
+          # Discover all suites, including new regression tests; fail on any error.
+          for source in src/test/java/dev/arandu/tribes/politics/*Test.java; do
+            suite="$(basename "$source" .java)"
+            java -ea -cp build/standalone-classes "dev.arandu.tribes.politics.${suite}"
+          done
+          python3 Verificar-Recursos.py
+          python3 Verificar-Conversations-ABI.py  # Optional dependency; skip without a supplied JAR.
+          mkdir -p build/syntax-tool
+          javac --release 17 -d build/syntax-tool tools/JavaSyntaxAudit.java
+          java -cp build/syntax-tool JavaSyntaxAudit .
+      - name: Fetch official Forge 47.3.0 MDK wrapper, verify SHA1
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 --connect-timeout 15 \
+            "https://maven.minecraftforge.net/net/minecraftforge/forge/${FORGE_VERSION}/forge-${FORGE_VERSION}-mdk.zip" \
+            -o /tmp/forge-mdk.zip
+          echo "${FORGE_MDK_SHA1}  /tmp/forge-mdk.zip" | sha1sum --check --status
+          unzip -p /tmp/forge-mdk.zip gradlew > gradlew
+          chmod +x gradlew
+          unzip -p /tmp/forge-mdk.zip gradlew.bat > gradlew.bat
+          mkdir -p gradle/wrapper
+          unzip -p /tmp/forge-mdk.zip gradle/wrapper/gradle-wrapper.jar > gradle/wrapper/gradle-wrapper.jar
+          unzip -p /tmp/forge-mdk.zip gradle/wrapper/gradle-wrapper.properties > gradle/wrapper/gradle-wrapper.properties
+      - name: Setup Gradle caching
+        uses: gradle/actions/setup-gradle@v4
+      - name: ForgeGradle clean check build (reobfJar)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          ./gradlew --no-daemon --stacktrace clean check build 2>&1 | tee dist/build-log.txt
+      - name: Verify real mod classes and data in resulting JAR
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import shutil,hashlib
+          files=[p for p in Path('build/libs').glob('TribesOfMCA-Forge-1.20.1-2.0.0-rc.1.jar') if 'sources' not in p.name and 'dev' not in p.name]
+          if len(files)!=1: raise SystemExit('ERROR: expected 1 binary JAR, found '+str(files))
+          src=files[0]
+          with ZipFile(src) as z:
+              assert z.testzip() is None
+              names=set(z.namelist())
+              assert 'dev/arandu/tribes/TribesOfMCA.class' in names, 'Forge @Mod missing'
+              assert 'dev/arandu/tribes/politics/GuardThreatTracker.class' in names, 'Guard AI class missing'
+              assert 'dev/arandu/tribes/politics/ShipOrigin.class' in names, 'Ship-origin class missing'
+              assert 'dev/arandu/tribes/politics/SeapostRegistry.class' in names, 'Seapost registry missing'
+              assert 'dev/arandu/tribes/FishOfThievesSeapostBridge.class' in names, 'Fish of Thieves bridge missing'
+              assert 'dev/arandu/tribes/politics/CommunityLedger$SocialBond.class' in names, 'Social relationship state missing'
+              assert 'dev/arandu/tribes/politics/CommunityLedger$SocialOutcome.class' in names, 'Social conversations missing'
+              assert 'dev/arandu/tribes/politics/McaPersonalityReader.class' in names, 'MCA personality bridge missing'
+              assert 'dev/arandu/tribes/politics/CultureCatalog.class' in names, 'Multicultural registry missing'
+              assert 'dev/arandu/tribes/KingdomsReadOnlyBridge.class' in names, 'Kingdoms reader missing'
+              assert 'dev/arandu/tribes/politics/SeapostReconciler.class' in names, 'Crash recovery missing'
+              assert 'dev/arandu/tribes/politics/CultureIdentityPolicy.class' in names, 'FOT culture provenance missing'
+              assert 'dev/arandu/tribes/politics/ReleaseDoctor.class' in names, 'Server doctor missing'
+              assert 'dev/arandu/tribes/politics/OptionalConversationGuard.class' in names, 'MCA Conversations guard missing'
+              assert 'dev/arandu/tribes/politics/NativeConversationReader.class' in names, 'MCA Conversations native reader missing'
+              assert 'dev/arandu/tribes/politics/NativeConversationPolicy.class' in names, 'Conversation deduplication policy missing'
+              assert 'dev/arandu/tribes/politics/TownsteadWorkerBridge.class' in names, 'Townstead worker bridge missing'
+              assert 'dev/arandu/tribes/politics/KingdomsCivicReader.class' in names, 'Kingdoms civic identity reader missing'
+              assert 'dev/arandu/tribes/politics/CapitalJurisdictionReader.class' in names, 'Capitals reader missing'
+              assert 'dev/arandu/tribes/politics/JurisdictionPolicy.class' in names, 'Jurisdiction authority policy missing'
+              assert 'dev/arandu/tribes/politics/ConstructionProtectionPolicy.class' in names, 'Construction claims gate missing'
+              assert 'dev/arandu/tribes/ConstructionWorldGuard.class' in names, 'World structure preflight missing'
+              assert 'dev/arandu/tribes/politics/CulturalDialogueCatalog.class' in names, 'Cultural dialogue catalog missing'
+              assert 'dev/arandu/tribes/politics/CivicProfessionAlignment.class' in names, 'Native profession alignment missing'
+              assert 'dev/arandu/tribes/politics/KingdomsCivicActionBridge.class' in names, 'Kingdoms civic bridge missing'
+              assert 'dev/arandu/tribes/politics/NativeDialogueResourceProbe.class' in names, 'Conversations native index probe missing'
+              assert 'dev/arandu/tribes/politics/CivicDevelopment.class' in names, 'Civic development missing'
+              assert 'dev/arandu/tribes/politics/WorldDynamics.class' in names, 'World dynamics missing'
+              assert 'dev/arandu/tribes/politics/PhysicalBarter.class' in names, 'Physical barter missing'
+              assert 'dev/arandu/tribes/politics/PhysicalProduction.class' in names, 'Physical production missing'
+              assert 'dev/arandu/tribes/PhysicalProductionAdapter.class' in names, 'Production adapter missing'
+              assert 'dev/arandu/tribes/CulturalProps.class' in names, 'Missing cultural items registry'
+              assert 'dev/arandu/tribes/politics/FestivalPolicy.class' in names, 'Festival policy missing'
+              assert len([n for n in names if n.startswith('assets/tribesofmca/models/item/') and n.endswith('.json')])==12, '6 props + 6 headgear models missing'
+              assert len([n for n in names if n.startswith('assets/tribesofmca/textures/models/armor/') and n.endswith('.png')])==6, '6 wearable armor textures missing'
+              assert 'dev/arandu/tribes/CulturalHeadgear.class' in names, 'Wearable registry missing'
+              assert 'dev/arandu/tribes/politics/KingdomsPoliticalOperations.class' in names, 'Kingdoms native political bridge missing'
+              assert 'dev/arandu/tribes/politics/TradeCorridor$Route.class' in names, 'Persistent corridor missing' 
+              assert 'dev/arandu/tribes/politics/WorksitePolicy.class' in names, 'Civic worksite policy missing'
+              assert 'dev/arandu/tribes/PhysicalBarterAdapter.class' in names, 'Physical barrel adapter missing'
+              assert len([n for n in names if n.startswith('data/tribesofmca/structures/civic/') and n.endswith('.nbt')])==18, 'Civic templates missing'
+              assert 'dev/arandu/tribes/McaOutfitBridge.class' in names, 'MCA costume bridge missing'
+              assert 'META-INF/mods.toml' in names
+              meta=z.read('META-INF/mods.toml').decode('utf-8')
+              assert 'modLoader="javafml"' in meta and '2.0.0-rc.1' in meta
+              assert len([n for n in names if n.startswith('data/tribesofmca/culture/') and n.endswith('.json')])==6
+              assert len([n for n in names if n.startswith('data/tribesofmca/founding_profile/') and n.endswith('.json')])==6
+              assert len([n for n in names if n.startswith('assets/tribesofmca/skins/clothing/') and n.endswith('.png')])==48
+              assert 'assets/tribesofmca/lang/pt_br.json' in names
+              assert 'assets/tribesofmca/lang/en_us.json' in names
+          dest=Path('dist/TribesOfMCA-2.0.0-rc.1-Forge-1.20.1.jar')
+          shutil.copyfile(src,dest)
+          print('SUCCESS',dest,'bytes=',dest.stat().st_size,'sha256=',hashlib.sha256(dest.read_bytes()).hexdigest())
+          PY
+          python3 Verificar-JAR-Forge.py --jar dist/TribesOfMCA-2.0.0-rc.1-Forge-1.20.1.jar --out dist/release-gate.json
+      - name: Upload compiled JAR (ONLY on successful build)
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: TribesOfMCA-2.0.0-rc.1-Forge-1.20.1
+          path: dist/TribesOfMCA-2.0.0-rc.1-Forge-1.20.1.jar
+          if-no-files-found: error
+      - name: Upload build log for debugging
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ForgeGradle-build-log
+          path: dist/build-log.txt
+          if-no-files-found: warn

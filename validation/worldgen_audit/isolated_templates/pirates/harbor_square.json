@@ -1,0 +1,70 @@
+{
+  "templateId": "tribesofmca:modular/pirates/harbor_square",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/harbor_square.nbt",
+  "sha256": "4df50778adfd521858f7692c6a54fbe565a1483d2d7e5c570bfed1da7533b7c0",
+  "culture": "pirates",
+  "name": "harbor_square",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 38,
+  "height": 9,
+  "depth": 38,
+  "nonAirBlocks": 4400,
+  "uniqueBlockTypes": 8,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:cobblestone(2888); minecraft:spruce_planks(1380); minecraft:dark_oak_planks(64); minecraft:spruce_log(41); minecraft:dark_oak_slab(12); minecraft:jigsaw(9); minecraft:lantern(4); minecraft:black_wall_banner(2)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/harbor_start.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/harbor_square",
+    "dimensions": [
+      38,
+      9,
+      38
+    ],
+    "nonAirCount": 4400,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/harbor_square_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X19",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

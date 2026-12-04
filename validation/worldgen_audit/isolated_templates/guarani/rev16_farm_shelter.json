@@ -1,0 +1,73 @@
+{
+  "templateId": "tribesofmca:modular/guarani/rev16_farm_shelter",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/rev16_farm_shelter.nbt",
+  "sha256": "d062b678f233ef0e2c321e64b3152241490fb765242c59a0e9fddb4c2f6b5376",
+  "culture": "guarani",
+  "name": "rev16_farm_shelter",
+  "origin": "hydrogen_rev16_active",
+  "category": "AGRICULTURAL",
+  "width": 13,
+  "height": 15,
+  "depth": 19,
+  "nonAirBlocks": 321,
+  "uniqueBlockTypes": 18,
+  "minNonAirY": 2,
+  "maxNonAirY": 14,
+  "topMaterials": "tribesofmca:thatch_stairs(66); minecraft:packed_mud(45); minecraft:farmland(36); tribesofmca:thatch_eave(30); minecraft:dirt_path(28); minecraft:bamboo_fence(26); tribesofmca:round_log(21); minecraft:wheat(18)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 2,
+    "crops_or_saplings": 3,
+    "workstations_or_markers": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "GuaraniSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/rev16_farm_shelter",
+    "dimensions": [
+      13,
+      15,
+      19
+    ],
+    "nonAirCount": 321,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 2,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_farm_shelter_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

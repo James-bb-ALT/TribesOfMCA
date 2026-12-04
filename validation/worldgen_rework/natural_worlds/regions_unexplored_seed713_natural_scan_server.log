@@ -1,0 +1,849 @@
+2026-12-02 01:32:16,778 main WARN Advanced terminal features are not available in this environment
+[01:32:16] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[01:32:16] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[01:32:17] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\config\fml.toml is not correct. Correcting
+[01:32:17] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[01:32:17] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowLogHelpMessage] was corrected from null to true
+[01:32:17] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[01:32:17] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[01:32:17] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[01:32:17] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/victo/AppData/Local/Temp/tribes-worldgen-rework/regions_unexplored_seed713_natural_scan-013214/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[01:32:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.28\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[01:32:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.28\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[01:32:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.28\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[01:32:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.28\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[01:32:17] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[01:32:18] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[01:32:18] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[01:32:19] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[01:32:24] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[01:32:24] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[01:32:25] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\config\tribesofmca-common.toml is not correct. Correcting
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key onlyTribesCulturesForNewMcaVillagers was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regionalCultures was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\config\regions_unexplored\ru-common.toml is not correct. Correcting
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key region_configs was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key region_configs.toggle_custom_regions was corrected from null to its default, false. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key region_configs.primary_region_weight was corrected from null to its default, 11. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key region_configs.secondary_region_weight was corrected from null to its default, 8. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key region_configs.rare_region_weight was corrected from null to its default, 1. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key region_configs.nether_region_weight was corrected from null to its default, 14. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_alpha_grove was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_arid_mountains was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_smouldering_woodland was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_autumnal_maple_forest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_bamboo_forest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_baobab_savanna was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_barley_fields was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_bayou was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_blackwood_taiga was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_boreal_taiga was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_chalk_cliffs was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_clover_plains was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_cold_boreal_taiga was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_cold_deciduous_forest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_cold_river was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_deciduous_forest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_dry_bushland was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_eucalyptus_forest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_fen was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_flower_field was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_frozen_pine_taiga was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_frozen_tundra was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_fungal_fen was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_golden_boreal_taiga was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_grassland was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_grassy_beach was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_gravel_beach was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_highland_fields was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_hyacinth_deeps was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_icy_desert was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_icy_heights was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_joshua_desert was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_magnolia_woodland was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_maple_forest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_marsh was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_mauve_hills was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_meadow was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_mountains was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_muddy_river was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_old_growth_bayou was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_orchard was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_outback was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_pine_slopes was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_pine_taiga was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_poppy_fields was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_prairie was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_pumpkin_fields was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_rainforest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_rocky_reef was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_redwoods was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_saguaro_desert was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_shrubland was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_silver_birch_forest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_sparse_rainforest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_sparse_redwoods was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_spires was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_steppe was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_temperate_grove was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_towering_cliffs was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_tropical_river was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_tropics was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_willow_forest was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_ancient_delta was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_bioshroom_caves was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_prismachasm was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_redstone_caves was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_scorching_caves was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_blackstone_basin was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_glistering_meadow was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_infernal_holt was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_mycotoxic_undergrowth was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key biome_toggles.toggle_redstone_hell was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key worldgen_options was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key worldgen_options.toggle_custom_dirt was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.toggle_mauve_leaves_particles was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.toggle_blue_magnolia_leaves_particles was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.toggle_pink_magnolia_leaves_particles was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.toggle_white_magnolia_leaves_particles was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.toggle_red_maple_leaves_particles was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.toggle_orange_maple_leaves_particles was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.toggle_silver_birch_leaves_particles was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.toggle_enchanted_birch_leaves_particles was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.eucalyptus_transition_size was corrected from null to its default, 25.0. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.eucalyptus_saturation was corrected from null to its default, 0.5. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key client_options.eucalyptus_brightness was corrected from null to its default, 0.8. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\config\tribesofmca-living-ships.toml is not correct. Correcting
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableNavalIntegration was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableAutonomousVessels was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableEmergentAdventures was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableMobileSettlements was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableShipboardModules was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableShipCannons was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enablePortCannons was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableExplorationDiscovery was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enablePirateShipboardProgression was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key naval.enableShipboardDeckWalking was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\config\tribesofmca-livingworld.toml is not correct. Correcting
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableLivingWorld was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableCaravans was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableCartographers was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableDynamicRoads was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableCulturalBridges was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enablePhysicalResourceEconomy was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableSustainableForestry was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableMigrations was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableHistoricalRuins was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableChronicleBooks was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key living_world.enableSimulationInspectorCommands was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key optional_integrations was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key optional_integrations.enableIcyBetterHorsesIntegration was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key optional_integrations.enableAstikorCartsIntegration was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key optional_integrations.enableSmallShipsMultimodalIntegration was corrected from null to its default, true. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.maxSimulatedSettlementsPerTick was corrected from null to its default, 16. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.maxActiveCaravans was corrected from null to its default, 24. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.maxActiveExpeditions was corrected from null to its default, 12. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.ruinDecayRateMultiplier was corrected from null to its default, 1.0. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.roadUpgradeUsageThreshold was corrected from null to its default, 8. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key limits_and_tuning.chronicleMaxRawEntries was corrected from null to its default, 1024. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\config\regions_unexplored\ru-primary-region.toml is not correct. Correcting
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_arid was corrected from null to its default, regions_unexplored:frozen_tundra. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_dry was corrected from null to its default, regions_unexplored:frozen_tundra. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_neutral was corrected from null to its default, regions_unexplored:frozen_pine_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_wet was corrected from null to its default, regions_unexplored:cold_boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:cold_boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:pumpkin_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:autumnal_maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_arid was corrected from null to its default, regions_unexplored:orchard. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_dry was corrected from null to its default, regions_unexplored:shrubland. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:temperate_grove. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_wet was corrected from null to its default, regions_unexplored:pine_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_arid was corrected from null to its default, regions_unexplored:barley_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_dry was corrected from null to its default, regions_unexplored:prairie. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_neutral was corrected from null to its default, regions_unexplored:grassland. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_wet was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_humid was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_arid was corrected from null to its default, regions_unexplored:baobab_savanna. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_dry was corrected from null to its default, regions_unexplored:baobab_savanna. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:saguaro_desert. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:outback. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_arid was corrected from null to its default, regions_unexplored:frozen_pine_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_dry was corrected from null to its default, regions_unexplored:frozen_tundra. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_neutral was corrected from null to its default, regions_unexplored:frozen_tundra. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_wet was corrected from null to its default, regions_unexplored:cold_boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_humid was corrected from null to its default, regions_unexplored:spires. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_arid was corrected from null to its default, regions_unexplored:autumnal_maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_dry was corrected from null to its default, regions_unexplored:autumnal_maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_neutral was corrected from null to its default, regions_unexplored:maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_wet was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_humid was corrected from null to its default, regions_unexplored:golden_boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_arid was corrected from null to its default, regions_unexplored:orchard. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_dry was corrected from null to its default, regions_unexplored:shrubland. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:temperate_grove. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_wet was corrected from null to its default, regions_unexplored:pine_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_arid was corrected from null to its default, regions_unexplored:prairie. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_dry was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_neutral was corrected from null to its default, regions_unexplored:grassland. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_wet was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_humid was corrected from null to its default, regions_unexplored:sparse_redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_arid was corrected from null to its default, regions_unexplored:baobab_savanna. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_dry was corrected from null to its default, regions_unexplored:baobab_savanna. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_neutral was corrected from null to its default, regions_unexplored:saguaro_desert. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_wet was corrected from null to its default, regions_unexplored:outback. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_humid was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_arid was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_dry was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_neutral was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_wet was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:cold_boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:autumnal_maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:autumnal_maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_arid was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_dry was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_wet was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_arid was corrected from null to its default, regions_unexplored:barley_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_dry was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_neutral was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_wet was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_humid was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_arid was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_dry was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:saguaro_desert. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_arid was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_dry was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_neutral was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_wet was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_humid was corrected from null to its default, regions_unexplored:spires. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_arid was corrected from null to its default, regions_unexplored:autumnal_maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_dry was corrected from null to its default, regions_unexplored:autumnal_maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_neutral was corrected from null to its default, regions_unexplored:maple_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_wet was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_humid was corrected from null to its default, regions_unexplored:golden_boreal_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_arid was corrected from null to its default, regions_unexplored:orchard. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_dry was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:temperate_grove. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_wet was corrected from null to its default, regions_unexplored:pine_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_arid was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_dry was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_neutral was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_wet was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_humid was corrected from null to its default, regions_unexplored:sparse_redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_arid was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_dry was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_neutral was corrected from null to its default, regions_unexplored:saguaro_desert. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_wet was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_humid was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_arid was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_dry was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_neutral was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_wet was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_arid was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_dry was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_wet was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_arid was corrected from null to its default, regions_unexplored:barley_fields. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_dry was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_neutral was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_wet was corrected from null to its default, regions_unexplored:sparse_redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_humid was corrected from null to its default, regions_unexplored:sparse_redwoods. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_arid was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_dry was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:saguaro_desert. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.icy_slope_biome was corrected from null to its default, minecraft:snowy_slopes. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.cold_slope_biome was corrected from null to its default, minecraft:grove. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.neutral_slope_biome was corrected from null to its default, regions_unexplored:pine_slopes. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.warm_slope_biome was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.hot_slope_biome was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.icy_slope_biome_variant was corrected from null to its default, regions_unexplored:cold_deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.cold_slope_biome_variant was corrected from null to its default, regions_unexplored:pine_slopes. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.neutral_slope_biome_variant was corrected from null to its default, regions_unexplored:pine_slopes. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.warm_slope_biome_variant was corrected from null to its default, regions_unexplored:deciduous_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.hot_slope_biome_variant was corrected from null to its default, regions_unexplored:eucalyptus_forest. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.icy_peak_biome was corrected from null to its default, minecraft:frozen_peaks. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.cold_peak_biome was corrected from null to its default, minecraft:jagged_peaks. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.neutral_peak_biome was corrected from null to its default, regions_unexplored:mountains. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.warm_peak_biome was corrected from null to its default, minecraft:stony_peaks. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.hot_peak_biome was corrected from null to its default, regions_unexplored:arid_mountains. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.icy_peak_biome_variant was corrected from null to its default, minecraft:jagged_peaks. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.cold_peak_biome_variant was corrected from null to its default, regions_unexplored:mountains. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.neutral_peak_biome_variant was corrected from null to its default, regions_unexplored:mountains. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.warm_peak_biome_variant was corrected from null to its default, minecraft:stony_peaks. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.hot_peak_biome_variant was corrected from null to its default, regions_unexplored:arid_mountains. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_arid was corrected from null to its default, minecraft:frozen_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_dry was corrected from null to its default, minecraft:frozen_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_neutral was corrected from null to its default, minecraft:frozen_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_wet was corrected from null to its default, minecraft:frozen_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_arid was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_dry was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_neutral was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_wet was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_arid was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_dry was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_neutral was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_wet was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_humid was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_arid was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_dry was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_arid was corrected from null to its default, minecraft:frozen_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_dry was corrected from null to its default, minecraft:frozen_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_neutral was corrected from null to its default, minecraft:frozen_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_wet was corrected from null to its default, minecraft:frozen_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_humid was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_arid was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_dry was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_neutral was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_wet was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_humid was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_arid was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_dry was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_neutral was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_wet was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_arid was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_dry was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_neutral was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_wet was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_humid was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_arid was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_dry was corrected from null to its default, minecraft:river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_neutral was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_wet was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_humid was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_arid was corrected from null to its default, regions_unexplored:spires. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_dry was corrected from null to its default, regions_unexplored:spires. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_neutral was corrected from null to its default, regions_unexplored:spires. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_wet was corrected from null to its default, regions_unexplored:spires. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:spires. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_arid was corrected from null to its default, regions_unexplored:old_growth_bayou. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_dry was corrected from null to its default, regions_unexplored:bayou. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:bayou. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_wet was corrected from null to its default, regions_unexplored:bayou. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:old_growth_bayou. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_arid was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_dry was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_neutral was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_wet was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_humid was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_arid was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_dry was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_icy was corrected from null to its default, regions_unexplored:hyacinth_deeps. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_cool was corrected from null to its default, minecraft:deep_cold_ocean. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_neutral was corrected from null to its default, minecraft:deep_ocean. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_warm was corrected from null to its default, minecraft:deep_lukewarm_ocean. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_hot was corrected from null to its default, minecraft:warm_ocean. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.icy was corrected from null to its default, minecraft:frozen_ocean. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.cool was corrected from null to its default, minecraft:cold_ocean. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.neutral was corrected from null to its default, minecraft:ocean. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.warm was corrected from null to its default, minecraft:lukewarm_ocean. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.hot was corrected from null to its default, regions_unexplored:rocky_reef. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.icy_beach_biome was corrected from null to its default, minecraft:snowy_beach. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.cold_beach_biome was corrected from null to its default, regions_unexplored:gravel_beach. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.neutral_beach_biome was corrected from null to its default, regions_unexplored:grassy_beach. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.warm_beach_biome was corrected from null to its default, regions_unexplored:grassy_beach. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.hot_beach_biome was corrected from null to its default, minecraft:beach. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.cold_stone_beach_biome was corrected from null to its default, minecraft:stony_shore. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.hot_stone_beach_biome was corrected from null to its default, regions_unexplored:chalk_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_1_biome was corrected from null to its default, minecraft:lush_caves. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_2_biome was corrected from null to its default, minecraft:dripstone_caves. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_3_biome was corrected from null to its default, minecraft:deep_dark. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_4_biome was corrected from null to its default, regions_unexplored:bioshroom_caves. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_5_biome was corrected from null to its default, regions_unexplored:ancient_delta. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_6_biome was corrected from null to its default, regions_unexplored:prismachasm. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_7_biome was corrected from null to its default, regions_unexplored:redstone_caves. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_8_biome was corrected from null to its default, regions_unexplored:scorching_caves. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.icy_island_biome was corrected from null to its default, regions_unexplored:alpha_grove. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.cool_island_biome was corrected from null to its default, regions_unexplored:alpha_grove. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.neutral_island_biome was corrected from null to its default, regions_unexplored:ashen_woodland. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.warm_island_biome was corrected from null to its default, regions_unexplored:tropics. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.hot_island_biome was corrected from null to its default, regions_unexplored:tropics. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OTHER_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OTHER_BIOMES--------------------.shattered_cliff_biome was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribes-worldgen-rework\regions_unexplored_seed713_natural_scan-013214\config\regions_unexplored\ru-secondary-region.toml is not correct. Correcting
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:25] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_arid was corrected from null to its default, regions_unexplored:frozen_tundra. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_dry was corrected from null to its default, regions_unexplored:frozen_tundra. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_neutral was corrected from null to its default, regions_unexplored:frozen_pine_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_wet was corrected from null to its default, regions_unexplored:cold_boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:cold_boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:poppy_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:silver_birch_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:maple_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_arid was corrected from null to its default, regions_unexplored:flower_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_dry was corrected from null to its default, regions_unexplored:rocky_meadow. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:willow_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_wet was corrected from null to its default, regions_unexplored:clover_plains. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_arid was corrected from null to its default, regions_unexplored:mauve_hills. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_dry was corrected from null to its default, regions_unexplored:rocky_meadow. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_neutral was corrected from null to its default, regions_unexplored:bamboo_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_wet was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.warm_humid was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_arid was corrected from null to its default, regions_unexplored:dry_bushland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_dry was corrected from null to its default, regions_unexplored:dry_bushland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:joshua_desert. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_arid was corrected from null to its default, regions_unexplored:frozen_pine_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_dry was corrected from null to its default, regions_unexplored:frozen_tundra. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_neutral was corrected from null to its default, regions_unexplored:frozen_tundra. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_wet was corrected from null to its default, regions_unexplored:cold_boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.icy_humid was corrected from null to its default, regions_unexplored:spires. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_arid was corrected from null to its default, regions_unexplored:poppy_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_dry was corrected from null to its default, regions_unexplored:silver_birch_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_neutral was corrected from null to its default, regions_unexplored:maple_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_wet was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.cool_humid was corrected from null to its default, regions_unexplored:golden_boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_arid was corrected from null to its default, regions_unexplored:flower_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_dry was corrected from null to its default, regions_unexplored:rocky_meadow. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_wet was corrected from null to its default, regions_unexplored:clover_plains. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_arid was corrected from null to its default, regions_unexplored:mauve_hills. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_dry was corrected from null to its default, regions_unexplored:rocky_meadow. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_neutral was corrected from null to its default, regions_unexplored:bamboo_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_wet was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.warm_humid was corrected from null to its default, regions_unexplored:sparse_redwoods. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_arid was corrected from null to its default, regions_unexplored:dry_bushland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_dry was corrected from null to its default, regions_unexplored:dry_bushland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_neutral was corrected from null to its default, regions_unexplored:joshua_desert. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_wet was corrected from null to its default, regions_unexplored:rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------MIDDLE_BIOMES_VARIANT--------------------.hot_humid was corrected from null to its default, regions_unexplored:sparse_rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_arid was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_dry was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_neutral was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_wet was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:cold_boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:poppy_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:silver_birch_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:maple_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_arid was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_dry was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_wet was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_arid was corrected from null to its default, regions_unexplored:mauve_hills. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_dry was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_neutral was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_wet was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.warm_humid was corrected from null to its default, regions_unexplored:redwoods. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_arid was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_dry was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:joshua_desert. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_arid was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_dry was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_neutral was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_wet was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.icy_humid was corrected from null to its default, regions_unexplored:spires. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_arid was corrected from null to its default, regions_unexplored:poppy_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_dry was corrected from null to its default, regions_unexplored:silver_birch_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_neutral was corrected from null to its default, regions_unexplored:maple_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_wet was corrected from null to its default, regions_unexplored:boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.cool_humid was corrected from null to its default, regions_unexplored:golden_boreal_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_arid was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_dry was corrected from null to its default, regions_unexplored:highland_fields. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_wet was corrected from null to its default, regions_unexplored:clover_plains. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.neutral_humid was corrected from null to its default, regions_unexplored:blackwood_taiga. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_arid was corrected from null to its default, regions_unexplored:mauve_hills. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_dry was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_neutral was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_wet was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.warm_humid was corrected from null to its default, regions_unexplored:sparse_redwoods. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_arid was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_dry was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_neutral was corrected from null to its default, regions_unexplored:joshua_desert. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_wet was corrected from null to its default, regions_unexplored:rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PLATEAU_BIOMES_VARIANT--------------------.hot_humid was corrected from null to its default, regions_unexplored:sparse_rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_arid was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_dry was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_neutral was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_wet was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:icy_heights. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_arid was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_dry was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_wet was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_arid was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_dry was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_neutral was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_wet was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.warm_humid was corrected from null to its default, regions_unexplored:sparse_redwoods. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_arid was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_dry was corrected from null to its default, regions_unexplored:steppe. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:joshua_desert. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:sparse_rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHATTERED_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:sparse_rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.icy_slope_biome was corrected from null to its default, minecraft:snowy_slopes. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.cold_slope_biome was corrected from null to its default, minecraft:grove. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.neutral_slope_biome was corrected from null to its default, regions_unexplored:pine_slopes. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.warm_slope_biome was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.hot_slope_biome was corrected from null to its default, regions_unexplored:rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.icy_slope_biome_variant was corrected from null to its default, regions_unexplored:cold_deciduous_forest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.cold_slope_biome_variant was corrected from null to its default, regions_unexplored:pine_slopes. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.neutral_slope_biome_variant was corrected from null to its default, regions_unexplored:pine_slopes. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.warm_slope_biome_variant was corrected from null to its default, regions_unexplored:magnolia_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SLOPE_BIOMES--------------------.hot_slope_biome_variant was corrected from null to its default, regions_unexplored:rainforest. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.icy_peak_biome was corrected from null to its default, minecraft:frozen_peaks. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.cold_peak_biome was corrected from null to its default, minecraft:jagged_peaks. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.neutral_peak_biome was corrected from null to its default, regions_unexplored:mountains. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.warm_peak_biome was corrected from null to its default, minecraft:stony_peaks. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.hot_peak_biome was corrected from null to its default, regions_unexplored:arid_mountains. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.icy_peak_biome_variant was corrected from null to its default, minecraft:jagged_peaks. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.cold_peak_biome_variant was corrected from null to its default, regions_unexplored:mountains. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.neutral_peak_biome_variant was corrected from null to its default, regions_unexplored:mountains. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.warm_peak_biome_variant was corrected from null to its default, minecraft:stony_peaks. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------PEAK_BIOMES--------------------.hot_peak_biome_variant was corrected from null to its default, regions_unexplored:arid_mountains. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_arid was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_dry was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_neutral was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_wet was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.icy_humid was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_arid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_dry was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_neutral was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_wet was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.neutral_humid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_arid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_dry was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_neutral was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_wet was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.warm_humid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_arid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_dry was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_arid was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_dry was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_neutral was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_wet was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.icy_humid was corrected from null to its default, minecraft:frozen_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_arid was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_dry was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_neutral was corrected from null to its default, regions_unexplored:cold_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_wet was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.cool_humid was corrected from null to its default, regions_unexplored:muddy_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_arid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_dry was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_neutral was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_wet was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.neutral_humid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_arid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_dry was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_neutral was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_wet was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.warm_humid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_arid was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_dry was corrected from null to its default, minecraft:river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_neutral was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_wet was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------RIVER_BIOMES_VARIANT--------------------.hot_humid was corrected from null to its default, regions_unexplored:tropical_river. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_arid was corrected from null to its default, regions_unexplored:spires. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_dry was corrected from null to its default, regions_unexplored:spires. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_neutral was corrected from null to its default, regions_unexplored:spires. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_wet was corrected from null to its default, regions_unexplored:spires. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.icy_humid was corrected from null to its default, regions_unexplored:spires. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_arid was corrected from null to its default, regions_unexplored:fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_dry was corrected from null to its default, regions_unexplored:fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_neutral was corrected from null to its default, regions_unexplored:fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_wet was corrected from null to its default, regions_unexplored:fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.cool_humid was corrected from null to its default, regions_unexplored:fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_arid was corrected from null to its default, regions_unexplored:old_growth_bayou. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_dry was corrected from null to its default, regions_unexplored:bayou. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_neutral was corrected from null to its default, regions_unexplored:bayou. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_wet was corrected from null to its default, regions_unexplored:bayou. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.neutral_humid was corrected from null to its default, regions_unexplored:old_growth_bayou. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_arid was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_dry was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_neutral was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_wet was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.warm_humid was corrected from null to its default, regions_unexplored:marsh. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_arid was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_dry was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_neutral was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_wet was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SWAMP_BIOMES--------------------.hot_humid was corrected from null to its default, regions_unexplored:fungal_fen. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_icy was corrected from null to its default, regions_unexplored:hyacinth_deeps. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_cool was corrected from null to its default, minecraft:deep_cold_ocean. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_neutral was corrected from null to its default, minecraft:deep_ocean. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_warm was corrected from null to its default, minecraft:deep_lukewarm_ocean. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.deep_hot was corrected from null to its default, minecraft:warm_ocean. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.icy was corrected from null to its default, minecraft:frozen_ocean. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.cool was corrected from null to its default, minecraft:cold_ocean. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.neutral was corrected from null to its default, minecraft:ocean. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.warm was corrected from null to its default, minecraft:lukewarm_ocean. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OCEAN_BIOMES--------------------.hot was corrected from null to its default, regions_unexplored:rocky_reef. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.icy_beach_biome was corrected from null to its default, minecraft:snowy_beach. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.cold_beach_biome was corrected from null to its default, regions_unexplored:gravel_beach. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.neutral_beach_biome was corrected from null to its default, regions_unexplored:grassy_beach. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.warm_beach_biome was corrected from null to its default, regions_unexplored:grassy_beach. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.hot_beach_biome was corrected from null to its default, minecraft:beach. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.cold_stone_beach_biome was corrected from null to its default, minecraft:stony_shore. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------SHORE_BIOMES--------------------.hot_stone_beach_biome was corrected from null to its default, regions_unexplored:chalk_cliffs. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_1_biome was corrected from null to its default, minecraft:lush_caves. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_2_biome was corrected from null to its default, minecraft:dripstone_caves. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_3_biome was corrected from null to its default, minecraft:deep_dark. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_4_biome was corrected from null to its default, regions_unexplored:bioshroom_caves. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_5_biome was corrected from null to its default, regions_unexplored:ancient_delta. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_6_biome was corrected from null to its default, regions_unexplored:prismachasm. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_7_biome was corrected from null to its default, regions_unexplored:redstone_caves. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------UNDERGROUND_BIOMES--------------------.cave_8_biome was corrected from null to its default, regions_unexplored:scorching_caves. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.icy_island_biome was corrected from null to its default, regions_unexplored:alpha_grove. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.cool_island_biome was corrected from null to its default, regions_unexplored:alpha_grove. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.neutral_island_biome was corrected from null to its default, regions_unexplored:ashen_woodland. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.warm_island_biome was corrected from null to its default, regions_unexplored:tropics. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------ISLAND_BIOMES--------------------.hot_island_biome was corrected from null to its default, regions_unexplored:tropics. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OTHER_BIOMES-------------------- was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:26] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key -----------------OTHER_BIOMES--------------------.shattered_cliff_biome was corrected from null to its default, regions_unexplored:towering_cliffs. 
+[01:32:26] [main/INFO] [terrablender/]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[01:32:26] [main/INFO] [terrablender/]: Registered region minecraft:nether to index 0 for type NETHER
+[01:32:26] [main/INFO] [terrablender/]: Registered region regions_unexplored:primary to index 1 for type OVERWORLD
+[01:32:26] [main/INFO] [terrablender/]: Registered region regions_unexplored:secondary to index 2 for type OVERWORLD
+[01:32:26] [main/INFO] [terrablender/]: Registered region regions_unexplored:nether to index 1 for type NETHER
+[01:32:26] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[01:32:27] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
+[01:32:27] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[01:32:27] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribes-worldgen-rework/regions_unexplored_seed713_natural_scan-013214/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23113!/assets/.mcassetsroot' uses unexpected schema
+[01:32:27] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribes-worldgen-rework/regions_unexplored_seed713_natural_scan-013214/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23113!/data/.mcassetsroot' uses unexpected schema
+[01:32:27] [main/WARN] [minecraft/Pack]: Missing metadata in pack mod:tribesworldgenaudit
+[01:32:27] [main/WARN] [minecraft/MinecraftServer]: Missing data pack mod:tribesworldgenaudit
+[01:32:28] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[01:32:28] [main/INFO] [minecraft/AdvancementList]: Loaded 2163 advancements
+[01:32:29] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[01:32:29] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[01:32:29] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[01:32:29] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[01:32:29] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25691
+[01:32:29] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[01:32:29] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[01:32:29] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[01:32:29] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[01:32:29] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file .\world\serverconfig\forge-server.toml is not correct. Correcting
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. 
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. 
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[01:32:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key server.useItemWithDurationZero was corrected from null to its default, false. 
+[01:32:30] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[01:32:30] [Server thread/INFO] [terrablender/]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[01:32:30] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[01:32:33] [Server thread/INFO] [ne.re.RegionsUnexploredMod/]: Loading dimension "minecraft:the_nether" with biome source: "minecraft:multi_noise".
+[01:32:33] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[01:32:33] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:32:33] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:32:34] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[01:32:34] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 1%
+[01:32:35] [Worker-Main-2/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[01:32:35] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 4%
+[01:32:36] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 6%
+[01:32:36] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 9%
+[01:32:37] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 11%
+[01:32:37] [Worker-Main-7/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 15%
+[01:32:38] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 17%
+[01:32:38] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 20%
+[01:32:39] [Worker-Main-11/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 24%
+[01:32:39] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 27%
+[01:32:40] [Worker-Main-10/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 31%
+[01:32:40] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 33%
+[01:32:41] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 37%
+[01:32:41] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 42%
+[01:32:42] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 44%
+[01:32:42] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 49%
+[01:32:43] [Worker-Main-6/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 54%
+[01:32:43] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 57%
+[01:32:44] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 60%
+[01:32:44] [Worker-Main-14/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 65%
+[01:32:45] [Worker-Main-4/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 68%
+[01:32:45] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 73%
+[01:32:46] [Worker-Main-13/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 77%
+[01:32:46] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 82%
+[01:32:47] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 85%
+[01:32:47] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 89%
+[01:32:48] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 94%
+[01:32:48] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 15427 ms
+[01:32:48] [Server thread/INFO] [minecraft/DedicatedServer]: Done (18.702s)! For help, type "help"
+[01:32:48] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[TribesOfMCA] Politics loaded (Forge 1.20.1, data isolated from other addons)
+[TribesOfMCA] Optional Naval Integration -> smallships=false culturalships=false provider=false masterCfg=true vessels=false adventures=true mobile=false modules=false shipCannons=false portCannons=false reasons=mod_absent:smallships;mod_absent:culturalships
+[TribesLivingWorld] Startup capabilities: TransportCaps[icy=false, astikor=false, smallships=false, caps=2]
+[AUDIT_PROBE] CENSUS={
+  "guarani": 26,
+  "haudenosaunee": 83,
+  "hausa": 30,
+  "maya": 54,
+  "nordic": 154,
+  "pirates": 94
+} caves=0
+[AUDIT_PROBE] HAUSA_LOCATE r3=96,3/1,5ms(found=false) r16=8610,3/1486,7ms(found=false)
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=356453a4-8b29-4dbc-8c35-63b35af23c15
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=b30f1ac9-7cc2-4de0-9d32-205f3c3a8aa3
+[AUDIT_PROBE] LOCATE guarani anchor=(-3584,-512) matchedRegions=26 found=false ms=111,7
+[AUDIT_PROBE] LOCATE guarani anchor=(-512,3584) matchedRegions=26 found=false ms=202,0
+[AUDIT_PROBE] LOCATE guarani anchor=(512,-3584) matchedRegions=26 found=false ms=180,3
+[AUDIT_PROBE] LOCATE guarani anchor=(2560,2560) matchedRegions=26 found=false ms=283,3
+[AUDIT_PROBE] LOCATE guarani anchor=(1536,-3584) matchedRegions=26 found=false ms=14,5
+[AUDIT_PROBE] LOCATE guarani anchor=(5632,3584) matchedRegions=26 found=false ms=142,8
+[AUDIT_PROBE] LOCATE guarani anchor=(6656,-1536) matchedRegions=26 found=false ms=111,1
+[AUDIT_PROBE] LOCATE guarani anchor=(6656,2560) matchedRegions=26 found=false ms=127,9
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(512,-512) matchedRegions=83 found=false ms=1040,1
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(-1536,512) matchedRegions=83 found=false ms=1247,4
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(512,-1536) matchedRegions=83 found=false ms=107,6
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(1536,-1536) matchedRegions=83 found=false ms=447,9
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(-512,2560) matchedRegions=83 found=false ms=2587,5
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(512,3584) matchedRegions=83 found=false ms=34,8
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(2560,-2560) matchedRegions=83 found=false ms=2698,3
+[AUDIT_PROBE] LOCATE haudenosaunee anchor=(3584,512) matchedRegions=83 found=false ms=956,5
+[AUDIT_PROBE] LOCATE hausa anchor=(-512,1536) matchedRegions=30 found=false ms=0,6
+[AUDIT_PROBE] LOCATE hausa anchor=(1536,-2560) matchedRegions=30 found=false ms=4,5
+[AUDIT_PROBE] LOCATE hausa anchor=(3584,-512) matchedRegions=30 found=false ms=4,5
+[AUDIT_PROBE] LOCATE hausa anchor=(-1536,3584) matchedRegions=30 found=false ms=16,1
+[AUDIT_PROBE] LOCATE hausa anchor=(-2560,-3584) matchedRegions=30 found=false ms=48,2
+[AUDIT_PROBE] LOCATE hausa anchor=(-2560,3584) matchedRegions=30 found=false ms=13,8
+[AUDIT_PROBE] LOCATE hausa anchor=(512,4608) matchedRegions=30 found=false ms=41,1
+[AUDIT_PROBE] LOCATE hausa anchor=(-3584,-4608) matchedRegions=30 found=false ms=25,4
+[AUDIT_PROBE] LOCATE maya anchor=(512,1536) matchedRegions=54 found=false ms=744,8
+[AUDIT_PROBE] LOCATE maya anchor=(1536,-512) matchedRegions=54 found=false ms=718,1
+[AUDIT_PROBE] LOCATE maya anchor=(512,2560) matchedRegions=54 found=false ms=0,6
+[AUDIT_PROBE] LOCATE maya anchor=(2560,512) matchedRegions=54 found=false ms=17,0
+[AUDIT_PROBE] LOCATE maya anchor=(2560,-1536) matchedRegions=54 found=false ms=26,8
+[AUDIT_PROBE] LOCATE maya anchor=(-3584,-1536) matchedRegions=54 found=false ms=62,3
+[AUDIT_PROBE] LOCATE maya anchor=(3584,-2560) matchedRegions=54 found=false ms=25,0
+[AUDIT_PROBE] LOCATE maya anchor=(-3584,3584) matchedRegions=54 found=false ms=323,5
+[AUDIT_PROBE] LOCATE nordic anchor=(-512,-512) matchedRegions=154 found=false ms=4048,1
+[AUDIT_PROBE] LOCATE nordic anchor=(-512,512) matchedRegions=154 found=false ms=15,7
+[AUDIT_PROBE] LOCATE nordic anchor=(512,512) matchedRegions=154 found=false ms=1127,3
+[AUDIT_PROBE] LOCATE nordic anchor=(-1536,-512) matchedRegions=154 found=false ms=1513,8
+[AUDIT_PROBE] LOCATE nordic anchor=(-512,-1536) matchedRegions=154 found=false ms=2036,8
+[AUDIT_PROBE] LOCATE nordic anchor=(1536,512) matchedRegions=154 found=false ms=8,0
+[AUDIT_PROBE] LOCATE nordic anchor=(-1536,-1536) matchedRegions=154 found=false ms=453,1
+[AUDIT_PROBE] LOCATE nordic anchor=(-2560,-512) matchedRegions=154 found=true ms=3064,9
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=5219af70-a047-4003-84b9-b76cf1cc5962
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=65b8db6e-5118-4168-acef-743ab96f0855
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=c6bb3333-0bde-4647-8f42-6f8b488332fd
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=ba3275a4-c425-4f7c-b7a4-0c878dc1dfed
+[AUDIT_PROBE] NATURAL nordic sid=nordic_seed713_-222_40 pos=-3552,640 pieces=16 genMs=12541,6
+[AUDIT_PROBE] LOCATE pirates anchor=(-1536,1536) matchedRegions=94 found=false ms=48,0
+[AUDIT_PROBE] LOCATE pirates anchor=(1536,1536) matchedRegions=94 found=false ms=40,0
+[AUDIT_PROBE] LOCATE pirates anchor=(2560,-512) matchedRegions=94 found=false ms=24,6
+[AUDIT_PROBE] LOCATE pirates anchor=(-2560,-1536) matchedRegions=94 found=false ms=17,4
+[AUDIT_PROBE] LOCATE pirates anchor=(-2560,1536) matchedRegions=94 found=false ms=12,5
+[AUDIT_PROBE] LOCATE pirates anchor=(2560,1536) matchedRegions=94 found=false ms=10,5
+[AUDIT_PROBE] LOCATE pirates anchor=(-2560,2560) matchedRegions=94 found=false ms=30,7
+[AUDIT_PROBE] LOCATE pirates anchor=(-512,-3584) matchedRegions=94 found=false ms=7752,4
+[01:33:47] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 57051ms or 1141 ticks behind
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=90780313-a780-4269-937e-32f1d52d22b2
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=e77f842d-553b-4b1e-8215-fdc2a5f318c6
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=491aceda-f86c-486c-8a2a-a7a1ed7b0f27
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=6f2103c0-1814-4c2a-bff0-9293105c9570
+[TribesOfMCA] New villager culture=tribesofmca:nordic npc=a8466427-da78-4e04-b442-d5883da40960
+[AUDIT_PROBE] REPORT_WRITTEN=F:\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\validation\worldgen_rework\natural_worlds\regions_unexplored_seed713_natural_scan_probe.json
+[AUDIT_PROBE] DONE
+[01:33:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[01:33:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[01:33:49] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[01:33:49] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[01:33:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[01:33:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[01:33:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:33:50] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:33:50] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:33:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:33:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:33:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:33:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

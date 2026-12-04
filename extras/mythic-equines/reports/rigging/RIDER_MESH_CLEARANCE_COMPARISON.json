@@ -1,0 +1,518 @@
+{
+  "status": "PARTIAL_CANDIDATE_REDUCES_RIDER_MESH_CONTACTS_BUT_NOT_CLEAR",
+  "candidate_label": "+3.0-unit candidate",
+  "method": "Paired comparison of 32 same-tick Forge 47.4.28 captures: eight poses by four camera angles; rider ModelPart cuboids and wing ModelPart cuboids are transformed in their render PoseStacks and tested by 15-axis OBB SAT.",
+  "baseline_report": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\reports\\rigging\\RIDER_MESH_CLEARANCE_BASELINE.json",
+  "candidate_report": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\reports\\rigging\\RIDER_MESH_CLEARANCE_CANDIDATE3.json",
+  "geometry": {
+    "baseline_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+    "candidate_sha256": "8b3d35912a64bc2f7a0180f1bb1e5140c34345b95fb1d00ed792272d9e850f21"
+  },
+  "totals": {
+    "paired_views": 32,
+    "baseline_pair_hits": 1270,
+    "candidate_pair_hits": 838,
+    "delta_pair_hits": -432,
+    "reduction_percent": 34.02,
+    "baseline_zero_hit_views": 4,
+    "candidate_zero_hit_views": 12
+  },
+  "poses": {
+    "downstroke": {
+      "samples": 4,
+      "baseline_by_view": [
+        28,
+        26,
+        24,
+        28
+      ],
+      "candidate_by_view": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "baseline_mean_pair_hits": 26.5,
+      "candidate_mean_pair_hits": 8,
+      "baseline_median_pair_hits": 27.0,
+      "candidate_median_pair_hits": 8.0,
+      "mean_reduction_percent": 69.81,
+      "candidate_zero_hit_views": 0
+    },
+    "folded": {
+      "samples": 4,
+      "baseline_by_view": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "candidate_by_view": [
+        10,
+        8,
+        12,
+        12
+      ],
+      "baseline_mean_pair_hits": 24,
+      "candidate_mean_pair_hits": 10.5,
+      "baseline_median_pair_hits": 24.0,
+      "candidate_median_pair_hits": 11.0,
+      "mean_reduction_percent": 56.25,
+      "candidate_zero_hit_views": 0
+    },
+    "fully_open": {
+      "samples": 4,
+      "baseline_by_view": [
+        10,
+        10,
+        10,
+        12
+      ],
+      "candidate_by_view": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline_mean_pair_hits": 10.5,
+      "candidate_mean_pair_hits": 0,
+      "baseline_median_pair_hits": 10.0,
+      "candidate_median_pair_hits": 0.0,
+      "mean_reduction_percent": 100.0,
+      "candidate_zero_hit_views": 4
+    },
+    "glide": {
+      "samples": 4,
+      "baseline_by_view": [
+        18,
+        18,
+        16,
+        18
+      ],
+      "candidate_by_view": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline_mean_pair_hits": 17.5,
+      "candidate_mean_pair_hits": 0,
+      "baseline_median_pair_hits": 18.0,
+      "candidate_median_pair_hits": 0.0,
+      "mean_reduction_percent": 100.0,
+      "candidate_zero_hit_views": 4
+    },
+    "half_open": {
+      "samples": 4,
+      "baseline_by_view": [
+        52,
+        56,
+        58,
+        56
+      ],
+      "candidate_by_view": [
+        36,
+        34,
+        32,
+        36
+      ],
+      "baseline_mean_pair_hits": 55.5,
+      "candidate_mean_pair_hits": 34.5,
+      "baseline_median_pair_hits": 56.0,
+      "candidate_median_pair_hits": 35.0,
+      "mean_reduction_percent": 37.84,
+      "candidate_zero_hit_views": 0
+    },
+    "upstroke": {
+      "samples": 4,
+      "baseline_by_view": [
+        92,
+        92,
+        92,
+        90
+      ],
+      "candidate_by_view": [
+        78,
+        80,
+        78,
+        78
+      ],
+      "baseline_mean_pair_hits": 91.5,
+      "candidate_mean_pair_hits": 78.5,
+      "baseline_median_pair_hits": 92.0,
+      "candidate_median_pair_hits": 78.0,
+      "mean_reduction_percent": 14.21,
+      "candidate_zero_hit_views": 0
+    },
+    "upstroke_sweep_a": {
+      "samples": 4,
+      "baseline_by_view": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate_by_view": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline_mean_pair_hits": 0,
+      "candidate_mean_pair_hits": 0,
+      "baseline_median_pair_hits": 0.0,
+      "candidate_median_pair_hits": 0.0,
+      "mean_reduction_percent": null,
+      "candidate_zero_hit_views": 4
+    },
+    "upstroke_sweep_b": {
+      "samples": 4,
+      "baseline_by_view": [
+        92,
+        92,
+        92,
+        92
+      ],
+      "candidate_by_view": [
+        80,
+        78,
+        78,
+        76
+      ],
+      "baseline_mean_pair_hits": 92,
+      "candidate_mean_pair_hits": 78,
+      "baseline_median_pair_hits": 92.0,
+      "candidate_median_pair_hits": 78.0,
+      "mean_reduction_percent": 15.22,
+      "candidate_zero_hit_views": 0
+    }
+  },
+  "decision": "Keep +3.0-unit candidate as an unpromoted review candidate. It reduces wing/player cuboid intersections, but residual hits remain in downstroke, folded, half_open, upstroke, upstroke_sweep_b. Discrete zero-hit views do not prove art-direction approval or between-keyframe clearance.",
+  "limitations": [
+    "Player cuboids include overlapping base and clothing overlay layers, so pair_hits are conservative and can count the same visible region more than once.",
+    "This audit measures rider body mesh only; rider equipment and horse equipment are not part of the player mesh comparison.",
+    "SAT proves cuboid volume overlap for captured static poses; it does not judge whether a contact is visually acceptable or test interpolation between these samples."
+  ],
+  "paired_views": [
+    {
+      "pose": "downstroke",
+      "angle": "elevated",
+      "capture_tick": 1036,
+      "baseline_pair_hits": 28,
+      "candidate_pair_hits": 8,
+      "delta_pair_hits": -20,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_downstroke_elevated_tick_1036.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_downstroke_elevated_tick_1036.png"
+    },
+    {
+      "pose": "downstroke",
+      "angle": "left",
+      "capture_tick": 1028,
+      "baseline_pair_hits": 26,
+      "candidate_pair_hits": 8,
+      "delta_pair_hits": -18,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_downstroke_left_tick_1028.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_downstroke_left_tick_1028.png"
+    },
+    {
+      "pose": "downstroke",
+      "angle": "rear",
+      "capture_tick": 1020,
+      "baseline_pair_hits": 24,
+      "candidate_pair_hits": 8,
+      "delta_pair_hits": -16,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_downstroke_rear_tick_1020.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_downstroke_rear_tick_1020.png"
+    },
+    {
+      "pose": "downstroke",
+      "angle": "right",
+      "capture_tick": 1044,
+      "baseline_pair_hits": 28,
+      "candidate_pair_hits": 8,
+      "delta_pair_hits": -20,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_downstroke_right_tick_1044.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_downstroke_right_tick_1044.png"
+    },
+    {
+      "pose": "folded",
+      "angle": "elevated",
+      "capture_tick": 836,
+      "baseline_pair_hits": 24,
+      "candidate_pair_hits": 10,
+      "delta_pair_hits": -14,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_folded_elevated_tick_836.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_folded_elevated_tick_836.png"
+    },
+    {
+      "pose": "folded",
+      "angle": "left",
+      "capture_tick": 828,
+      "baseline_pair_hits": 24,
+      "candidate_pair_hits": 8,
+      "delta_pair_hits": -16,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_folded_left_tick_828.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_folded_left_tick_828.png"
+    },
+    {
+      "pose": "folded",
+      "angle": "rear",
+      "capture_tick": 820,
+      "baseline_pair_hits": 24,
+      "candidate_pair_hits": 12,
+      "delta_pair_hits": -12,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_folded_rear_tick_820.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_folded_rear_tick_820.png"
+    },
+    {
+      "pose": "folded",
+      "angle": "right",
+      "capture_tick": 844,
+      "baseline_pair_hits": 24,
+      "candidate_pair_hits": 12,
+      "delta_pair_hits": -12,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_folded_right_tick_844.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_folded_right_tick_844.png"
+    },
+    {
+      "pose": "fully_open",
+      "angle": "elevated",
+      "capture_tick": 1086,
+      "baseline_pair_hits": 10,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": -10,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_fully_open_elevated_tick_1086.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_fully_open_elevated_tick_1086.png"
+    },
+    {
+      "pose": "fully_open",
+      "angle": "left",
+      "capture_tick": 1078,
+      "baseline_pair_hits": 10,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": -10,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_fully_open_left_tick_1078.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_fully_open_left_tick_1078.png"
+    },
+    {
+      "pose": "fully_open",
+      "angle": "rear",
+      "capture_tick": 1070,
+      "baseline_pair_hits": 10,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": -10,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_fully_open_rear_tick_1070.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_fully_open_rear_tick_1070.png"
+    },
+    {
+      "pose": "fully_open",
+      "angle": "right",
+      "capture_tick": 1094,
+      "baseline_pair_hits": 12,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": -12,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_fully_open_right_tick_1094.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_fully_open_right_tick_1094.png"
+    },
+    {
+      "pose": "glide",
+      "angle": "elevated",
+      "capture_tick": 886,
+      "baseline_pair_hits": 18,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": -18,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_glide_elevated_tick_886.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_glide_elevated_tick_886.png"
+    },
+    {
+      "pose": "glide",
+      "angle": "left",
+      "capture_tick": 878,
+      "baseline_pair_hits": 18,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": -18,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_glide_left_tick_878.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_glide_left_tick_878.png"
+    },
+    {
+      "pose": "glide",
+      "angle": "rear",
+      "capture_tick": 870,
+      "baseline_pair_hits": 16,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": -16,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_glide_rear_tick_870.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_glide_rear_tick_870.png"
+    },
+    {
+      "pose": "glide",
+      "angle": "right",
+      "capture_tick": 894,
+      "baseline_pair_hits": 18,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": -18,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_glide_right_tick_894.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_glide_right_tick_894.png"
+    },
+    {
+      "pose": "half_open",
+      "angle": "elevated",
+      "capture_tick": 936,
+      "baseline_pair_hits": 52,
+      "candidate_pair_hits": 36,
+      "delta_pair_hits": -16,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_half_open_elevated_tick_936.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_half_open_elevated_tick_936.png"
+    },
+    {
+      "pose": "half_open",
+      "angle": "left",
+      "capture_tick": 928,
+      "baseline_pair_hits": 56,
+      "candidate_pair_hits": 34,
+      "delta_pair_hits": -22,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_half_open_left_tick_928.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_half_open_left_tick_928.png"
+    },
+    {
+      "pose": "half_open",
+      "angle": "rear",
+      "capture_tick": 920,
+      "baseline_pair_hits": 58,
+      "candidate_pair_hits": 32,
+      "delta_pair_hits": -26,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_half_open_rear_tick_920.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_half_open_rear_tick_920.png"
+    },
+    {
+      "pose": "half_open",
+      "angle": "right",
+      "capture_tick": 944,
+      "baseline_pair_hits": 56,
+      "candidate_pair_hits": 36,
+      "delta_pair_hits": -20,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_half_open_right_tick_944.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_half_open_right_tick_944.png"
+    },
+    {
+      "pose": "upstroke",
+      "angle": "elevated",
+      "capture_tick": 986,
+      "baseline_pair_hits": 92,
+      "candidate_pair_hits": 78,
+      "delta_pair_hits": -14,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_elevated_tick_986.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_elevated_tick_986.png"
+    },
+    {
+      "pose": "upstroke",
+      "angle": "left",
+      "capture_tick": 978,
+      "baseline_pair_hits": 92,
+      "candidate_pair_hits": 80,
+      "delta_pair_hits": -12,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_left_tick_978.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_left_tick_978.png"
+    },
+    {
+      "pose": "upstroke",
+      "angle": "rear",
+      "capture_tick": 970,
+      "baseline_pair_hits": 92,
+      "candidate_pair_hits": 78,
+      "delta_pair_hits": -14,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_rear_tick_970.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_rear_tick_970.png"
+    },
+    {
+      "pose": "upstroke",
+      "angle": "right",
+      "capture_tick": 994,
+      "baseline_pair_hits": 90,
+      "candidate_pair_hits": 78,
+      "delta_pair_hits": -12,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_right_tick_994.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_right_tick_994.png"
+    },
+    {
+      "pose": "upstroke_sweep_a",
+      "angle": "elevated",
+      "capture_tick": 1136,
+      "baseline_pair_hits": 0,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": 0,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_sweep_a_elevated_tick_1136.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_sweep_a_elevated_tick_1136.png"
+    },
+    {
+      "pose": "upstroke_sweep_a",
+      "angle": "left",
+      "capture_tick": 1128,
+      "baseline_pair_hits": 0,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": 0,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_sweep_a_left_tick_1128.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_sweep_a_left_tick_1128.png"
+    },
+    {
+      "pose": "upstroke_sweep_a",
+      "angle": "rear",
+      "capture_tick": 1120,
+      "baseline_pair_hits": 0,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": 0,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_sweep_a_rear_tick_1120.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_sweep_a_rear_tick_1120.png"
+    },
+    {
+      "pose": "upstroke_sweep_a",
+      "angle": "right",
+      "capture_tick": 1144,
+      "baseline_pair_hits": 0,
+      "candidate_pair_hits": 0,
+      "delta_pair_hits": 0,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_sweep_a_right_tick_1144.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_sweep_a_right_tick_1144.png"
+    },
+    {
+      "pose": "upstroke_sweep_b",
+      "angle": "elevated",
+      "capture_tick": 1186,
+      "baseline_pair_hits": 92,
+      "candidate_pair_hits": 80,
+      "delta_pair_hits": -12,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_sweep_b_elevated_tick_1186.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_sweep_b_elevated_tick_1186.png"
+    },
+    {
+      "pose": "upstroke_sweep_b",
+      "angle": "left",
+      "capture_tick": 1178,
+      "baseline_pair_hits": 92,
+      "candidate_pair_hits": 78,
+      "delta_pair_hits": -14,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_sweep_b_left_tick_1178.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_sweep_b_left_tick_1178.png"
+    },
+    {
+      "pose": "upstroke_sweep_b",
+      "angle": "rear",
+      "capture_tick": 1170,
+      "baseline_pair_hits": 92,
+      "candidate_pair_hits": 78,
+      "delta_pair_hits": -14,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_sweep_b_rear_tick_1170.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_sweep_b_rear_tick_1170.png"
+    },
+    {
+      "pose": "upstroke_sweep_b",
+      "angle": "right",
+      "capture_tick": 1194,
+      "baseline_pair_hits": 92,
+      "candidate_pair_hits": 76,
+      "delta_pair_hits": -16,
+      "baseline_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\baseline_sync\\mythic_equines_harness_clearance_upstroke_sweep_b_right_tick_1194.png",
+      "candidate_screenshot": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\obb_rider_clearance\\candidate3\\mythic_equines_harness_clearance_upstroke_sweep_b_right_tick_1194.png"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0",
+  "javaSuite": {
+    "suite": "WorldgenAuditRegressionSuite",
+    "totalTests": 7,
+    "confirmedReproductions": 7,
+    "tests": [
+      {
+        "id": "REG-JAVA-01",
+        "name": "RegionalCulturePolicy.COAST single-point lock",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "piratesCountOnCoastClimate": 21,
+          "samplesTested": 21
+        },
+        "notes": "Any macro-region whose center pixel falls on river/ocean/beach returns tribesofmca:pirates 100% of the time (confirmed 44.2%-82.3% macro dominance live)."
+      },
+      {
+        "id": "REG-JAVA-02",
+        "name": "CompatCompositionPlanner duplicate bounty trigger when CatalogSettlementPlacer hardcodes hasBountyBoardAlready=false",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "bountySelectedWhenFlagFalse": 18,
+          "samplesTested": 20,
+          "bountySelectedWhenFlagTrue": 0
+        },
+        "notes": "CatalogSettlementPlacer:53 passes literal false for hasBountyBoardAlready, causing catalog_bounty_post to spawn beside rev16_bounty_board_kiosk."
+      },
+      {
+        "id": "REG-JAVA-03",
+        "name": "CompatStructureRegistry uniform cross-culture silhouettes & offsets extending beyond wall perimeter",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "compatEntriesPerCulture": 11,
+          "all66DimensionsAndMaxFoundationUniform": true,
+          "agriculturalZoneWallBoundaryOverlaps": 4
+        },
+        "notes": "All 6 cultures share identical compat template footprints (no cultural geometry diversity) while offsets place apiaries/farms touching/outside rx=45."
+      },
+      {
+        "id": "REG-JAVA-04",
+        "name": "Steep 5-block terrain pedestal acceptance without entrance staircase continuity",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "validatorValid": true,
+          "targetFloorY": 69,
+          "deltaY": 5,
+          "centerY": 64,
+          "maxExposedFoundation": 5
+        },
+        "notes": "Reproduces guarani_seed713_37_527 4-5 block vertical cobble pedestal placed at targetY up to +6 blocks above nearby road."
+      },
+      {
+        "id": "REG-JAVA-05",
+        "name": "WalledVillageZone confirms agricultural/fortified outlier placement outside oval palisade",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "normalizedDistance": 1.288888888888889,
+          "palisadeRz": 45,
+          "sampleFarmOffsetZ": 58
+        },
+        "notes": "Matches live tectonic haudenosaunee_seed713_-28_-22 where Three Sisters fields & longhouse ends cross outside palisade."
+      },
+      {
+        "id": "REG-JAVA-06",
+        "name": "Low-population hamlet receives optional compat structures despite workforce=1",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "workforce": 1,
+          "selectedIds": [
+            "maya_compat_waystone_monument",
+            "maya_compat_territorial_monument",
+            "maya_compat_cook_house",
+            "maya_compat_plantation"
+          ],
+          "selectedCompatCount": 4
+        },
+        "notes": "Hamlets with workforce=1 still accept multiple compat additions alongside native composition."
+      },
+      {
+        "id": "REG-JAVA-07",
+        "name": "Isolated Java planning arithmetic determinism vs live chunk load-order divergence",
+        "classification": "PASS_BASELINE_DETERMINISM",
+        "reproduced": true,
+        "metrics": {
+          "digestPass2": "a3c8a3864103cbd30fb184b60b524b97ab578462023e2bde2353343a8cc20c6f",
+          "digestPass1": "a3c8a3864103cbd30fb184b60b524b97ab578462023e2bde2353343a8cc20c6f"
+        },
+        "notes": "Pure Java planners are deterministic; therefore live NS!=EW worldgen divergence originates in chunk/tree/compat placement order."
+      }
+    ]
+  },
+  "pythonSuite": {
+    "suite": "run_regressions.py",
+    "totalTests": 7,
+    "confirmedReproductions": 7,
+    "tests": [
+      {
+        "id": "REG-PY-01",
+        "name": "Unregistered tribesofmca:wooden_bench referenced in active bounty kiosks",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "affectedTemplatesCount": 6,
+          "affectedTemplates": [
+            "tribesofmca:modular/guarani/rev16_bounty_board_kiosk",
+            "tribesofmca:modular/haudenosaunee/rev17_bounty_board_kiosk",
+            "tribesofmca:modular/hausa/rev18_bounty_board_kiosk",
+            "tribesofmca:modular/maya/rev19_bounty_board_kiosk",
+            "tribesofmca:modular/nordic/rev20_bounty_board_kiosk",
+            "tribesofmca:modular/pirates/rev21_bounty_board_kiosk"
+          ]
+        },
+        "notes": "ArchitecturalBlocks.java lacks RegistryObject for wooden_bench, causing blocks to vanish to air on chunk placement."
+      },
+      {
+        "id": "REG-PY-02",
+        "name": "hausa_village biome tag includes all overworld biomes, preventing findNearestMapStructure pruning",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "hausaBiomes": "#tribesofmca:has_cultural_village",
+          "tagValues": [
+            "#minecraft:is_overworld"
+          ]
+        },
+        "notes": "Reproduces 485.8s vanilla & 534.1s tectonic /locate freezes + 0/12 natural Hausa spawns."
+      },
+      {
+        "id": "REG-PY-03",
+        "name": "buildEntranceStairs receives h.minY()+2 / b.minY()+2 across 4 settlement PathPieces",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "HaudenosauneePathPiece.java": [
+            71,
+            78
+          ],
+          "HausaPathPiece.java": [
+            71,
+            78
+          ],
+          "MayaPathPiece.java": [
+            82,
+            89
+          ],
+          "NordicPathPiece.java": [
+            74,
+            81
+          ]
+        },
+        "notes": "When piece BoundingBox minY = originY - 8/-16, stairs excavate a 2-block deep pit right before doors and gates."
+      },
+      {
+        "id": "REG-PY-04",
+        "name": "CatalogSettlementPlacer hardcodes quartY=16, Rotation.NONE, and false duplication flags",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "quartY16Found": true,
+          "rotationNoneOccurrences": 4,
+          "hasLiteralFalseDupFlags": true
+        },
+        "notes": "Confirmed in modpack_full_worldgen_compat seed=713 guarani_seed713_37_527 (duplicate bounty board + misoriented pedestal)."
+      },
+      {
+        "id": "REG-PY-05",
+        "name": "RegionalCultures samples single macro-region center at quartY=16 (underground caves hit)",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "quartY16Lookup": true
+        },
+        "notes": "RegionalCultures.java:23 delegates to quartY=16 at single center (Math.floorDiv(cx,4), quartY, Math.floorDiv(cz,4)), hitting cave biomes in Terralith, Regions Unexplored, and YungsCaveBiomes."
+      },
+      {
+        "id": "REG-PY-06",
+        "name": "catalog_apiary floating beehives & disconnected decor across civilizations",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "flaggedApiaries": 6,
+          "templateIds": [
+            "tribesofmca:modular/guarani/catalog_apiary",
+            "tribesofmca:modular/haudenosaunee/catalog_apiary",
+            "tribesofmca:modular/hausa/catalog_apiary",
+            "tribesofmca:modular/maya/catalog_apiary",
+            "tribesofmca:modular/nordic/catalog_apiary",
+            "tribesofmca:modular/pirates/catalog_apiary"
+          ]
+        },
+        "notes": "Verified visually in flat-world Forge render (pirates_catalog_apiary_iso.png)."
+      },
+      {
+        "id": "REG-PY-07",
+        "name": "Real chunk load-order non-determinism (NS != EW) and 0% live NPC/Horse route reachability",
+        "classification": "EXHIBITS_DEFECT",
+        "reproduced": true,
+        "metrics": {
+          "loadOrderIdentical": false,
+          "digestNS": "d9ca478179c989d39a50cf6ac2f69a02d595a56b890f6cc3a1ebb6bfb0179a7c",
+          "digestEW": "68d2cf6c4a9de26c555ced873faf23761d180ce78ad3c9a68245b2f3ee5ef77e",
+          "navReachable": "0/98"
+        },
+        "notes": "Live Forge 1.20.1 evidence confirms cross-chunk block order mutation and total navigation blockage."
+      }
+    ]
+  },
+  "summary": {
+    "totalRegressionChecks": 14,
+    "totalReproduced": 14
+  }
+}

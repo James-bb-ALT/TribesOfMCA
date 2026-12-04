@@ -1,0 +1,84 @@
+{
+  "templateId": "tribesofmca:modular/nordic/smithy",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/smithy.nbt",
+  "sha256": "a097e3e09dc3910a01bef7c6119e071e38319bc12885e8e7b366ee8dd519b785",
+  "culture": "nordic",
+  "name": "smithy",
+  "origin": "base_or_legacy_modular",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 19,
+  "height": 18,
+  "depth": 29,
+  "nonAirBlocks": 2785,
+  "uniqueBlockTypes": 21,
+  "minNonAirY": 0,
+  "maxNonAirY": 17,
+  "topMaterials": "minecraft:coarse_dirt(1414); minecraft:spruce_planks(414); minecraft:stone_bricks(215); minecraft:dark_oak_planks(215); minecraft:mossy_cobblestone(195); minecraft:spruce_log(139); minecraft:stripped_spruce_log(108); minecraft:gravel(35)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 4,
+    "lighting": 2,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/nordic/smithy_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/smithy",
+    "dimensions": [
+      19,
+      18,
+      29
+    ],
+    "nonAirCount": 2785,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 5,
+    "componentCount": 5,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "4 disconnected component(s): [{'size': 1, 'minY': 17, 'sample': [8, 17, 9], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [8, 17, 25], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [10, 17, 9], 'block': 'minecraft:spruce_log'}, {'size': 1, 'minY': 17, 'sample': [10, 17, 25], 'block': 'minecraft:spruce_log'}]",
+        "count": 4
+      },
+      {
+        "type": "INACCESSIBLE_POI_OR_BED",
+        "severity": "P1_HIGH",
+        "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [6, 3, 7], 'block': 'minecraft:anvil'}, {'pos': [5, 3, 13], 'block': 'minecraft:blast_furnace'}, {'pos': [5, 3, 15], 'block': 'minecraft:blast_furnace'}, {'pos': [5, 3, 17], 'block': 'minecraft:blast_furnace'}]",
+        "count": 4
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/smithy_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

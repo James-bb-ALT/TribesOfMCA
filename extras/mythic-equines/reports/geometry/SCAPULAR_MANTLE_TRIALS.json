@@ -1,0 +1,77 @@
+{
+  "production_geo_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+  "source_java_sha256": "d3c02690e6bd3497a1457cf4a2281b02f243aa80876348c1512e9a565906d304",
+  "production_geometry_modified": false,
+  "poses": [
+    "fully_open",
+    "half_open",
+    "downstroke"
+  ],
+  "views": [
+    "front",
+    "left",
+    "top",
+    "isometric_front_left"
+  ],
+  "render_count": 24,
+  "render_spec": "validation/scapular_mantle_trial_render_spec.json",
+  "mantle_parameters": [
+    [
+      0.25,
+      0.375,
+      -0.25,
+      2.25,
+      0.5,
+      3.75,
+      42
+    ],
+    [
+      0.625,
+      0.5,
+      0.0,
+      2.5,
+      0.5,
+      4.25,
+      56
+    ],
+    [
+      1.0,
+      0.625,
+      0.25,
+      2.75,
+      0.5,
+      4.75,
+      70
+    ]
+  ],
+  "variants": [
+    {
+      "name": "current",
+      "scapular_mantle_bones": 0,
+      "scapular_mantle_cubes": 0,
+      "candidate_geo": null,
+      "candidate_geo_sha256": null,
+      "geometry_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513"
+    },
+    {
+      "name": "expanded_scapular_mantle",
+      "scapular_mantle_bones": 8,
+      "scapular_mantle_cubes": 16,
+      "candidate_geo": "validation/pegasus_scapular_mantle.geo.json",
+      "candidate_geo_sha256": "e19074ba41f5aaae7f87b361cbd64eaaecc68fae87e3aec3035a3c25e465abae"
+    }
+  ],
+  "review_date": "2026-12-03",
+  "comparison_image": "renders/diagnostics/scapular_mantle_trials/scapular_mantle_comparison.jpg",
+  "comparison_image_sha256": "386c392ff4fbd63e3c0a822a0fe9430553a83372c3b9185603dc5d9d72846cbd",
+  "visual_decision": "Both mantle configurations rejected. The expanded top-surface feathers cover part of the cap edge in the open pose, but form a separate stepped layer in half-open/downstroke and do not integrate the shoulder root. The first, smaller configuration also failed to improve the transition. Production geometry unchanged.",
+  "limitations": [
+    "Diagnostic Blender renders only; no Forge runtime, Blockbench import, or collision suite was run for rejected candidates."
+  ],
+  "result": "rejected",
+  "scope": "Two non-promoted scapular mantle configurations, compared against the unchanged production Pegasus geometry",
+  "method": "Rebuilt exact current production geometry from Icy MediumHorseGeometry.java; added 3 then 4 cover-feather bones per side; rendered fully_open, half_open, and downstroke in four matched Blender Workbench views at 1920x1080. Inspected full comparison and enlarged oblique root detail.",
+  "render_count_per_configuration": 24,
+  "zoom_image": "renders/diagnostics/scapular_mantle_trials/scapular_mantle_zoom.jpg",
+  "zoom_image_sha256": "98e52615fde7fd2df700887bd8f8a4f2c3b358b9cf5c84e8fb66e88b3098ae02"
+}

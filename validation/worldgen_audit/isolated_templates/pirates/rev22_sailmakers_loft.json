@@ -1,0 +1,86 @@
+{
+  "templateId": "tribesofmca:modular/pirates/rev22_sailmakers_loft",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/rev22_sailmakers_loft.nbt",
+  "sha256": "9d213b0dd713083e1913ed9473aecd14dc4170aaa7fbd44e3895f9258713f869",
+  "culture": "pirates",
+  "name": "rev22_sailmakers_loft",
+  "origin": "hydrogen_rev22_active",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 15,
+  "height": 11,
+  "depth": 11,
+  "nonAirBlocks": 452,
+  "uniqueBlockTypes": 21,
+  "minNonAirY": 0,
+  "maxNonAirY": 10,
+  "topMaterials": "tribesofmca:colonial_stone_base(141); tribesofmca:clay_roof_tile_stairs(60); minecraft:cobblestone(45); minecraft:oak_planks(45); tribesofmca:clay_roof_eave(40); tribesofmca:clay_roof_tile(32); tribesofmca:white_plaster_wall(27); tribesofmca:colonial_wooden_column(15)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 2,
+    "workstations_or_markers": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "PirateSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/rev22_sailmakers_loft",
+    "dimensions": [
+      15,
+      11,
+      11
+    ],
+    "nonAirCount": 452,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 5,
+    "componentCount": 4,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "3 disconnected component(s): [{'size': 26, 'minY': 5, 'sample': [7, 5, 5], 'block': 'minecraft:lantern'}, {'size': 24, 'minY': 8, 'sample': [3, 8, 3], 'block': 'tribesofmca:clay_roof_corner'}, {'size': 1, 'minY': 2, 'sample': [7, 2, 10], 'block': 'minecraft:jigsaw'}]",
+        "count": 3
+      },
+      {
+        "type": "INACCESSIBLE_POI_OR_BED",
+        "severity": "P1_HIGH",
+        "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [3, 3, 7], 'block': 'tribesofmca:wooden_crate'}, {'pos': [11, 3, 5], 'block': 'tribesofmca:cargo_barrel'}, {'pos': [4, 3, 3], 'block': 'minecraft:loom'}, {'pos': [10, 3, 3], 'block': 'minecraft:loom'}]",
+        "count": 4
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/rev22_sailmakers_loft_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

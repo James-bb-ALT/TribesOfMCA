@@ -1,0 +1,84 @@
+{
+  "templateId": "tribesofmca:modular/hausa/rev18_bounty_board_kiosk",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/rev18_bounty_board_kiosk.nbt",
+  "sha256": "8d7be8d7885d06b582641e21e01a0b3ff8f0798f6b5193727f40c77ee0261609",
+  "culture": "hausa",
+  "name": "rev18_bounty_board_kiosk",
+  "origin": "hydrogen_rev18_active",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 7,
+  "height": 6,
+  "depth": 7,
+  "nonAirBlocks": 190,
+  "uniqueBlockTypes": 9,
+  "minNonAirY": 0,
+  "maxNonAirY": 5,
+  "topMaterials": "minecraft:sandstone(98); minecraft:smooth_sandstone(49); minecraft:smooth_sandstone_slab(25); tribesofmca:hausa_adobe_wall(8); tribesofmca:hausa_terracotta_frieze(6); minecraft:barrel(1); minecraft:lectern(1); minecraft:lantern(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1,
+    "workstations_or_markers": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "bountiful"
+  ],
+  "unregisteredTribesBlocks": [
+    "tribesofmca:hausa_adobe_wall",
+    "tribesofmca:hausa_terracotta_frieze",
+    "tribesofmca:wooden_bench"
+  ],
+  "usedBy": [
+    "HausaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/rev18_bounty_board_kiosk",
+    "dimensions": [
+      7,
+      6,
+      7
+    ],
+    "nonAirCount": 190,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 1,
+    "lowHeadroomCells": 15,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "UNREGISTERED_BLOCK_ID",
+        "severity": "P1_HIGH",
+        "detail": "Unregistered tribesofmca blocks in NBT palette: ['tribesofmca:hausa_adobe_wall', 'tribesofmca:hausa_terracotta_frieze', 'tribesofmca:wooden_bench']",
+        "count": 3
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_bounty_board_kiosk_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X3",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

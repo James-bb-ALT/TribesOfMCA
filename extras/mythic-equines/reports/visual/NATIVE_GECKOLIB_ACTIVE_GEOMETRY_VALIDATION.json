@@ -1,0 +1,219 @@
+{
+  "status": "PASS_NATIVE_GECKOLIB_ACTIVE_GEOMETRY_CAPTURED_VISUALLY_REVIEWED",
+  "captured_date": "2026-12-03",
+  "environment": "Forge 1.20.1 / 47.4.28, GeckoLib 4.8.6, isolated GeoEntityRenderer visual harness",
+  "model": "pegasus_white (Celestial)",
+  "geometry_sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c",
+  "geometry_matches_active_model": true,
+  "harness_jar_sha256": "8e1fa4e367184bd6e08d7740503e68c7208a83be848ed25e6f7f7056cf559ab9",
+  "animation": "animation.harness.wing_flap",
+  "sequence_length_seconds": 0.8,
+  "capture_interval_seconds": 0.05,
+  "frame_count": 17,
+  "capture_method": "Automatic Minecraft Screenshot.grab from the Forge runClient capture suite; after removing two duplicate startup callbacks, the nativeFlapOnly run logged frames 0 through 16 saved successfully.",
+  "runclient_exit_code": 0,
+  "shutdown_note": "Gradle runClient exited successfully after all 17 screenshots were logged. Minecraft emitted chunk-mailbox rejected-execution messages during immediate world shutdown after frame 16; these occurred after capture completion and did not prevent the images from being saved.",
+  "capture_ticks_in_world": [
+    148,
+    164
+  ],
+  "visual_review": "Reviewed the 17-frame contact sheet. The feather fans move through the temporary flap poses and return to a near starting silhouette at the end of the loop; all 16 adjacent frame pairs exceed the crop pixel-change threshold. This establishes visible pose change on the active geometry, not numeric bone interpolation quality.",
+  "visual_change_method": "Adjacent-frame changed-pixel percentage within fixed model crop (300, 170, 780, 500), grayscale threshold 8/255; this detects image change, not numeric bone interpolation.",
+  "adjacent_frame_changed_pixel_percent_model_crop": [
+    31.283,
+    21.617,
+    14.092,
+    9.149,
+    6.759,
+    5.726,
+    4.181,
+    4.548,
+    3.881,
+    3.946,
+    3.903,
+    4.065,
+    4.783,
+    5.007,
+    5.696,
+    7.049
+  ],
+  "changed_transitions": 16,
+  "contact_sheet": "renders/contact_sheets/26_native_geckolib_active_geometry_flap.png",
+  "captures": [
+    {
+      "frame": 0,
+      "time_ms": 0,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_00",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_00_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "ba1a92294ed30979fbe52e7cd9ae08340c32a919921e10e003f8cb9f6e7ec605",
+      "sha256": "5c4008bf35f1a992ad7e60835a023412eb8629d91f4bed080e14cb0934776f3a",
+      "bytes": 274726
+    },
+    {
+      "frame": 1,
+      "time_ms": 50,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_01",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_01_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "5f0e5a9f6d6eff32ea682063d0578d1c1567a91cb283ae0f86186711418a67d5",
+      "sha256": "10ae1b42d1995a612833dd3e01cbfd5da782d911520c09f9f3ed3d8d9a40c303",
+      "bytes": 276575
+    },
+    {
+      "frame": 2,
+      "time_ms": 100,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_02",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_02_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "597f09dea646ce93840012b0dedae5bd0fcb212fdabf5390b9b7cf8c521e0386",
+      "sha256": "21c145892e2b604bdf7422d18475b4c3634eef1e6b2e1ba72305708fe469b176",
+      "bytes": 275645
+    },
+    {
+      "frame": 3,
+      "time_ms": 150,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_03",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_03_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "6184ea37362ebfaa75fe0b1937bfe6b2843a2d8d90a77163f638a0a92489ef5f",
+      "sha256": "b66613e092676f3fd5ccc6a0eed8617975dc843ce7ba443d2c5ac6d03d1530fe",
+      "bytes": 275298
+    },
+    {
+      "frame": 4,
+      "time_ms": 200,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_04",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_04_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "9eca33030187b3a60cc4fa9af209ee9567bf96090f540a2ef35c64d379df4345",
+      "sha256": "dc1e15130ade090950d7921c48b70d7426d6f21a4d07fddb8cf7ef8779e2a28e",
+      "bytes": 273455
+    },
+    {
+      "frame": 5,
+      "time_ms": 250,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_05",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_05_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "2b13ef23192907a330e5986bc0f9bd70c6188d7a7c3eb9a08762bf98f63f3fbd",
+      "sha256": "002290f5daed1873243534a5b3bf21b8325ec3b9ad202e2ca186941e117aeccd",
+      "bytes": 274337
+    },
+    {
+      "frame": 6,
+      "time_ms": 300,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_06",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_06_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "36e10804eddbb4dc1f929bed55aee89d3b28f70cc07a2c947809703ccfd634fc",
+      "sha256": "e6c5eb5d8575dd5037db9ca630b9861cfe16e718f8d547b207c24c004fb78549",
+      "bytes": 271382
+    },
+    {
+      "frame": 7,
+      "time_ms": 350,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_07",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_07_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "4f790703d382b852f294157dd82643f66f70c057aaadaf0a21d0a3c9d0c8b5d9",
+      "sha256": "35a194a031f25c2449afaeb3bfcdac36f26eeda114d83a45d2d57b54d461e28f",
+      "bytes": 269561
+    },
+    {
+      "frame": 8,
+      "time_ms": 400,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_08",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_08_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "a5229a6d54976f185013a727ce5e27642a770b949ec713d5cfcc2aca57c004e6",
+      "sha256": "b9067c357f987f4c2edb2b1c1afab10aeb80d96f3c2f93cf39c6eee518ec35f9",
+      "bytes": 270189
+    },
+    {
+      "frame": 9,
+      "time_ms": 450,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_09",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_09_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "418c6f9e7eeffa4a7a431bd16bb170da7866fd60608610b97cb67b50839afe9d",
+      "sha256": "402bbb4b5ee1b88b811535c6d30923a4c977575103e654ea2ebade0299168ac6",
+      "bytes": 270091
+    },
+    {
+      "frame": 10,
+      "time_ms": 500,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_10",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_10_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "291448d76bf209af54ee1207761d7dd52bc6df1c975be52263009c046017ea9f",
+      "sha256": "ec30c96354ced2892ecbae0dc6d6356c17b4744505551227458d1e19e9ad95f7",
+      "bytes": 269634
+    },
+    {
+      "frame": 11,
+      "time_ms": 550,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_11",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_11_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "b5eeb820d9f4b3c20feaa5a93923a257bbc3e424f6529718a2f24b152f83f3f6",
+      "sha256": "b658921f2a63c705411e5acfe7044599e5128d96ceae34a7b37a3b35f50210f5",
+      "bytes": 269834
+    },
+    {
+      "frame": 12,
+      "time_ms": 600,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_12",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_12_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "5fc871e98caab085f54812f4aa77258895c4bc0c07c26365c5879abd1d8cfde9",
+      "sha256": "5d62549af9ebefbe80a00f36a89ae46f85f64b20191df5df80518e892ad9599e",
+      "bytes": 270987
+    },
+    {
+      "frame": 13,
+      "time_ms": 650,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_13",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_13_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "885ca4078d4b6cd4416d0a790c06c17c59d059d1815dd3cbfab198ed1c9fac7b",
+      "sha256": "ed59cb16accd5376ecbd30e90f0689c364e89508a1ab0a2b9205fe1de423ae93",
+      "bytes": 274492
+    },
+    {
+      "frame": 14,
+      "time_ms": 700,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_14",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_14_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "faac4095f58a606ce0bb13dd052c18aa66a3ef0a232059f764ba0fbe36779327",
+      "sha256": "f1da6ed73795ce98f670d23cb7f713bd3d79f94256012f76aee7e73869dbd6c5",
+      "bytes": 274087
+    },
+    {
+      "frame": 15,
+      "time_ms": 750,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_15",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_15_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "f07bcdf3adb1083d7089d4066e1580c8cae2e33cc1456bc880b2771f865dcda4",
+      "sha256": "eef2e03a23e9f1dfe01bd8883c87dd5fcddb5bc53c4621ffa29b27028d2b6901",
+      "bytes": 275805
+    },
+    {
+      "frame": 16,
+      "time_ms": 800,
+      "source_capture": "local_development/forge_harness/run/screenshots/mythic_equines_native_geckolib_flap_16",
+      "file": "renders/in_game/ICY_GECKOLIB_FLAP_ACTIVE_16_v25.png",
+      "resolution_px": "1100x720",
+      "source_sha256": "d9d5eade968c8a0d584deb738e13aeca99da4d4fc7c70ed2388c7ed8731b8847",
+      "sha256": "0a0efceb583c84132eb8a9cd4aff44bf7b8bbc052d135abc5ecb7fbd8890682d",
+      "bytes": 276101
+    }
+  ],
+  "limitations": [
+    "The sequence is a temporary harness animation, not a production animation.",
+    "Pixel variation demonstrates changing rendered frames but does not measure bone values or validate interpolation quality by itself.",
+    "This capture does not retarget original Icy Java poses or test mounted rider/equipment clearance during the native GeckoLib sequence."
+  ]
+}

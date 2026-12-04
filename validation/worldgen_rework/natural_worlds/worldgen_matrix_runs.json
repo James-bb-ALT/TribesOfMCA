@@ -1,0 +1,1770 @@
+[
+  {
+    "config": "vanilla",
+    "seed": 713,
+    "wallClockSec": 140.08,
+    "regionalCultureCensus": {
+      "totalRegions": 441,
+      "caveSurfaceBiomesCount": 0,
+      "countsByCulture": {
+        "guarani": 37,
+        "haudenosaunee": 120,
+        "hausa": 66,
+        "maya": 39,
+        "nordic": 90,
+        "pirates": 89
+      },
+      "countsByClimate": {
+        "COLD": 69,
+        "TEMPERATE": 86,
+        "FOREST": 99,
+        "DRY": 66,
+        "TROPICAL": 32,
+        "COAST": 89
+      },
+      "sampleCenterBiomesByCulture": {
+        "guarani": [
+          "minecraft:sparse_jungle",
+          "minecraft:jungle",
+          "minecraft:bamboo_jungle",
+          "minecraft:dark_forest",
+          "minecraft:deep_ocean",
+          "minecraft:ocean",
+          "minecraft:deep_frozen_ocean",
+          "minecraft:forest"
+        ],
+        "haudenosaunee": [
+          "minecraft:plains",
+          "minecraft:savanna",
+          "minecraft:forest",
+          "minecraft:river",
+          "minecraft:ocean",
+          "minecraft:deep_ocean",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:birch_forest"
+        ],
+        "hausa": [
+          "minecraft:plains",
+          "minecraft:wooded_badlands",
+          "minecraft:desert",
+          "minecraft:savanna",
+          "minecraft:warm_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:forest",
+          "minecraft:savanna_plateau"
+        ],
+        "maya": [
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:plains",
+          "minecraft:ocean",
+          "minecraft:jungle",
+          "minecraft:forest",
+          "minecraft:lukewarm_ocean",
+          "minecraft:deep_frozen_ocean",
+          "minecraft:deep_ocean"
+        ],
+        "nordic": [
+          "minecraft:frozen_ocean",
+          "minecraft:snowy_taiga",
+          "minecraft:snowy_plains",
+          "minecraft:plains",
+          "minecraft:ocean",
+          "minecraft:cold_ocean",
+          "minecraft:windswept_forest",
+          "minecraft:taiga"
+        ],
+        "pirates": [
+          "minecraft:cold_ocean",
+          "minecraft:deep_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:beach",
+          "minecraft:forest",
+          "minecraft:ocean",
+          "minecraft:deep_frozen_ocean",
+          "minecraft:deep_lukewarm_ocean"
+        ]
+      }
+    },
+    "countsByCulture": {
+      "guarani": 0,
+      "haudenosaunee": 0,
+      "hausa": 1,
+      "maya": 2,
+      "nordic": 0,
+      "pirates": 0
+    },
+    "hausaLocateBenchmark": {
+      "anchorX": -512,
+      "anchorZ": 1536,
+      "r3ColdMs": 1323.952,
+      "r3WarmMs": 0.9551,
+      "r3Found": false,
+      "r16ColdMs": 9137.8757,
+      "r16WarmMs": 3.5911,
+      "r16Found": true,
+      "r16PosX": -2560,
+      "r16PosZ": -5440
+    },
+    "settlementsFound": 3,
+    "navigationControls": [
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.9551
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_HORSE",
+        "entityKind": "minecraft:horse",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.6301
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_NEG_SEALED_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "148, 221, 129",
+        "to": "154, 221, 129",
+        "reachable": false,
+        "pathNodes": 1,
+        "endNode": "148,221,129",
+        "distToTarget": 164.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 0.5888
+      }
+    ],
+    "navigationResults": [
+      {
+        "settlementId": "hausa_seed713_-160_-340",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-2538, 90, -5447",
+        "to": "-2549, 91, -5429",
+        "reachable": true,
+        "pathNodes": 39,
+        "endNode": "-2549,91,-5429",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 15.234
+      },
+      {
+        "settlementId": "hausa_seed713_-160_-340",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "-2549, 91, -5429",
+        "to": "-2552, 88, -5397",
+        "reachable": true,
+        "pathNodes": 41,
+        "endNode": "-2552,88,-5397",
+        "distToTarget": 0.0,
+        "movedBlocks": 2.23606797749979,
+        "navComputeMs": 24.8302
+      },
+      {
+        "settlementId": "hausa_seed713_-160_-340",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "-2549, 91, -5429",
+        "to": "-2552, 88, -5397",
+        "reachable": false,
+        "pathNodes": 24,
+        "endNode": "-2552,88,-5408",
+        "distToTarget": 11.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 20.471
+      },
+      {
+        "settlementId": "maya_seed713_101_44",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "1626, 76, 714",
+        "to": "1598, 76, 753",
+        "reachable": true,
+        "pathNodes": 46,
+        "endNode": "1598,76,753",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 5.2717
+      },
+      {
+        "settlementId": "maya_seed713_-96_172",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-1552, 85, 2784",
+        "to": "-1526, 89, 2762",
+        "reachable": true,
+        "pathNodes": 47,
+        "endNode": "-1526,89,2762",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 8.6451
+      },
+      {
+        "settlementId": "maya_seed713_-96_172",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "-1526, 89, 2762",
+        "to": "-1552, 78, 2803",
+        "reachable": true,
+        "pathNodes": 51,
+        "endNode": "-1552,78,2803",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 6.3605
+      }
+    ]
+  },
+  {
+    "config": "vanilla",
+    "seed": 2024,
+    "wallClockSec": 145.39,
+    "regionalCultureCensus": {
+      "totalRegions": 441,
+      "caveSurfaceBiomesCount": 0,
+      "countsByCulture": {
+        "guarani": 53,
+        "haudenosaunee": 114,
+        "hausa": 75,
+        "maya": 41,
+        "nordic": 88,
+        "pirates": 70
+      },
+      "countsByClimate": {
+        "TEMPERATE": 82,
+        "FOREST": 102,
+        "DRY": 75,
+        "TROPICAL": 40,
+        "COLD": 72,
+        "COAST": 70
+      },
+      "sampleCenterBiomesByCulture": {
+        "guarani": [
+          "minecraft:swamp",
+          "minecraft:ocean",
+          "minecraft:plains",
+          "minecraft:forest",
+          "minecraft:dark_forest",
+          "minecraft:grove",
+          "minecraft:warm_ocean",
+          "minecraft:old_growth_birch_forest"
+        ],
+        "haudenosaunee": [
+          "minecraft:plains",
+          "minecraft:cold_ocean",
+          "minecraft:forest",
+          "minecraft:river",
+          "minecraft:windswept_forest",
+          "minecraft:old_growth_birch_forest",
+          "minecraft:bamboo_jungle",
+          "minecraft:meadow"
+        ],
+        "hausa": [
+          "minecraft:forest",
+          "minecraft:savanna",
+          "minecraft:plains",
+          "minecraft:lukewarm_ocean",
+          "minecraft:stony_shore",
+          "minecraft:ocean",
+          "minecraft:desert",
+          "minecraft:river"
+        ],
+        "maya": [
+          "minecraft:ocean",
+          "minecraft:forest",
+          "minecraft:plains",
+          "minecraft:beach",
+          "minecraft:river",
+          "minecraft:sparse_jungle",
+          "minecraft:meadow",
+          "minecraft:snowy_slopes"
+        ],
+        "nordic": [
+          "minecraft:beach",
+          "minecraft:frozen_ocean",
+          "minecraft:cold_ocean",
+          "minecraft:forest",
+          "minecraft:grove",
+          "minecraft:snowy_slopes",
+          "minecraft:snowy_taiga",
+          "minecraft:river"
+        ],
+        "pirates": [
+          "minecraft:lukewarm_ocean",
+          "minecraft:ocean",
+          "minecraft:deep_cold_ocean",
+          "minecraft:deep_ocean",
+          "minecraft:plains",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:river",
+          "minecraft:forest"
+        ]
+      }
+    },
+    "countsByCulture": {
+      "guarani": 0,
+      "haudenosaunee": 1,
+      "hausa": 2,
+      "maya": 2,
+      "nordic": 1,
+      "pirates": 0
+    },
+    "hausaLocateBenchmark": {
+      "anchorX": -512,
+      "anchorZ": -512,
+      "r3ColdMs": 3594.3043,
+      "r3WarmMs": 0.3783,
+      "r3Found": true,
+      "r16ColdMs": 3442.3351,
+      "r16WarmMs": 0.1911,
+      "r16Found": true,
+      "r16PosX": 624,
+      "r16PosZ": -1024
+    },
+    "settlementsFound": 6,
+    "navigationControls": [
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.0722
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_HORSE",
+        "entityKind": "minecraft:horse",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 3.7463
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_NEG_SEALED_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "148, 221, 129",
+        "to": "154, 221, 129",
+        "reachable": false,
+        "pathNodes": 1,
+        "endNode": "148,221,129",
+        "distToTarget": 153.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 0.3027
+      }
+    ],
+    "navigationResults": [
+      {
+        "settlementId": "haudenosaunee_seed2024_35_258",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "531, 81, 4123",
+        "to": "571, 81, 4139",
+        "reachable": true,
+        "pathNodes": 49,
+        "endNode": "571,81,4139",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 5.5682
+      },
+      {
+        "settlementId": "haudenosaunee_seed2024_35_258",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "571, 81, 4139",
+        "to": "567, 79, 4197",
+        "reachable": false,
+        "pathNodes": -1,
+        "endNode": "none",
+        "distToTarget": -1.0,
+        "movedBlocks": 2.23606797749979,
+        "navComputeMs": 0.0179
+      },
+      {
+        "settlementId": "haudenosaunee_seed2024_35_258",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "571, 81, 4139",
+        "to": "567, 79, 4197",
+        "reachable": true,
+        "pathNodes": 59,
+        "endNode": "567,79,4197",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 7.7428
+      },
+      {
+        "settlementId": "hausa_seed2024_39_-64",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "599, 76, -1035",
+        "to": "635, 72, -1013",
+        "reachable": true,
+        "pathNodes": 54,
+        "endNode": "635,72,-1013",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 4.1129
+      },
+      {
+        "settlementId": "hausa_seed2024_39_-64",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "635, 72, -1013",
+        "to": "632, 76, -977",
+        "reachable": true,
+        "pathNodes": 38,
+        "endNode": "632,76,-977",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.1942
+      },
+      {
+        "settlementId": "hausa_seed2024_39_-64",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "635, 72, -1013",
+        "to": "632, 76, -977",
+        "reachable": true,
+        "pathNodes": 37,
+        "endNode": "632,76,-977",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 3.449
+      },
+      {
+        "settlementId": "hausa_seed2024_-78_-48",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-1273, 70, -779",
+        "to": "-1237, 68, -757",
+        "reachable": true,
+        "pathNodes": 43,
+        "endNode": "-1237,68,-757",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.8723
+      },
+      {
+        "settlementId": "hausa_seed2024_-78_-48",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "-1237, 68, -757",
+        "to": "-1240, 69, -721",
+        "reachable": false,
+        "pathNodes": 34,
+        "endNode": "-1240,69,-731",
+        "distToTarget": 10.0,
+        "movedBlocks": 1.4142135623730951,
+        "navComputeMs": 13.1309
+      },
+      {
+        "settlementId": "hausa_seed2024_-78_-48",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "-1237, 68, -757",
+        "to": "-1240, 69, -721",
+        "reachable": true,
+        "pathNodes": 37,
+        "endNode": "-1240,69,-721",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 3.3188
+      },
+      {
+        "settlementId": "maya_seed2024_235_-191",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "3790, 65, -3073",
+        "to": "3770, 67, -3046",
+        "reachable": false,
+        "pathNodes": 4,
+        "endNode": "3790,65,-3070",
+        "distToTarget": 46.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 0.7956
+      },
+      {
+        "settlementId": "maya_seed2024_235_-191",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "3770, 67, -3046",
+        "to": "3766, 68, -3005",
+        "reachable": true,
+        "pathNodes": 52,
+        "endNode": "3766,68,-3005",
+        "distToTarget": 0.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 6.8032
+      },
+      {
+        "settlementId": "maya_seed2024_295_-57",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "4730, 68, -902",
+        "to": "4704, 69, -861",
+        "reachable": true,
+        "pathNodes": 51,
+        "endNode": "4704,69,-861",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.7508
+      },
+      {
+        "settlementId": "nordic_seed2024_339_96",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "5475, 73, 1566",
+        "to": "5435, 73, 1547",
+        "reachable": true,
+        "pathNodes": 47,
+        "endNode": "5435,73,1547",
+        "distToTarget": 0.0,
+        "movedBlocks": 2.0,
+        "navComputeMs": 1.6541
+      },
+      {
+        "settlementId": "nordic_seed2024_339_96",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "5435, 73, 1547",
+        "to": "5431, 68, 1609",
+        "reachable": true,
+        "pathNodes": 64,
+        "endNode": "5431,68,1609",
+        "distToTarget": 0.0,
+        "movedBlocks": 3.0,
+        "navComputeMs": 2.9452
+      },
+      {
+        "settlementId": "nordic_seed2024_339_96",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "5435, 73, 1547",
+        "to": "5431, 68, 1609",
+        "reachable": false,
+        "pathNodes": 65,
+        "endNode": "5437,67,1609",
+        "distToTarget": 7.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 11.1801
+      }
+    ]
+  },
+  {
+    "config": "terralith",
+    "seed": 713,
+    "wallClockSec": 245.84,
+    "regionalCultureCensus": {
+      "totalRegions": 441,
+      "caveSurfaceBiomesCount": 0,
+      "countsByCulture": {
+        "guarani": 23,
+        "haudenosaunee": 51,
+        "hausa": 113,
+        "maya": 25,
+        "nordic": 158,
+        "pirates": 71
+      },
+      "countsByClimate": {
+        "COLD": 147,
+        "TEMPERATE": 39,
+        "TROPICAL": 27,
+        "DRY": 113,
+        "COAST": 71,
+        "FOREST": 44
+      },
+      "sampleCenterBiomesByCulture": {
+        "guarani": [
+          "minecraft:bamboo_jungle",
+          "terralith:mirage_isles",
+          "minecraft:sparse_jungle",
+          "terralith:tropical_jungle",
+          "terralith:birch_taiga",
+          "terralith:desert_oasis",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:deep_ocean"
+        ],
+        "haudenosaunee": [
+          "minecraft:beach",
+          "terralith:highlands",
+          "minecraft:forest",
+          "minecraft:jungle",
+          "minecraft:ocean",
+          "minecraft:deep_ocean",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:deep_frozen_ocean"
+        ],
+        "hausa": [
+          "terralith:brushland",
+          "minecraft:wooded_badlands",
+          "minecraft:badlands",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:warm_ocean",
+          "terralith:sandstone_valley",
+          "minecraft:lukewarm_ocean",
+          "minecraft:sparse_jungle"
+        ],
+        "maya": [
+          "minecraft:jungle",
+          "minecraft:sparse_jungle",
+          "minecraft:forest",
+          "minecraft:plains",
+          "minecraft:deep_ocean",
+          "minecraft:cherry_grove",
+          "minecraft:river",
+          "minecraft:cold_ocean"
+        ],
+        "nordic": [
+          "minecraft:frozen_ocean",
+          "minecraft:forest",
+          "minecraft:river",
+          "terralith:highlands",
+          "minecraft:ocean",
+          "minecraft:snowy_plains",
+          "terralith:snowy_badlands",
+          "minecraft:deep_lukewarm_ocean"
+        ],
+        "pirates": [
+          "minecraft:cold_ocean",
+          "minecraft:deep_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:beach",
+          "minecraft:ocean",
+          "minecraft:deep_frozen_ocean",
+          "minecraft:warm_ocean",
+          "terralith:hot_shrubland"
+        ]
+      }
+    },
+    "countsByCulture": {
+      "guarani": 0,
+      "haudenosaunee": 1,
+      "hausa": 2,
+      "maya": 0,
+      "nordic": 0,
+      "pirates": 0
+    },
+    "hausaLocateBenchmark": {
+      "anchorX": 512,
+      "anchorZ": -1536,
+      "r3ColdMs": 9501.1183,
+      "r3WarmMs": 0.535,
+      "r3Found": true,
+      "r16ColdMs": 5190.1132,
+      "r16WarmMs": 1.1234,
+      "r16Found": true,
+      "r16PosX": 1760,
+      "r16PosZ": -2336
+    },
+    "settlementsFound": 3,
+    "navigationControls": [
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.3756
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_HORSE",
+        "entityKind": "minecraft:horse",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 4.6186
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_NEG_SEALED_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "148, 221, 129",
+        "to": "154, 221, 129",
+        "reachable": false,
+        "pathNodes": 1,
+        "endNode": "148,221,129",
+        "distToTarget": 146.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.0202
+      }
+    ],
+    "navigationResults": [
+      {
+        "settlementId": "haudenosaunee_seed713_-274_-121",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-4397, 69, -1911",
+        "to": "-4373, 70, -1925",
+        "reachable": true,
+        "pathNodes": 35,
+        "endNode": "-4373,70,-1925",
+        "distToTarget": 0.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 4.8703
+      },
+      {
+        "settlementId": "haudenosaunee_seed713_-274_-121",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "-4373, 70, -1925",
+        "to": "-4377, 71, -1875",
+        "reachable": false,
+        "pathNodes": 49,
+        "endNode": "-4385,70,-1878",
+        "distToTarget": 12.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 37.7511
+      },
+      {
+        "settlementId": "haudenosaunee_seed713_-274_-121",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "-4373, 70, -1925",
+        "to": "-4377, 71, -1875",
+        "reachable": false,
+        "pathNodes": 30,
+        "endNode": "-4371,66,-1899",
+        "distToTarget": 35.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 22.0346
+      },
+      {
+        "settlementId": "hausa_seed713_110_-146",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "1735, 74, -2347",
+        "to": "1771, 74, -2325",
+        "reachable": false,
+        "pathNodes": 29,
+        "endNode": "1760,70,-2340",
+        "distToTarget": 30.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 18.1759
+      },
+      {
+        "settlementId": "hausa_seed713_-47_237",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-777, 80, 3781",
+        "to": "-741, 77, 3803",
+        "reachable": true,
+        "pathNodes": 41,
+        "endNode": "-741,77,3803",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.2943
+      },
+      {
+        "settlementId": "hausa_seed713_-47_237",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "-741, 77, 3803",
+        "to": "-744, 75, 3835",
+        "reachable": true,
+        "pathNodes": 35,
+        "endNode": "-744,75,3835",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 3.8207
+      },
+      {
+        "settlementId": "hausa_seed713_-47_237",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "-741, 77, 3803",
+        "to": "-744, 75, 3835",
+        "reachable": true,
+        "pathNodes": 33,
+        "endNode": "-744,75,3835",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.2498
+      }
+    ]
+  },
+  {
+    "config": "tectonic",
+    "seed": 713,
+    "wallClockSec": 566.98,
+    "regionalCultureCensus": {
+      "totalRegions": 441,
+      "caveSurfaceBiomesCount": 0,
+      "countsByCulture": {
+        "guarani": 25,
+        "haudenosaunee": 72,
+        "hausa": 38,
+        "maya": 26,
+        "nordic": 75,
+        "pirates": 205
+      },
+      "countsByClimate": {
+        "COLD": 63,
+        "TEMPERATE": 50,
+        "FOREST": 62,
+        "DRY": 38,
+        "COAST": 205,
+        "TROPICAL": 23
+      },
+      "sampleCenterBiomesByCulture": {
+        "guarani": [
+          "minecraft:flower_forest",
+          "minecraft:lukewarm_ocean",
+          "minecraft:ocean",
+          "minecraft:forest",
+          "minecraft:sparse_jungle",
+          "minecraft:badlands",
+          "minecraft:plains",
+          "minecraft:deep_lukewarm_ocean"
+        ],
+        "haudenosaunee": [
+          "minecraft:plains",
+          "minecraft:savanna_plateau",
+          "minecraft:deep_ocean",
+          "minecraft:forest",
+          "minecraft:ocean",
+          "minecraft:savanna",
+          "minecraft:old_growth_birch_forest",
+          "minecraft:river"
+        ],
+        "hausa": [
+          "minecraft:plains",
+          "minecraft:river",
+          "minecraft:forest",
+          "minecraft:desert",
+          "minecraft:lukewarm_ocean",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:savanna",
+          "minecraft:stony_peaks"
+        ],
+        "maya": [
+          "minecraft:grove",
+          "minecraft:savanna",
+          "minecraft:plains",
+          "minecraft:deep_ocean",
+          "minecraft:ocean",
+          "minecraft:river",
+          "minecraft:deep_cold_ocean",
+          "minecraft:snowy_plains"
+        ],
+        "nordic": [
+          "minecraft:snowy_taiga",
+          "minecraft:plains",
+          "minecraft:taiga",
+          "minecraft:stony_peaks",
+          "minecraft:snowy_plains",
+          "minecraft:old_growth_pine_taiga",
+          "minecraft:grove",
+          "minecraft:frozen_ocean"
+        ],
+        "pirates": [
+          "minecraft:warm_ocean",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:forest",
+          "minecraft:beach",
+          "minecraft:ocean",
+          "minecraft:stony_shore",
+          "minecraft:cold_ocean"
+        ]
+      }
+    },
+    "countsByCulture": {
+      "guarani": 1,
+      "haudenosaunee": 1,
+      "hausa": 2,
+      "maya": 1,
+      "nordic": 0,
+      "pirates": 0
+    },
+    "hausaLocateBenchmark": {
+      "anchorX": -512,
+      "anchorZ": 512,
+      "r3ColdMs": 236.2974,
+      "r3WarmMs": 1.1374,
+      "r3Found": false,
+      "r16ColdMs": 41593.6056,
+      "r16WarmMs": 1.9705,
+      "r16Found": true,
+      "r16PosX": 2160,
+      "r16PosZ": 4768
+    },
+    "settlementsFound": 5,
+    "navigationControls": [
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.2716
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_HORSE",
+        "entityKind": "minecraft:horse",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.9285
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_NEG_SEALED_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "148, 221, 129",
+        "to": "154, 221, 129",
+        "reachable": false,
+        "pathNodes": 1,
+        "endNode": "148,221,129",
+        "distToTarget": 164.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 0.2128
+      }
+    ],
+    "navigationResults": [
+      {
+        "settlementId": "guarani_seed713_-368_424",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-5918, 66, 6772",
+        "to": "-5881, 66, 6791",
+        "reachable": true,
+        "pathNodes": 39,
+        "endNode": "-5881,66,6791",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 3.4303
+      },
+      {
+        "settlementId": "guarani_seed713_-368_424",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "-5881, 66, 6791",
+        "to": "-5885, 66, 6807",
+        "reachable": true,
+        "pathNodes": 19,
+        "endNode": "-5885,66,6807",
+        "distToTarget": 0.0,
+        "movedBlocks": 1.7320508075688772,
+        "navComputeMs": 1.7884
+      },
+      {
+        "settlementId": "haudenosaunee_seed713_-28_-22",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-461, 66, -327",
+        "to": "-437, 67, -341",
+        "reachable": true,
+        "pathNodes": 37,
+        "endNode": "-437,67,-341",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 3.8162
+      },
+      {
+        "settlementId": "haudenosaunee_seed713_-28_-22",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "-437, 67, -341",
+        "to": "-462, 65, -364",
+        "reachable": true,
+        "pathNodes": 29,
+        "endNode": "-462,65,-364",
+        "distToTarget": 0.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 1.1211
+      },
+      {
+        "settlementId": "haudenosaunee_seed713_-28_-22",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "-437, 67, -341",
+        "to": "-441, 66, -282",
+        "reachable": true,
+        "pathNodes": 70,
+        "endNode": "-441,66,-282",
+        "distToTarget": 0.0,
+        "movedBlocks": 2.23606797749979,
+        "navComputeMs": 10.4247
+      },
+      {
+        "settlementId": "haudenosaunee_seed713_-28_-22",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "-437, 67, -341",
+        "to": "-441, 66, -282",
+        "reachable": false,
+        "pathNodes": 47,
+        "endNode": "-441,66,-294",
+        "distToTarget": 12.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 14.6682
+      },
+      {
+        "settlementId": "hausa_seed713_135_298",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "2135, 72, 4757",
+        "to": "2171, 73, 4779",
+        "reachable": true,
+        "pathNodes": 48,
+        "endNode": "2171,73,4779",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 3.2425
+      },
+      {
+        "settlementId": "hausa_seed713_135_298",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "2171, 73, 4779",
+        "to": "2168, 69, 4811",
+        "reachable": true,
+        "pathNodes": 33,
+        "endNode": "2168,69,4811",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 3.3063
+      },
+      {
+        "settlementId": "hausa_seed713_135_298",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "2171, 73, 4779",
+        "to": "2168, 69, 4811",
+        "reachable": true,
+        "pathNodes": 33,
+        "endNode": "2168,69,4811",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.4362
+      },
+      {
+        "settlementId": "hausa_seed713_-187_-345",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-3017, 67, -5531",
+        "to": "-2981, 67, -5509",
+        "reachable": true,
+        "pathNodes": 55,
+        "endNode": "-2981,67,-5509",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 8.42
+      },
+      {
+        "settlementId": "hausa_seed713_-187_-345",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "-2981, 67, -5509",
+        "to": "-2984, 64, -5477",
+        "reachable": true,
+        "pathNodes": 35,
+        "endNode": "-2984,64,-5477",
+        "distToTarget": 0.0,
+        "movedBlocks": 2.8284271247461903,
+        "navComputeMs": 1.6021
+      },
+      {
+        "settlementId": "hausa_seed713_-187_-345",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "-2981, 67, -5509",
+        "to": "-2984, 64, -5477",
+        "reachable": false,
+        "pathNodes": 33,
+        "endNode": "-2984,65,-5477",
+        "distToTarget": 1.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 10.3832
+      },
+      {
+        "settlementId": "maya_seed713_-96_172",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-1552, 116, 2784",
+        "to": "-1526, 115, 2762",
+        "reachable": false,
+        "pathNodes": 14,
+        "endNode": "-1540,116,2779",
+        "distToTarget": 32.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.299
+      },
+      {
+        "settlementId": "maya_seed713_-96_172",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "-1526, 115, 2762",
+        "to": "-1552, 114, 2803",
+        "reachable": true,
+        "pathNodes": 54,
+        "endNode": "-1552,114,2803",
+        "distToTarget": 0.0,
+        "movedBlocks": 1.4142135623730951,
+        "navComputeMs": 3.2158
+      }
+    ]
+  },
+  {
+    "config": "regions_unexplored",
+    "seed": 713,
+    "wallClockSec": 94.12,
+    "regionalCultureCensus": {
+      "totalRegions": 441,
+      "caveSurfaceBiomesCount": 0,
+      "countsByCulture": {
+        "guarani": 26,
+        "haudenosaunee": 83,
+        "hausa": 30,
+        "maya": 54,
+        "nordic": 154,
+        "pirates": 94
+      },
+      "countsByClimate": {
+        "COLD": 132,
+        "TEMPERATE": 104,
+        "FOREST": 42,
+        "DRY": 30,
+        "TROPICAL": 39,
+        "COAST": 94
+      },
+      "sampleCenterBiomesByCulture": {
+        "guarani": [
+          "minecraft:lukewarm_ocean",
+          "regions_unexplored:redwoods",
+          "minecraft:bamboo_jungle",
+          "minecraft:forest",
+          "minecraft:dark_forest",
+          "minecraft:deep_ocean",
+          "minecraft:ocean",
+          "regions_unexplored:hyacinth_deeps"
+        ],
+        "haudenosaunee": [
+          "minecraft:plains",
+          "regions_unexplored:prairie",
+          "minecraft:forest",
+          "regions_unexplored:grassland",
+          "regions_unexplored:rocky_meadow",
+          "minecraft:ocean",
+          "regions_unexplored:magnolia_woodland",
+          "minecraft:deep_ocean"
+        ],
+        "hausa": [
+          "minecraft:plains",
+          "regions_unexplored:rainforest",
+          "regions_unexplored:saguaro_desert",
+          "regions_unexplored:prairie",
+          "regions_unexplored:grassland",
+          "regions_unexplored:mauve_hills",
+          "regions_unexplored:tropical_river",
+          "minecraft:desert"
+        ],
+        "maya": [
+          "regions_unexplored:deciduous_forest",
+          "regions_unexplored:eucalyptus_forest",
+          "minecraft:plains",
+          "minecraft:ocean",
+          "regions_unexplored:mauve_hills",
+          "minecraft:forest",
+          "minecraft:deep_lukewarm_ocean",
+          "regions_unexplored:hyacinth_deeps"
+        ],
+        "nordic": [
+          "minecraft:frozen_ocean",
+          "minecraft:deep_lukewarm_ocean",
+          "regions_unexplored:rocky_meadow",
+          "regions_unexplored:cold_river",
+          "minecraft:forest",
+          "regions_unexplored:redwoods",
+          "minecraft:snowy_taiga",
+          "regions_unexplored:frozen_tundra"
+        ],
+        "pirates": [
+          "minecraft:cold_ocean",
+          "minecraft:deep_ocean",
+          "minecraft:warm_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:beach",
+          "regions_unexplored:rocky_reef",
+          "minecraft:ocean",
+          "minecraft:deep_frozen_ocean"
+        ]
+      }
+    },
+    "countsByCulture": {
+      "guarani": 0,
+      "haudenosaunee": 0,
+      "hausa": 0,
+      "maya": 0,
+      "nordic": 1,
+      "pirates": 0
+    },
+    "hausaLocateBenchmark": {
+      "anchorX": -512,
+      "anchorZ": 1536,
+      "r3ColdMs": 96.2814,
+      "r3WarmMs": 1.4638,
+      "r3Found": false,
+      "r16ColdMs": 8610.2844,
+      "r16WarmMs": 1486.6729,
+      "r16Found": false
+    },
+    "settlementsFound": 1,
+    "navigationControls": [
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.5334
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_HORSE",
+        "entityKind": "minecraft:horse",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.0089
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_NEG_SEALED_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "148, 221, 129",
+        "to": "154, 221, 129",
+        "reachable": false,
+        "pathNodes": 1,
+        "endNode": "148,221,129",
+        "distToTarget": 163.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 0.2778
+      }
+    ],
+    "navigationResults": [
+      {
+        "settlementId": "nordic_seed713_-222_40",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-3584, 72, 672",
+        "to": "-3541, 66, 651",
+        "reachable": true,
+        "pathNodes": 52,
+        "endNode": "-3541,66,651",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 6.6475
+      },
+      {
+        "settlementId": "nordic_seed713_-222_40",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "-3541, 66, 651",
+        "to": "-3568, 68, 642",
+        "reachable": true,
+        "pathNodes": 30,
+        "endNode": "-3568,68,642",
+        "distToTarget": 0.0,
+        "movedBlocks": 2.0,
+        "navComputeMs": 2.1255
+      },
+      {
+        "settlementId": "nordic_seed713_-222_40",
+        "routeType": "plaza_to_gate",
+        "entityKind": "mca:male_villager",
+        "from": "-3541, 66, 651",
+        "to": "-3544, 64, 728",
+        "reachable": true,
+        "pathNodes": 78,
+        "endNode": "-3544,64,728",
+        "distToTarget": 0.0,
+        "movedBlocks": 2.23606797749979,
+        "navComputeMs": 5.6316
+      },
+      {
+        "settlementId": "nordic_seed713_-222_40",
+        "routeType": "horse_plaza_to_gate",
+        "entityKind": "minecraft:horse",
+        "from": "-3541, 66, 651",
+        "to": "-3544, 64, 728",
+        "reachable": false,
+        "pathNodes": 73,
+        "endNode": "-3544,66,722",
+        "distToTarget": 8.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 16.0039
+      },
+      {
+        "settlementId": "nordic_seed713_-222_40",
+        "routeType": "plaza_to_port",
+        "entityKind": "mca:male_villager",
+        "from": "-3541, 66, 651",
+        "to": "-3519, 64, 728",
+        "reachable": true,
+        "pathNodes": 79,
+        "endNode": "-3519,64,728",
+        "distToTarget": 0.0,
+        "movedBlocks": 1.4142135623730951,
+        "navComputeMs": 4.843
+      }
+    ]
+  },
+  {
+    "config": "continents",
+    "seed": 713,
+    "wallClockSec": 107.25,
+    "regionalCultureCensus": {
+      "totalRegions": 441,
+      "caveSurfaceBiomesCount": 0,
+      "countsByCulture": {
+        "guarani": 15,
+        "haudenosaunee": 81,
+        "hausa": 43,
+        "maya": 28,
+        "nordic": 49,
+        "pirates": 225
+      },
+      "countsByClimate": {
+        "COLD": 33,
+        "TEMPERATE": 66,
+        "COAST": 225,
+        "DRY": 43,
+        "FOREST": 53,
+        "TROPICAL": 21
+      },
+      "sampleCenterBiomesByCulture": {
+        "guarani": [
+          "minecraft:lukewarm_ocean",
+          "minecraft:ocean",
+          "minecraft:deep_ocean",
+          "minecraft:cold_ocean",
+          "minecraft:swamp",
+          "minecraft:bamboo_jungle",
+          "minecraft:plains",
+          "minecraft:dark_forest"
+        ],
+        "haudenosaunee": [
+          "minecraft:plains",
+          "minecraft:deep_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:forest",
+          "minecraft:ocean",
+          "minecraft:deep_cold_ocean",
+          "minecraft:river",
+          "minecraft:cold_ocean"
+        ],
+        "hausa": [
+          "minecraft:wooded_badlands",
+          "minecraft:desert",
+          "minecraft:lukewarm_ocean",
+          "minecraft:deep_ocean",
+          "minecraft:warm_ocean",
+          "minecraft:savanna",
+          "minecraft:eroded_badlands",
+          "minecraft:deep_lukewarm_ocean"
+        ],
+        "maya": [
+          "minecraft:lukewarm_ocean",
+          "minecraft:deep_ocean",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:deep_cold_ocean",
+          "minecraft:ocean",
+          "minecraft:plains",
+          "minecraft:savanna",
+          "minecraft:cold_ocean"
+        ],
+        "nordic": [
+          "minecraft:deep_frozen_ocean",
+          "minecraft:cold_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:deep_cold_ocean",
+          "minecraft:frozen_ocean",
+          "minecraft:ocean",
+          "minecraft:snowy_taiga",
+          "minecraft:windswept_forest"
+        ],
+        "pirates": [
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:deep_cold_ocean",
+          "minecraft:deep_ocean",
+          "minecraft:ocean",
+          "minecraft:jagged_peaks",
+          "minecraft:frozen_ocean",
+          "minecraft:warm_ocean"
+        ]
+      }
+    },
+    "countsByCulture": {
+      "guarani": 0,
+      "haudenosaunee": 0,
+      "hausa": 0,
+      "maya": 1,
+      "nordic": 0,
+      "pirates": 1
+    },
+    "hausaLocateBenchmark": {
+      "anchorX": 512,
+      "anchorZ": 2560,
+      "r3ColdMs": 119.5963,
+      "r3WarmMs": 1.1281,
+      "r3Found": false,
+      "r16ColdMs": 4266.5274,
+      "r16WarmMs": 1337.3577,
+      "r16Found": false
+    },
+    "settlementsFound": 2,
+    "navigationControls": [
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.3957
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_HORSE",
+        "entityKind": "minecraft:horse",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 2.8684
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_NEG_SEALED_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "148, 221, 129",
+        "to": "154, 221, 129",
+        "reachable": false,
+        "pathNodes": 1,
+        "endNode": "148,221,129",
+        "distToTarget": 164.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 0.4879
+      }
+    ],
+    "navigationResults": [
+      {
+        "settlementId": "maya_seed713_64_64",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "1008, 74, 1056",
+        "to": "1034, 81, 1034",
+        "reachable": false,
+        "pathNodes": -1,
+        "endNode": "none",
+        "distToTarget": -1.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 0.0154
+      },
+      {
+        "settlementId": "maya_seed713_64_64",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "1034, 81, 1034",
+        "to": "1030, 72, 1075",
+        "reachable": true,
+        "pathNodes": 50,
+        "endNode": "1030,72,1075",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 18.6133
+      },
+      {
+        "settlementId": "pirates_seed713_-126_0",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-2035, 73, -14",
+        "to": "-2005, 69, -11",
+        "reachable": true,
+        "pathNodes": 40,
+        "endNode": "-2005,69,-11",
+        "distToTarget": 0.0,
+        "movedBlocks": 2.0,
+        "navComputeMs": 8.3715
+      },
+      {
+        "settlementId": "pirates_seed713_-126_0",
+        "routeType": "plaza_to_port",
+        "entityKind": "mca:male_villager",
+        "from": "-2005, 69, -11",
+        "to": "-2021, 65, -44",
+        "reachable": true,
+        "pathNodes": 41,
+        "endNode": "-2021,65,-44",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 5.6026
+      }
+    ]
+  },
+  {
+    "config": "modpack_full_worldgen_compat",
+    "seed": 713,
+    "wallClockSec": 723.81,
+    "regionalCultureCensus": {
+      "totalRegions": 441,
+      "caveSurfaceBiomesCount": 0,
+      "countsByCulture": {
+        "guarani": 32,
+        "haudenosaunee": 41,
+        "hausa": 37,
+        "maya": 25,
+        "nordic": 118,
+        "pirates": 188
+      },
+      "countsByClimate": {
+        "COLD": 109,
+        "DRY": 37,
+        "COAST": 188,
+        "TROPICAL": 35,
+        "FOREST": 30,
+        "TEMPERATE": 42
+      },
+      "sampleCenterBiomesByCulture": {
+        "guarani": [
+          "terralith:volcanic_peaks",
+          "regions_unexplored:willow_forest",
+          "regions_unexplored:rocky_meadow",
+          "regions_unexplored:eucalyptus_forest",
+          "minecraft:warm_ocean",
+          "minecraft:river",
+          "regions_unexplored:temperate_grove",
+          "minecraft:deep_ocean"
+        ],
+        "haudenosaunee": [
+          "minecraft:forest",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:ocean",
+          "regions_unexplored:pine_slopes",
+          "regions_unexplored:prairie",
+          "minecraft:deep_ocean",
+          "minecraft:lukewarm_ocean",
+          "minecraft:old_growth_birch_forest"
+        ],
+        "hausa": [
+          "regions_unexplored:grassland",
+          "terralith:warm_river",
+          "minecraft:deep_lukewarm_ocean",
+          "terralith:volcanic_peaks",
+          "minecraft:desert",
+          "minecraft:savanna",
+          "minecraft:ocean",
+          "terralith:hot_shrubland"
+        ],
+        "maya": [
+          "regions_unexplored:deciduous_forest",
+          "minecraft:deep_ocean",
+          "minecraft:forest",
+          "regions_unexplored:rainforest",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:plains",
+          "regions_unexplored:rocky_meadow",
+          "regions_unexplored:silver_birch_forest"
+        ],
+        "nordic": [
+          "regions_unexplored:frozen_tundra",
+          "regions_unexplored:autumnal_maple_forest",
+          "terralith:volcanic_peaks",
+          "minecraft:plains",
+          "terralith:forested_highlands",
+          "minecraft:birch_forest",
+          "terralith:highlands",
+          "regions_unexplored:willow_forest"
+        ],
+        "pirates": [
+          "regions_unexplored:rocky_reef",
+          "minecraft:deep_lukewarm_ocean",
+          "minecraft:lukewarm_ocean",
+          "regions_unexplored:redwoods",
+          "minecraft:beach",
+          "minecraft:ocean",
+          "minecraft:stony_shore",
+          "minecraft:warm_ocean"
+        ]
+      }
+    },
+    "countsByCulture": {
+      "guarani": 1,
+      "haudenosaunee": 0,
+      "hausa": 1,
+      "maya": 0,
+      "nordic": 0,
+      "pirates": 0
+    },
+    "hausaLocateBenchmark": {
+      "anchorX": 2560,
+      "anchorZ": 1536,
+      "r3ColdMs": 466.3505,
+      "r3WarmMs": 1.2796,
+      "r3Found": false,
+      "r16ColdMs": 257263.7569,
+      "r16WarmMs": 802.0248,
+      "r16Found": true,
+      "r16PosX": 0,
+      "r16PosZ": 8912
+    },
+    "settlementsFound": 2,
+    "navigationControls": [
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 4.4277
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_POS_FLAT_HORSE",
+        "entityKind": "minecraft:horse",
+        "from": "129, 221, 129",
+        "to": "138, 221, 129",
+        "reachable": true,
+        "pathNodes": 10,
+        "endNode": "138,221,129",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 1.757
+      },
+      {
+        "settlementId": "__CONTROL__",
+        "routeType": "CONTROL_NEG_SEALED_VILLAGER",
+        "entityKind": "mca:male_villager",
+        "from": "148, 221, 129",
+        "to": "154, 221, 129",
+        "reachable": false,
+        "pathNodes": 1,
+        "endNode": "148,221,129",
+        "distToTarget": 164.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 0.9698
+      }
+    ],
+    "navigationResults": [
+      {
+        "settlementId": "guarani_seed713_-110_-601",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-1773, 65, -9580",
+        "to": "-1753, 65, -9608",
+        "reachable": true,
+        "pathNodes": 29,
+        "endNode": "-1753,65,-9608",
+        "distToTarget": 0.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 6.2771
+      },
+      {
+        "settlementId": "guarani_seed713_-110_-601",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "-1753, 65, -9608",
+        "to": "-1753, 66, -9632",
+        "reachable": false,
+        "pathNodes": 27,
+        "endNode": "-1752,64,-9629",
+        "distToTarget": 6.0,
+        "movedBlocks": 1.7320508075688772,
+        "navComputeMs": 55.1513
+      },
+      {
+        "settlementId": "hausa_seed713_0_557",
+        "routeType": "bed_to_plaza",
+        "entityKind": "mca:male_villager",
+        "from": "-25, 68, 8901",
+        "to": "11, 68, 8923",
+        "reachable": false,
+        "pathNodes": 42,
+        "endNode": "-2,69,8927",
+        "distToTarget": 18.0,
+        "movedBlocks": 0.0,
+        "navComputeMs": 45.547
+      },
+      {
+        "settlementId": "hausa_seed713_0_557",
+        "routeType": "plaza_to_workshop",
+        "entityKind": "mca:male_villager",
+        "from": "11, 68, 8923",
+        "to": "-24, 67, 8924",
+        "reachable": false,
+        "pathNodes": 56,
+        "endNode": "-19,67,8924",
+        "distToTarget": 5.0,
+        "movedBlocks": 1.0,
+        "navComputeMs": 41.0055
+      }
+    ]
+  }
+]

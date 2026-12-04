@@ -1,0 +1,26 @@
+{
+  "version": "0.9.3-alpha.1",
+  "base": "0.9.2-alpha.1",
+  "java17_standalone_suites": 42,
+  "java_syntax_files": 79,
+  "source_resource_cultures": 6,
+  "outfit_pngs": 48,
+  "civic_nbt_templates": 18,
+  "new_domain_assertions": {
+    "profession_alignment": 95,
+    "kingdoms_civic_actions": 14,
+    "native_resource_index": 13,
+    "townstead_bridge_total": 18
+  },
+  "ABI": {
+    "Kingdoms_0_3_0": "PASS static",
+    "Capitals_1_3_7": "PASS static",
+    "Conversations_1_8_0": "PASS static",
+    "Townstead_0_8_0": "PASS static"
+  },
+  "forgegradle": "BLOCKED: cannot download Gradle 8.8 (UnknownHostException services.gradle.org); JDK17 not locally installed",
+  "gameplay_and_multiplayer": "NOT_RUN",
+  "native_MCA_dialogue_GUI": "NOT_IMPLEMENTED; preview remains opt-in and unlinked",
+  "external_government_writes": "NOT_IMPLEMENTED",
+  "production_native_jobs": "NOT_IMPLEMENTED; read-only affinity + schedule gating"
+}

@@ -1,0 +1,10 @@
+# Ambientação procedural — plano de implementação
+
+Objetivo: seis culturas, preservando a edição concorrente de interiores e os templates existentes. O resultado deve variar por seed e posição, mantendo moradia obrigatória, construções comunitárias com limites próprios e rotas para as entradas realmente escolhidas.
+
+1. Determinar quantidades por categoria e seed, com limites mínimo e máximo explícitos. Validar lotes e tentar outros locais antes de desistir; não reservar trabalhos sem seus postos nem gerar moradores sem camas. Oga: pelo menos uma. Cozinha: opcional e repetível até três. Outros limites devem respeitar a capacidade de terreno e identidade cultural.
+2. Tratar cada árvore como unidade: identificar tronco e copa conectados dentro de um limite, verificar a árvore inteira e todos os chunks relevantes antes de remover. Árvores não conflitantes permanecem; não remover folhas persistentes do jogador ou madeiras de edifícios. Resolver geração em limites de chunks sem carregamentos reentrantes ou destruição de estruturas vizinhas. Não usar limpeza retangular que corta copa.
+3. Repor árvores conforme bioma, em posições determinísticas geradas a partir da seed, respeitando casas, fundações, caminhos e árvores existentes. Usar features de árvore do bioma quando disponíveis; garantir que árvore nova caiba inteira e não crie conflito. Não forçar geração em água ou em bioma sem árvore apropriada.
+4. Aplicar a todas as culturas, incluindo fortificações e caminhos, sem modificar os interiores concorrentes. Testar múltiplas seeds, reinício, geração em bordas de chunk, ausência de árvores cortadas, caminhos conectados, camas/POIs e stack MCA. Fotografar vilas reais com áudio mudo.
+
+Pontos confirmados: GuaraniVegetationCleanup e GuaraniModulePiece removem fatias de vegetação; peças de Haudenosaunee, Hausa, Maya, Nordic e Pirates também apagam blocos isolados. GuaraniSettlement usa oito lotes fixos; demais settlements têm arranjos semelhantes. A solução precisa substituir esses caminhos em conjunto, não apenas acrescentar árvores a uma limpeza incompleta.

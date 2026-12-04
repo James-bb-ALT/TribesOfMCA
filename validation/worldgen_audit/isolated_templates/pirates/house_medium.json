@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/pirates/house_medium",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/house_medium.nbt",
+  "sha256": "e8e1a05a02f5dc54d002b107bd5ccdf52e2e604fb4c0f40fd66cd8afd46b3c86",
+  "culture": "pirates",
+  "name": "house_medium",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 13,
+  "height": 15,
+  "depth": 16,
+  "nonAirBlocks": 890,
+  "uniqueBlockTypes": 12,
+  "minNonAirY": 0,
+  "maxNonAirY": 14,
+  "topMaterials": "minecraft:oak_planks(364); minecraft:cobblestone(278); minecraft:spruce_stairs(156); minecraft:spruce_log(52); minecraft:spruce_planks(20); minecraft:chain(6); minecraft:black_bed(4); minecraft:lantern(3)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 6,
+      "y": 3,
+      "z": 4,
+      "block": "minecraft:spruce_door"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 4,
+      "block": "minecraft:spruce_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/house_medium_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/house_medium",
+    "dimensions": [
+      13,
+      15,
+      16
+    ],
+    "nonAirCount": 890,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 4,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/house_medium_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

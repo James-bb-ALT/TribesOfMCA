@@ -1,0 +1,78 @@
+{
+  "templateId": "tribesofmca:modular/pirates/sailmakers_loft",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/sailmakers_loft.nbt",
+  "sha256": "0b7879a4e60ed5369eda8ce5c8043447eb869c2a5ff4d7f21a301ed4ea8e5d52",
+  "culture": "pirates",
+  "name": "sailmakers_loft",
+  "origin": "base_or_legacy_modular",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 19,
+  "height": 14,
+  "depth": 29,
+  "nonAirBlocks": 2570,
+  "uniqueBlockTypes": 14,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:cobblestone(1102); minecraft:spruce_planks(550); minecraft:oak_planks(459); minecraft:dark_oak_planks(270); minecraft:spruce_log(86); minecraft:white_wool(54); minecraft:spruce_fence(19); minecraft:black_wool(19)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "workstations_or_markers": 2,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/sailmakers_loft_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/sailmakers_loft",
+    "dimensions": [
+      19,
+      14,
+      29
+    ],
+    "nonAirCount": 2570,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "INACCESSIBLE_POI_OR_BED",
+        "severity": "P1_HIGH",
+        "detail": "Unreachable bed/workstation/storage from exterior/door: [{'pos': [5, 3, 17], 'block': 'minecraft:loom'}, {'pos': [7, 3, 17], 'block': 'minecraft:loom'}]",
+        "count": 2
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/sailmakers_loft_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

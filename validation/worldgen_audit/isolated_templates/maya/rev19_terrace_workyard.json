@@ -1,0 +1,72 @@
+{
+  "templateId": "tribesofmca:modular/maya/rev19_terrace_workyard",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/rev19_terrace_workyard.nbt",
+  "sha256": "92e2a92bfc4a4cda856fa96e19e3fba8578e4e730cfafd4dfb3e11e2e66ccc54",
+  "culture": "maya",
+  "name": "rev19_terrace_workyard",
+  "origin": "hydrogen_rev19_active",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 15,
+  "height": 10,
+  "depth": 13,
+  "nonAirBlocks": 298,
+  "uniqueBlockTypes": 17,
+  "minNonAirY": 2,
+  "maxNonAirY": 7,
+  "topMaterials": "minecraft:packed_mud(138); tribesofmca:thatch_ridge(45); minecraft:dirt_path(39); tribesofmca:wooden_roof_beam(20); minecraft:farmland(16); tribesofmca:palm_thatch_roof(10); minecraft:beetroots(8); minecraft:wheat(6)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 2,
+    "workstations_or_markers": 3,
+    "crops_or_saplings": 3
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "MayaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/rev19_terrace_workyard",
+    "dimensions": [
+      15,
+      10,
+      13
+    ],
+    "nonAirCount": 298,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_terrace_workyard_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

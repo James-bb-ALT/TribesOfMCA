@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/bark_longhouse_medium",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/bark_longhouse_medium.nbt",
+  "sha256": "c49b07ed0a7ab1cfa5a64b760cf51b10737cebf374c0f952349e8b69a3796c8e",
+  "culture": "haudenosaunee",
+  "name": "bark_longhouse_medium",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 15,
+  "height": 12,
+  "depth": 25,
+  "nonAirBlocks": 1341,
+  "uniqueBlockTypes": 11,
+  "minNonAirY": 0,
+  "maxNonAirY": 11,
+  "topMaterials": "minecraft:spruce_planks(782); minecraft:dark_oak_log(254); minecraft:packed_mud(135); minecraft:stripped_spruce_log(96); minecraft:coarse_dirt(45); minecraft:spruce_slab(17); minecraft:purple_bed(4); minecraft:lantern(3)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 7,
+      "y": 3,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/haudenosaunee/bark_longhouse_medium_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/bark_longhouse_medium",
+    "dimensions": [
+      15,
+      12,
+      25
+    ],
+    "nonAirCount": 1341,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 4,
+    "componentCount": 2,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/bark_longhouse_medium_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

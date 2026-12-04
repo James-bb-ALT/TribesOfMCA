@@ -1,0 +1,155 @@
+{
+  "status": "DIAGNOSTIC_ONLY_NOT_PROMOTED",
+  "model": "local_development/models/unicorn_small/unicorn_small.geo.json",
+  "geometry_sha256": "b78478f5a0e0452a66eb572b2fefcec5875d545be6020ad7e79c29daf6bc13b1",
+  "method": "Grid of ±1 model-unit lateral X/Z translations at the native 6 px armor lift; exact Small saddle, armor-head and copper-rod OBB SAT across all temporary unicorn animation frames.",
+  "sample_count": 67,
+  "baseline": {
+    "offset_x": 0,
+    "offset_z": 0,
+    "pair_frame_hits": {
+      "rod": 128,
+      "saddle_unplated": 134,
+      "saddle_with_copper_plates": 0,
+      "armor": 0
+    },
+    "armored_pair_frame_hits": 128,
+    "unplated_saddle_pair_frame_hits": 134
+  },
+  "best_candidate": {
+    "offset_x": 0,
+    "offset_z": -1,
+    "pair_frame_hits": {
+      "rod": 122,
+      "saddle_unplated": 121,
+      "saddle_with_copper_plates": 0,
+      "armor": 0
+    },
+    "armored_pair_frame_hits": 122,
+    "unplated_saddle_pair_frame_hits": 121
+  },
+  "best_unplated_saddle_candidate": {
+    "offset_x": -1,
+    "offset_z": -1,
+    "pair_frame_hits": {
+      "rod": 122,
+      "saddle_unplated": 112,
+      "saddle_with_copper_plates": 0,
+      "armor": 0
+    },
+    "armored_pair_frame_hits": 122,
+    "unplated_saddle_pair_frame_hits": 112
+  },
+  "all_offsets": [
+    {
+      "offset_x": 0,
+      "offset_z": -1,
+      "pair_frame_hits": {
+        "rod": 122,
+        "saddle_unplated": 121,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 122,
+      "unplated_saddle_pair_frame_hits": 121
+    },
+    {
+      "offset_x": -1,
+      "offset_z": -1,
+      "pair_frame_hits": {
+        "rod": 122,
+        "saddle_unplated": 112,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 122,
+      "unplated_saddle_pair_frame_hits": 112
+    },
+    {
+      "offset_x": 1,
+      "offset_z": -1,
+      "pair_frame_hits": {
+        "rod": 122,
+        "saddle_unplated": 113,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 122,
+      "unplated_saddle_pair_frame_hits": 113
+    },
+    {
+      "offset_x": 0,
+      "offset_z": 0,
+      "pair_frame_hits": {
+        "rod": 128,
+        "saddle_unplated": 134,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 128,
+      "unplated_saddle_pair_frame_hits": 134
+    },
+    {
+      "offset_x": -1,
+      "offset_z": 0,
+      "pair_frame_hits": {
+        "rod": 128,
+        "saddle_unplated": 134,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 128,
+      "unplated_saddle_pair_frame_hits": 134
+    },
+    {
+      "offset_x": 1,
+      "offset_z": 0,
+      "pair_frame_hits": {
+        "rod": 128,
+        "saddle_unplated": 134,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 128,
+      "unplated_saddle_pair_frame_hits": 134
+    },
+    {
+      "offset_x": 0,
+      "offset_z": 1,
+      "pair_frame_hits": {
+        "rod": 134,
+        "saddle_unplated": 157,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 134,
+      "unplated_saddle_pair_frame_hits": 157
+    },
+    {
+      "offset_x": -1,
+      "offset_z": 1,
+      "pair_frame_hits": {
+        "rod": 134,
+        "saddle_unplated": 157,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 134,
+      "unplated_saddle_pair_frame_hits": 157
+    },
+    {
+      "offset_x": 1,
+      "offset_z": 1,
+      "pair_frame_hits": {
+        "rod": 134,
+        "saddle_unplated": 157,
+        "saddle_with_copper_plates": 0,
+        "armor": 0
+      },
+      "armored_pair_frame_hits": 134,
+      "unplated_saddle_pair_frame_hits": 157
+    }
+  ],
+  "candidate_runtime_captures": [],
+  "disposition": "No offset was promoted: tested candidates retain equipment SAT contacts and require controlled in-game anatomical comparison."
+}

@@ -1,0 +1,99 @@
+{
+  "templateId": "tribesofmca:modular/nordic/rev21_timber_longhouse_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/rev21_timber_longhouse_large.nbt",
+  "sha256": "1fb78f87856c153bb199d9514274acfdc4f7bf5d726a4ea13b12720a6afdaf05",
+  "culture": "nordic",
+  "name": "rev21_timber_longhouse_large",
+  "origin": "hydrogen_rev21_active",
+  "category": "RESIDENTIAL",
+  "width": 15,
+  "height": 14,
+  "depth": 23,
+  "nonAirBlocks": 1226,
+  "uniqueBlockTypes": 29,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "tribesofmca:stone_foundation(331); tribesofmca:wooden_shingle_stairs(180); tribesofmca:norse_vertical_planks(175); minecraft:cobblestone(153); minecraft:spruce_planks(152); tribesofmca:norse_wooden_beam(48); tribesofmca:norse_decorative_frieze(44); tribesofmca:wooden_shingle_eave(42)",
+  "doorCount": 2,
+  "inferredEntranceSide": "SOUTH(z=D-1)",
+  "doorCoords": [
+    {
+      "x": 7,
+      "y": 3,
+      "z": 20,
+      "block": "minecraft:spruce_door"
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "z": 20,
+      "block": "minecraft:spruce_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 1,
+    "beds_or_platforms": 1,
+    "doors_gates": 2,
+    "lighting": 2,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "NordicSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/rev21_timber_longhouse_large",
+    "dimensions": [
+      15,
+      14,
+      23
+    ],
+    "nonAirCount": 1226,
+    "floorYInferred": 2,
+    "doorCount": 1,
+    "poiCount": 12,
+    "componentCount": 4,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "3 disconnected component(s): [{'size': 23, 'minY': 12, 'sample': [7, 12, 1], 'block': 'tribesofmca:norse_crossed_beam'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 5], 'block': 'minecraft:lantern'}, {'size': 1, 'minY': 5, 'sample': [7, 5, 17], 'block': 'minecraft:lantern'}]",
+        "count": 3
+      },
+      {
+        "type": "FLOATING_LANTERN_OR_DECOR",
+        "severity": "P2_MEDIUM",
+        "detail": "Unsupported hanging blocks: [[7, 5, 5, 'minecraft:lantern'], [7, 5, 17, 'minecraft:lantern']]",
+        "count": 2
+      }
+    ],
+    "defectCount": 2,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/rev21_timber_longhouse_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

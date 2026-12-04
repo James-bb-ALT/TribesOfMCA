@@ -1,0 +1,73 @@
+{
+  "templateId": "tribesofmca:modular/guarani/rev16_kitchen_work_shelter",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/guarani/rev16_kitchen_work_shelter.nbt",
+  "sha256": "f488604ad5a1daba6377411d9ced345bea012c14abef1b41484f55df5b25e03b",
+  "culture": "guarani",
+  "name": "rev16_kitchen_work_shelter",
+  "origin": "hydrogen_rev16_active",
+  "category": "WORKSHOP_OR_PRODUCTION",
+  "width": 11,
+  "height": 14,
+  "depth": 14,
+  "nonAirBlocks": 296,
+  "uniqueBlockTypes": 18,
+  "minNonAirY": 2,
+  "maxNonAirY": 13,
+  "topMaterials": "tribesofmca:thatch_stairs(90); minecraft:packed_mud(78); tribesofmca:thatch_eave(34); tribesofmca:round_log(27); tribesofmca:bound_log(23); minecraft:dirt_path(12); minecraft:cobblestone(9); minecraft:chain(5)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1,
+    "workstations_or_markers": 3,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "GuaraniSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/guarani/rev16_kitchen_work_shelter",
+    "dimensions": [
+      11,
+      14,
+      14
+    ],
+    "nonAirCount": 296,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 7,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/guarani/rev16_kitchen_work_shelter_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X5",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

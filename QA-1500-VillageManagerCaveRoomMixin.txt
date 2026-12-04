@@ -1,0 +1,73 @@
+Compiled from "VillageManagerCaveRoomMixin.java"
+public abstract class com.aetherianartificer.townstead.mixin.VillageManagerCaveRoomMixin {
+  public com.aetherianartificer.townstead.mixin.VillageManagerCaveRoomMixin();
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private forge.net.conczin.mca.server.world.data.BuildingScanResult townstead$refuseCaverns(forge.net.conczin.mca.server.world.data.VillageManager, net.minecraft.core.BlockPos, boolean, com.llamalad7.mixinextras.injector.wrapoperation.Operation<forge.net.conczin.mca.server.world.data.BuildingScanResult>, boolean);
+    Code:
+       0: aload         4
+       2: iconst_3
+       3: anewarray     #4                  // class java/lang/Object
+       6: dup
+       7: iconst_0
+       8: aload_1
+       9: aastore
+      10: dup
+      11: iconst_1
+      12: aload_2
+      13: aastore
+      14: dup
+      15: iconst_2
+      16: iload_3
+      17: invokestatic  #43                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      20: aastore
+      21: invokeinterface #49,  2           // InterfaceMethod com/llamalad7/mixinextras/injector/wrapoperation/Operation.call:([Ljava/lang/Object;)Ljava/lang/Object;
+      26: checkcast     #51                 // class forge/net/conczin/mca/server/world/data/BuildingScanResult
+      29: astore        6
+      31: iload         5
+      33: ifne          51
+      36: iload_3
+      37: ifeq          51
+      40: aload         6
+      42: invokevirtual #55                 // Method forge/net/conczin/mca/server/world/data/BuildingScanResult.result:()Lforge/net/conczin/mca/server/world/data/Building$validationResult;
+      45: getstatic     #59                 // Field forge/net/conczin/mca/server/world/data/Building$validationResult.SUCCESS:Lforge/net/conczin/mca/server/world/data/Building$validationResult;
+      48: if_acmpeq     54
+      51: aload         6
+      53: areturn
+      54: aload_0
+      55: checkcast     #61                 // class com/aetherianartificer/townstead/mixin/accessor/VillageManagerAccessor
+      58: invokeinterface #65,  1           // InterfaceMethod com/aetherianartificer/townstead/mixin/accessor/VillageManagerAccessor.townstead$world:()Lnet/minecraft/server/level/ServerLevel;
+      63: astore        7
+      65: aload         6
+      67: invokevirtual #69                 // Method forge/net/conczin/mca/server/world/data/BuildingScanResult.building:()Lforge/net/conczin/mca/server/world/data/Building;
+      70: astore        8
+      72: aload         7
+      74: ifnull        100
+      77: aload         7
+      79: aload         8
+      81: invokevirtual #73                 // Method forge/net/conczin/mca/server/world/data/Building.getPos0:()Lnet/minecraft/core/BlockPos;
+      84: aload         8
+      86: invokevirtual #76                 // Method forge/net/conczin/mca/server/world/data/Building.getPos1:()Lnet/minecraft/core/BlockPos;
+      89: aload         8
+      91: invokestatic  #82                 // Method com/aetherianartificer/townstead/compat/mca/McaBuildings.size:(Lforge/net/conczin/mca/server/world/data/Building;)I
+      94: invokestatic  #88                 // Method com/aetherianartificer/townstead/recognition/CaveRooms.isCavern:(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;I)Z
+      97: ifne          103
+     100: aload         6
+     102: areturn
+     103: new           #51                 // class forge/net/conczin/mca/server/world/data/BuildingScanResult
+     106: dup
+     107: getstatic     #93                 // Field forge/net/conczin/mca/server/world/data/Building$validationResult.SIZE_LIMIT:Lforge/net/conczin/mca/server/world/data/Building$validationResult;
+     110: aload         6
+     112: invokevirtual #96                 // Method forge/net/conczin/mca/server/world/data/BuildingScanResult.source:()Lnet/minecraft/core/BlockPos;
+     115: aload         6
+     117: invokevirtual #100                // Method forge/net/conczin/mca/server/world/data/BuildingScanResult.strictScan:()Z
+     120: aload         8
+     122: invokestatic  #106                // InterfaceMethod java/util/List.of:()Ljava/util/List;
+     125: aload         6
+     127: invokevirtual #110                // Method forge/net/conczin/mca/server/world/data/BuildingScanResult.village:()Lforge/net/conczin/mca/server/world/data/Village;
+     130: invokespecial #113                // Method forge/net/conczin/mca/server/world/data/BuildingScanResult."<init>":(Lforge/net/conczin/mca/server/world/data/Building$validationResult;Lnet/minecraft/core/BlockPos;ZLforge/net/conczin/mca/server/world/data/Building;Ljava/util/List;Lforge/net/conczin/mca/server/world/data/Village;)V
+     133: areturn
+}

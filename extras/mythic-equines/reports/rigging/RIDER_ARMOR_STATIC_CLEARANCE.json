@@ -1,0 +1,199 @@
+{
+  "status": "PASS_STATIC_DIAMOND_ARMOR_CLEARANCE",
+  "scenario": "UPSTROKE_SWEEP_B mounted Icy Andalusian, rider wearing full diamond armor",
+  "captured_date": "2026-12-03",
+  "geometry_sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c",
+  "method": "Forge RenderPlayerEvent.Post for rider body plus a Mixin capture after HumanoidArmorLayer.setPartVisibility; same-frame OBB SAT against active wing cuboids.",
+  "capture_ticks": [
+    830,
+    838,
+    846,
+    854
+  ],
+  "views": [
+    "rear",
+    "left",
+    "elevated",
+    "right"
+  ],
+  "dimensions": "1100x720",
+  "measurements": {
+    "rider_body_cubes": 12,
+    "visible_armor_cubes": 10,
+    "wing_cubes": 146,
+    "wing_to_rider_body_pair_hits_by_view": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "wing_to_armor_pair_hits_by_view": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "capture_ticks": [
+      830,
+      838,
+      846,
+      854
+    ]
+  },
+  "unique_contact_pairs": [],
+  "images": [
+    "renders/diagnostics/rider_armor_clearance/mythic_equines_harness_clearance_upstroke_sweep_b_pegasus_exported_rootspread2_armor_rear_tick_830.png",
+    "renders/diagnostics/rider_armor_clearance/mythic_equines_harness_clearance_upstroke_sweep_b_pegasus_exported_rootspread2_armor_left_tick_838.png",
+    "renders/diagnostics/rider_armor_clearance/mythic_equines_harness_clearance_upstroke_sweep_b_pegasus_exported_rootspread2_armor_elevated_tick_846.png",
+    "renders/diagnostics/rider_armor_clearance/mythic_equines_harness_clearance_upstroke_sweep_b_pegasus_exported_rootspread2_armor_right_tick_854.png"
+  ],
+  "comparison_sheet": "renders/contact_sheets/34_pegasus_exported_rootspread2_armor_clearance.png",
+  "log": "reports/visual/runtime_logs/RIDER_ARMOR_EXPORTED_ROOTSPREAD2.log",
+  "conclusion": "Exported geometry with 2-pixel symmetric root spread: zero wing-to-rider-body and wing-to-visible-diamond-armor OBB hits in four same-tick UPSTROKE_SWEEP_B views (rear, left, elevated, right). Visual review shows roots attached without an obvious gap at 1100x720.",
+  "limitations": [
+    "static pose only",
+    "diamond armor only",
+    "other armor models/finishes not checked",
+    "continuous interpolation not checked",
+    "root contact needs explicit clearance and art-direction review"
+  ],
+  "parameter_sweep": {
+    "shoulder_sweep_degrees": 30,
+    "views": [
+      "rear",
+      "left",
+      "elevated",
+      "right"
+    ],
+    "candidates": [
+      {
+        "inward_yaw_degrees": 0,
+        "rider_pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "armor_pair_hits_by_view": [
+          8,
+          6,
+          6,
+          8
+        ],
+        "log": "reports/visual/runtime_logs/RIDER_ARMOR_YAW0_DEBUG.log.gz"
+      },
+      {
+        "inward_yaw_degrees": 5,
+        "rider_pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "armor_pair_hits_by_view": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "log": "reports/visual/runtime_logs/RIDER_ARMOR_OBB_FINAL.log"
+      },
+      {
+        "inward_yaw_degrees": 10,
+        "rider_pair_hits_by_view": [
+          8,
+          6,
+          2,
+          2
+        ],
+        "armor_pair_hits_by_view": [
+          8,
+          8,
+          6,
+          6
+        ],
+        "log": "reports/visual/runtime_logs/RIDER_ARMOR_YAW10_FINAL.log"
+      },
+      {
+        "inward_yaw_degrees": 0,
+        "shoulder_sweep_degrees": 50,
+        "rider_pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "armor_pair_hits_by_view": [
+          12,
+          12,
+          12,
+          11
+        ],
+        "log": "reports/visual/runtime_logs/RIDER_ARMOR_YAW0_PITCH50.log"
+      },
+      {
+        "inward_yaw_degrees": 0,
+        "shoulder_sweep_degrees": 30,
+        "anchor_y_offset_px": -1,
+        "anchor_spread_px": 0,
+        "rider_pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "armor_pair_hits_by_view": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "log": "reports/visual/runtime_logs/RIDER_ARMOR_ANCHOR_UP1.log"
+      },
+      {
+        "inward_yaw_degrees": 0,
+        "shoulder_sweep_degrees": 30,
+        "anchor_y_offset_px": -3,
+        "anchor_spread_px": 0,
+        "rider_pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "armor_pair_hits_by_view": [
+          14,
+          15,
+          13,
+          13
+        ],
+        "log": "reports/visual/runtime_logs/RIDER_ARMOR_ANCHOR_UP3.log"
+      },
+      {
+        "inward_yaw_degrees": 0,
+        "shoulder_sweep_degrees": 30,
+        "anchor_y_offset_px": 0,
+        "anchor_spread_px": 2,
+        "rider_pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "armor_pair_hits_by_view": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "log": "reports/visual/runtime_logs/RIDER_ARMOR_ANCHOR_SPREAD2.log",
+        "result": "static pass; image reviewed for attachment"
+      }
+    ],
+    "contact_sheet": "renders/contact_sheets/31_rider_armor_yaw_sweep.png",
+    "result": "A 2-pixel symmetric lateral anchor spread is the only tested candidate with zero rider and diamond-armor SAT contacts in all four views. Vertical offsets of -1 and -3 did not solve the contacts; -3 introduced additional arm-armor overlaps. The 2-pixel candidate appears connected in the captured views but remains a diagnostic pose only.",
+    "shoulder_sweep_50_contact_sheet": "renders/contact_sheets/32_rider_armor_shoulder_sweep_50.png"
+  },
+  "visual_observation": "On exported geometry, the 2-pixel symmetric lateral root spread appears attached to the back in the four captured views; no obvious gap is visible at 1100x720.",
+  "geometry_sha256_verified": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c"
+}

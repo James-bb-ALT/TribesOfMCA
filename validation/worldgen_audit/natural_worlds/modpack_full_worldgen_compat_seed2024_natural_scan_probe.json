@@ -1,0 +1,1756 @@
+{
+  "mode": "natural_scan",
+  "seed": 2024,
+  "worldgenLabel": "modpack_full_worldgen_compat",
+  "loadedMods": [
+    "villagesandpillages:2.0.0",
+    "kuma_api:20.1.12",
+    "mca:7.7.1-beta.5+1.20.1",
+    "geckolib:4.8.6",
+    "lithostitched:1.4.12",
+    "tribesofmca:16.0.8",
+    "waystones:14.1.21",
+    "structory:1.3.5",
+    "yungscavebiomes:1.20.1-Forge-2.0.5",
+    "yungsapi:1.20-Forge-4.0.6",
+    "kambrik:6.1.1+1.20.1",
+    "guardvillagers:1.20.1-1.6.19",
+    "continents:1.1.14",
+    "balm:7.3.44",
+    "terralith:2.5.4",
+    "forge:47.4.28",
+    "tribesworldgenaudit:1.0",
+    "friendsandfoes:5.0.6",
+    "tectonic:3.0.17",
+    "minecraft:1.20.1",
+    "farmersdelight:1.20.1-1.3.4",
+    "astikorcartsredux:1.2.5",
+    "terrablender:3.0.1.11",
+    "chefsdelight:1.0.5-forge-1.20.1",
+    "regions_unexplored:0.5.6",
+    "branched:0.9.1",
+    "mcamobcompat:0.3.0+1.20.1",
+    "mcareputation:0.6.2",
+    "bountiful:6.0.4+1.20.1",
+    "kotlinforforge:4.12.0",
+    "resourcefullib:2.1.29",
+    "architectury:9.2.14",
+    "mcacapitals:1.3.7",
+    "yet_another_config_lib_v3:3.6.6+1.20.1-forge",
+    "smallships:2.0.2",
+    "culturalships:0.1.1-alpha.1",
+    "mcaquests:1.7.1",
+    "mcaconversations:1.8.0",
+    "mcacrime:0.8.0",
+    "mca_descendants:1.2.5",
+    "cristellib:1.1.6"
+  ],
+  "regionalCultureCensus": {
+    "totalRegions": 441,
+    "countsByCulture": {
+      "guarani": 18,
+      "haudenosaunee": 49,
+      "hausa": 28,
+      "maya": 26,
+      "nordic": 95,
+      "pirates": 225
+    },
+    "countsByClimate": {
+      "COLD": 81,
+      "COAST": 225,
+      "FOREST": 32,
+      "TEMPERATE": 55,
+      "DRY": 28,
+      "TROPICAL": 20
+    },
+    "sampleCenterBiomesByCulture": {
+      "guarani": [
+        "minecraft:birch_forest",
+        "minecraft:lush_caves",
+        "terralith:temperate_highlands",
+        "regions_unexplored:eucalyptus_forest",
+        "terralith:white_cliffs",
+        "minecraft:forest",
+        "regions_unexplored:magnolia_woodland",
+        "regions_unexplored:prairie"
+      ],
+      "haudenosaunee": [
+        "minecraft:forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:meadow",
+        "terralith:cave/deep_caves",
+        "regions_unexplored:clover_plains",
+        "regions_unexplored:maple_forest",
+        "regions_unexplored:chalk_cliffs",
+        "terralith:cave/infested_caves"
+      ],
+      "hausa": [
+        "minecraft:savanna_plateau",
+        "terralith:cave/mantle_caves",
+        "yungscavebiomes:lost_caves",
+        "minecraft:savanna",
+        "terralith:arid_highlands",
+        "minecraft:eroded_badlands",
+        "regions_unexplored:steppe",
+        "minecraft:desert"
+      ],
+      "maya": [
+        "regions_unexplored:clover_plains",
+        "regions_unexplored:bayou",
+        "minecraft:stony_peaks",
+        "terralith:cave/andesite_caves",
+        "regions_unexplored:fen",
+        "regions_unexplored:temperate_grove",
+        "regions_unexplored:rocky_meadow",
+        "regions_unexplored:rainforest"
+      ],
+      "nordic": [
+        "regions_unexplored:mountains",
+        "regions_unexplored:blackwood_taiga",
+        "regions_unexplored:pine_slopes",
+        "terralith:ice_marsh",
+        "regions_unexplored:redwoods",
+        "regions_unexplored:shrubland",
+        "regions_unexplored:boreal_taiga",
+        "regions_unexplored:pine_taiga"
+      ],
+      "pirates": [
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_ocean",
+        "minecraft:ocean",
+        "minecraft:stony_shore",
+        "minecraft:river"
+      ]
+    }
+  },
+  "settlements": [
+    {
+      "settlementId": "guarani_seed2024_331_-182",
+      "culture": "guarani",
+      "startX": 5296,
+      "startZ": -2912,
+      "chunkGenMs": 21929.4868,
+      "boundingBox": [
+        5234,
+        39,
+        -2974,
+        5374,
+        111,
+        -2834
+      ],
+      "centerBiome": "regions_unexplored:rocky_meadow",
+      "centerSurfaceY": 68,
+      "pieces": [
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_opy_prayer_house",
+          "rotation": "CLOCKWISE_180",
+          "originX": 5328,
+          "originY": 64,
+          "originZ": -2928,
+          "boundingBox": [
+            5316,
+            56,
+            -2943,
+            5328,
+            82,
+            -2928
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_oga_small",
+          "rotation": "NONE",
+          "originX": 5298,
+          "originY": 67,
+          "originZ": -2876,
+          "boundingBox": [
+            5298,
+            59,
+            -2876,
+            5306,
+            80,
+            -2864
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_oga_small",
+          "rotation": "CLOCKWISE_90",
+          "originX": 5274,
+          "originY": 65,
+          "originZ": -2928,
+          "boundingBox": [
+            5262,
+            57,
+            -2928,
+            5274,
+            78,
+            -2920
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_oga_small",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": 5333,
+          "originY": 63,
+          "originZ": -2918,
+          "boundingBox": [
+            5333,
+            55,
+            -2926,
+            5345,
+            76,
+            -2918
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_kitchen_work_shelter",
+          "rotation": "CLOCKWISE_90",
+          "originX": 5306,
+          "originY": 65,
+          "originZ": -2900,
+          "boundingBox": [
+            5293,
+            57,
+            -2900,
+            5306,
+            79,
+            -2890
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_kitchen_work_shelter",
+          "rotation": "NONE",
+          "originX": 5315,
+          "originY": 65,
+          "originZ": -2895,
+          "boundingBox": [
+            5315,
+            57,
+            -2895,
+            5325,
+            79,
+            -2882
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_raised_granary",
+          "rotation": "CLOCKWISE_90",
+          "originX": 5274,
+          "originY": 65,
+          "originZ": -2916,
+          "boundingBox": [
+            5262,
+            57,
+            -2916,
+            5274,
+            81,
+            -2908
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_raised_granary",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": 5333,
+          "originY": 63,
+          "originZ": -2895,
+          "boundingBox": [
+            5333,
+            55,
+            -2903,
+            5345,
+            79,
+            -2895
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_farm_shelter",
+          "rotation": "NONE",
+          "originX": 5332,
+          "originY": 65,
+          "originZ": -2883,
+          "boundingBox": [
+            5332,
+            57,
+            -2883,
+            5344,
+            80,
+            -2865
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/rev16_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": 5313,
+          "originY": 66,
+          "originZ": -2907,
+          "boundingBox": [
+            5313,
+            58,
+            -2907,
+            5319,
+            72,
+            -2901
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/catalog_waystone_monument",
+          "rotation": "NONE",
+          "originX": 5315,
+          "originY": 68,
+          "originZ": -2921,
+          "boundingBox": [
+            5315,
+            60,
+            -2921,
+            5321,
+            75,
+            -2915
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/catalog_bounty_post",
+          "rotation": "NONE",
+          "originX": 5326,
+          "originY": 67,
+          "originZ": -2913,
+          "boundingBox": [
+            5326,
+            59,
+            -2913,
+            5334,
+            75,
+            -2907
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/catalog_apiary",
+          "rotation": "NONE",
+          "originX": 5298,
+          "originY": 67,
+          "originZ": -2947,
+          "boundingBox": [
+            5298,
+            59,
+            -2947,
+            5310,
+            75,
+            -2933
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/catalog_cook_house",
+          "rotation": "NONE",
+          "originX": 5276,
+          "originY": 69,
+          "originZ": -2929,
+          "boundingBox": [
+            5276,
+            61,
+            -2929,
+            5284,
+            78,
+            -2919
+          ]
+        },
+        {
+          "pieceClass": "GuaraniModulePiece",
+          "templateId": "tribesofmca:modular/guarani/catalog_chef_house",
+          "rotation": "NONE",
+          "originX": 5276,
+          "originY": 69,
+          "originZ": -2905,
+          "boundingBox": [
+            5276,
+            61,
+            -2905,
+            5288,
+            79,
+            -2891
+          ]
+        },
+        {
+          "pieceClass": "GuaraniPathPiece",
+          "boundingBox": [
+            5256,
+            51,
+            -2952,
+            5352,
+            99,
+            -2856
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            5246,
+            51,
+            -2962,
+            5362,
+            99,
+            -2846
+          ]
+        }
+      ],
+      "bedCount": 4,
+      "chestCount": 7,
+      "barrelCount": 5,
+      "compatFunctionalBlocks": [
+        {
+          "blockId": "farmersdelight:stove",
+          "x": 5278,
+          "y": 70,
+          "z": -2926,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "farmersdelight:skillet",
+          "x": 5278,
+          "y": 71,
+          "z": -2926,
+          "hasBlockEntity": true,
+          "blockBelow": "farmersdelight:stove"
+        },
+        {
+          "blockId": "farmersdelight:stove",
+          "x": 5278,
+          "y": 70,
+          "z": -2902,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "farmersdelight:cooking_pot",
+          "x": 5278,
+          "y": 71,
+          "z": -2902,
+          "hasBlockEntity": true,
+          "blockBelow": "farmersdelight:stove"
+        },
+        {
+          "blockId": "farmersdelight:stove",
+          "x": 5280,
+          "y": 70,
+          "z": -2902,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "farmersdelight:skillet",
+          "x": 5280,
+          "y": 71,
+          "z": -2902,
+          "hasBlockEntity": true,
+          "blockBelow": "farmersdelight:stove"
+        },
+        {
+          "blockId": "friendsandfoes:bamboo_beehive",
+          "x": 5301,
+          "y": 70,
+          "z": -2942,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "friendsandfoes:bamboo_beehive",
+          "x": 5301,
+          "y": 70,
+          "z": -2938,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "friendsandfoes:copper_button",
+          "x": 5305,
+          "y": 66,
+          "z": -2915,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "friendsandfoes:bamboo_beehive",
+          "x": 5307,
+          "y": 70,
+          "z": -2942,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "friendsandfoes:bamboo_beehive",
+          "x": 5307,
+          "y": 70,
+          "z": -2938,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "waystones:mossy_waystone",
+          "x": 5316,
+          "y": 67,
+          "z": -2904,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "waystones:mossy_waystone",
+          "x": 5316,
+          "y": 68,
+          "z": -2904,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "waystones:mossy_waystone",
+          "x": 5318,
+          "y": 69,
+          "z": -2918,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "waystones:mossy_waystone",
+          "x": 5318,
+          "y": 70,
+          "z": -2918,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "bountiful:bountyboard",
+          "x": 5330,
+          "y": 69,
+          "z": -2908,
+          "hasBlockEntity": true
+        }
+      ],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "minecraft:chicken": 4,
+        "minecraft:cow": 4,
+        "minecraft:donkey": 1,
+        "minecraft:pig": 4,
+        "minecraft:sheep": 5
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": false,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    },
+    {
+      "settlementId": "maya_seed2024_-309_-49",
+      "culture": "maya",
+      "startX": -4944,
+      "startZ": -784,
+      "chunkGenMs": 28958.7021,
+      "boundingBox": [
+        -5012,
+        120,
+        -852,
+        -4860,
+        197,
+        -700
+      ],
+      "centerBiome": "regions_unexplored:eucalyptus_forest",
+      "centerSurfaceY": 159,
+      "pieces": [
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_ceremonial_square",
+          "rotation": "NONE",
+          "originX": -4944,
+          "originY": 153,
+          "originZ": -784,
+          "boundingBox": [
+            -4944,
+            137,
+            -784,
+            -4928,
+            165,
+            -768
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_ball_court",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": -4919,
+          "originY": 157,
+          "originZ": -773,
+          "boundingBox": [
+            -4919,
+            141,
+            -795,
+            -4907,
+            169,
+            -773
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_large",
+          "rotation": "NONE",
+          "originX": -4970,
+          "originY": 151,
+          "originZ": -805,
+          "boundingBox": [
+            -4970,
+            135,
+            -805,
+            -4954,
+            165,
+            -795
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_medium",
+          "rotation": "NONE",
+          "originX": -4916,
+          "originY": 156,
+          "originZ": -804,
+          "boundingBox": [
+            -4916,
+            140,
+            -804,
+            -4904,
+            169,
+            -796
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_medium",
+          "rotation": "CLOCKWISE_180",
+          "originX": -4930,
+          "originY": 150,
+          "originZ": -750,
+          "boundingBox": [
+            -4942,
+            134,
+            -758,
+            -4930,
+            163,
+            -750
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+          "rotation": "CLOCKWISE_180",
+          "originX": -4918,
+          "originY": 152,
+          "originZ": -749,
+          "boundingBox": [
+            -4926,
+            136,
+            -755,
+            -4918,
+            165,
+            -749
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+          "rotation": "CLOCKWISE_90",
+          "originX": -4961,
+          "originY": 148,
+          "originZ": -768,
+          "boundingBox": [
+            -4967,
+            132,
+            -768,
+            -4961,
+            161,
+            -760
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_thatched_home_small",
+          "rotation": "CLOCKWISE_180",
+          "originX": -4904,
+          "originY": 153,
+          "originZ": -745,
+          "boundingBox": [
+            -4912,
+            137,
+            -751,
+            -4904,
+            166,
+            -745
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_terrace_workyard",
+          "rotation": "CLOCKWISE_180",
+          "originX": -4953,
+          "originY": 148,
+          "originZ": -734,
+          "boundingBox": [
+            -4967,
+            132,
+            -746,
+            -4953,
+            159,
+            -734
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/rev19_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": -4927,
+          "originY": 156,
+          "originZ": -779,
+          "boundingBox": [
+            -4927,
+            140,
+            -779,
+            -4921,
+            163,
+            -773
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/catalog_waystone_monument",
+          "rotation": "NONE",
+          "originX": -4939,
+          "originY": 153,
+          "originZ": -765,
+          "boundingBox": [
+            -4939,
+            137,
+            -765,
+            -4933,
+            161,
+            -759
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/catalog_apiary",
+          "rotation": "NONE",
+          "originX": -4942,
+          "originY": 151,
+          "originZ": -747,
+          "boundingBox": [
+            -4942,
+            135,
+            -747,
+            -4930,
+            160,
+            -733
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/catalog_cook_house",
+          "rotation": "NONE",
+          "originX": -4970,
+          "originY": 152,
+          "originZ": -781,
+          "boundingBox": [
+            -4970,
+            136,
+            -781,
+            -4962,
+            162,
+            -771
+          ]
+        },
+        {
+          "pieceClass": "MayaModulePiece",
+          "templateId": "tribesofmca:modular/maya/catalog_chef_house",
+          "rotation": "NONE",
+          "originX": -4956,
+          "originY": 151,
+          "originZ": -763,
+          "boundingBox": [
+            -4956,
+            135,
+            -763,
+            -4944,
+            162,
+            -749
+          ]
+        },
+        {
+          "pieceClass": "MayaPathPiece",
+          "boundingBox": [
+            -5000,
+            137,
+            -840,
+            -4872,
+            185,
+            -712
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            -4996,
+            137,
+            -836,
+            -4876,
+            185,
+            -716
+          ]
+        }
+      ],
+      "bedCount": 5,
+      "chestCount": 4,
+      "barrelCount": 1,
+      "compatFunctionalBlocks": [
+        {
+          "blockId": "farmersdelight:stove",
+          "x": -4968,
+          "y": 153,
+          "z": -778,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "farmersdelight:skillet",
+          "x": -4968,
+          "y": 154,
+          "z": -778,
+          "hasBlockEntity": true,
+          "blockBelow": "farmersdelight:stove"
+        },
+        {
+          "blockId": "farmersdelight:stove",
+          "x": -4954,
+          "y": 152,
+          "z": -760,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "farmersdelight:cooking_pot",
+          "x": -4954,
+          "y": 153,
+          "z": -760,
+          "hasBlockEntity": true,
+          "blockBelow": "farmersdelight:stove"
+        },
+        {
+          "blockId": "farmersdelight:stove",
+          "x": -4952,
+          "y": 152,
+          "z": -760,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "farmersdelight:skillet",
+          "x": -4952,
+          "y": 153,
+          "z": -760,
+          "hasBlockEntity": true,
+          "blockBelow": "farmersdelight:stove"
+        },
+        {
+          "blockId": "friendsandfoes:jungle_beehive",
+          "x": -4939,
+          "y": 154,
+          "z": -742,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "friendsandfoes:jungle_beehive",
+          "x": -4939,
+          "y": 154,
+          "z": -738,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "waystones:mossy_waystone",
+          "x": -4936,
+          "y": 152,
+          "z": -764,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "waystones:mossy_waystone",
+          "x": -4936,
+          "y": 153,
+          "z": -764,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "friendsandfoes:copper_button",
+          "x": -4935,
+          "y": 154,
+          "z": -787,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "friendsandfoes:jungle_beehive",
+          "x": -4933,
+          "y": 154,
+          "z": -742,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "friendsandfoes:jungle_beehive",
+          "x": -4933,
+          "y": 154,
+          "z": -738,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "bountiful:bountyboard",
+          "x": -4924,
+          "y": 159,
+          "z": -777,
+          "hasBlockEntity": true
+        }
+      ],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "friendsandfoes:mauler": 1,
+        "minecraft:chicken": 6,
+        "minecraft:cow": 4,
+        "minecraft:parrot": 3,
+        "minecraft:pig": 8
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": false,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    },
+    {
+      "settlementId": "nordic_seed2024_-81_106",
+      "culture": "nordic",
+      "startX": -1296,
+      "startZ": 1696,
+      "chunkGenMs": 25871.4495,
+      "boundingBox": [
+        -1372,
+        35,
+        1620,
+        -1204,
+        109,
+        1788
+      ],
+      "centerBiome": "regions_unexplored:golden_boreal_taiga",
+      "centerSurfaceY": 69,
+      "pieces": [
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_moot_square",
+          "rotation": "NONE",
+          "originX": -1296,
+          "originY": 64,
+          "originZ": 1696,
+          "boundingBox": [
+            -1296,
+            48,
+            1696,
+            -1280,
+            73,
+            1712
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_chieftain_hall",
+          "rotation": "NONE",
+          "originX": -1296,
+          "originY": 64,
+          "originZ": 1667,
+          "boundingBox": [
+            -1296,
+            48,
+            1667,
+            -1280,
+            81,
+            1691
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_timber_gate",
+          "rotation": "NONE",
+          "originX": -1295,
+          "originY": 63,
+          "originZ": 1747,
+          "boundingBox": [
+            -1295,
+            47,
+            1747,
+            -1281,
+            80,
+            1757
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_smithy",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": -1320,
+          "originY": 64,
+          "originZ": 1697,
+          "boundingBox": [
+            -1320,
+            48,
+            1683,
+            -1304,
+            79,
+            1697
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_barn_stable",
+          "rotation": "CLOCKWISE_90",
+          "originX": -1255,
+          "originY": 64,
+          "originZ": 1683,
+          "boundingBox": [
+            -1273,
+            48,
+            1683,
+            -1255,
+            78,
+            1697
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_timber_longhouse_medium",
+          "rotation": "COUNTERCLOCKWISE_90",
+          "originX": -1331,
+          "originY": 65,
+          "originZ": 1739,
+          "boundingBox": [
+            -1331,
+            49,
+            1725,
+            -1313,
+            80,
+            1739
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_timber_longhouse_small",
+          "rotation": "CLOCKWISE_180",
+          "originX": -1298,
+          "originY": 64,
+          "originZ": 1741,
+          "boundingBox": [
+            -1310,
+            48,
+            1727,
+            -1298,
+            78,
+            1741
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_turf_house",
+          "rotation": "CLOCKWISE_180",
+          "originX": -1266,
+          "originY": 63,
+          "originZ": 1741,
+          "boundingBox": [
+            -1278,
+            47,
+            1727,
+            -1266,
+            75,
+            1741
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_watchtower",
+          "rotation": "NONE",
+          "originX": -1327,
+          "originY": 64,
+          "originZ": 1743,
+          "boundingBox": [
+            -1327,
+            48,
+            1743,
+            -1317,
+            83,
+            1753
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev21_norse_shipyard",
+          "rotation": "NONE",
+          "originX": -1269,
+          "originY": 63,
+          "originZ": 1752,
+          "boundingBox": [
+            -1269,
+            47,
+            1752,
+            -1255,
+            79,
+            1772
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/rev20_bounty_board_kiosk",
+          "rotation": "NONE",
+          "originX": -1279,
+          "originY": 64,
+          "originZ": 1701,
+          "boundingBox": [
+            -1279,
+            48,
+            1701,
+            -1273,
+            72,
+            1707
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/catalog_waystone_monument",
+          "rotation": "NONE",
+          "originX": -1303,
+          "originY": 66,
+          "originZ": 1701,
+          "boundingBox": [
+            -1303,
+            50,
+            1701,
+            -1297,
+            75,
+            1707
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/catalog_bounty_post",
+          "rotation": "NONE",
+          "originX": -1270,
+          "originY": 66,
+          "originZ": 1707,
+          "boundingBox": [
+            -1270,
+            50,
+            1707,
+            -1262,
+            76,
+            1713
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/catalog_copper_golem_workshop",
+          "rotation": "NONE",
+          "originX": -1315,
+          "originY": 65,
+          "originZ": 1705,
+          "boundingBox": [
+            -1315,
+            49,
+            1705,
+            -1305,
+            76,
+            1715
+          ]
+        },
+        {
+          "pieceClass": "NordicModulePiece",
+          "templateId": "tribesofmca:modular/nordic/catalog_cook_house",
+          "rotation": "NONE",
+          "originX": -1268,
+          "originY": 66,
+          "originZ": 1715,
+          "boundingBox": [
+            -1268,
+            50,
+            1715,
+            -1260,
+            77,
+            1725
+          ]
+        },
+        {
+          "pieceClass": "NordicPalisadePiece",
+          "boundingBox": [
+            -1340,
+            49,
+            1652,
+            -1236,
+            89,
+            1756
+          ]
+        },
+        {
+          "pieceClass": "NordicPathPiece",
+          "boundingBox": [
+            -1360,
+            49,
+            1632,
+            -1216,
+            97,
+            1776
+          ]
+        },
+        {
+          "pieceClass": "CulturalLandscapePiece",
+          "boundingBox": [
+            -1352,
+            49,
+            1640,
+            -1224,
+            97,
+            1768
+          ]
+        }
+      ],
+      "bedCount": 4,
+      "chestCount": 3,
+      "barrelCount": 2,
+      "compatFunctionalBlocks": [
+        {
+          "blockId": "friendsandfoes:oxidized_copper_button",
+          "x": -1314,
+          "y": 66,
+          "z": 1708,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "friendsandfoes:oxidized_copper_button",
+          "x": -1314,
+          "y": 66,
+          "z": 1710,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "friendsandfoes:oxidized_copper_button",
+          "x": -1311,
+          "y": 66,
+          "z": 1714,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "friendsandfoes:oxidized_copper_button",
+          "x": -1308,
+          "y": 66,
+          "z": 1713,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "friendsandfoes:oxidized_copper_button",
+          "x": -1306,
+          "y": 66,
+          "z": 1708,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "waystones:waystone",
+          "x": -1300,
+          "y": 67,
+          "z": 1704,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "waystones:waystone",
+          "x": -1300,
+          "y": 68,
+          "z": 1704,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "friendsandfoes:copper_button",
+          "x": -1287,
+          "y": 65,
+          "z": 1693,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "waystones:deepslate_waystone",
+          "x": -1276,
+          "y": 65,
+          "z": 1704,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "waystones:deepslate_waystone",
+          "x": -1276,
+          "y": 66,
+          "z": 1704,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "bountiful:bountyboard",
+          "x": -1266,
+          "y": 68,
+          "z": 1712,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "farmersdelight:stove",
+          "x": -1266,
+          "y": 67,
+          "z": 1718,
+          "hasBlockEntity": true
+        },
+        {
+          "blockId": "farmersdelight:skillet",
+          "x": -1266,
+          "y": 68,
+          "z": 1718,
+          "hasBlockEntity": true,
+          "blockBelow": "farmersdelight:stove"
+        },
+        {
+          "blockId": "farmersdelight:wild_carrots",
+          "x": -1241,
+          "y": 64,
+          "z": 1638,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_carrots",
+          "x": -1239,
+          "y": 64,
+          "z": 1637,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_carrots",
+          "x": -1238,
+          "y": 64,
+          "z": 1635,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_carrots",
+          "x": -1237,
+          "y": 64,
+          "z": 1639,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_carrots",
+          "x": -1237,
+          "y": 64,
+          "z": 1641,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:sandy_shrub",
+          "x": -1210,
+          "y": 64,
+          "z": 1639,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:sandy_shrub",
+          "x": -1210,
+          "y": 64,
+          "z": 1640,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:sandy_shrub",
+          "x": -1209,
+          "y": 64,
+          "z": 1642,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:sandy_shrub",
+          "x": -1209,
+          "y": 64,
+          "z": 1644,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:sandy_shrub",
+          "x": -1209,
+          "y": 64,
+          "z": 1646,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1208,
+          "y": 64,
+          "z": 1640,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1207,
+          "y": 64,
+          "z": 1637,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1207,
+          "y": 64,
+          "z": 1639,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1207,
+          "y": 64,
+          "z": 1641,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1207,
+          "y": 64,
+          "z": 1643,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1206,
+          "y": 64,
+          "z": 1639,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:sandy_shrub",
+          "x": -1206,
+          "y": 64,
+          "z": 1641,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1206,
+          "y": 64,
+          "z": 1642,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1206,
+          "y": 64,
+          "z": 1643,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:sandy_shrub",
+          "x": -1206,
+          "y": 64,
+          "z": 1644,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1205,
+          "y": 64,
+          "z": 1639,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1205,
+          "y": 64,
+          "z": 1641,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1205,
+          "y": 64,
+          "z": 1642,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:wild_beetroots",
+          "x": -1204,
+          "y": 64,
+          "z": 1639,
+          "hasBlockEntity": false
+        },
+        {
+          "blockId": "farmersdelight:sandy_shrub",
+          "x": -1204,
+          "y": 64,
+          "z": 1640,
+          "hasBlockEntity": false
+        }
+      ],
+      "registeredPoiCount": 0,
+      "entityCounts": {
+        "friendsandfoes:copper_golem": 2,
+        "minecraft:cow": 1,
+        "minecraft:fox": 4,
+        "minecraft:rabbit": 2,
+        "minecraft:sheep": 7,
+        "minecraft:wolf": 5
+      },
+      "entitiesStuckInBlock": 0,
+      "entitiesInWater": 0,
+      "duplicateEntityUuids": 0,
+      "spawnProtectionChecks": {
+        "insideSurfaceBlocked": true,
+        "outsideSurfaceBlocked": false,
+        "insideDeepCaveBlocked": false
+      },
+      "livingSettlementRegistered": false
+    }
+  ],
+  "searchAttempts": [
+    {
+      "culture": "guarani",
+      "anchorX": -3584,
+      "anchorZ": 1536,
+      "matchedRegionsInCensus": 18,
+      "locateMs": 1766.2805,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": 4608,
+      "anchorZ": 2560,
+      "matchedRegionsInCensus": 18,
+      "locateMs": 1573.2116,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": -5632,
+      "anchorZ": -1536,
+      "matchedRegionsInCensus": 18,
+      "locateMs": 3166.0118,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "guarani",
+      "anchorX": 5632,
+      "anchorZ": -2560,
+      "matchedRegionsInCensus": 18,
+      "locateMs": 71645.7772,
+      "budgetCapped": true,
+      "found": true,
+      "posX": 5296,
+      "posZ": -2912,
+      "duplicate": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -1536,
+      "anchorZ": -512,
+      "matchedRegionsInCensus": 49,
+      "locateMs": 5806.3878,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -3584,
+      "anchorZ": -512,
+      "matchedRegionsInCensus": 49,
+      "locateMs": 918.1197,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -2560,
+      "anchorZ": 2560,
+      "matchedRegionsInCensus": 49,
+      "locateMs": 1572.187,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -1536,
+      "anchorZ": -3584,
+      "matchedRegionsInCensus": 49,
+      "locateMs": 1606.2479,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "haudenosaunee",
+      "anchorX": -4608,
+      "anchorZ": -2560,
+      "matchedRegionsInCensus": 49,
+      "locateMs": 11179.8697,
+      "budgetCapped": true,
+      "found": false
+    },
+    {
+      "culture": "hausa",
+      "anchorX": -512,
+      "anchorZ": -1536,
+      "matchedRegionsInCensus": 28,
+      "locateMs": 20637.4583,
+      "budgetCapped": true,
+      "found": false
+    },
+    {
+      "culture": "maya",
+      "anchorX": -1536,
+      "anchorZ": -1536,
+      "matchedRegionsInCensus": 26,
+      "locateMs": 11954.7687,
+      "budgetCapped": false,
+      "found": false
+    },
+    {
+      "culture": "maya",
+      "anchorX": -3584,
+      "anchorZ": 512,
+      "matchedRegionsInCensus": 26,
+      "locateMs": 81507.8793,
+      "budgetCapped": true,
+      "found": true,
+      "posX": -4944,
+      "posZ": -784,
+      "duplicate": false
+    },
+    {
+      "culture": "nordic",
+      "anchorX": -1536,
+      "anchorZ": 1536,
+      "matchedRegionsInCensus": 95,
+      "locateMs": 91239.6411,
+      "budgetCapped": true,
+      "found": true,
+      "posX": -1296,
+      "posZ": 1696,
+      "duplicate": false
+    },
+    {
+      "culture": "pirates",
+      "anchorX": -512,
+      "anchorZ": -512,
+      "matchedRegionsInCensus": 225,
+      "locateMs": 183665.3263,
+      "budgetCapped": true,
+      "found": false
+    }
+  ],
+  "countsByCulture": {
+    "guarani": 1,
+    "haudenosaunee": 0,
+    "hausa": 0,
+    "maya": 1,
+    "nordic": 1,
+    "pirates": 0
+  },
+  "navigationResults": [
+    {
+      "settlementId": "guarani_seed2024_331_-182",
+      "routeType": "bed_to_plaza",
+      "entityKind": "mca:male_villager",
+      "from": "5264, 68, -2928",
+      "to": "5304, 68, -2904",
+      "reachable": false,
+      "pathNodes": 37,
+      "navComputeMs": 14.2882
+    },
+    {
+      "settlementId": "guarani_seed2024_331_-182",
+      "routeType": "plaza_to_workshop",
+      "entityKind": "mca:male_villager",
+      "from": "5304, 68, -2904",
+      "to": "5279, 77, -2925",
+      "reachable": false,
+      "pathNodes": 22,
+      "navComputeMs": 12.8324
+    },
+    {
+      "settlementId": "maya_seed2024_-309_-49",
+      "routeType": "bed_to_plaza",
+      "entityKind": "mca:male_villager",
+      "from": "-4965, 150, -770",
+      "to": "-4936, 159, -776",
+      "reachable": false,
+      "pathNodes": 30,
+      "navComputeMs": 19.6299
+    },
+    {
+      "settlementId": "maya_seed2024_-309_-49",
+      "routeType": "plaza_to_workshop",
+      "entityKind": "mca:male_villager",
+      "from": "-4936, 159, -776",
+      "to": "-4966, 161, -775",
+      "reachable": false,
+      "pathNodes": 26,
+      "navComputeMs": 19.4973
+    },
+    {
+      "settlementId": "nordic_seed2024_-81_106",
+      "routeType": "bed_to_plaza",
+      "entityKind": "mca:male_villager",
+      "from": "-1330, 75, 1730",
+      "to": "-1288, 69, 1704",
+      "reachable": false,
+      "pathNodes": 32,
+      "navComputeMs": 16.9048
+    },
+    {
+      "settlementId": "nordic_seed2024_-81_106",
+      "routeType": "plaza_to_workshop",
+      "entityKind": "mca:male_villager",
+      "from": "-1288, 69, 1704",
+      "to": "-1265, 74, 1719",
+      "reachable": false,
+      "pathNodes": 20,
+      "navComputeMs": 14.9246
+    },
+    {
+      "settlementId": "nordic_seed2024_-81_106",
+      "routeType": "plaza_to_gate",
+      "entityKind": "mca:male_villager",
+      "from": "-1288, 69, 1704",
+      "to": "-1289, 76, 1750",
+      "reachable": false,
+      "pathNodes": 42,
+      "navComputeMs": 13.7342
+    },
+    {
+      "settlementId": "nordic_seed2024_-81_106",
+      "routeType": "horse_plaza_to_gate",
+      "entityKind": "minecraft:horse",
+      "from": "-1288, 69, 1704",
+      "to": "-1289, 76, 1750",
+      "reachable": false,
+      "pathNodes": 14,
+      "navComputeMs": 6.2723
+    },
+    {
+      "settlementId": "nordic_seed2024_-81_106",
+      "routeType": "plaza_to_port",
+      "entityKind": "mca:male_villager",
+      "from": "-1288, 69, 1704",
+      "to": "-1263, 75, 1762",
+      "reachable": false,
+      "pathNodes": 35,
+      "navComputeMs": 12.1159
+    }
+  ]
+}

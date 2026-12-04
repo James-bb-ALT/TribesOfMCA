@@ -1,0 +1,41 @@
+{
+  "initial_proposals_adopted": [
+    "horn 7 tapering axial segments and 6 individually modeled low-relief spiral ridges at the specified azimuths; axial core avoids gaps",
+    "26 feather bones per side; 3 joints; 8 primary, 8 secondary, 10 covert feathers per side",
+    "paired mirrored wings with nonnegative scale"
+  ],
+  "deviations": [
+    {
+      "item": "wing folded pose",
+      "change": "use shoulder [-5,0,±65], elbow [0,0,±15], wrist [5,0,±10] with mirrored lateral drape; feather bones inherit the articulated joint fold",
+      "reason": "v18 rider-side review showed the former Y sweep advanced fans into the rider/saddle zone; side-drape Z fold keeps them along the flanks below the boot",
+      "status": "implemented; 12-view static renders and 301 animation samples regenerated; v21 direct Forge captures apply the folded pose with real tack and a mounted rider; multi-pose clearance remains unverified"
+    },
+    {
+      "item": "primary and secondary feather tips",
+      "change": "reduce intermediate and terminal segment width/thickness to 0.78/0.86 and 0.40/0.60 of the full feather; preserve lengths, pivots, roots and parents",
+      "reason": "the former stepped cubes ended in wide square tips; a paired render trial showed a finer silhouette without changing span",
+      "evidence": "renders/diagnostics/art_refinement_trials/feather_taper/current_wing_l/fully_open/top.png; renders/diagnostics/art_refinement_trials/feather_taper/tapered_wing_l/fully_open/top.png",
+      "status": "adopted; regenerated 168 static and 2,408 sampled views, reran 301-frame OBB SAT and recaptured current geometry in Forge v21"
+    },
+    {
+      "item": "wing structural ribs",
+      "change": "scale the Y/Z cross-sections of five support cubes to 0.25 while preserving their centers, lengths, pivots, and bone parents",
+      "reason": "six-pose comparison showed bulky cuboid rails masked the feather fan; complete removal left gaps at feather roots",
+      "status": "implemented in current composites; 36 before/current renders reviewed and 224-frame OBB SAT has no unexpected contacts; narrowed-rib geometry was captured in Forge with GeckoLib 4.8.6 and Icy 2.1.8"
+    },
+    {
+      "item": "scapular anchor",
+      "change": "derived from exact Small/Medium body cuboid bounds using y=maxY-.2H, z=minZ+.2L, x=±(W/2+3.25)",
+      "reason": "preserve torso-derived Y/Z and add 3.0 units of symmetric lateral root spread",
+      "status": "implemented; current Pegasus export and Forge runtime resources are hash-matched"
+    },
+    {
+      "item": "innermost covert feather clearance",
+      "change": "move wing_l_covert_01 outward 0.5 model units and mirror wing_r_covert_01, translating each pivot and its cubes together",
+      "reason": "the active-geometry mounted diamond flap audit isolated two shallow wing-to-left-leg-armor contacts; the targeted symmetric shift clears them without altering other feather rows",
+      "status": "native 21-frame source-spec flap now has zero rider and diamond-armor contacts; six-bone source-track RMSE is 0.0538 degrees; current geometry export and runtime resources match"
+    }
+  ],
+  "full_collision_classification": "static pose SAT and 301 sampled animation frames recomputed against current geometry; same-wing contacts classified in reports/rigging/WING_CONTACT_REVIEW.md; native mounted diamond-flap clearance covers 21 consecutive 50 ms frames with zero rider and armor contacts; other armor finishes and full mounted-sequence coverage, production packaging and Icy pose retargeting remain pending"
+}

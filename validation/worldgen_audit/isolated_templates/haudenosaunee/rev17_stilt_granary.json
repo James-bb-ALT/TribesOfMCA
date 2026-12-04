@@ -1,0 +1,91 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/rev17_stilt_granary",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/rev17_stilt_granary.nbt",
+  "sha256": "377adfe0f82b62decdf587eb8a8037ac32e3fa33a1fc466589172f3ef359e2a6",
+  "culture": "haudenosaunee",
+  "name": "rev17_stilt_granary",
+  "origin": "hydrogen_rev17_active",
+  "category": "STILT_OR_GRANARY",
+  "width": 9,
+  "height": 10,
+  "depth": 11,
+  "nonAirBlocks": 131,
+  "uniqueBlockTypes": 12,
+  "minNonAirY": 3,
+  "maxNonAirY": 9,
+  "topMaterials": "minecraft:spruce_planks(35); tribesofmca:woven_bark_panel(28); tribesofmca:bound_wooden_beam(20); tribesofmca:bark_roof_slope_45(14); tribesofmca:bark_roof_slope_22(14); tribesofmca:bark_roof_cap(7); minecraft:spruce_stairs(3); tribesofmca:woven_basket(2)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 4,
+      "y": 6,
+      "z": 3,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 3,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 2,
+    "doors_gates": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "HaudenosauneeSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/rev17_stilt_granary",
+    "dimensions": [
+      9,
+      10,
+      11
+    ],
+    "nonAirCount": 131,
+    "floorYInferred": 5,
+    "doorCount": 1,
+    "poiCount": 4,
+    "componentCount": 4,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "3 disconnected component(s): [{'size': 23, 'minY': 8, 'sample': [4, 8, 5], 'block': 'tribesofmca:hanging_maize'}, {'size': 1, 'minY': 3, 'sample': [4, 3, 0], 'block': 'minecraft:spruce_stairs'}, {'size': 1, 'minY': 4, 'sample': [4, 4, 1], 'block': 'minecraft:spruce_stairs'}]",
+        "count": 3
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_stilt_granary_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X4",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

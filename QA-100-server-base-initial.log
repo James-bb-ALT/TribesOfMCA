@@ -1,0 +1,309 @@
+[24Nov2026 14:55:43.645] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.3.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[24Nov2026 14:55:43.651] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[24Nov2026 14:55:43.840] [main/WARN] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\fml.toml is not correct. Correcting
+[24Nov2026 14:55:43.842] [main/INFO] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[24Nov2026 14:55:43.842] [main/INFO] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[24Nov2026 14:55:43.843] [main/INFO] [net.minecraftforge.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[24Nov2026 14:55:44.073] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[24Nov2026 14:55:44.168] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-100/server/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[24Nov2026 14:55:44.490] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\libraries\net\minecraftforge\fmlcore\1.20.1-47.3.0\fmlcore-1.20.1-47.3.0.jar is missing mods.toml file
+[24Nov2026 14:55:44.497] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.3.0\javafmllanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[24Nov2026 14:55:44.504] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.3.0\lowcodelanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[24Nov2026 14:55:44.509] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\libraries\net\minecraftforge\mclanguage\1.20.1-47.3.0\mclanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[24Nov2026 14:55:44.715] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 5 dependencies adding them to mods collection
+[24Nov2026 14:55:46.722] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[24Nov2026 14:55:46.732] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[24Nov2026 14:55:48.689] [main/WARN] [mixin/]: Error loading class: toughasnails/init/ModTags$Items (java.lang.ClassNotFoundException: toughasnails.init.ModTags$Items)
+[24Nov2026 14:55:48.691] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/ExtendedCreature (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.ExtendedCreature)
+[24Nov2026 14:55:48.693] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/player/vampire/VampirePlayer (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.player.vampire.VampirePlayer)
+[24Nov2026 14:55:48.702] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/blockentity/TotemBlockEntity (java.lang.ClassNotFoundException: de.teamlapen.vampirism.blockentity.TotemBlockEntity)
+[24Nov2026 14:55:48.716] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/util/VampirismEventFactory (java.lang.ClassNotFoundException: de.teamlapen.vampirism.util.VampirismEventFactory)
+[24Nov2026 14:55:48.722] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/factions/FactionRegistry (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.factions.FactionRegistry)
+[24Nov2026 14:55:48.727] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/items/StakeItem (java.lang.ClassNotFoundException: de.teamlapen.vampirism.items.StakeItem)
+[24Nov2026 14:55:48.737] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/items/CrossbowArrowItem (java.lang.ClassNotFoundException: de.teamlapen.vampirism.items.CrossbowArrowItem)
+[24Nov2026 14:55:48.743] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/factions/FactionPredicate (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.factions.FactionPredicate)
+[24Nov2026 14:55:48.746] [main/WARN] [mixin/]: Error loading class: dev/otectus/mcacrime/detect/CrimeGate (java.lang.ClassNotFoundException: dev.otectus.mcacrime.detect.CrimeGate)
+[24Nov2026 14:55:48.749] [main/WARN] [mixin/]: Error loading class: toughasnails/thirst/ThirstHandler (java.lang.ClassNotFoundException: toughasnails.thirst.ThirstHandler)
+[24Nov2026 14:55:48.803] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/container/CookingPotResultSlot (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.container.CookingPotResultSlot)
+[24Nov2026 14:55:48.808] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/CookingPotBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.CookingPotBlockEntity)
+[24Nov2026 14:55:48.818] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/SkilletBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.SkilletBlockEntity)
+[24Nov2026 14:55:48.832] [main/WARN] [mixin/]: Error loading class: com/tiviacz/pizzadelight/container/slots/PizzaStationResultSlot (java.lang.ClassNotFoundException: com.tiviacz.pizzadelight.container.slots.PizzaStationResultSlot)
+[24Nov2026 14:55:48.856] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/StoveBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.StoveBlock)
+[24Nov2026 14:55:48.858] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/AbstractStoveBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.AbstractStoveBlock)
+[24Nov2026 14:55:48.931] [main/WARN] [mixin/]: Error loading class: top/theillusivec4/curios/common/data/CuriosEntityManager (java.lang.ClassNotFoundException: top.theillusivec4.curios.common.data.CuriosEntityManager)
+[24Nov2026 14:55:48.934] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/QueryProcDayProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.QueryProcDayProcedure)
+[24Nov2026 14:55:48.939] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/QueryProcDayFullProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.QueryProcDayFullProcedure)
+[24Nov2026 14:55:49.156] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/server/world/data/RoomWorkflow (java.lang.ClassNotFoundException: forge.net.conczin.mca.server.world.data.RoomWorkflow)
+[24Nov2026 14:55:49.157] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/entity/ai/brain/tasks/SeekIndoorShelterTask (java.lang.ClassNotFoundException: forge.net.conczin.mca.entity.ai.brain.tasks.SeekIndoorShelterTask)
+[24Nov2026 14:55:49.158] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/server/world/data/RoomWorkflow (java.lang.ClassNotFoundException: forge.net.conczin.mca.server.world.data.RoomWorkflow)
+[24Nov2026 14:55:49.166] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/common/capability/temperature/AbstractTempCap (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.common.capability.temperature.AbstractTempCap)
+[24Nov2026 14:55:49.168] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/util/world/WorldHelper (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.util.world.WorldHelper)
+[24Nov2026 14:55:49.170] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/common/blockentity/HearthBlockEntity (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.common.blockentity.HearthBlockEntity)
+[24Nov2026 14:55:49.171] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/api/temperature/modifier/WaterTempModifier (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.api.temperature.modifier.WaterTempModifier)
+[24Nov2026 14:55:49.173] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/common/temperature/BlockModifier (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.common.temperature.BlockModifier)
+[24Nov2026 14:55:49.176] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/util/internal/TemperatureUtilInternal (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.util.internal.TemperatureUtilInternal)
+[24Nov2026 14:55:49.178] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/common/integration/sereneseasons/SereneSeasonsModifier (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.common.integration.sereneseasons.SereneSeasonsModifier)
+[24Nov2026 14:55:49.179] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/util/WorldUtil (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.util.WorldUtil)
+[24Nov2026 14:55:49.181] [main/WARN] [mixin/]: Error loading class: toughasnails/temperature/TemperatureHelperImpl (java.lang.ClassNotFoundException: toughasnails.temperature.TemperatureHelperImpl)
+[24Nov2026 14:55:49.182] [main/WARN] [mixin/]: Error loading class: toughasnails/temperature/TemperatureHelperImpl (java.lang.ClassNotFoundException: toughasnails.temperature.TemperatureHelperImpl)
+[24Nov2026 14:55:49.447] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[24Nov2026 14:55:58.428] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.0, for MC 1.20.1 with MCP 20230612.114412
+[24Nov2026 14:55:58.431] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.3.0 Initialized
+[24Nov2026 14:55:59.198] [modloading-worker-0/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[24Nov2026 14:55:59.203] [modloading-worker-0/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[24Nov2026 14:55:59.210] [modloading-worker-0/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[24Nov2026 14:55:59.213] [modloading-worker-0/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[24Nov2026 14:55:59.216] [modloading-worker-0/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[24Nov2026 14:55:59.218] [modloading-worker-0/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[24Nov2026 14:55:59.269] [modloading-worker-0/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[24Nov2026 14:55:59.319] [modloading-worker-0/INFO] [townstead/]: Townstead loaded
+[24Nov2026 14:55:59.642] [main/INFO] [townstead/]: Registered scanned profession townstead:witch
+[24Nov2026 14:55:59.642] [main/INFO] [townstead/]: Registered scanned profession townstead:scribe
+[24Nov2026 14:55:59.642] [main/INFO] [townstead/]: Registered scanned profession townstead:beverage_artisan
+[24Nov2026 14:55:59.642] [main/INFO] [townstead/]: Registered scanned profession townstead:baker
+[24Nov2026 14:56:00.117] [main/WARN] [com.aetherianartificer.townstead.pheno.condition.ConditionTypes/]: Condition type 'pheno:exists' overwritten (was com.aetherianartificer.townstead.pheno.condition.types.StateConditionType, now com.aetherianartificer.townstead.pheno.condition.types.ExistsConditionType)
+[24Nov2026 14:56:00.124] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[24Nov2026 14:56:00.146] [main/WARN] [com.aetherianartificer.townstead.pheno.condition.ConditionTypes/]: Condition type 'pheno:hostile' overwritten (was com.aetherianartificer.townstead.pheno.condition.types.StateConditionType, now com.aetherianartificer.townstead.pheno.condition.types.HostileConditionType)
+[24Nov2026 14:56:00.809] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.3.0 Target: 47.4.28
+[24Nov2026 14:56:01.851] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[24Nov2026 14:56:01.955] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-100/server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23107!/assets/.mcassetsroot' uses unexpected schema
+[24Nov2026 14:56:01.955] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-100/server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23107!/data/.mcassetsroot' uses unexpected schema
+[24Nov2026 14:56:02.093] [main/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack townstead_compat_data, loading it automatically
+[24Nov2026 14:56:02.094] [main/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack townstead_dynamic_tags, loading it automatically
+[24Nov2026 14:56:03.109] [main/ERROR] [net.minecraft.server.dedicated.DedicatedServerProperties/]: No key layers in MapLike[{}]
+[24Nov2026 14:56:05.386] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 7 recipes
+[24Nov2026 14:56:05.497] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1492 advancements
+[24Nov2026 14:56:05.749] [main/INFO] [townstead/CatalogDataLoader/]: Catalog reload: groups=25 (townstead:beachparty_cocktail_bars[label='townstead.catalog.group.beachparty_cocktail_bars',prefix='compat/beachparty/beach_cocktail_bar_l',layout=tiered], townstead:herbalbrews_herbal_dryhouses[label='townstead.catalog.group.herbal_dryhouses',prefix='compat/herbalbrews/herbal_dryhouse_l',layout=tiered], townstead:kaleidoscope_tavern_taverns[label='townstead.catalog.group.taverns',prefix='compat/kaleidoscope_tavern/tavern_l',layout=tiered], townstead:brewinandchewin_brewhouses[label='townstead.catalog.group.brewinandchewin_brewhouses',prefix='compat/brewinandchewin/brewhouse_l',layout=tiered], townstead:brewinandchewin_taprooms[label='townstead.catalog.group.taprooms',prefix='compat/brewinandchewin/taproom_l',layout=tiered], townstead:herbalbrews_herb_gardens[label='townstead.catalog.group.herb_gardens',prefix='compat/herbalbrews/herb_garden_l',layout=tiered], townstead:candlelight_restaurants[label='townstead.catalog.group.restaurants',prefix='compat/candlelight/restaurant_l',layout=tiered], townstead:farmersdelight_kitchens[label='townstead.catalog.group.kitchens',prefix='compat/farmersdelight/kitchen_l',layout=tiered], townstead:herbalbrews_witch_huts[label='townstead.catalog.group.witch_huts',prefix='compat/herbalbrews/witch_hut_l',layout=tiered], townstead:herbalbrews_tea_houses[label='townstead.catalog.group.tea_houses',prefix='compat/herbalbrews/tea_house_l',layout=tiered], townstead:butchery_shops[label='townstead.catalog.group.butcher_shops',prefix='compat/butchery/butcher_shop_l',layout=tiered], townstead:pizzadelight_pizzerias[label='townstead.catalog.group.pizzerias',prefix='compat/pizzadelight/pizzeria_l',layout=tiered], townstead:rusticdelight_cafes[label='townstead.catalog.group.rustic_delight_cafes',prefix='compat/rusticdelight/cafe_l',layout=tiered], townstead:brewery_brew_halls[label='townstead.catalog.group.brew_halls',prefix='compat/brewery/brew_hall_l',layout=tiered], townstead:brewery_brewhouses[label='townstead.catalog.group.brewhouses',prefix='compat/brewery/brewhouse_l',layout=tiered], townstead:cozycafe_cafes[label='townstead.catalog.group.cafes',prefix='compat/cozycafe/cafe_l',layout=tiered], townstead:vinery_wineries[label='townstead.catalog.group.wineries',prefix='compat/vinery/winery_l',layout=tiered], townstead:tailors_shops[label='townstead.catalog.group.tailors_shops',prefix='tailors_shop_l',layout=tiered], townstead:bakery_bakeries[label='townstead.catalog.group.bakeries',prefix='compat/bakery/',layout=tiered], townstead:great_halls[label='townstead.catalog.group.great_halls',prefix='great_hall_l',layout=tiered], townstead:docks[label='townstead.catalog.group.docks',prefix='dock_l',layout=tiered], townstead:climate_stores[label='townstead.catalog.group.climate_stores',prefix='compat/toughasnails/climate_',layout=grid], townstead:butchery_facilities[label='townstead.catalog.group.butchery_facilities',prefix='compat/butchery/',layout=grid], townstead:wool_sheds[label='townstead.catalog.group.wool_sheds',prefix='wool_shed',layout=grid], townstead:livestock_pens[label='townstead.catalog.group.livestock_pens',prefix='pen',layout=grid]), building overrides=33, building-spirits=41
+[24Nov2026 14:56:05.788] [main/INFO] [townstead/WheelActions/]: Loaded 0 wheel actions
+[24Nov2026 14:56:05.790] [main/INFO] [townstead/]: Townstead reactions loaded 25 (triggers: damage=1, context_exit=2, context_enter=13, context_present=3, chronicle_learned=1, gesture=5)
+[24Nov2026 14:56:05.792] [main/INFO] [townstead/]: Loaded 0 rituals
+[24Nov2026 14:56:05.799] [main/INFO] [townstead/]: Loaded 0 contracts (0 rejected)
+[24Nov2026 14:56:05.803] [main/INFO] [townstead/]: Loaded 2 story items (0 rejected)
+[24Nov2026 14:56:05.810] [main/INFO] [townstead/ShiftTemplateJsonLoader/]: Loaded 8 built-in shift templates
+[24Nov2026 14:56:05.812] [main/INFO] [townstead/WeekPlanJsonLoader/]: Loaded 3 built-in week plans
+[24Nov2026 14:56:05.876] [main/INFO] [townstead/CalendarProfileJsonLoader/]: Loaded 4 calendar profiles (2824 sidecar lang entries)
+[24Nov2026 14:56:05.917] [main/INFO] [townstead/SpeciesJsonLoader/]: Loaded 1 origin species
+[24Nov2026 14:56:05.949] [main/INFO] [townstead/AncestryJsonLoader/]: Loaded 1 origin ancestries
+[24Nov2026 14:56:05.977] [main/INFO] [townstead/LineageJsonLoader/]: Loaded 0 Roots lineages
+[24Nov2026 14:56:06.005] [main/INFO] [townstead/RootJsonLoader/]: Loaded 1 roots
+[24Nov2026 14:56:06.029] [main/INFO] [townstead/PersonalityJsonLoader/]: Loaded 0 personalities
+[24Nov2026 14:56:06.029] [main/INFO] [townstead/GivenNameJsonLoader/]: Loaded 0 given-name list(s)
+[24Nov2026 14:56:06.032] [main/INFO] [townstead/FamilyNameJsonLoader/]: Loaded 54 family-name list(s)
+[24Nov2026 14:56:06.033] [main/INFO] [townstead/SettlementNames/]: Loaded 0 settlement-name list(s)
+[24Nov2026 14:56:06.036] [main/INFO] [townstead/SettlementNames/]: Loaded 1 settlement-name list(s)
+[24Nov2026 14:56:06.040] [main/INFO] [townstead/NamingTraditionJsonLoader/]: Loaded 55 naming tradition(s)
+[24Nov2026 14:56:06.078] [main/INFO] [townstead/WardrobePolicies/]: Loaded 7 wardrobe policies
+[24Nov2026 14:56:06.114] [main/INFO] [townstead/CultureJsonLoader/]: Loaded 6 culture(s)
+[24Nov2026 14:56:06.119] [main/INFO] [townstead/GiftReactions/]: Loaded 2 gift reaction(s)
+[24Nov2026 14:56:06.122] [main/INFO] [townstead/VillageLayouts/]: Loaded village layouts: 0 maximum(s), 0 minimum(s), 0 group(s), 0 site rule(s), 0 staged type(s)
+[24Nov2026 14:56:06.124] [main/INFO] [townstead/VillagePalettes/]: Loaded 0 village palette(s)
+[24Nov2026 14:56:06.125] [main/INFO] [townstead/SpiritBaseline/]: Loaded the spirit baseline for 7 axis(es)
+[24Nov2026 14:56:06.181] [main/INFO] [townstead/HeritageJsonLoader/]: Loaded 0 heritage profiles
+[24Nov2026 14:56:06.204] [main/INFO] [townstead/ChronotypeCatalogLoader/]: Loaded 4 chronotype variants
+[24Nov2026 14:56:06.246] [main/INFO] [townstead/GeneJsonLoader/]: Loaded 8 genes (0 pheno diagnostics)
+[24Nov2026 14:56:06.247] [main/INFO] [townstead/RigJsonLoader/]: Loaded 0 rigs
+[24Nov2026 14:56:06.270] [main/INFO] [townstead/Disposition/]: Loaded 1 disposition groups
+[24Nov2026 14:56:06.315] [main/INFO] [townstead/WorkJobs/]: Loaded 2 work job definitions
+[24Nov2026 14:56:06.478] [main/INFO] [townstead/ProfessionDataLoader/]: Loaded 17 professions, 694 skills (0 diagnostics)
+[24Nov2026 14:56:06.487] [main/INFO] [townstead/ProfessionFeedback/]: Loaded 66 profession feedback rules for 13 professions
+[24Nov2026 14:56:06.512] [main/INFO] [townstead/]: Loaded 9 combo skill(s)
+[24Nov2026 14:56:06.532] [main/INFO] [townstead/]: Loaded 8 relationship qualities (0 rejected)
+[24Nov2026 14:56:06.556] [main/INFO] [townstead/]: Loaded 17 social memories (0 rejected)
+[24Nov2026 14:56:06.579] [main/INFO] [townstead/]: Loaded 4 social inclinations (0 rejected)
+[24Nov2026 14:56:06.581] [main/INFO] [townstead/]: Loaded 8 initial impression rules (0 rejected)
+[24Nov2026 14:56:06.604] [main/INFO] [townstead/]: Loaded 4 relationship descriptors (0 rejected)
+[24Nov2026 14:56:06.640] [main/INFO] [townstead/PoliticalDefinitions/]: Loaded 8 bonds and 3 faction kinds
+[24Nov2026 14:56:06.663] [main/INFO] [townstead/FoundingProfiles/]: Loaded 9 founding profile(s)
+[24Nov2026 14:56:06.666] [main/INFO] [townstead/CollectionJsonLoader/]: Loaded 5 gene-less collection declarations
+[24Nov2026 14:56:06.669] [main/INFO] [townstead/EntityStates/]: Loaded 4 open entity-state identities
+[24Nov2026 14:56:06.671] [main/INFO] [townstead/EntityStates/]: Loaded 3 open entity-state backings
+[24Nov2026 14:56:06.675] [main/INFO] [townstead/EntityStates/]: Loaded 3 open entity-state effect contributions
+[24Nov2026 14:56:06.677] [main/INFO] [townstead/ChronicleWorkHistoryLoader/]: Loaded 8 Chronicle work-history profiles
+[24Nov2026 14:56:06.680] [main/INFO] [townstead/Consumables/]: Loaded 2 consumable definitions
+[24Nov2026 14:56:06.684] [main/INFO] [townstead/Diets/]: Loaded 3 diets
+[24Nov2026 14:56:06.684] [main/INFO] [townstead/MobReplacements/]: Loaded 0 mob replacements
+[24Nov2026 14:56:06.687] [main/INFO] [townstead/RestSpots/]: Loaded 1 rest spots
+[24Nov2026 14:56:06.688] [main/INFO] [townstead/BehaviorProfiles/]: Loaded 0 behavior profiles
+[24Nov2026 14:56:06.690] [main/INFO] [townstead/Amenities/]: Loaded 2 amenity definitions
+[24Nov2026 14:56:06.711] [main/INFO] [townstead/]: [Climate] Loaded 11 climate zones, 63 biome profiles, 3 dimension climates and 42 derivation rules
+[24Nov2026 14:56:06.726] [main/INFO] [townstead/Hangouts/]: Loaded 7 hangout venues, 9 spots, 5 activities, and 1 policies
+[24Nov2026 14:56:06.728] [main/INFO] [townstead/PerformanceMappings/]: Loaded 44 semantic performance mappings
+[24Nov2026 14:56:06.731] [main/INFO] [townstead/]: Loaded 16 expression cues
+[24Nov2026 14:56:06.735] [main/INFO] [townstead/]: Loaded 2 contextual dialogue palettes
+[24Nov2026 14:56:06.776] [main/INFO] [townstead/]: Loaded 25 conversation topics (0 rejected)
+[24Nov2026 14:56:06.878] [main/INFO] [townstead/Conversation/]: Loaded 37 moves, 13 subjects, 2 encounters, 73 frames, 2688 parts in 77 pools, 1 voices (0 diagnostics)
+[24Nov2026 14:56:06.878] [main/INFO] [townstead/ServingSurfaces/]: Loaded 1 serving plate block selectors
+[24Nov2026 14:56:06.893] [main/INFO] [townstead/Workstations/]: Loaded 10 V1 and 0 V2 workstation defs
+[24Nov2026 14:56:06.896] [main/INFO] [townstead/WorkstationRecipeTypes/]: Loaded recipe type associations for 48 workstation blocks
+[24Nov2026 14:56:06.903] [main/INFO] [townstead/]: Loaded 18 recipe projections covering 19 recipe-type aliases
+[24Nov2026 14:56:06.908] [main/INFO] [townstead/StorageRoles/]: Loaded 9 storage role defs
+[24Nov2026 14:56:06.915] [main/INFO] [townstead/ResourceColorThemes/]: Loaded 18 custom resource color themes
+[24Nov2026 14:56:06.915] [main/INFO] [townstead/ResourceFrames/]: Loaded 16 custom resource frames
+[24Nov2026 14:56:06.923] [main/INFO] [townstead/BaselinePowers/]: Loaded 28 baseline powers
+[24Nov2026 14:56:06.931] [main/INFO] [townstead/TraitJsonLoader/]: Loaded 1 traits
+[24Nov2026 14:56:06.943] [main/INFO] [townstead/]: Loaded 0 attachment definitions, 10 points, 0 blobs (0 diagnostics)
+[24Nov2026 14:56:06.992] [main/INFO] [townstead/ChronicleEventJsonLoader/]: Loaded 70 chronicle event templates
+[24Nov2026 14:56:07.212] [main/WARN] [Townstead/Stories/]: Story townstead:costume_hunter: warning: not loaded, because mod 'vampirism' is not installed
+[24Nov2026 14:56:07.233] [main/WARN] [Townstead/Stories/]: Story townstead:costume_vampire: warning: not loaded, because mod 'vampirism' is not installed
+[24Nov2026 14:56:07.262] [main/WARN] [Townstead/Stories/]: Story townstead:costume_werewolf: warning: not loaded, because mod 'werewolves' is not installed
+[24Nov2026 14:56:07.306] [main/WARN] [Townstead/Stories/]: Story townstead:huntmaster: warning: not loaded, because mod 'vampirism' is not installed
+[24Nov2026 14:56:07.630] [main/WARN] [Townstead/Stories/]: Story townstead:persona/dhampir_founder: warning: not loaded, because mod 'vampirism' is not installed
+[24Nov2026 14:56:07.780] [main/WARN] [Townstead/Stories/]: Story townstead:persona/midwife: warning: not loaded, because mod 'vampirism' is not installed
+[24Nov2026 14:56:07.895] [main/INFO] [Townstead/Stories/]: Loaded 2 Personas
+[24Nov2026 14:56:07.895] [main/INFO] [Townstead/Stories/]: Loaded 4 stories
+[24Nov2026 14:56:07.910] [main/INFO] [townstead/Decorations/]: Loaded 9 decoration definitions
+[24Nov2026 14:56:08.466] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
+[24Nov2026 14:56:08.466] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[24Nov2026 14:56:08.466] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[24Nov2026 14:56:08.467] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[24Nov2026 14:56:08.555] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on 127.0.0.1:25576
+[24Nov2026 14:56:08.580] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using default channel type
+[24Nov2026 14:56:08.936] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[24Nov2026 14:56:08.936] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
+[24Nov2026 14:56:08.936] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[24Nov2026 14:56:08.936] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
+[24Nov2026 14:56:08.969] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file .\qa-base\serverconfig\townstead-server.toml is not correct. Correcting
+[24Nov2026 14:56:08.970] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.970] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.careers was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.work was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.farming was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.fishing was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.shepherding was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.hospitality was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.clothing was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.shifts was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.hangouts was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.reactions was corrected from null to its default, true. 
+[24Nov2026 14:56:08.971] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.roots was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.cultures was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.naming was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.chronicles was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.politics was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.spirit was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.calendar was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.quests was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.stories was corrected from null to its default, true. 
+[24Nov2026 14:56:08.972] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key systems.personas was corrected from null to its default, true. 
+[24Nov2026 14:56:08.973] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.pace was corrected from null to its default, 1.0. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.canKill was corrected from null to its default, false. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.teensMayDrinkAlcohol was corrected from null to its default, false. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger.enableVillagerHunger was corrected from null to its default, true. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger.enableSelfInventoryEating was corrected from null to its default, true. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger.enableGroundItemSourcing was corrected from null to its default, true. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger.enableContainerSourcing was corrected from null to its default, true. 
+[24Nov2026 14:56:08.974] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger.enableCropSourcing was corrected from null to its default, false. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger.preferServedFood was corrected from null to its default, true. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger.enableChorusFruitTeleport was corrected from null to its default, true. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.hunger.enableEmptyContainerDropoff was corrected from null to its default, true. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.temperature was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.temperature.enableVillagerTemperature was corrected from null to its default, true. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.temperature.preferredBackend was corrected from null to its default, auto. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.temperature.climateAuthority was corrected from null to its default, townstead. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.fatigue was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.fatigue.enableVillagerFatigue was corrected from null to its default, true. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.fatigue.enableFatigueAlerts was corrected from null to its default, true. 
+[24Nov2026 14:56:08.975] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.fatigue.fatigueNocturnalMultiplier was corrected from null to its default, 0.75. 
+[24Nov2026 14:56:08.976] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key needs.fatigue.fatigueMisalignedMultiplier was corrected from null to its default, 1.25. 
+[24Nov2026 14:56:08.978] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key conversations was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.978] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key conversations.enabled was corrected from null to its default, true. 
+[24Nov2026 14:56:08.978] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key conversations.idleStartChance was corrected from null to its default, 0.3. 
+[24Nov2026 14:56:08.980] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key feedback was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.980] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key feedback.enableWorkFeedback was corrected from null to its default, true. 
+[24Nov2026 14:56:08.981] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key feedback.enableRepeatedWorkRequests was corrected from null to its default, true. 
+[24Nov2026 14:56:08.981] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key feedback.minimumRequestIntervalTicks was corrected from null to its default, 3600. 
+[24Nov2026 14:56:08.982] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.982] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.enableFarmAssist was corrected from null to its default, true. 
+[24Nov2026 14:56:08.982] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.farmerFarmRadius was corrected from null to its default, 12. 
+[24Nov2026 14:56:08.983] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.farmerCellCooldownTicks was corrected from null to its default, 120. 
+[24Nov2026 14:56:08.983] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.farmerPathfailMaxRetries was corrected from null to its default, 3. 
+[24Nov2026 14:56:08.983] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.farmerIdleBackoffTicks was corrected from null to its default, 60. 
+[24Nov2026 14:56:08.983] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.enableFarmerWaterPlacement was corrected from null to its default, true. 
+[24Nov2026 14:56:08.983] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.farmerWaterSourceSearchRadius was corrected from null to its default, 72. 
+[24Nov2026 14:56:08.983] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.farmerWaterSourceVerticalRadius was corrected from null to its default, 8. 
+[24Nov2026 14:56:08.984] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.farmerGroomRadius was corrected from null to its default, 1. 
+[24Nov2026 14:56:08.984] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key farming.farmerGroomScanIntervalTicks was corrected from null to its default, 60. 
+[24Nov2026 14:56:08.985] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key fishing was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.985] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key fishing.fishermanWaterSearchRadius was corrected from null to its default, 16. 
+[24Nov2026 14:56:08.985] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key fishing.fishermanInventoryFullThreshold was corrected from null to its default, 16. 
+[24Nov2026 14:56:08.987] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key professionWork was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.987] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key professionWork.allowLethalWork was corrected from null to its default, true. 
+[24Nov2026 14:56:08.987] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key professionWork.lethalWorkCooldownTicks was corrected from null to its default, 2400. 
+[24Nov2026 14:56:08.987] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key professionWork.processTrophyOutputs was corrected from null to its default, false. 
+[24Nov2026 14:56:08.989] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cannibalism was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.989] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cannibalism.mode was corrected from null to its default, OFF. 
+[24Nov2026 14:56:08.989] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cannibalism.produce was corrected from null to its default, false. 
+[24Nov2026 14:56:08.990] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key vampirism was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.991] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key vampirism.feeding was corrected from null to its default, WILLING. 
+[24Nov2026 14:56:08.991] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key vampirism.infection was corrected from null to its default, true. 
+[24Nov2026 14:56:08.991] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key vampirism.replaceSpawns was corrected from null to its default, true. 
+[24Nov2026 14:56:08.991] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key vampirism.replaceWerewolfSpawns was corrected from null to its default, true. 
+[24Nov2026 14:56:08.991] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key vampirism.replaceHunterSpawns was corrected from null to its default, true. 
+[24Nov2026 14:56:08.993] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key caregiving was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.993] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key caregiving.enableFeedingYoung was corrected from null to its default, true. 
+[24Nov2026 14:56:08.993] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key caregiving.enableNonParentCaregivers was corrected from null to its default, true. 
+[24Nov2026 14:56:08.994] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key storage was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.995] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key storage.enableWorkSupplyAutomation was corrected from null to its default, false. 
+[24Nov2026 14:56:08.995] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key storage.enableHarvestOutputStorage was corrected from null to its default, true. 
+[24Nov2026 14:56:08.995] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key storage.respectProtectedStorage was corrected from null to its default, true. 
+[24Nov2026 14:56:08.995] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key storage.protectedStorageBlocks was corrected from null to its default, []. 
+[24Nov2026 14:56:08.995] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key storage.protectedStorageTags was corrected from null to its default, [townstead:protected_food_storage]. 
+[24Nov2026 14:56:08.997] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key mca_buildings was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.997] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key mca_buildings.enableDiscoveryBridge was corrected from null to its default, true. 
+[24Nov2026 14:56:08.997] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key mca_buildings.enableEnclosureRecognition was corrected from null to its default, true. 
+[24Nov2026 14:56:08.999] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:08.999] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.blockedRoots was corrected from null to its default, []. 
+[24Nov2026 14:56:08.999] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.blockedSpecies was corrected from null to its default, []. 
+[24Nov2026 14:56:08.999] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.blockedAncestries was corrected from null to its default, []. 
+[24Nov2026 14:56:08.999] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.blockedLineages was corrected from null to its default, []. 
+[24Nov2026 14:56:09.000] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.allowRootChoiceInDestiny was corrected from null to its default, true. 
+[24Nov2026 14:56:09.000] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.allowAspectStart was corrected from null to its default, true. 
+[24Nov2026 14:56:09.000] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.discoveryHearts was corrected from null to its default, 50. 
+[24Nov2026 14:56:09.000] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.hostility was corrected from null to its default, true. 
+[24Nov2026 14:56:09.000] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key roots.peacefulShareVillages was corrected from null to its default, true. 
+[24Nov2026 14:56:09.001] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key rebirth was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:09.001] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key rebirth.mode was corrected from null to its default, OPTIONAL. 
+[24Nov2026 14:56:09.001] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key rebirth.relearnSpeed was corrected from null to its default, 3. 
+[24Nov2026 14:56:09.003] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key personas was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:09.003] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key personas.permadeath was corrected from null to its default, false. 
+[24Nov2026 14:56:09.003] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key personas.downedRecovery was corrected from null to its default, DAWN. 
+[24Nov2026 14:56:09.005] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key naming was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:09.005] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key naming.nameStyle was corrected from null to its default, FULL. 
+[24Nov2026 14:56:09.005] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key naming.nameplateStyle was corrected from null to its default, FULL. 
+[24Nov2026 14:56:09.005] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key naming.stableNamingRegisters was corrected from null to its default, true. 
+[24Nov2026 14:56:09.007] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:09.007] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar.profile was corrected from null to its default, auto. 
+[24Nov2026 14:56:09.007] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar.realClockCalendar was corrected from null to its default, false. 
+[24Nov2026 14:56:09.007] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar.agingScale was corrected from null to its default, 8.0. 
+[24Nov2026 14:56:09.007] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar.disableVillagerAging was corrected from null to its default, false. 
+[24Nov2026 14:56:09.007] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar.enableSeniors was corrected from null to its default, true. 
+[24Nov2026 14:56:09.008] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar.randomizeStart was corrected from null to its default, true. 
+[24Nov2026 14:56:09.008] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar.startYearMin was corrected from null to its default, 1500. 
+[24Nov2026 14:56:09.008] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key calendar.startYearMax was corrected from null to its default, 2200. 
+[24Nov2026 14:56:09.010] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key debug was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:09.010] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key debug.debugVillagerAI was corrected from null to its default, false. 
+[24Nov2026 14:56:09.010] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key debug.debugVillagerSleep was corrected from null to its default, false. 
+[24Nov2026 14:56:09.010] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key debug.debugLogging was corrected from null to its default, false. 
+[24Nov2026 14:56:09.012] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key api was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:09.013] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key api.deniedWriteSources was corrected from null to its default, []. 
+[24Nov2026 14:56:09.021] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file .\qa-base\serverconfig\forge-server.toml is not correct. Correcting
+[24Nov2026 14:56:09.022] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[24Nov2026 14:56:09.023] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[24Nov2026 14:56:09.023] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[24Nov2026 14:56:09.023] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[24Nov2026 14:56:09.023] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. 
+[24Nov2026 14:56:09.023] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. 
+[24Nov2026 14:56:09.023] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[24Nov2026 14:56:09.023] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[24Nov2026 14:56:09.056] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "qa-base"
+[24Nov2026 14:56:09.806] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[24Nov2026 14:56:10.487] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[24Nov2026 14:56:10.488] [Worker-Main-9/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[24Nov2026 14:56:10.807] [Worker-Main-12/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 9%
+[24Nov2026 14:56:11.307] [Worker-Main-13/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 54%
+[24Nov2026 14:56:11.653] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1847 ms
+[24Nov2026 14:56:11.653] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (2.695s)! For help, type "help"
+[24Nov2026 14:56:11.679] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[24Nov2026 14:56:11.753] [Server thread/INFO] [townstead/]: [Chronicles] MVStore archive opened at .\qa-base\.\data\townstead_chronicles.mv
+[24Nov2026 14:56:11.862] [Server thread/INFO] [townstead/]: [Calendar] Fresh world: rolled start = year 1578, day-of-year 271 (dpy=365)

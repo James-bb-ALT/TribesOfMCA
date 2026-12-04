@@ -1,0 +1,355 @@
+{
+  "status": "PASS",
+  "breed": "andalusian",
+  "entity_type": "entity.icys-better-horses.andalusian_horse",
+  "capture_offsets_ticks": [
+    0,
+    4,
+    8,
+    12,
+    16
+  ],
+  "camera_views": [
+    "front",
+    "left",
+    "rear",
+    "right"
+  ],
+  "sample_interval_seconds": 0.05,
+  "frame_count": 20,
+  "resolution": [
+    1100,
+    720
+  ],
+  "camera_basis": "four cardinal directions relative to horse yaw; elevated fixed camera height",
+  "per_view_runs": {
+    "front": {
+      "run_log": "local_development/forge_harness/run/logs/2026-12-04-10.log.gz",
+      "run_log_sha256": "02fd4cea5c36e933f9311136ad8ee41aca380f25e5a84657578c82e60c26f3de",
+      "first_positive_vertical_velocity": {
+        "game_time": 24599,
+        "vertical_velocity": 0.5096
+      },
+      "jump_trigger": {
+        "vanilla_execute_riders_jump_scale": 1.0,
+        "input": "ZERO",
+        "harness_vertical_impulse": 0.52,
+        "velocity_after_trigger": "(0.0, 0.52, 0.0)",
+        "post_mount_delay_ticks": 140
+      }
+    },
+    "left": {
+      "run_log": "local_development/forge_harness/run/logs/2026-12-04-9.log.gz",
+      "run_log_sha256": "8eb184b2afc3006deff36ae590a7f16e81091a6e1e8bfd6b047b64b588c2e01c",
+      "first_positive_vertical_velocity": {
+        "game_time": 24599,
+        "vertical_velocity": 0.5096
+      },
+      "jump_trigger": {
+        "vanilla_execute_riders_jump_scale": 1.0,
+        "input": "ZERO",
+        "harness_vertical_impulse": 0.52,
+        "velocity_after_trigger": "(0.0, 0.52, 0.0)",
+        "post_mount_delay_ticks": 140
+      }
+    },
+    "rear": {
+      "run_log": "local_development/forge_harness/run/logs/2026-12-04-8.log.gz",
+      "run_log_sha256": "991f394a4244af60698d0460f176c662f1469e34d93a84a0a0233a2fada8778d",
+      "first_positive_vertical_velocity": {
+        "game_time": 24600,
+        "vertical_velocity": 0.5096
+      },
+      "jump_trigger": {
+        "vanilla_execute_riders_jump_scale": 1.0,
+        "input": "ZERO",
+        "harness_vertical_impulse": 0.52,
+        "velocity_after_trigger": "(0.0, 0.52, 0.0)",
+        "post_mount_delay_ticks": 140
+      }
+    },
+    "right": {
+      "run_log": "local_development/forge_harness/run/logs/2026-12-04-7.log.gz",
+      "run_log_sha256": "1f22f4833f6755a7e0cba4f292ae09a27e0c91d52d36c7c325c82b04c13652b2",
+      "first_positive_vertical_velocity": {
+        "game_time": 24601,
+        "vertical_velocity": 0.5096
+      },
+      "jump_trigger": {
+        "vanilla_execute_riders_jump_scale": 1.0,
+        "input": "ZERO",
+        "harness_vertical_impulse": 0.52,
+        "velocity_after_trigger": "(0.0, 0.52, 0.0)",
+        "post_mount_delay_ticks": 140
+      }
+    }
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "target_offset_ticks": 0,
+      "captured_offset_ticks": 0,
+      "game_time": 24599,
+      "view": "front",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_front_frame_00",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_front_frame_00.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "fe17071497b8259dc78986ff78858a845a7faa92b71ffe9fa478c06f1b00d9b1",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 1,
+      "target_offset_ticks": 4,
+      "captured_offset_ticks": 4,
+      "game_time": 24603,
+      "view": "front",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_front_frame_04",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_front_frame_04.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "30b72e34b4b6248d061a5104bcb89fb8041e662594f341d6d228342c8d6008fc",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 2,
+      "target_offset_ticks": 8,
+      "captured_offset_ticks": 8,
+      "game_time": 24607,
+      "view": "front",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_front_frame_08",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_front_frame_08.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "c1b90ee943bf0df1b7e36ad9883403101b8ffaea48493119feb43ecc0137494f",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 3,
+      "target_offset_ticks": 12,
+      "captured_offset_ticks": 12,
+      "game_time": 24611,
+      "view": "front",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_front_frame_12",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_front_frame_12.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "47ab8c2f3ac58dfda40e8bab63532423c2a232e5267994a9183af34b2d361d59",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 4,
+      "target_offset_ticks": 16,
+      "captured_offset_ticks": 16,
+      "game_time": 24615,
+      "view": "front",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_front_frame_16",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_front_frame_16.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "5c0781094ecae15c36aef6025534aef4d427cdcf3897a9969115f092a5106b95",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 0,
+      "target_offset_ticks": 0,
+      "captured_offset_ticks": 0,
+      "game_time": 24599,
+      "view": "left",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_left_frame_00",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_left_frame_00.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "78eaa9d78847c0a2e3483fb64662e082084b8e96624eb8ba65e24e14bf3aea27",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 1,
+      "target_offset_ticks": 4,
+      "captured_offset_ticks": 4,
+      "game_time": 24603,
+      "view": "left",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_left_frame_04",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_left_frame_04.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "32d1bddee9e537c85b2aa9fb745f0df958a4d45f05726f42dfb4ddb0f5c3c51c",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 2,
+      "target_offset_ticks": 8,
+      "captured_offset_ticks": 8,
+      "game_time": 24607,
+      "view": "left",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_left_frame_08",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_left_frame_08.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "42c89220a4207d7774c26f5c3fe52a18a829290a2127539c166e266f30618f9e",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 3,
+      "target_offset_ticks": 12,
+      "captured_offset_ticks": 12,
+      "game_time": 24611,
+      "view": "left",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_left_frame_12",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_left_frame_12.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "cf3646172330fc854accab2d4d8021155e6a7198029445d10b09f27f461ae653",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 4,
+      "target_offset_ticks": 16,
+      "captured_offset_ticks": 16,
+      "game_time": 24615,
+      "view": "left",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_left_frame_16",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_left_frame_16.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "f73668be902ff0b540fc04e6a137fc8f64ea40e30a33c0ef3ba4284c35d1ac99",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 0,
+      "target_offset_ticks": 0,
+      "captured_offset_ticks": 0,
+      "game_time": 24600,
+      "view": "rear",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_rear_frame_00",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_rear_frame_00.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "c6aff554f4f124f071709cc18f84ef0e0749177409eb414c462d7f7437718bf9",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 1,
+      "target_offset_ticks": 4,
+      "captured_offset_ticks": 4,
+      "game_time": 24604,
+      "view": "rear",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_rear_frame_04",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_rear_frame_04.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "5928adc81454575a7bc14c360bf8e12d3c8b1bb30320826fa28da28c784cda15",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 2,
+      "target_offset_ticks": 8,
+      "captured_offset_ticks": 8,
+      "game_time": 24608,
+      "view": "rear",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_rear_frame_08",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_rear_frame_08.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "5fe66926668703c20855de1f264a654f9f71453811379b9443f2acca1e63b50a",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 3,
+      "target_offset_ticks": 12,
+      "captured_offset_ticks": 12,
+      "game_time": 24612,
+      "view": "rear",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_rear_frame_12",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_rear_frame_12.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "510a2ae50a2da066daf53205f77ef8291532b4976e2a53db96b345b0d9750c67",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 4,
+      "target_offset_ticks": 16,
+      "captured_offset_ticks": 16,
+      "game_time": 24616,
+      "view": "rear",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_rear_frame_16",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_rear_frame_16.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "38d82f317c7cec7379e1a709a8d08dd47f0b896eea6df3561304f4e63af15872",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 0,
+      "target_offset_ticks": 0,
+      "captured_offset_ticks": 0,
+      "game_time": 24601,
+      "view": "right",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_right_frame_00",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_right_frame_00.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "39e53aeedbafa61a1b48917ab1e98c334e8edd6dbea6d8a885499d758679eb8e",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 1,
+      "target_offset_ticks": 4,
+      "captured_offset_ticks": 4,
+      "game_time": 24605,
+      "view": "right",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_right_frame_04",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_right_frame_04.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "40266323c8d65dbb3f09810deff3f0f9f07c5dd679a20009392b6f288c63c862",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 2,
+      "target_offset_ticks": 8,
+      "captured_offset_ticks": 8,
+      "game_time": 24609,
+      "view": "right",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_right_frame_08",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_right_frame_08.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "5b73c56ca21fa2a0294d19699861af34cd9ed2e459166535f1e3f2dd5437575e",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 3,
+      "target_offset_ticks": 12,
+      "captured_offset_ticks": 12,
+      "game_time": 24613,
+      "view": "right",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_right_frame_12",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_right_frame_12.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "efce87c6fa82a7006682d7317d97d42f251a46801050d0435506f37d8e6de7f2",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    },
+    {
+      "frame": 4,
+      "target_offset_ticks": 16,
+      "captured_offset_ticks": 16,
+      "game_time": 24617,
+      "view": "right",
+      "source_file": "local_development/forge_harness/run/screenshots/mythic_equines_icy_jump_andalusian_view_right_frame_16",
+      "path": "renders/in_game/mythic_equines_icy_jump_andalusian_view_right_frame_16.png",
+      "width": 1100,
+      "height": 720,
+      "sha256": "b8a687bf80b91aa22ceba0a6c7d749a429b971d4bf63cbb592f8e9e94e3040b0",
+      "method": "Minecraft Forge Screenshot.grab from live Icy Andalusian renderer"
+    }
+  ],
+  "contact_sheet": "renders/contact_sheets/43_icy_java_jump_pose_runtime.png",
+  "limitations": [
+    "Images are real Forge captures of the original Icy Java renderer with the diagnostic folded wing overlay.",
+    "The harness executes vanilla executeRidersJump and the original Icy jump cue, then applies a documented vertical impulse to align capture time.",
+    "Each run captures five offsets from one elevated cardinal camera view; the views are separate repeat runs and do not replace the separate OBB collision report."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "templateId": "tribesofmca:modular/nordic/timber_corner",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/nordic/timber_corner.nbt",
+  "sha256": "0af30538e85c4c1e721fe59b5be5cd58a0c66ce52829cb4f6ad4cffea7685b25",
+  "culture": "nordic",
+  "name": "timber_corner",
+  "origin": "base_or_legacy_modular",
+  "category": "INFRASTRUCTURE_OR_JIGSAW",
+  "width": 29,
+  "height": 9,
+  "depth": 29,
+  "nonAirBlocks": 466,
+  "uniqueBlockTypes": 4,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:spruce_log(237); minecraft:coarse_dirt(171); minecraft:spruce_fence(57); minecraft:jigsaw(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/nordic/timber_corner_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/nordic/timber_corner",
+    "dimensions": [
+      29,
+      9,
+      29
+    ],
+    "nonAirCount": 466,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/nordic/timber_corner_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X14",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

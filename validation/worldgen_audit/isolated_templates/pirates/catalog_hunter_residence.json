@@ -1,0 +1,82 @@
+{
+  "templateId": "tribesofmca:modular/pirates/catalog_hunter_residence",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/catalog_hunter_residence.nbt",
+  "sha256": "32a9a3094793b4212ba7dff828c0c6269dc8a12d6874b54bc9306e7a01385cc7",
+  "culture": "pirates",
+  "name": "catalog_hunter_residence",
+  "origin": "compat_catalog_66",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 13,
+  "height": 10,
+  "depth": 15,
+  "nonAirBlocks": 499,
+  "uniqueBlockTypes": 19,
+  "minNonAirY": 0,
+  "maxNonAirY": 9,
+  "topMaterials": "tribesofmca:clay_roof_tile(130); tribesofmca:white_plaster_wall(104); minecraft:oak_planks(100); minecraft:stone_bricks(45); minecraft:grass_block(26); tribesofmca:colonial_railing(21); tribesofmca:colonial_wooden_column(18); minecraft:farmland(16)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 3,
+    "crops_or_saplings": 2,
+    "workstations_or_markers": 3,
+    "lighting": 1,
+    "beds_or_platforms": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "vampirism"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/catalog_hunter_residence",
+    "dimensions": [
+      13,
+      10,
+      15
+    ],
+    "nonAirCount": 499,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 9,
+    "componentCount": 8,
+    "lowHeadroomCells": 1,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "7 disconnected component(s): [{'size': 30, 'minY': 9, 'sample': [5, 9, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 25, 'minY': 3, 'sample': [3, 7, 0], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 25, 'minY': 3, 'sample': [8, 3, 4], 'block': 'minecraft:lantern'}, {'size': 10, 'minY': 5, 'sample': [1, 5, 0], 'block': 'tribesofmca:clay_roof_tile'}]",
+        "count": 7
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_hunter_residence_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

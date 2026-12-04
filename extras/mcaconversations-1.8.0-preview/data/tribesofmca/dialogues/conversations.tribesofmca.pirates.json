@@ -1,0 +1,46 @@
+{
+  "answers": [
+    {
+      "name": "dock",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.pirates.dock"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    },
+    {
+      "name": "supplies",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.pirates.supplies"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    },
+    {
+      "name": "watch",
+      "results": [
+        {
+          "baseChance": 1,
+          "actions": {
+            "conversations_say": {
+              "phrase": "tribesofmca.preview.pirates.watch"
+            },
+            "next": "conversations.cat.village"
+          }
+        }
+      ]
+    }
+  ]
+}

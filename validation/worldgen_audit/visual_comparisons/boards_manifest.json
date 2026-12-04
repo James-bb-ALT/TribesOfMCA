@@ -1,0 +1,61 @@
+{
+  "boards": [
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_01_guarani_modpack_compat_cliffs.png",
+      "header": "HYBRID BOARD 01: GUARANI | modpack_full_worldgen_compat seed=713 | ID: guarani_seed713_37_527",
+      "subheader": "Catalog compat box pedestals (4-5 blocks), unregistered bench drops, cultural clash, and severed canopies"
+    },
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_02_guarani_tectonic_bamboo_vegetation.png",
+      "header": "HYBRID BOARD 02: GUARANI | tectonic seed=713 | ID: guarani_seed713_-368_424",
+      "subheader": "Bamboo/jungle canopy remnants inside village core + missing bench inside rev16_bounty_board_kiosk"
+    },
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_03_haudenosaunee_tectonic_palisade_stairs.png",
+      "header": "HYBRID BOARD 03: HAUDENOSAUNEE | tectonic seed=713 | ID: haudenosaunee_seed713_-28_-22",
+      "subheader": "Sunken buildEntranceStairs trench, out-of-wall three_sisters_field, and palisade clipping bark_longhouse_large"
+    },
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_04_hausa_simulation_wall_blocked_doors.png",
+      "header": "HYBRID BOARD 04: HAUSA | Isolated + Mass Sim + Real Locate Stall (0/12 Natural Spawns)",
+      "subheader": "Blocked interior doors (rev18_gida_large), 100% simulated wall outliers, 23-block foundation, and 85-534s /locate freeze"
+    },
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_05_maya_vanilla_and_modpack_trees.png",
+      "header": "HYBRID BOARD 05: MAYA | vanilla seed=713 & modpack seed=713 | maya_seed713_-96_172",
+      "subheader": "Branched procedural trees piercing catalog_apiary, striped diagonal roofs, and 0/11 live NPC reachability"
+    },
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_06_nordic_vanilla_river_breach_gate.png",
+      "header": "HYBRID BOARD 06: NORDIC | vanilla seed=713 | ID: nordic_seed713_96_434",
+      "subheader": "River bisecting Nordic palisade wall, 6-block stone gate plinth, and birch trees blocking streets"
+    },
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_07_nordic_tectonic_watchtower_outlier.png",
+      "header": "HYBRID BOARD 07: NORDIC | tectonic & terralith seed=713 | IDs: nordic_seed713_1_-30 & 39_36",
+      "subheader": "Watchtower stranded outside palisade (d=1.158 > 1.0), empty bounty kiosk, and out-of-wall buildings"
+    },
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_08_pirates_vanilla_dock_and_slope.png",
+      "header": "HYBRID BOARD 08: PIRATES | vanilla seed=713 & flat-world | ID: pirates_seed713_106_-120",
+      "subheader": "Overhanging harbor_square dirt apron on sloped coast + floating beehives + 44-82% macro-region dominance"
+    },
+    {
+      "board": "validation/worldgen_audit/visual_comparisons/board_09_compat_catalog_systematic_roofs.png",
+      "header": "HYBRID BOARD 09: COMPAT CATALOG SYSTEMIC DEFECTS | 66/66 catalog_*.nbt Templates",
+      "subheader": "Uniform cross-culture boxes, striped diagonal-only air-gapped roofs, open gables, and floating beehives verified in-game"
+    }
+  ],
+  "closeups": {
+    "guarani_modpack_pedestal": "validation/worldgen_audit/defect_closeups/closeup_guarani_waystone_pedestal_and_severed_trees.png",
+    "guarani_tectonic_bamboo": "validation/worldgen_audit/defect_closeups/closeup_guarani_tectonic_bamboo_and_empty_kiosk.png",
+    "haud_tectonic_trench": "validation/worldgen_audit/defect_closeups/closeup_haudenosaunee_gate_stair_trench_and_outside_farm.png",
+    "haud_tectonic_wall_clip": "validation/worldgen_audit/defect_closeups/closeup_haudenosaunee_palisade_clips_longhouse.png",
+    "hausa_flat_kiosk_missing": "validation/worldgen_audit/defect_closeups/closeup_bounty_kiosk_missing_unregistered_bench.png",
+    "maya_modpack_branched_tree": "validation/worldgen_audit/defect_closeups/closeup_maya_modpack_branched_tree_through_apiary.png",
+    "nordic_vanilla_river_breach": "validation/worldgen_audit/defect_closeups/closeup_nordic_vanilla_palisade_river_breach.png",
+    "nordic_vanilla_gate_plinth": "validation/worldgen_audit/defect_closeups/closeup_nordic_vanilla_gate_stone_plinth.png",
+    "pirates_vanilla_apron": "validation/worldgen_audit/defect_closeups/closeup_pirates_vanilla_overhanging_plaza_apron.png",
+    "pirates_flat_floating_hives": "validation/worldgen_audit/defect_closeups/closeup_catalog_apiary_floating_beehives.png"
+  }
+}

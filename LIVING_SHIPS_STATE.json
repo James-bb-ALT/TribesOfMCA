@@ -1,0 +1,34 @@
+{
+  "feature": "living_ships_mobile_settlements_emergent_adventures",
+  "mc_version": "1.20.1",
+  "forge_version": "47.3.0 / 47.4.28",
+  "java_version": 17,
+  "phase": "COMPLETED",
+  "last_updated": "2026-11-29",
+  "phases": {
+    "phase_1_audit_and_docs": "completed",
+    "phase_2_optional_smallships_spi": "completed",
+    "phase_3_emergent_adventures_and_voyages": "completed",
+    "phase_4_mobile_settlements_and_captaincy": "completed",
+    "phase_5_shipboard_modules_and_artillery": "completed",
+    "phase_6_commands_persistence_and_validation": "completed"
+  },
+  "scenarios": {
+    "A_guarani_fishing": "passed_automated_and_live_naval",
+    "B_nordic_exploration_discovery": "passed_automated_and_live_naval",
+    "C_nordic_contextual_decision": "passed_automated",
+    "D_maya_hausa_haudenosaunee_voyages": "passed_automated_and_live_naval",
+    "E_pirate_ship_reputation_and_crew": "passed_automated",
+    "F_pirate_progress_and_requests": "passed_automated",
+    "G_player_captaincy_manual_and_ai": "passed_automated_and_spi_roundtrip",
+    "H_functional_shipboard_life": "passed_automated",
+    "I_ship_cannons_and_variants": "passed_automated",
+    "J_pirate_port_cannons": "passed_automated",
+    "K_wreck_and_crew_continuity": "passed_automated",
+    "L_without_smallships": "passed_automated_and_live_forge_server",
+    "M_smallships_disabled_in_config": "passed_automated",
+    "N_partial_capability_fallback": "passed_automated",
+    "O_save_reload_persistence": "passed_automated_and_spi_roundtrip",
+    "P_distant_lod_and_multiplayer": "passed_automated_and_live_naval"
+  }
+}

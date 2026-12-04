@@ -1,0 +1,81 @@
+{
+  "templateId": "tribesofmca:modular/pirates/catalog_plantation",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/catalog_plantation.nbt",
+  "sha256": "274cb5f353922a947f6067ebe55026aa04e341c44d271360579411cc514a96cb",
+  "culture": "pirates",
+  "name": "catalog_plantation",
+  "origin": "compat_catalog_66",
+  "category": "AGRICULTURAL",
+  "width": 15,
+  "height": 7,
+  "depth": 15,
+  "nonAirBlocks": 399,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 0,
+  "maxNonAirY": 6,
+  "topMaterials": "minecraft:grass_block(102); minecraft:farmland(72); minecraft:wheat(72); tribesofmca:colonial_railing(48); minecraft:oak_planks(21); tribesofmca:white_plaster_wall(21); tribesofmca:clay_roof_tile(21); minecraft:water(18)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "crops_or_saplings": 2,
+    "storage": 2,
+    "workstations_or_markers": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [
+    "croptopia"
+  ],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CompatStructureRegistry.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/catalog_plantation",
+    "dimensions": [
+      15,
+      7,
+      15
+    ],
+    "nonAirCount": 399,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 3,
+    "componentCount": 3,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "2 disconnected component(s): [{'size': 3, 'minY': 5, 'sample': [5, 5, 12], 'block': 'tribesofmca:clay_roof_tile'}, {'size': 3, 'minY': 5, 'sample': [9, 5, 12], 'block': 'tribesofmca:clay_roof_tile'}]",
+        "count": 2
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/catalog_plantation_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

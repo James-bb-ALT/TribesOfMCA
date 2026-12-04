@@ -1,0 +1,76 @@
+{
+  "templateId": "tribesofmca:modular/pirates/caribbean_square",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/caribbean_square.nbt",
+  "sha256": "9d38aba02bdbd0331b027ae1a70ef012ab8c204394d46e451dcc51035b18e711",
+  "culture": "pirates",
+  "name": "caribbean_square",
+  "origin": "base_or_legacy_modular",
+  "category": "CIVIC_OR_ADMIN",
+  "width": 54,
+  "height": 13,
+  "depth": 54,
+  "nonAirBlocks": 8860,
+  "uniqueBlockTypes": 8,
+  "minNonAirY": 0,
+  "maxNonAirY": 12,
+  "topMaterials": "minecraft:stone_bricks(5844); minecraft:smooth_sandstone(2672); minecraft:spruce_planks(144); minecraft:grass_block(100); minecraft:jungle_leaves(56); minecraft:jungle_log(32); minecraft:jigsaw(9); minecraft:water(3)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/caribbean_start.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/caribbean_square",
+    "dimensions": [
+      54,
+      13,
+      54
+    ],
+    "nonAirCount": 8860,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 17,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "16 disconnected component(s): [{'size': 1, 'minY': 11, 'sample': [7, 11, 10], 'block': 'minecraft:jungle_leaves'}, {'size': 1, 'minY': 11, 'sample': [7, 11, 43], 'block': 'minecraft:jungle_leaves'}, {'size': 1, 'minY': 11, 'sample': [10, 11, 7], 'block': 'minecraft:jungle_leaves'}, {'size': 1, 'minY': 11, 'sample': [10, 11, 13], 'block': 'minecraft:jungle_leaves'}]",
+        "count": 16
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/caribbean_square_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X27",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

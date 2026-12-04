@@ -1,0 +1,16 @@
+allprojects {
+ layout.buildDirectory.set(file('build-qa1600'))
+ afterEvaluate { p ->
+  p.sourceSets.create('qa1600') {
+   java.srcDir p.file('tools/qa1600/java')
+   resources.srcDir p.file('tools/qa1600/resources')
+   compileClasspath += p.sourceSets.main.compileClasspath + p.sourceSets.main.output
+  }
+  p.tasks.register('qa1600Jar', Jar) {
+   from p.sourceSets.qa1600.output
+   archiveBaseName = 'qa1600-probe'
+   archiveVersion = '1.0'
+  }
+  p.reobf { qa1600Jar {} }
+ }
+}

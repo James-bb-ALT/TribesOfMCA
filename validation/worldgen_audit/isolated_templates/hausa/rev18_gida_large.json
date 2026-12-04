@@ -1,0 +1,139 @@
+{
+  "templateId": "tribesofmca:modular/hausa/rev18_gida_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/rev18_gida_large.nbt",
+  "sha256": "9ffd289109a5dc5ff8678e7af019f96887424470446916399b304e674e95b09c",
+  "culture": "hausa",
+  "name": "rev18_gida_large",
+  "origin": "hydrogen_rev18_active",
+  "category": "RESIDENTIAL",
+  "width": 19,
+  "height": 14,
+  "depth": 21,
+  "nonAirBlocks": 1214,
+  "uniqueBlockTypes": 25,
+  "minNonAirY": 2,
+  "maxNonAirY": 11,
+  "topMaterials": "tribesofmca:adobe_block(389); minecraft:packed_mud(378); tribesofmca:adobe_bricks(150); tribesofmca:adobe_roof_edge(98); tribesofmca:hausa_vertical_frieze(60); tribesofmca:hausa_horizontal_frieze(31); tribesofmca:hausa_pinnacle(26); minecraft:dirt_path(12)",
+  "doorCount": 10,
+  "inferredEntranceSide": "WEST(x=0)",
+  "doorCoords": [
+    {
+      "x": 5,
+      "y": 3,
+      "z": 8,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "z": 15,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 9,
+      "y": 3,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 3,
+      "z": 8,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 3,
+      "z": 15,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 8,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 15,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 5,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 4,
+      "z": 8,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 13,
+      "y": 4,
+      "z": 15,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 2,
+    "beds_or_platforms": 1,
+    "doors_gates": 2
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "HausaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/rev18_gida_large",
+    "dimensions": [
+      19,
+      14,
+      21
+    ],
+    "nonAirCount": 1214,
+    "floorYInferred": 2,
+    "doorCount": 5,
+    "poiCount": 16,
+    "componentCount": 1,
+    "lowHeadroomCells": 1,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "BLOCKED_DOOR",
+        "severity": "P0_CRITICAL",
+        "detail": "Door obstructed (fewer than 2 clear sides) at [{'pos': [5, 3, 15], 'clearDirs': 1}, {'pos': [13, 3, 15], 'clearDirs': 1}]",
+        "count": 2
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/rev18_gida_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/rev17_bark_longhouse_large.nbt",
+  "sha256": "b151131f106a0f41edd6bec34eb5dfb683761ff47c60be23a9e9e503b7fb2cc2",
+  "culture": "haudenosaunee",
+  "name": "rev17_bark_longhouse_large",
+  "origin": "hydrogen_rev17_active",
+  "category": "RESIDENTIAL",
+  "width": 13,
+  "height": 11,
+  "depth": 35,
+  "nonAirBlocks": 1107,
+  "uniqueBlockTypes": 25,
+  "minNonAirY": 2,
+  "maxNonAirY": 10,
+  "topMaterials": "minecraft:packed_mud(271); tribesofmca:bark_wall(206); tribesofmca:bark_roof_slope_67(124); tribesofmca:bark_roof_slope_45(124); tribesofmca:bent_wooden_beam(72); minecraft:coarse_dirt(67); tribesofmca:bound_wooden_beam(62); tribesofmca:bark_roof_slope_22(62)",
+  "doorCount": 4,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 6,
+      "y": 3,
+      "z": 2,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "z": 32,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 2,
+      "block": "minecraft:dark_oak_door"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "z": 32,
+      "block": "minecraft:dark_oak_door"
+    }
+  ],
+  "poiCounts": {
+    "storage": 1,
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 2
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "HaudenosauneeSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/rev17_bark_longhouse_large",
+    "dimensions": [
+      13,
+      11,
+      35
+    ],
+    "nonAirCount": 1107,
+    "floorYInferred": 2,
+    "doorCount": 2,
+    "poiCount": 14,
+    "componentCount": 1,
+    "lowHeadroomCells": 1,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_bark_longhouse_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X6",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

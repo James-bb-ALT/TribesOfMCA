@@ -1,0 +1,15 @@
+allprojects {
+ afterEvaluate { p ->
+  p.sourceSets.create('qa1500') {
+   java.srcDir p.file('tools/qa1500/java')
+   resources.srcDir p.file('tools/qa1500/resources')
+   compileClasspath += p.sourceSets.main.compileClasspath + p.sourceSets.main.output
+  }
+  p.tasks.register('qa1500Jar', Jar) {
+   from p.sourceSets.qa1500.output
+   archiveBaseName = 'qa1500-probe'
+   archiveVersion = '1.0'
+  }
+  p.reobf { qa1500Jar {} }
+ }
+}

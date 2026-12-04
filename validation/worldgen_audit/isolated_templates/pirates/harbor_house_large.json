@@ -1,0 +1,85 @@
+{
+  "templateId": "tribesofmca:modular/pirates/harbor_house_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/pirates/harbor_house_large.nbt",
+  "sha256": "bee7b4298512b7364e40608f89fad34e1d50160835cfcf1f851a525a2d836aae",
+  "culture": "pirates",
+  "name": "harbor_house_large",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 19,
+  "height": 14,
+  "depth": 29,
+  "nonAirBlocks": 2769,
+  "uniqueBlockTypes": 14,
+  "minNonAirY": 0,
+  "maxNonAirY": 13,
+  "topMaterials": "minecraft:cobblestone(1102); minecraft:spruce_planks(589); minecraft:oak_planks(568); minecraft:dark_oak_planks(369); minecraft:spruce_log(84); minecraft:spruce_fence(31); minecraft:black_bed(8); minecraft:ladder(5)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 9,
+      "y": 3,
+      "z": 6,
+      "block": "minecraft:spruce_door"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "z": 6,
+      "block": "minecraft:spruce_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/pirates/harbor_house_large_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/pirates/harbor_house_large",
+    "dimensions": [
+      19,
+      14,
+      29
+    ],
+    "nonAirCount": 2769,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 8,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/pirates/harbor_house_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X9",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

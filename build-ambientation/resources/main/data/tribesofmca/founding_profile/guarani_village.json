@@ -1,0 +1,32 @@
+{
+  "schema": "townstead:founding_profile/v1",
+  "name": "Aldeia Guarani Mbya",
+  "culture": "tribesofmca:guarani",
+  "weight": 1,
+  "spawn_bias": {
+    "default": 0.22,
+    "biomes": {
+      "minecraft:mangrove_swamp": 28,
+      "minecraft:swamp": 20,
+      "minecraft:dark_forest": 9,
+      "minecraft:jungle": 5,
+      "minecraft:sparse_jungle": 5,
+      "minecraft:forest": 4,
+      "minecraft:river": 3
+    },
+    "biome_tags": {
+      "#minecraft:is_jungle": 5,
+      "#minecraft:is_forest": 3,
+      "#tribesofmca:climate_guarani": 18
+    },
+    "dimensions": {
+      "minecraft:the_nether": 0,
+      "minecraft:the_end": 0
+    }
+  },
+  "population": {
+    "strategy": "townstead:cultural_affinity",
+    "outsider_baseline": 0.12,
+    "adjustments": []
+  }
+}

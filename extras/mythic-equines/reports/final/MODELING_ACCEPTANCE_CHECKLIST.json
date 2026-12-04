@@ -1,0 +1,102 @@
+{
+  "GEOMETRY_READY": {
+    "status": "PARTIAL",
+    "evidence": "Two species composites and four named variant `.bbmodel`/`.geo.json` pairs generated locally; serialized variant audit reports PASS for all four pairs. Local UV audit passes for 13 unicorn and 146 Pegasus additions with zero added-island overlaps; exact Icy Small/Medium Java layer geometry preserved; five Pegasus support ribs narrowed to 0.25 Y/Z cross-section; inner secondary/covert rows 01–04 shifted outward 4.5 units on both sides; mirrored covert row 01 moved an additional 0.5 model units outward. Current Pegasus geometry SHA-256 is `31113990bb4d25cddd487d83aa03c6a6e717ac8157cce86d43b37f08a0d2c2fa`. Current-hash Forge evidence: native GeckoLib source-spec flap capture covers 21 frames; synchronized rider-body views=32, diamond-armor views=32, and medium-equipment samples=0. Reports with nonmatching hashes are historical and excluded. Polygon winding passes for 1,002 nondegenerate faces. Explicit X-reflection validation passes for all 31 Pegasus left/right wing bone pairs and 73 cuboid pairs on the current geometry hash.",
+    "missing": "The current Blockbench UI import attempt failed because the standard profile lacks the GeckoLib plugin. Open each named variant in a GeckoLib-enabled session and record fresh hash-bound imports. Re-capture medium equipment against the active hash; Small/Arabian tack and horn/neck-plate surface fit, renderer attachment order, and final wing art-direction review remain open."
+  },
+  "RIGGING_READY": {
+    "status": "PARTIAL",
+    "evidence": "27-bone unicorn and 88-bone Pegasus hierarchies serialized; parent references/pivots checked. Current-hash Forge evidence has 32 synchronized rider-body views and 32 all-pose diamond-armor views. The active geometry native GeckoLib source-spec flap capture has 21 frames. Both horn-selection states were exercised in Forge with C&C 2.1.3 and the real unicorn_horn item, with three views per state; diagnostic renderer capture hashes match the built harness JAR: True.",
+    "missing": "All 301 temporary samples are checked against side-correct initial joint envelopes in JOINT_LIMITS.json. Native GeckoLib rotation telemetry covers all six shoulder/elbow/wrist bones across five mounted armor runs (85 frames); applying the verified mapping to generated temporary sequence tracks and original Icy pose retargeting remain open. Other armor finishes and final art direction remain open. Exact Small SAT reports zero contacts against armor, plain and plated saddle, and copper rod across all 77 samples (`SMALL_UNICORN_HORN_GEAR_CLEARANCE.json`). The adopted horn root shifts +1 Y and +2 Z model pixels and uses the -10 degree pitch; three Forge GeoObjectRenderer views show forehead attachment (`ICY_HORN_ANCHOR_RUNTIME_REFERENCE.json`); original Icy pose retargeting is not implemented."
+  },
+  "POSE_VALIDATION_READY": {
+    "status": "PARTIAL",
+    "evidence": "Fourteen temporary sequences have 301 model-frame SAT samples and 2,408 rendered PNG views. Active-hash rider-flap samples=21; all-pose current-hash rider views=32; medium-equipment current-hash samples=0. The active geometry native GeckoLib source-spec flap capture has 21 frames. Live Icy gait, jump, graze and rear overlays have current-hash OBB reports for Arabian and Andalusian Java body transforms. The Small unicorn horn passed current Small armor/saddle/rod SAT for 77 samples each; those SAT checks do not establish visible tack surface fit. Live Icy Java body-wing runtime audit: both Arabian and Andalusian pass 48 active, contiguous 50 ms ticks each; every sample includes 21 nondegenerate body cuboids and 146 overlay wing cuboids, with zero OBB contacts. Andalusian skips two degenerate source cubes. Four screenshots per breed were captured separately after the audit; they show live renderer attachment but do not correspond to same-ordinal collision samples. Reports: reports/rigging/ICY_JAVA_BODY_WING_CLEARANCE_ARABIAN_CURRENT_GEOMETRY.json and reports/rigging/ICY_JAVA_BODY_WING_CLEARANCE_ANDALUSIAN_CURRENT_GEOMETRY.json; reviewed sheet: renders/contact_sheets/42_icy_java_body_wing_gait_runtime.png. Live Icy Andalusian jump/recovery pose audit: 48 contiguous 50 ms samples of 21 nondegenerate body cubes and 146 wing cubes, zero body-wing OBB contacts; cue-to-first sample was 85.0 ms and the first frame was gated on positive vertical movement. The harness calls vanilla executeRidersJump and Icy's jump cue, with an explicit vertical impulse for synchronized capture.  20 real Forge screenshots were captured at synchronized jump offsets [0, 4, 8, 12, 16] ticks from 4 cardinal views (front, left, rear, right) and visually reviewed in `renders/contact_sheets/43_icy_java_jump_pose_runtime.png`. This is pose/clearance evidence, not production GeckoLib retargeting or rider clearance. Reports: reports/rigging/ICY_JAVA_BODY_WING_JUMP_CLEARANCE_ANDALUSIAN_CURRENT_GEOMETRY.json and reports/visual/ICY_JAVA_JUMP_VISUAL_CAPTURE.json. Live Icy Arabian jump/recovery pose audit: 48 contiguous 50 ms samples of 21 nondegenerate body cubes and 146 wing cubes, zero body-wing OBB contacts; cue-to-first sample was 95.0 ms. The harness invokes vanilla executeRidersJump and the Icy jump cue with a documented test vertical impulse. Report: reports/rigging/ICY_JAVA_BODY_WING_JUMP_CLEARANCE_ARABIAN_CURRENT_GEOMETRY.json. Live Icy graze/rear validation passed on Arabian and Andalusian: 4 breed-pose combinations, 192 contiguous 50 ms OBB samples, all with zero body-wing, wing-rider-body (0), and wing-rider-armor (0) contacts; 12 rider and 10 diamond-armor cuboids were synchronized per sample, and the requested Icy pose weight held at 1.0. Wing meshes stayed at least 1.125 blocks above the flat test ground in these samples. Four cardinal mounted screenshots per scenario were visually reviewed in `renders/contact_sheets/44_icy_java_original_poses_runtime.png`. This audits the current Java overlay in held Icy poses; it does not prove production GeoModel pose retargeting. Report: reports/visual/ICY_JAVA_ORIGINAL_POSES_RUNTIME.json.",
+    "missing": "Apply the verified harness axis/interpolation mapping to the temporary sequence tracks; implement and evaluate original Icy pose retargeting in the production GeoModel, then repeat mounted clearance validation on the retargeted model; approve the final wing silhouette and art direction. Live held-pose rider checks validate the current Java overlay, not production retargeting or flight behavior."
+  },
+  "ANIMATION_PHASE_READY": {
+    "status": "PARTIAL",
+    "evidence": "Fourteen temporary sequences have 301 model-frame SAT samples and 2,408 rendered PNG views on active geometry; SAT contacts are classified as feather-layer, feather-root, or structural-joint overlaps. The current-geometry native GeckoLib flap capture uses the active hash and all adjacent frames visibly change. Live Icy gait/jump/graze/rear overlay audits match the active geometry hash, but do not retarget Java poses into the production GeoModel. Live Icy Java body-wing runtime audit: both Arabian and Andalusian pass 48 active, contiguous 50 ms ticks each; every sample includes 21 nondegenerate body cuboids and 146 overlay wing cuboids, with zero OBB contacts. Andalusian skips two degenerate source cubes. Four screenshots per breed were captured separately after the audit; they show live renderer attachment but do not correspond to same-ordinal collision samples. Reports: reports/rigging/ICY_JAVA_BODY_WING_CLEARANCE_ARABIAN_CURRENT_GEOMETRY.json and reports/rigging/ICY_JAVA_BODY_WING_CLEARANCE_ANDALUSIAN_CURRENT_GEOMETRY.json; reviewed sheet: renders/contact_sheets/42_icy_java_body_wing_gait_runtime.png. Live Icy Andalusian jump/recovery pose audit: 48 contiguous 50 ms samples of 21 nondegenerate body cubes and 146 wing cubes, zero body-wing OBB contacts; cue-to-first sample was 85.0 ms and the first frame was gated on positive vertical movement. The harness calls vanilla executeRidersJump and Icy's jump cue, with an explicit vertical impulse for synchronized capture.  20 real Forge screenshots were captured at synchronized jump offsets [0, 4, 8, 12, 16] ticks from 4 cardinal views (front, left, rear, right) and visually reviewed in `renders/contact_sheets/43_icy_java_jump_pose_runtime.png`. This is pose/clearance evidence, not production GeckoLib retargeting or rider clearance. Reports: reports/rigging/ICY_JAVA_BODY_WING_JUMP_CLEARANCE_ANDALUSIAN_CURRENT_GEOMETRY.json and reports/visual/ICY_JAVA_JUMP_VISUAL_CAPTURE.json. Live Icy Arabian jump/recovery pose audit: 48 contiguous 50 ms samples of 21 nondegenerate body cubes and 146 wing cubes, zero body-wing OBB contacts; cue-to-first sample was 95.0 ms. The harness invokes vanilla executeRidersJump and the Icy jump cue with a documented test vertical impulse. Report: reports/rigging/ICY_JAVA_BODY_WING_JUMP_CLEARANCE_ARABIAN_CURRENT_GEOMETRY.json. Live Icy graze/rear validation passed on Arabian and Andalusian: 4 breed-pose combinations, 192 contiguous 50 ms OBB samples, all with zero body-wing, wing-rider-body (0), and wing-rider-armor (0) contacts; 12 rider and 10 diamond-armor cuboids were synchronized per sample, and the requested Icy pose weight held at 1.0. Wing meshes stayed at least 1.125 blocks above the flat test ground in these samples. Four cardinal mounted screenshots per scenario were visually reviewed in `renders/contact_sheets/44_icy_java_original_poses_runtime.png`. This audits the current Java overlay in held Icy poses; it does not prove production GeoModel pose retargeting. Report: reports/visual/ICY_JAVA_ORIGINAL_POSES_RUNTIME.json.",
+    "missing": "Import the generated temporary sequence tracks into a diagnostic GeckoLib resource and compare live rotations; implement and evaluate original Icy pose retargeting in the production GeoModel, then repeat mounted clearance validation through those transitions; verify actual flight-state transitions and approve final wing silhouette/art direction. The live graze/rear and jump pose checks do not establish production animation playback."
+  },
+  "TEXTURE_PHASE_READY": {
+    "status": "PARTIAL",
+    "evidence": "Original 128×128 body UV coordinates retained; new-cube UV islands packed in a 256×256 atlas and automatically checked for bounds and overlap.",
+    "missing": "Visual/material sampling against the live Icy horse texture and final texture routing; final art is out of scope."
+  },
+  "models": {
+    "unicorn": "unicorn_small: 27 bones, 34 cubes, 272 raw vertex instances, 408 triangle equivalent",
+    "pegasus": "pegasus_medium: 88 bones, 169 cubes, 1352 raw vertex instances, 2028 triangle equivalent"
+  },
+  "variants": {
+    "Ivory": "unicorn_white",
+    "Obsidian": "unicorn_black",
+    "Celestial": "pegasus_white",
+    "Eclipse": "pegasus_black"
+  },
+  "renders": {
+    "static_files": 192,
+    "animation_views": 2408,
+    "animation_sampled_frames": 739,
+    "native_geckolib_active_frames": 21,
+    "grouped_debug_views": 34,
+    "rig_overlay_views": 36,
+    "isolated_wing_closeups": 72,
+    "dimensions": "1920x1080 px",
+    "in_game_screenshot_files": 1039,
+    "curated_root_in_game_screenshot_files": 309,
+    "in_game_current_geometry": true,
+    "native_geckolib_source_flap_frames": 21,
+    "current_geometry_rider_obb_views": 32,
+    "current_geometry_diamond_armor_obb_views": 32,
+    "current_geometry_dynamic_rider_flap_samples": 21,
+    "current_geometry_equipment_samples": 0,
+    "current_geometry_saddle_pair_frame_hits": null,
+    "current_geometry_armor_pair_frame_hits": null,
+    "animation_preview_gifs": 14,
+    "current_geometry_diamond_armor_flap_samples": 21
+  },
+  "runtime_geometry": {
+    "current_pegasus_geometry_sha256": "31113990bb4d25cddd487d83aa03c6a6e717ac8157cce86d43b37f08a0d2c2fa",
+    "earlier_capture_geometry_sha256": "6abd40e289a35b054f5d413e1f85411c0fa61adc031582fc0ea5aa3f281ddfc1",
+    "current_harness_jar_sha256": "782E2096928E43BD04F9B6E5E0602672F71A085D0E9BB57A1C4CCA103676612E",
+    "current_geometry_recaptured_in_game": true,
+    "rider_capture_report_matches_current_geometry": true,
+    "rider_armor_capture_matches_current_geometry": false,
+    "equipment_report_matches_current_geometry": false,
+    "native_geckolib_capture_matches_current_geometry": true,
+    "native_geckolib_source_spec_flap_matches_current_geometry": true,
+    "native_geckolib_source_spec_flap_frames": 21,
+    "native_geckolib_interpolation_matches_current_geometry": false,
+    "native_geckolib_interpolation_report": "NATIVE_GECKOLIB_INTERPOLATION_VALIDATION.json",
+    "rider_armor_all_pose_capture_matches_current_geometry": true,
+    "dynamic_diamond_armor_capture_matches_current_geometry": true,
+    "wing_symmetry_matches_current_geometry": true,
+    "icy_java_gait_body_wing_clearance_matches_current_geometry": true,
+    "icy_java_gait_body_wing_reports": [
+      "ICY_JAVA_BODY_WING_CLEARANCE_ARABIAN_CURRENT_GEOMETRY.json",
+      "ICY_JAVA_BODY_WING_CLEARANCE_ANDALUSIAN_CURRENT_GEOMETRY.json"
+    ],
+    "icy_java_jump_body_wing_clearance_matches_current_geometry": true,
+    "icy_java_jump_body_wing_report": "ICY_JAVA_BODY_WING_JUMP_CLEARANCE_ANDALUSIAN_CURRENT_GEOMETRY.json",
+    "icy_java_arabian_jump_body_wing_clearance_matches_current_geometry": true,
+    "icy_java_arabian_jump_body_wing_report": "ICY_JAVA_BODY_WING_JUMP_CLEARANCE_ARABIAN_CURRENT_GEOMETRY.json",
+    "icy_java_original_graze_rear_body_wing_clearance_matches_current_geometry": true,
+    "icy_java_original_pose_report": "ICY_JAVA_ORIGINAL_POSES_RUNTIME.json",
+    "icy_java_gait_body_wing_screenshot_hashes": {
+      "arabian": {
+        "renders/in_game/mythic_equines_icy_body_wing_arabian_frame_00.png": "a599191ea92958706dc47415b6a1fe739a06e885a90408b0b701d7f41588d7e8",
+        "renders/in_game/mythic_equines_icy_body_wing_arabian_frame_15.png": "19f77a948460a31521e5deab83b95809878f9b374eaafc19e87d34115cbc170d",
+        "renders/in_game/mythic_equines_icy_body_wing_arabian_frame_30.png": "51724fa1ff2b209f7261b7f9caa6019c85db3ce89ebc91a2436d13cd153746c3",
+        "renders/in_game/mythic_equines_icy_body_wing_arabian_frame_47.png": "55c1e787e9bbca469a54f823b33a627e545c105c88a2bb3b5d758151e4b18fd1"
+      },
+      "andalusian": {
+        "renders/in_game/mythic_equines_icy_body_wing_andalusian_frame_00.png": "73ce80c2337b7145aba56b4ce7c16457f147485e6658657885c72ffd28c51a66",
+        "renders/in_game/mythic_equines_icy_body_wing_andalusian_frame_15.png": "a140b5aed2bbe751f0bc608d61f59b30c708fd4bc07506689ada424fdaa1d045",
+        "renders/in_game/mythic_equines_icy_body_wing_andalusian_frame_30.png": "89eac69713ca288aed34bceec3744c12142d3cf53c6dddc7f7ed9aab4990e1a2",
+        "renders/in_game/mythic_equines_icy_body_wing_andalusian_frame_47.png": "65367d165a8f087de25dc445d3848d8bc7a8a11894ac9e92dace16dca9a4da29"
+      }
+    }
+  },
+  "license": "Local-development composites only; do not redistribute without express permission for Icy assets"
+}

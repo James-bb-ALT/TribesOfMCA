@@ -1,0 +1,359 @@
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "Windows_NT" == "Windows_NT" setlocal
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DIRNAME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\" == "" set DIRNAME=. 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_BASE_NAME=gradlew 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>for %i in ("C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\") do set APP_HOME=%~fi 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set APP_HOME=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\ 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_HOME=C:\Users\victo\.jdks\temurin-17 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set JAVA_EXE=C:\Users\victo\.jdks\temurin-17/bin/java.exe 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if exist "C:\Users\victo\.jdks\temurin-17/bin/java.exe" goto execute 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set CLASSPATH=C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>"C:\Users\victo\.jdks\temurin-17/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain --no-daemon -I C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\qa.init.gradle runClient 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.8/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp
+> Task :downloadMCMeta
+
+> Task :downloadAssets
+Downloading: https://piston-meta.mojang.com/v1/packages/3c791ba235bd9058bb3008ea29ef7f48f90cb5c7/5.json
+
+Downloading: https://resources.download.minecraft.net/1e/1ee62683b58e3d98c20bf3681f6bbf2357aeba99 Asset: minecraft/lang/ar_sa.json
+Downloading: https://resources.download.minecraft.net/cb/cbd12d5e695abae3ca17d560cb0a5dfa225e4441 Asset: minecraft/lang/az_az.json
+Downloading: https://resources.download.minecraft.net/f7/f785e40645b911b87cbba7c6d810246ff7418eb6 Asset: minecraft/lang/ba_ru.json
+Downloading: https://resources.download.minecraft.net/c5/c502fedf6925a428c827002af2e33b3ec9c42251 Asset: minecraft/lang/bar.json
+Downloading: https://resources.download.minecraft.net/e8/e8328675b2779b0b237693edc7163ed6655e3cf2 Asset: minecraft/lang/be_by.json
+Downloading: https://resources.download.minecraft.net/6f/6f572318a121ea4341216f8f135ad83a452ec619 Asset: minecraft/lang/be_latn.json
+Downloading: https://resources.download.minecraft.net/4c/4c3175b1eaeb06e50c84b58263335f019a5717ba Asset: minecraft/lang/br_fr.json
+Downloading: https://resources.download.minecraft.net/7d/7d666c2a37a020eba8e33cce16ce8d8f45d1569a Asset: minecraft/lang/brb.json
+Downloading: https://resources.download.minecraft.net/b0/b0b77b5c844a271b315e692196f4e8430e16f22d Asset: minecraft/lang/cbk_zam.json
+Downloading: https://resources.download.minecraft.net/d2/d229f7817deac5a72e4599d7de1c31c37af54002 Asset: minecraft/lang/cs_cz.json
+Downloading: https://resources.download.minecraft.net/20/20727357b8390a4d33f463dc28ecd66b9388da47 Asset: minecraft/lang/cv_cu.json
+Downloading: https://resources.download.minecraft.net/ba/baed17c2a5a50dbad0834d570aa085248bc15d2b Asset: minecraft/lang/cy_gb.json
+Downloading: https://resources.download.minecraft.net/6c/6c2ccbc7e75c5018dca293b9347b1e58806e562e Asset: minecraft/lang/da_dk.json
+Downloading: https://resources.download.minecraft.net/9f/9ffc0ea3994d51238b18e0478a1bfcb8fcb1ca68 Asset: minecraft/lang/de_at.json
+Downloading: https://resources.download.minecraft.net/a4/a42fab3cb90307cc3f9a3665f15761289e79d8eb Asset: minecraft/lang/de_ch.json
+Downloading: https://resources.download.minecraft.net/e9/e97a4b43cee3648a0b5de65ba0494a5c0a35a83b Asset: minecraft/lang/de_de.json
+Downloading: https://resources.download.minecraft.net/bd/bdfddb34e33da36ff5de5f6bcecc54cb581df5ef Asset: minecraft/lang/el_gr.json
+Downloading: https://resources.download.minecraft.net/4a/4a234df7842681a1d3f4b96d5f04dbe9d1abb50f Asset: minecraft/lang/en_au.json
+Downloading: https://resources.download.minecraft.net/2c/2c0d725e01a2eb2038d0d4529af0f84e950aad25 Asset: minecraft/lang/en_ca.json
+Downloading: https://resources.download.minecraft.net/04/04c6316527d7e7af4126551b1ebb78fd052895e3 Asset: minecraft/lang/en_nz.json
+Downloading: https://resources.download.minecraft.net/3f/3f8e3a93c40add9506335c263def9f2848b5dc0a Asset: minecraft/lang/en_ud.json
+Downloading: https://resources.download.minecraft.net/41/41fc8f30e1f9bcc30569fc279d827804d0ee94d2 Asset: minecraft/lang/enp.json
+Downloading: https://resources.download.minecraft.net/f1/f1348f3021a61e24148c0a6ebbcd14e98b31bf74 Asset: minecraft/lang/eo_uy.json
+Downloading: https://resources.download.minecraft.net/91/9168d4f96196c5c22cf5085a369d424d9ad303b3 Asset: minecraft/lang/es_cl.json
+Downloading: https://resources.download.minecraft.net/66/66089d793bdb714f01b3e233171ee053a191fb54 Asset: minecraft/lang/es_ec.json
+Downloading: https://resources.download.minecraft.net/9f/9fcfa9969ef20ea918de8c7a7e03379ca78074fe Asset: minecraft/lang/es_es.json
+Downloading: https://resources.download.minecraft.net/5e/5ecd0d7ff28526e955e826b3a043e786b3e76ed4 Asset: minecraft/lang/es_mx.json
+Downloading: https://resources.download.minecraft.net/50/50a042de505b88cfa9fa4ae219d8aa76e9042bee Asset: minecraft/lang/es_ve.json
+Downloading: https://resources.download.minecraft.net/25/2541051254ebb0377921ede93e85d455d7deb4e7 Asset: minecraft/lang/esan.json
+Downloading: https://resources.download.minecraft.net/0b/0b46cb5e971602148e4eafc1a4fd458714874d9b Asset: minecraft/lang/et_ee.json
+Downloading: https://resources.download.minecraft.net/8f/8f7240979ffe3c09de5d0af3a3636d6e1a353bf1 Asset: minecraft/lang/eu_es.json
+Downloading: https://resources.download.minecraft.net/c6/c60d36c57dec624e2ed710a3565acf9eb6672737 Asset: minecraft/lang/fi_fi.json
+Downloading: https://resources.download.minecraft.net/b3/b390a479d3312d8969027a285122c19da6ebcc1e Asset: minecraft/lang/fil_ph.json
+Downloading: https://resources.download.minecraft.net/11/11ddf169add9fad2da10818efbfd52ee3572f760 Asset: minecraft/lang/fo_fo.json
+Downloading: https://resources.download.minecraft.net/50/50d453ee61c2c8b9d6e13e4b606d94ffc9670456 Asset: minecraft/lang/fr_ch.json
+Downloading: https://resources.download.minecraft.net/26/2698fb505d8d763f9b1341eb251f036264fe4632 Asset: minecraft/lang/fr_fr.json
+Downloading: https://resources.download.minecraft.net/e5/e53b48a068ecd0b0d690ab1c0701e7f12de3ba03 Asset: minecraft/lang/fur_it.json
+Downloading: https://resources.download.minecraft.net/a4/a4a6b77f994b67e27c43020596c4e1c6224cf681 Asset: minecraft/lang/fy_nl.json
+Downloading: https://resources.download.minecraft.net/ea/eaf7caf2051f89337136b7cee73e536477a12784 Asset: minecraft/lang/gl_es.json
+Downloading: https://resources.download.minecraft.net/dd/dd614639b93081add41db74687bda7ed0d3a73b1 Asset: minecraft/lang/go_fr.json
+Downloading: https://resources.download.minecraft.net/81/817d0b090a06648a468422bc87b5b63b3085e855 Asset: minecraft/lang/got_de.json
+Downloading: https://resources.download.minecraft.net/bc/bc0854cc2c7991f1af2f08e2f8797a3e1fc69015 Asset: minecraft/lang/hal_ua.json
+Downloading: https://resources.download.minecraft.net/92/928a0b587e26d56421a761ab367046e6d92d70a5 Asset: minecraft/lang/he_il.json
+Downloading: https://resources.download.minecraft.net/1d/1d1077f927f1ee83155d1cf9d67058197d189ef9 Asset: minecraft/lang/hi_in.json
+Downloading: https://resources.download.minecraft.net/8c/8c848ae8c72fbcc2121cb59cffe0c2414c4015f1 Asset: minecraft/lang/hn_no.json
+Downloading: https://resources.download.minecraft.net/f0/f09fe072bba6fab4d67195f7ac659fabd4346398 Asset: minecraft/lang/hr_hr.json
+Downloading: https://resources.download.minecraft.net/dc/dc6c55336e452b6c6d15470a3dfc0bd17bd7287b Asset: minecraft/lang/id_id.json
+Downloading: https://resources.download.minecraft.net/cb/cbfc48c603f11ac36a55480e2d58d6929550470d Asset: minecraft/lang/ig_ng.json
+Downloading: https://resources.download.minecraft.net/d8/d899f7833f9df8e8ca1c261f51f1155fab2de77c Asset: minecraft/lang/it_it.json
+Downloading: https://resources.download.minecraft.net/b4/b4c05fb7991310a7b9f918cae07f10dbeca35b32 Asset: minecraft/lang/ja_jp.json
+Downloading: https://resources.download.minecraft.net/34/340996444ea195da4aa53f5a7465e62e59faffbb Asset: minecraft/lang/jbo_en.json
+Downloading: https://resources.download.minecraft.net/74/748347d381d149e5c7f6cbdf97261398af16b4f7 Asset: minecraft/lang/jv_id.json
+Downloading: https://resources.download.minecraft.net/ae/ae1ff3ff419986f66a60d2ef0f98c18ce137afff Asset: minecraft/lang/ko_kr.json
+Downloading: https://resources.download.minecraft.net/4e/4e963171416ad96ad8b86b9e18c97124fb55fe65 Asset: minecraft/lang/ksh.json
+Downloading: https://resources.download.minecraft.net/f3/f30194513c43034f5e2247ee6681b777bce13ce1 Asset: minecraft/lang/la_la.json
+Downloading: https://resources.download.minecraft.net/16/169e2caa44ea6411a5cb22e20359d426247b1c0d Asset: minecraft/lang/lmo.json
+Downloading: https://resources.download.minecraft.net/b1/b10ae8115f4b53330852ba65f079cf32d470e72c Asset: minecraft/lang/lol_us.json
+Downloading: https://resources.download.minecraft.net/f9/f95de429c675956e818a16f97efadc3fde62a161 Asset: minecraft/lang/lzh.json
+Downloading: https://resources.download.minecraft.net/d6/d62f1831143de8059cd2305e8d1f6cb3043f45c9 Asset: minecraft/lang/mt_mt.json
+Downloading: https://resources.download.minecraft.net/11/11ece85a47c114910e28e7af89e911c223f5595b Asset: minecraft/lang/nl_nl.json
+Downloading: https://resources.download.minecraft.net/01/01ba05cb7a31e46fbe819e28c5fc9fc0a33346c4 Asset: minecraft/lang/oc_fr.json
+Downloading: https://resources.download.minecraft.net/10/10ca1f3f8bf5f1b9a38d036db896f3b3e9cc5a6c Asset: minecraft/lang/ovd.json
+Downloading: https://resources.download.minecraft.net/a3/a3d6207ae07942cc89fb31ce8d405f4c5f4ef9c3 Asset: minecraft/lang/pls.json
+Downloading: https://resources.download.minecraft.net/cb/cb81ebcef1c9168b5160172692c3915ed3e06d8d Asset: minecraft/lang/pt_br.json
+Downloading: https://resources.download.minecraft.net/7a/7a89658ea73a7c25f6d5d430ec09c169872140e1 Asset: minecraft/lang/pt_pt.json
+Downloading: https://resources.download.minecraft.net/5b/5bc2048b705ab2f7f02aa6da36e19f5fcd89617c Asset: minecraft/lang/qcb_es.json
+Downloading: https://resources.download.minecraft.net/7e/7ec05f4564414a9cb6f6ff6c2d15f1bc78c0f3d5 Asset: minecraft/lang/qid.json
+Downloading: https://resources.download.minecraft.net/d0/d04dbba54371943b9dbf6278781642d2c7f16936 Asset: minecraft/lang/ro_ro.json
+Downloading: https://resources.download.minecraft.net/71/7128e0324a656a8916696893e03a3e97584daf8f Asset: minecraft/lang/rpr.json
+Downloading: https://resources.download.minecraft.net/12/1295e34c45fe56148202dfb62a9488aee1a41b3c Asset: minecraft/lang/ru_ru.json
+Downloading: https://resources.download.minecraft.net/e2/e252e98cf3dc426e539c355a2a46b76b48f542e0 Asset: minecraft/lang/sl_si.json
+Downloading: https://resources.download.minecraft.net/91/91ca7a258043304a005baa2a35420bd6d4167931 Asset: minecraft/lang/sv_se.json
+Downloading: https://resources.download.minecraft.net/81/817439ec1e4d2b7d2fb848c328b8ff29dae276eb Asset: minecraft/lang/sxu.json
+Downloading: https://resources.download.minecraft.net/5f/5fda46570aef995208e19d593e13e66f9d1fe506 Asset: minecraft/lang/szl.json
+Downloading: https://resources.download.minecraft.net/55/5598fda6472546858d247d8dc63add5af72146fa Asset: minecraft/lang/tl_ph.json
+Downloading: https://resources.download.minecraft.net/48/4815be79b515b55c35b90c54a40d3f89768d96aa Asset: minecraft/lang/tok.json
+Downloading: https://resources.download.minecraft.net/5f/5f0f84c21f141b90f025f9bc3bb1048d10452b82 Asset: minecraft/lang/tr_tr.json
+Downloading: https://resources.download.minecraft.net/35/3535c800fe52e3594b3cab53b25d000082b7e497 Asset: minecraft/lang/uk_ua.json
+Downloading: https://resources.download.minecraft.net/1a/1ab5d8f8fef1dddd43eea9332dbe2a45ccf9f383 Asset: minecraft/lang/uz_uz.json
+Downloading: https://resources.download.minecraft.net/25/251a2150781cc6fad36dacd6593666bb60cd26e3 Asset: minecraft/lang/val_es.json
+Downloading: https://resources.download.minecraft.net/f8/f8e3f204137fc3fe2a6294bac7eececaefae7af1 Asset: minecraft/lang/vi_vn.json
+Downloading: https://resources.download.minecraft.net/6d/6d2c759b43188cb289a330107a54e19faa44e45a Asset: minecraft/lang/vro.json
+Downloading: https://resources.download.minecraft.net/7c/7c60b36e3ea18ed292cad354cb8ff4e9e85ef39d Asset: minecraft/lang/zh_cn.json
+Downloading: https://resources.download.minecraft.net/a6/a68cde97c8244091058ca42937b8b48df1fe690d Asset: minecraft/lang/zh_hk.json
+Downloading: https://resources.download.minecraft.net/9a/9acc3707be4d35895ea387a7dc7d8a0940f26653 Asset: minecraft/lang/zh_tw.json
+Downloading: https://resources.download.minecraft.net/c8/c8ae8d7f931355c28af9b3ba4a4da10565331f73 Asset: minecraft/lang/zlm_arab.json
+
+> Task :extractNatives
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunClient
+> Task :prepareRunClientCompile UP-TO-DATE
+
+> Task :runClient
+2026-11-24 14:54:19,387 main WARN Advanced terminal features are not available in this environment
+[14:54:19] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 5, --assetsDir, C:\Users\victo\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.3.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
+[14:54:19] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[14:54:19] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\client\config\fml.toml is not correct. Correcting
+[14:54:19] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[14:54:19] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[14:54:19] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowShowCPU] was corrected from null to false
+[14:54:19] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[14:54:19] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[14:54:21] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[14:54:21] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/victo/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[14:54:21] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: NVIDIA GeForce RTX 3080/PCIe/SSE2 GL version 4.6.0 NVIDIA 616.92, NVIDIA Corporation
+[14:54:21] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.0\d7ebc62120f202109e300e084ca1a31a7b946a62\javafmllanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[14:54:21] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.0\1bf3e845ea0ce750096da8c71c8364b188ab74d4\lowcodelanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[14:54:21] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.0\6093682e943ddccbabf70539319d7f2fe64db2e7\mclanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[14:54:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.0\3b6be96aba3e323f3c918e8ef6a96312d82d76ad\fmlcore-1.20.1-47.3.0.jar is missing mods.toml file
+[14:54:22] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 5 dependencies adding them to mods collection
+[14:54:25] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[14:54:25] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\victo\.gradle\caches\forge_gradle\assets, --assetIndex, 5]
+[14:54:26] [main/WARN] [mixin/]: Error loading class: toughasnails/init/ModTags$Items (java.lang.ClassNotFoundException: toughasnails.init.ModTags$Items)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/ExtendedCreature (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.ExtendedCreature)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/player/vampire/VampirePlayer (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.player.vampire.VampirePlayer)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/blockentity/TotemBlockEntity (java.lang.ClassNotFoundException: de.teamlapen.vampirism.blockentity.TotemBlockEntity)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/util/VampirismEventFactory (java.lang.ClassNotFoundException: de.teamlapen.vampirism.util.VampirismEventFactory)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/factions/FactionRegistry (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.factions.FactionRegistry)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/items/StakeItem (java.lang.ClassNotFoundException: de.teamlapen.vampirism.items.StakeItem)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/items/CrossbowArrowItem (java.lang.ClassNotFoundException: de.teamlapen.vampirism.items.CrossbowArrowItem)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/factions/FactionPredicate (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.factions.FactionPredicate)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: dev/otectus/mcacrime/detect/CrimeGate (java.lang.ClassNotFoundException: dev.otectus.mcacrime.detect.CrimeGate)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: toughasnails/thirst/ThirstHandler (java.lang.ClassNotFoundException: toughasnails.thirst.ThirstHandler)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/container/CookingPotResultSlot (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.container.CookingPotResultSlot)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/CookingPotBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.CookingPotBlockEntity)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/SkilletBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.SkilletBlockEntity)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/tiviacz/pizzadelight/container/slots/PizzaStationResultSlot (java.lang.ClassNotFoundException: com.tiviacz.pizzadelight.container.slots.PizzaStationResultSlot)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/StoveBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.StoveBlock)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/AbstractStoveBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.AbstractStoveBlock)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: top/theillusivec4/curios/common/data/CuriosEntityManager (java.lang.ClassNotFoundException: top.theillusivec4.curios.common.data.CuriosEntityManager)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/QueryProcDayProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.QueryProcDayProcedure)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/QueryProcDayFullProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.QueryProcDayFullProcedure)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/server/world/data/RoomWorkflow (java.lang.ClassNotFoundException: forge.net.conczin.mca.server.world.data.RoomWorkflow)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/entity/ai/brain/tasks/SeekIndoorShelterTask (java.lang.ClassNotFoundException: forge.net.conczin.mca.entity.ai.brain.tasks.SeekIndoorShelterTask)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/server/world/data/RoomWorkflow (java.lang.ClassNotFoundException: forge.net.conczin.mca.server.world.data.RoomWorkflow)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/common/capability/temperature/AbstractTempCap (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.common.capability.temperature.AbstractTempCap)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/util/world/WorldHelper (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.util.world.WorldHelper)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/common/blockentity/HearthBlockEntity (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.common.blockentity.HearthBlockEntity)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/api/temperature/modifier/WaterTempModifier (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.api.temperature.modifier.WaterTempModifier)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/common/temperature/BlockModifier (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.common.temperature.BlockModifier)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/util/internal/TemperatureUtilInternal (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.util.internal.TemperatureUtilInternal)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/common/integration/sereneseasons/SereneSeasonsModifier (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.common.integration.sereneseasons.SereneSeasonsModifier)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/util/WorldUtil (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.util.WorldUtil)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: toughasnails/temperature/TemperatureHelperImpl (java.lang.ClassNotFoundException: toughasnails.temperature.TemperatureHelperImpl)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: toughasnails/temperature/TemperatureHelperImpl (java.lang.ClassNotFoundException: toughasnails.temperature.TemperatureHelperImpl)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: toughasnails/client/handler/TooltipHandler (java.lang.ClassNotFoundException: toughasnails.client.handler.TooltipHandler)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: wb/stardewhud/hud/components/TimeDisplayComponent (java.lang.ClassNotFoundException: wb.stardewhud.hud.components.TimeDisplayComponent)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: wb/stardewhud/hud/components/SeasonComponent (java.lang.ClassNotFoundException: wb.stardewhud.hud.components.SeasonComponent)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: snownee/jade/util/ModIdentification (java.lang.ClassNotFoundException: snownee.jade.util.ModIdentification)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/mrbysco/justenoughprofessions/RenderHelper (java.lang.ClassNotFoundException: com.mrbysco.justenoughprofessions.RenderHelper)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/mrbysco/justenoughprofessions/VillagerCache (java.lang.ClassNotFoundException: com.mrbysco.justenoughprofessions.VillagerCache)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/yungnickyoung/minecraft/travelerstitles/render/TitleRenderer (java.lang.ClassNotFoundException: com.yungnickyoung.minecraft.travelerstitles.render.TitleRenderer)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/ReturnVanillaTimeProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.ReturnVanillaTimeProcedure)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: top/theillusivec4/curios/client/render/CuriosLayer (java.lang.ClassNotFoundException: top.theillusivec4.curios.client.render.CuriosLayer)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/mrcrayfish/backpacked/client/renderer/entity/layers/BackpackLayer (java.lang.ClassNotFoundException: com.mrcrayfish.backpacked.client.renderer.entity.layers.BackpackLayer)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: com/evandev/reliable_backpacks/client/rendering/BackpackLayer (java.lang.ClassNotFoundException: com.evandev.reliable_backpacks.client.rendering.BackpackLayer)
+[14:54:26] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/client/renderer/entity/layers/VampirePlayerHeadLayer (java.lang.ClassNotFoundException: de.teamlapen.vampirism.client.renderer.entity.layers.VampirePlayerHeadLayer)
+[14:54:26] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[14:54:27] [main/FATAL] [mixin/]: Mixin apply failed forge-mca.mixin.json:MixinTranslatableText -> net.minecraft.network.chat.contents.TranslatableContents: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException Critical injection failure: @Inject annotation on mca$updateTranslations could not find any targets matching 'Lnet/minecraft/network/chat/contents/TranslatableContents;m_237524_()V' in net.minecraft.network.chat.contents.TranslatableContents. Using refmap forge-mca.refmap.json [PREINJECT Applicator Phase -> forge-mca.mixin.json:MixinTranslatableText -> Prepare Injections ->  -> handler$zbd000$mca$updateTranslations(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V -> Parse]
+org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: Critical injection failure: @Inject annotation on mca$updateTranslations could not find any targets matching 'Lnet/minecraft/network/chat/contents/TranslatableContents;m_237524_()V' in net.minecraft.network.chat.contents.TranslatableContents. Using refmap forge-mca.refmap.json [PREINJECT Applicator Phase -> forge-mca.mixin.json:MixinTranslatableText -> Prepare Injections ->  -> handler$zbd000$mca$updateTranslations(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V -> Parse]
+	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.validateTargets(InjectionInfo.java:656) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.findTargets(InjectionInfo.java:587) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.readAnnotation(InjectionInfo.java:330) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.<init>(InjectionInfo.java:316) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.<init>(InjectionInfo.java:308) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo.<init>(CallbackInjectionInfo.java:46) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?] {}
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?] {}
+	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo$InjectorEntry.create(InjectionInfo.java:149) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.parse(InjectionInfo.java:708) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinTargetContext.prepareInjections(MixinTargetContext.java:1311) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.prepareInjections(MixinApplicatorStandard.java:1042) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyMixin(MixinApplicatorStandard.java:393) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:325) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.apply(TargetClassContext.java:383) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.applyMixins(TargetClassContext.java:365) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:363) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClass(MixinTransformer.java:250) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.service.modlauncher.MixinTransformationHandler.processClass(MixinTransformationHandler.java:131) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at org.spongepowered.asm.launch.MixinLaunchPluginLegacy.processClass(MixinLaunchPluginLegacy.java:131) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4] {}
+	at cpw.mods.modlauncher.serviceapi.ILaunchPluginService.processClassWithFlags(ILaunchPluginService.java:156) ~[modlauncher-10.0.9.jar:10.0.9+10.0.9+main.dcd20f30] {}
+	at cpw.mods.modlauncher.LaunchPluginHandler.offerClassNodeToPlugins(LaunchPluginHandler.java:88) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.ClassTransformer.transform(ClassTransformer.java:120) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.TransformingClassLoader.maybeTransformClassBytes(TransformingClassLoader.java:50) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.readerToClass(ModuleClassLoader.java:113) ~[securejarhandler-2.1.10.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.lambda$findClass$15(ModuleClassLoader.java:219) ~[securejarhandler-2.1.10.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.loadFromModule(ModuleClassLoader.java:229) ~[securejarhandler-2.1.10.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.findClass(ModuleClassLoader.java:219) ~[securejarhandler-2.1.10.jar:?] {}
+	at cpw.mods.cl.ModuleClassLoader.loadClass(ModuleClassLoader.java:135) ~[securejarhandler-2.1.10.jar:?] {}
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:525) ~[?:?] {}
+	at net.minecraft.network.chat.Component.translatable(Component.java:444) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar:?] {re:computing_frames,re:classloading}
+	at net.minecraft.commands.BrigadierExceptions.<clinit>(BrigadierExceptions.java:24) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar:?] {re:classloading}
+	at net.minecraft.SharedConstants.<clinit>(SharedConstants.java:216) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar:?] {re:classloading}
+	at net.minecraft.client.main.Main.main(Main.java:59) ~[forge-1.20.1-47.3.0_mapped_official_1.20.1.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}
+Exception in thread "main" java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:32)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.Launcher.run(Launcher.java:108)
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.3.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99) ~[fmlloader-1.20.1-47.3.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.ForgeClientUserdevLaunchHandler.devService(ForgeClientUserdevLaunchHandler.java:19) ~[fmlloader-1.20.1-47.3.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonDevLaunchHandler.lambda$makeService$7(CommonDevLaunchHandler.java:135) ~[fmlloader-1.20.1-47.3.0.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.Launcher.main(Launcher.java:78)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26)
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23)
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.bootstraplauncher@1.1.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141)
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?] {}
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?] {}
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111)
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99)
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.targets.ForgeClientUserdevLaunchHandler.devService(ForgeClientUserdevLaunchHandler.java:19)
+	at MC-BOOTSTRAP/fmlloader@1.20.1-47.3.0/net.minecraftforge.fml.loading.targets.CommonDevLaunchHandler.lambda$makeService$7(CommonDevLaunchHandler.java:135)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30)
+	... 7 more
+Caused by: org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:392)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClass(MixinTransformer.java:250)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.service.modlauncher.MixinTransformationHandler.processClass(MixinTransformationHandler.java:131)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.launch.MixinLaunchPluginLegacy.processClass(MixinLaunchPluginLegacy.java:131)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.serviceapi.ILaunchPluginService.processClassWithFlags(ILaunchPluginService.java:156)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.LaunchPluginHandler.offerClassNodeToPlugins(LaunchPluginHandler.java:88)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.ClassTransformer.transform(ClassTransformer.java:120)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.9/cpw.mods.modlauncher.TransformingClassLoader.maybeTransformClassBytes(TransformingClassLoader.java:50)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.readerToClass(ModuleClassLoader.java:113)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.lambda$findClass$15(ModuleClassLoader.java:219)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.loadFromModule(ModuleClassLoader.java:229)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.findClass(ModuleClassLoader.java:219)
+	at cpw.mods.securejarhandler/cpw.mods.cl.ModuleClassLoader.loadClass(ModuleClassLoader.java:135)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.network.chat.Component.translatable(Component.java:444)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.commands.BrigadierExceptions.<clinit>(BrigadierExceptions.java:24)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.SharedConstants.<clinit>(SharedConstants.java:216)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.client.main.Main.main(Main.java:59)
+	... 16 more
+Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [forge-mca.mixin.json:MixinTranslatableText] from phase [DEFAULT] in config [forge-mca.mixin.json] FAILED during APPLY
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.handleMixinError(MixinProcessor.java:636)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.handleMixinApplyError(MixinProcessor.java:588)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:379)
+	... 33 more
+Caused by: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: Critical injection failure: @Inject annotation on mca$updateTranslations could not find any targets matching 'Lnet/minecraft/network/chat/contents/TranslatableContents;m_237524_()V' in net.minecraft.network.chat.contents.TranslatableContents. Using refmap forge-mca.refmap.json [PREINJECT Applicator Phase -> forge-mca.mixin.json:MixinTranslatableText -> Prepare Injections ->  -> handler$zbd000$mca$updateTranslations(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V -> Parse]
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.injection.struct.InjectionInfo.validateTargets(InjectionInfo.java:656)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.injection.struct.InjectionInfo.findTargets(InjectionInfo.java:587)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.injection.struct.InjectionInfo.readAnnotation(InjectionInfo.java:330)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.injection.struct.InjectionInfo.<init>(InjectionInfo.java:316)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.injection.struct.InjectionInfo.<init>(InjectionInfo.java:308)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo.<init>(CallbackInjectionInfo.java:46)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.injection.struct.InjectionInfo$InjectorEntry.create(InjectionInfo.java:149)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.injection.struct.InjectionInfo.parse(InjectionInfo.java:708)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinTargetContext.prepareInjections(MixinTargetContext.java:1311)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.prepareInjections(MixinApplicatorStandard.java:1042)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyMixin(MixinApplicatorStandard.java:393)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:325)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.TargetClassContext.apply(TargetClassContext.java:383)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.TargetClassContext.applyMixins(TargetClassContext.java:365)
+	at MC-BOOTSTRAP/org.spongepowered.mixin/org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:363)
+	... 33 more
+
+> Task :runClient FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':runClient'.
+> Process 'command 'C:\Users\victo\.jdks\temurin-17\bin\java.exe'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.8/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1m 18s
+10 actionable tasks: 7 executed, 3 up-to-date
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if 1 EQU 0 goto mainEnd 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>rem Set variable GRADLE_EXIT_CONSOLE if you need the _script_ return code instead of 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>rem the _cmd.exe /c_ return code! 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>set EXIT_CODE=1 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if 1 EQU 0 set EXIT_CODE=1 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>if not "" == "" exit 1 
+
+C:\Users\victo\Downloads\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201>exit /b 1 

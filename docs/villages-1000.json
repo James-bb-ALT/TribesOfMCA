@@ -1,0 +1,487 @@
+{
+  "templates": [
+    {
+      "id": "tribesofmca:modular/haudenosaunee/bark_longhouse_small",
+      "size": [
+        15,
+        12,
+        25
+      ],
+      "residents": 1,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "bc2ecf77a8842014206323d0570e3952e1408424fc758a1af3455ab8651ca89c"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/bark_longhouse_medium",
+      "size": [
+        15,
+        12,
+        25
+      ],
+      "residents": 2,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            14,
+            3,
+            24
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/palisade_corner_lot",
+          "final_state": "minecraft:dark_oak_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "05192abcba1a3036329dbd0528de26a4347088e3ba2f4db57dca8f8342cdc968"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/bark_longhouse_large",
+      "size": [
+        15,
+        12,
+        25
+      ],
+      "residents": 4,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            14,
+            3,
+            24
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/palisade_corner_lot",
+          "final_state": "minecraft:dark_oak_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "f5e2b1781cc1b9848f7aa3d29e425cab6f663949bda175a9ad5f04f7debe5c43"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/arched_council_house",
+      "size": [
+        15,
+        13,
+        25
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "45e1faaccda60a10823564920d04387360d62a9ed3b8c6225ee57e026fac8d29"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/stilt_granary",
+      "size": [
+        15,
+        14,
+        25
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "902a9ba5995839ac34f8ad630eeb65b7d1c47f59975d506a6e4b93b9ffc68d6e"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/open_workshop",
+      "size": [
+        15,
+        11,
+        25
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "9a38910b0ebf2d62612cba6201e11333a6b27dd011eb58bea3ca44bd95adb68f"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/three_sisters_field",
+      "size": [
+        15,
+        9,
+        25
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            14,
+            3,
+            24
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/palisade_corner_lot",
+          "final_state": "minecraft:dark_oak_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "cb937915ddcaa1cc2b9e630642edc61b663dd174f80d37f961806bda239d2218"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/palisade_gate",
+      "size": [
+        15,
+        13,
+        25
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            14,
+            3,
+            24
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/palisade_corner_lot",
+          "final_state": "minecraft:dark_oak_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "0f09cad87b58df238bc7f3a36a0290cf5589e63080943840e00a4d13b03a81e9"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/palisade_corner",
+      "size": [
+        25,
+        9,
+        25
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            0,
+            3,
+            24
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:entrance",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:dark_oak_log[axis=y]",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "74359f60e8c9e24d41849a62b007be48ffab4b3277b81d9de44cc260587fe153"
+    },
+    {
+      "id": "tribesofmca:modular/haudenosaunee/ceremonial_plaza",
+      "size": [
+        30,
+        9,
+        30
+      ],
+      "residents": 0,
+      "connectors": [
+        {
+          "position": [
+            7,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/bark_longhouse_large_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            22,
+            3,
+            0
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/arched_council_house_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            29,
+            3,
+            7
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/palisade_gate_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            29,
+            3,
+            22
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/stilt_granary_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            22,
+            3,
+            29
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/bark_longhouse_medium_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            7,
+            3,
+            29
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/open_workshop_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            22
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/three_sisters_field_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            0,
+            3,
+            7
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:outlet",
+          "target": "tribesofmca:entrance",
+          "pool": "tribesofmca:modular/haudenosaunee/bark_longhouse_small_lot",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        },
+        {
+          "position": [
+            15,
+            3,
+            10
+          ],
+          "id": "minecraft:jigsaw",
+          "name": "tribesofmca:village_origin",
+          "target": "tribesofmca:entrance",
+          "pool": "minecraft:empty",
+          "final_state": "minecraft:air",
+          "joint": "aligned"
+        }
+      ],
+      "sha256": "ef8f6f854ac076b01bf4074413e232ace5b61e68527ac60b8e2a9f896c28aee8"
+    }
+  ],
+  "workplaces": {
+    "open_workshop": {
+      "fletching_table": 2,
+      "loom": 1
+    },
+    "arched_council_house": {
+      "lectern": 1
+    },
+    "three_sisters_field": {
+      "composter": 4
+    }
+  },
+  "roles": {
+    "bark_longhouse_small": [
+      "farmer"
+    ],
+    "bark_longhouse_medium": [
+      "fletcher",
+      "shepherd"
+    ],
+    "bark_longhouse_large": [
+      "fletcher",
+      "farmer",
+      "farmer",
+      "farmer"
+    ]
+  },
+  "slots": [
+    [
+      7,
+      0,
+      "north_up",
+      "bark_longhouse_large"
+    ],
+    [
+      22,
+      0,
+      "north_up",
+      "arched_council_house"
+    ],
+    [
+      29,
+      7,
+      "east_up",
+      "palisade_gate"
+    ],
+    [
+      29,
+      22,
+      "east_up",
+      "stilt_granary"
+    ],
+    [
+      22,
+      29,
+      "south_up",
+      "bark_longhouse_medium"
+    ],
+    [
+      7,
+      29,
+      "south_up",
+      "open_workshop"
+    ],
+    [
+      0,
+      22,
+      "west_up",
+      "three_sisters_field"
+    ],
+    [
+      0,
+      7,
+      "west_up",
+      "bark_longhouse_small"
+    ]
+  ]
+}

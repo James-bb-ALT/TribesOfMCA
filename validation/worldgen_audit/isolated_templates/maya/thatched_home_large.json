@@ -1,0 +1,92 @@
+{
+  "templateId": "tribesofmca:modular/maya/thatched_home_large",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/thatched_home_large.nbt",
+  "sha256": "e8f8acf83b2a493a842672ec8ee6757cfa927ab43cff8ec080a85ab3a4579dc7",
+  "culture": "maya",
+  "name": "thatched_home_large",
+  "origin": "base_or_legacy_modular",
+  "category": "RESIDENTIAL",
+  "width": 27,
+  "height": 13,
+  "depth": 29,
+  "nonAirBlocks": 2341,
+  "uniqueBlockTypes": 13,
+  "minNonAirY": 0,
+  "maxNonAirY": 12,
+  "topMaterials": "minecraft:stone_bricks(876); minecraft:smooth_sandstone(636); minecraft:hay_block(418); minecraft:jungle_planks(323); minecraft:red_terracotta(46); minecraft:orange_terracotta(12); minecraft:chiseled_sandstone(10); minecraft:cyan_bed(8)",
+  "doorCount": 2,
+  "inferredEntranceSide": "NORTH(z=0)",
+  "doorCoords": [
+    {
+      "x": 13,
+      "y": 3,
+      "z": 6,
+      "block": "minecraft:jungle_door"
+    },
+    {
+      "x": 13,
+      "y": 4,
+      "z": 6,
+      "block": "minecraft:jungle_door"
+    }
+  ],
+  "poiCounts": {
+    "beds_or_platforms": 1,
+    "doors_gates": 1,
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/maya/thatched_home_large_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/thatched_home_large",
+    "dimensions": [
+      27,
+      13,
+      29
+    ],
+    "nonAirCount": 2341,
+    "floorYInferred": 0,
+    "doorCount": 1,
+    "poiCount": 8,
+    "componentCount": 8,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P1_HIGH",
+        "detail": "7 disconnected component(s): [{'size': 66, 'minY': 12, 'sample': [12, 12, 4], 'block': 'minecraft:hay_block'}, {'size': 44, 'minY': 9, 'sample': [6, 9, 4], 'block': 'minecraft:hay_block'}, {'size': 44, 'minY': 9, 'sample': [19, 9, 4], 'block': 'minecraft:hay_block'}, {'size': 44, 'minY': 10, 'sample': [8, 10, 4], 'block': 'minecraft:hay_block'}]",
+        "count": 7
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/thatched_home_large_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X13",
+      "10_Fundacao_Y0_2",
+      "11_Entrada_Principal",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

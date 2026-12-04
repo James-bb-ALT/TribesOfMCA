@@ -1,0 +1,76 @@
+{
+  "templateId": "tribesofmca:modular/maya/rev19_pyramid_temple_small",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/maya/rev19_pyramid_temple_small.nbt",
+  "sha256": "16624fc59081ace50752c663c877cb6b0b8e3020ad6db7132569bf401e8b1a40",
+  "culture": "maya",
+  "name": "rev19_pyramid_temple_small",
+  "origin": "hydrogen_rev19_active",
+  "category": "RELIGIOUS_OR_MONUMENT",
+  "width": 15,
+  "height": 27,
+  "depth": 17,
+  "nonAirBlocks": 837,
+  "uniqueBlockTypes": 15,
+  "minNonAirY": 2,
+  "maxNonAirY": 19,
+  "topMaterials": "tribesofmca:weathered_limestone(346); tribesofmca:limestone_bricks(306); tribesofmca:maya_decorated_cornice(56); tribesofmca:red_stucco(29); tribesofmca:white_stucco(24); tribesofmca:limestone_stairs(24); tribesofmca:maya_geometric_frieze(19); tribesofmca:maya_stair_balustrade(16)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 2
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "MayaSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/maya/rev19_pyramid_temple_small",
+    "dimensions": [
+      15,
+      27,
+      17
+    ],
+    "nonAirCount": 837,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 1,
+    "componentCount": 6,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "5 disconnected component(s): [{'size': 2, 'minY': 11, 'sample': [6, 11, 6], 'block': 'tribesofmca:carved_limestone'}, {'size': 2, 'minY': 11, 'sample': [8, 11, 6], 'block': 'tribesofmca:carved_limestone'}, {'size': 1, 'minY': 11, 'sample': [7, 11, 7], 'block': 'tribesofmca:maya_altar'}, {'size': 1, 'minY': 13, 'sample': [5, 13, 7], 'block': 'tribesofmca:maya_decorative_mask'}]",
+        "count": 5
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/maya/rev19_pyramid_temple_small_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X7",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

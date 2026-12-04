@@ -1,0 +1,11 @@
+# Geometry and pose deviations
+
+- The two supplied body envelopes were used only as references. The body meshes and pivots are sourced from the Icy Small/Medium Java model layers.
+- Scapular anchors are calculated from each exact torso cube: lateral `±(W/2 + 3.25)` after the 3.0-unit symmetric root spread, dorsal `Ymax - 0.2H`, fore-aft `Zmin + 0.2L`.
+- Folded pose now uses a lateral Z drape (shoulder/elbow/wrist) with mirrored signs; feather bones inherit the articulated joint rotations. The earlier Y sweep projected the fans across the rider/saddle zone. The new static pose has only body-root/attachment contacts and no cross-wing SAT contacts; in-game v21 side/elevated views show the fan under the rider boot. Multi-pose collision and art-direction review remain open.
+- The Blender renderer is explicitly Y-up: camera basis is built from model axes and the floor catcher is rotated from XY to XZ. Earlier camera/plane settings produced invalid visual evidence and were superseded.
+- Primary and secondary feathers use narrower intermediate and terminal segments; all feather lengths, roots, pivots and hierarchy are preserved. Comparison renders are in `renders/diagnostics/art_refinement_trials/feather_taper/`.
+- Inner secondary/covert feather bones 01–04 move outward 4.5 model units on each side, with pivots and cubes moved together.
+- The innermost covert feather 01 on both sides moves an additional mirrored 0.5 model units outward, with pivots and cubes translated together. The active-hash native source-spec flap records zero rider/diamond armor contacts in 21 consecutive 50 ms frames; phase-aligned six-bone track RMSE is 0.0538 degrees. See `reports/rigging/NATIVE_TEMP_FLAP_RIDER_CLEARANCE_DIAMOND.json` and `NATIVE_TEMP_FLAP_TRACK_COMPARISON_DIAMOND.json`. Archived rider and medium-gear reports refer to earlier geometry hashes and are excluded from current clearance acceptance.
+- The horn uses seven tapering axial segments and six separately modeled low-relief ridge cuboids following the square-shell surface with the specified azimuth progression. It remains a Minecraft cuboid treatment, not a smooth machined spiral.
+- No final textures, production animations, gameplay, or public packaging were created.

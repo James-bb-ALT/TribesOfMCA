@@ -1,0 +1,18 @@
+# Pegasus equipment clearance trials
+
+The collision pass compares current Pegasus wing cuboids against the actual adult Andalusian `MediumArmorGeometry` and `MediumSaddleGeometry` Java model parts. Gear `CubeDeformation` is included. The source and pose coverage are recorded in [EQUIPMENT_CLEARANCE_REPORT.json](EQUIPMENT_CLEARANCE_REPORT.json).
+
+## Findings
+
+- The current model has candidate OBB contacts with the armor body in every tested folded or moving pose, and with the saddle in folded, half-open, upstroke, downstroke, and glide poses. Fully open has two armor-body root candidates and no saddle candidates.
+- The 224-frame pass at 50 ms found 1,522 wing/armor pair-frame hits across 44 unique pairs and 1,276 wing/saddle hits across 30 unique pairs. These are cuboid-volume intersections, not a claim that every pair is visibly defective; saddle/body mesh geometry and render-layer offsets are not part of this SAT pass.
+- Fore/aft shifts from 0 to -3 model units did not materially reduce the armor contacts. Saddle counts sometimes fell in individual poses but rose in upstroke at -1; no offset clears the full pose set. See [equipment_clearance_trials.json](../../validation/equipment_clearance_trials.json).
+- A vertical whole-rig shift from -3 to +3 model units also fails to clear the pose set. Positive 3 reduced contacts in some poses, but removed wing-to-original-body contacts in fully-open and glide poses (and folded), indicating an unacceptable loss of root attachment. Other offsets increased upstroke intersections. See [equipment_clearance_trials_y.json](../../validation/equipment_clearance_trials_y.json).
+- A local symmetric outward shift of only secondary feathers 01-04 and coverts 01-04 (16 bones, shoulder/elbow/wrist ribs held fixed) is more promising. In the six static poses, +3 model units reduced saddle candidates from 70 to 28 and armor candidates from 94 to 48, while preserving shoulder/root contacts. A full 224-frame pass fell from 1,276 to 140 saddle pair-frame hits and from 1,522 to 610 armor hits. A +5 trial reduced those counts further but visibly opened a lateral gap, so it was rejected. The selected +3 test candidate is reproducible with `tools/build_equipment_clearance_candidate.py`; the candidate GeoModel is in `validation/pegasus_inner_feathers_outward_3_0.geo.json`, and its full SAT report is [EQUIPMENT_CLEARANCE_CANDIDATE_3_0.json](EQUIPMENT_CLEARANCE_CANDIDATE_3_0.json).
+- The +3 candidate was also compiled into the temporary Icy renderer overlay and captured in Forge 1.20.1 with a server-confirmed mounted player, actual Andalusian saddle and diamond barding: 32 direct screenshots across six poses, four angles, plus two upstroke sweeps. The candidate retains the overall silhouette and rider visibility in reviewed views, but these pixels do not prove 3D passenger clearance. See [EQUIPMENT_CLEARANCE_CANDIDATE_VALIDATION.json](../visual/EQUIPMENT_CLEARANCE_CANDIDATE_VALIDATION.json) and the v22/v23 versus v25 contact sheet.
+
+## Decision and limits
+
+The +3 local candidate was not promoted to the deliverable geometry: 140 saddle and 610 armor pair-frame hits remain, and source cuboid SAT overstates shell intersections. A decision requires an actual equipment-surface comparison and a mesh-based rider audit using the Icy seat transform. The production Pegasus GeoModel hash remains `c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513`. Arabian/Small equipment, alternative tack combinations, and equipment layer render offsets remain unverified.
+
+The generated pair-highlight images are box-only diagnostics, not full model renders. Mounted Minecraft captures remain necessary for visual assessment; they do not replace geometric rider/equipment SAT.

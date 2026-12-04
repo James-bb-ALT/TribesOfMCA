@@ -1,0 +1,102 @@
+{
+  "status": "PARTIAL_PHASE_NOT_CONTROLLED",
+  "scenario": "21-frame native GeckoLib source-spec flap with mounted diamond armor and zero rider yaw",
+  "method": "Exploratory isolated Forge captures vary only generated Pegasus root height. The GeckoLib controller phase is not reset at audit start; phase alignment offsets differ across runs, so pair-hit counts cannot be treated as a controlled geometry A/B comparison.",
+  "trials": [
+    {
+      "root_height_offset_model_units": 0,
+      "geometry_sha256": "392179deceed65270e8573f1b12434ceda11a9f3cbc8b1ae257f9890ce3f7fd2",
+      "runclient_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_yaw_telemetry.log",
+      "track_report": "reports/rigging/NATIVE_TEMP_FLAP_TRACK_COMPARISON_DIAMOND.json",
+      "phase_offset_seconds": 0.711,
+      "native_frames": 21,
+      "rider_pair_hits": 6,
+      "armor_pair_hits": 5,
+      "yaw_values": {
+        "rider": [
+          0.0
+        ],
+        "body": [
+          0.0
+        ],
+        "head": [
+          0.0
+        ]
+      },
+      "status": "FAIL_NATIVE_GECKOLIB_RIDER_CLEARANCE"
+    },
+    {
+      "root_height_offset_model_units": 2,
+      "geometry_sha256": "bb2a4de77470c161baf1620b0d6555aa49cf7b22898d2c550bede1c137fff4dd",
+      "runclient_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_rootheight2.log",
+      "track_report": "reports/rigging/NATIVE_TEMP_FLAP_TRACK_COMPARISON_DIAMOND_ROOTHEIGHT2.json",
+      "phase_offset_seconds": 0.707,
+      "native_frames": 21,
+      "rider_pair_hits": 4,
+      "armor_pair_hits": 2,
+      "yaw_values": {
+        "rider": [
+          0.0
+        ],
+        "body": [
+          0.0
+        ],
+        "head": [
+          0.0
+        ]
+      },
+      "status": "FAIL_NATIVE_GECKOLIB_RIDER_CLEARANCE"
+    },
+    {
+      "root_height_offset_model_units": 4,
+      "geometry_sha256": "4a7bb28ebb3f9922677d4e58ce8bb68f69356fc27ba2622b124f3362fdef51ca",
+      "runclient_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_rootheight4.log",
+      "track_report": "reports/rigging/NATIVE_TEMP_FLAP_TRACK_COMPARISON_DIAMOND_ROOTHEIGHT4.json",
+      "phase_offset_seconds": 0.746,
+      "native_frames": 21,
+      "rider_pair_hits": 2,
+      "armor_pair_hits": 10,
+      "yaw_values": {
+        "rider": [
+          0.0
+        ],
+        "body": [
+          0.0
+        ],
+        "head": [
+          0.0
+        ]
+      },
+      "status": "FAIL_NATIVE_GECKOLIB_RIDER_CLEARANCE"
+    },
+    {
+      "root_height_offset_model_units": 2,
+      "geometry_sha256": "bb2a4de77470c161baf1620b0d6555aa49cf7b22898d2c550bede1c137fff4dd",
+      "runclient_log": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\forge_harness\\run\\logs\\native_source_flap_diamond_20261204_rootheight2_repeat.log",
+      "track_report": "reports/rigging/NATIVE_TEMP_FLAP_TRACK_COMPARISON_DIAMOND_ROOTHEIGHT2_REPEAT.json",
+      "phase_offset_seconds": 0.641,
+      "native_frames": 21,
+      "rider_pair_hits": 2,
+      "armor_pair_hits": 6,
+      "yaw_values": {
+        "rider": [
+          0.0
+        ],
+        "body": [
+          0.0
+        ],
+        "head": [
+          0.0
+        ]
+      },
+      "status": "FAIL_NATIVE_GECKOLIB_RIDER_CLEARANCE"
+    }
+  ],
+  "decision": "Do not promote any height offset from these trials. Active geometry remains at offset 0 (SHA-256 392179deceed65270e8573f1b12434ceda11a9f3cbc8b1ae257f9890ce3f7fd2). Offset +2 repeated with 4/2 and 2/6 rider/armor pair hits, confirming remaining contacts and phase-sensitive counts. Offset +4 produced 2/10. The next valid comparison requires a deterministic controller phase reset, then repeated captures at a fixed phase.",
+  "limitations": [
+    "No offset tested is collision-free.",
+    "Controller animation phase varies between launches (see phase_offset_seconds), even though rider yaw remains zero.",
+    "Static pose/material clearance and Blockbench UI import were not repeated on experimental offsets.",
+    "Candidate close-up art-direction review remains incomplete."
+  ]
+}

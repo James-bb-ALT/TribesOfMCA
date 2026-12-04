@@ -1,0 +1,70 @@
+{
+  "templateId": "tribesofmca:modular/hausa/market_court",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/hausa/market_court.nbt",
+  "sha256": "721d7128ddf1e292ac5db7967e1af62f56835ea736715169d5766a7d363ebdfe",
+  "culture": "hausa",
+  "name": "market_court",
+  "origin": "base_or_legacy_modular",
+  "category": "COMMERCIAL_OR_STORAGE",
+  "width": 17,
+  "height": 8,
+  "depth": 20,
+  "nonAirBlocks": 1124,
+  "uniqueBlockTypes": 9,
+  "minNonAirY": 0,
+  "maxNonAirY": 7,
+  "topMaterials": "minecraft:packed_mud(675); minecraft:terracotta(253); minecraft:orange_wool(50); minecraft:yellow_wool(50); minecraft:stripped_acacia_log(48); minecraft:mud_bricks(36); minecraft:cut_red_sandstone(7); minecraft:barrel(4)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "storage": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/hausa/market_court_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/hausa/market_court",
+    "dimensions": [
+      17,
+      8,
+      20
+    ],
+    "nonAirCount": 1124,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 4,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/hausa/market_court_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

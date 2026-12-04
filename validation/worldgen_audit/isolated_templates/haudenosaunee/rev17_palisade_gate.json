@@ -1,0 +1,78 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/rev17_palisade_gate",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/rev17_palisade_gate.nbt",
+  "sha256": "1c5481b5086d381973327c54c5184668a8f0d92f585cf94658c8bc3d9262d10b",
+  "culture": "haudenosaunee",
+  "name": "rev17_palisade_gate",
+  "origin": "hydrogen_rev17_active",
+  "category": "DEFENSIVE",
+  "width": 17,
+  "height": 12,
+  "depth": 9,
+  "nonAirBlocks": 353,
+  "uniqueBlockTypes": 14,
+  "minNonAirY": 2,
+  "maxNonAirY": 9,
+  "topMaterials": "minecraft:coarse_dirt(108); minecraft:spruce_planks(53); minecraft:dirt_path(45); tribesofmca:bound_wooden_beam(40); tribesofmca:wooden_lattice(26); tribesofmca:bark_roof_slope_45(20); tribesofmca:bark_roof_cap(20); tribesofmca:palisade_log(18)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "doors_gates": 1,
+    "lighting": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "CulturalBlueprintCatalog.java",
+    "HaudenosauneeSettlement.java"
+  ],
+  "isActiveInWorldgen": true,
+  "isActiveInLivingExpansion": true,
+  "validationStatus": "DEFECTS_IDENTIFIED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/rev17_palisade_gate",
+    "dimensions": [
+      17,
+      12,
+      9
+    ],
+    "nonAirCount": 353,
+    "floorYInferred": 2,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 3,
+    "lowHeadroomCells": 2,
+    "roofGaps": 0,
+    "issues": [
+      {
+        "type": "DISCONNECTED_OR_FLOATING_COMPONENT",
+        "severity": "P2_MEDIUM",
+        "detail": "2 disconnected component(s): [{'size': 2, 'minY': 5, 'sample': [3, 5, 7], 'block': 'minecraft:wall_torch'}, {'size': 2, 'minY': 5, 'sample': [12, 5, 7], 'block': 'minecraft:wall_torch'}]",
+        "count": 2
+      }
+    ],
+    "defectCount": 1,
+    "status": "DEFECTS_IDENTIFIED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/rev17_palisade_gate_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y4",
+      "9_Corte_Vertical_X8",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

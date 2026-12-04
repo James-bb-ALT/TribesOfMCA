@@ -1,0 +1,829 @@
+{
+  "status": "REVIEW_REQUIRED_CANDIDATE_NOT_PROMOTED",
+  "candidate": {
+    "name": "pegasus_medium inner secondaries and coverts outward",
+    "offset_model_units": 3.0,
+    "bones_moved": 16,
+    "source_geo": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+    "source_geo_sha256": "c77d0aaabfd57c2968910791828376f833379f5e365cf8be47eae9edf1f63513",
+    "candidate_geo": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\validation\\pegasus_inner_feathers_outward_3_0.geo.json",
+    "candidate_geo_sha256": "8b3d35912a64bc2f7a0180f1bb1e5140c34345b95fb1d00ed792272d9e850f21",
+    "candidate_overlay_java": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\validation\\IcyWingOverlayGeometry.candidate3.java",
+    "candidate_overlay_java_sha256": "43f6423852c80e1eb86aa7080870b207cafc9f8d4c21f28eee5a65474ea7cf42",
+    "production_model_modified": false
+  },
+  "geometry_sweep": {
+    "trial_report": "validation/equipment_clearance_trials_root_feathers_outward.json",
+    "static_poses": 6,
+    "offsets_model_units": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5,
+      3,
+      3.5,
+      4,
+      4.5,
+      5
+    ],
+    "decision": "3.0 units reduces equipment contacts relative to 2.5; 5.0 opens an obvious lateral gap and was rejected on visual grounds."
+  },
+  "dynamic_sat": {
+    "baseline_report": "reports/rigging/EQUIPMENT_CLEARANCE_REPORT.json",
+    "candidate_report": "reports/rigging/EQUIPMENT_CLEARANCE_CANDIDATE_3_0.json",
+    "interval_seconds": 0.05,
+    "frames": 224,
+    "baseline": {
+      "medium_armor": {
+        "pair_frame_hits": 1522,
+        "unique_pairs": 44
+      },
+      "medium_saddle": {
+        "pair_frame_hits": 1276,
+        "unique_pairs": 30
+      }
+    },
+    "candidate": {
+      "medium_armor": {
+        "pair_frame_hits": 610,
+        "unique_pairs": 30
+      },
+      "medium_saddle": {
+        "pair_frame_hits": 140,
+        "unique_pairs": 20
+      }
+    },
+    "limitations": [
+      "SAT treats source equipment cuboids as solid volumes, including shell-like layers that overlap the body.",
+      "Only medium Andalusian saddle and armor are included.",
+      "This is not a 3D player-mesh collision audit."
+    ]
+  },
+  "in_game": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "geckolib": "4.8.6",
+    "icys_better_horses": "2.1.8",
+    "method": "Isolated Forge runClient; diagnostic ModelPart overlay on actual Icy Andalusian; local player server-confirmed mounted; real saddle and diamond barding; Screenshot.grab direct PNGs. Candidate Java overlay was generated from candidate GeoModel and the baseline overlay was rebuilt after capture.",
+    "capture_count": 32,
+    "capture_resolution_px": [
+      1100,
+      720
+    ],
+    "captures": [
+      {
+        "pose": "downstroke",
+        "view": "elevated",
+        "tick": 1036,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_DOWNSTROKE_ELEVATED_TICK_1036_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_DOWNSTROKE_ELEVATED_TICK_1036_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "acb2b9c6abfe1d27cb23204840baa67d0303d11dcae6feaadba01fe43084cb73"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_DOWNSTROKE_ELEVATED_TICK_1036_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_DOWNSTROKE_ELEVATED_TICK_1036_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "a7348e1d7e59e334ed6ab369cbf479c3e575b82eaed81d8f48e3f3853c7374e1"
+        }
+      },
+      {
+        "pose": "downstroke",
+        "view": "left",
+        "tick": 1028,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_DOWNSTROKE_LEFT_TICK_1028_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_DOWNSTROKE_LEFT_TICK_1028_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "f68553e7f39500ba7e387f89c2c379799deea29b1272a997db4adaf3c511cf48"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_DOWNSTROKE_LEFT_TICK_1028_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_DOWNSTROKE_LEFT_TICK_1028_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "defb730174b19bc01f636ea059e8ec61437ed12b8e63fb28d28b1af4088f20d0"
+        }
+      },
+      {
+        "pose": "downstroke",
+        "view": "rear",
+        "tick": 1020,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_DOWNSTROKE_REAR_TICK_1020_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_DOWNSTROKE_REAR_TICK_1020_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "9f6e573fe45353d556b202d108ad950ca7c5a590b133105f7d8b7befc4a40921"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_DOWNSTROKE_REAR_TICK_1020_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_DOWNSTROKE_REAR_TICK_1020_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "d750d2b4cf5826d3d72f7f37eced4214713d48dae87560a434baac02b5856d47"
+        }
+      },
+      {
+        "pose": "downstroke",
+        "view": "right",
+        "tick": 1044,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_DOWNSTROKE_RIGHT_TICK_1044_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_DOWNSTROKE_RIGHT_TICK_1044_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "1f8d293d8a4b7519206108897219cad90661b60cc9b92b92a2389fffdd668f23"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_DOWNSTROKE_RIGHT_TICK_1044_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_DOWNSTROKE_RIGHT_TICK_1044_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "b9dee5d5b6ae5c6e13079d75f01fb0e82febb4c101bc66dff34130f107c23bcf"
+        }
+      },
+      {
+        "pose": "folded",
+        "view": "elevated",
+        "tick": 836,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_FOLDED_ELEVATED_TICK_836_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_FOLDED_ELEVATED_TICK_836_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "8292b7856045085a1e8428737ed2ad011ec881e5ee92073641b669f912138559"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_FOLDED_ELEVATED_TICK_836_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_FOLDED_ELEVATED_TICK_836_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "f5a88dd36e7944737c132f1f72368a97be2d131254dfd7114ed885856f1b922f"
+        }
+      },
+      {
+        "pose": "folded",
+        "view": "left",
+        "tick": 828,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_FOLDED_LEFT_TICK_828_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_FOLDED_LEFT_TICK_828_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "c93fdad0ed051e83938860999f2d51356b587778f7457f7ecefc38ac82751fb7"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_FOLDED_LEFT_TICK_828_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_FOLDED_LEFT_TICK_828_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "6f2c0b6d8ce56a7ac259acc9c01790ee2d42f9f188a49209a8690088e608f659"
+        }
+      },
+      {
+        "pose": "folded",
+        "view": "rear",
+        "tick": 820,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_FOLDED_REAR_TICK_820_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_FOLDED_REAR_TICK_820_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "bab00f0e046c09ae6e5c3ca02bf24dfc49c4e1c848eb25ab73c9d737229d7401"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_FOLDED_REAR_TICK_820_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_FOLDED_REAR_TICK_820_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "0f58367ace83e456ad54a1a10c7aba471b06cc24f24e07f32cec7cb4a67bffde"
+        }
+      },
+      {
+        "pose": "folded",
+        "view": "right",
+        "tick": 844,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_FOLDED_RIGHT_TICK_844_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_FOLDED_RIGHT_TICK_844_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "e3fd29a8f6cad22cc1de2f65bccdb61008e3eba46ed3a81983a2b5ac29173bef"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_FOLDED_RIGHT_TICK_844_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_FOLDED_RIGHT_TICK_844_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "5e19ec583762299c4fffbab305bb0acc3484cfc65739dd8811ec2cdd6935dc97"
+        }
+      },
+      {
+        "pose": "fully_open",
+        "view": "elevated",
+        "tick": 1086,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_FULLY_OPEN_ELEVATED_TICK_1086_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_FULLY_OPEN_ELEVATED_TICK_1086_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "37152a1367ca1c25d5ccbcc6e58ae7de84c07442d9f35bc48fd23622bb148e4b"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_FULLY_OPEN_ELEVATED_TICK_1086_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_FULLY_OPEN_ELEVATED_TICK_1086_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "2e2e57ad7786209640e5cdc5e3cdc00fed2f55a1b6a4a452d4a2d7466f59446d"
+        }
+      },
+      {
+        "pose": "fully_open",
+        "view": "left",
+        "tick": 1078,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_FULLY_OPEN_LEFT_TICK_1078_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_FULLY_OPEN_LEFT_TICK_1078_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "3fea6f41ab47450bd29d735072cb8670fbd03753f4c191ff9008f12bf3fa3020"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_FULLY_OPEN_LEFT_TICK_1078_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_FULLY_OPEN_LEFT_TICK_1078_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "3d49b643e8377b98d2ccec71e444caa6642dd5e5269d0a8324eda10c6aef8e21"
+        }
+      },
+      {
+        "pose": "fully_open",
+        "view": "rear",
+        "tick": 1070,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_FULLY_OPEN_REAR_TICK_1070_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_FULLY_OPEN_REAR_TICK_1070_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "c99d5986f01e706bd098792b2a889ff92e7fddc82628f9daef2f6bdaa6341ee4"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_FULLY_OPEN_REAR_TICK_1070_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_FULLY_OPEN_REAR_TICK_1070_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "6abe9356a0f5b411fb08c32b22d2a01e0fe49f1800b1d0b002d46a08d3a7cb31"
+        }
+      },
+      {
+        "pose": "fully_open",
+        "view": "right",
+        "tick": 1094,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_FULLY_OPEN_RIGHT_TICK_1094_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_FULLY_OPEN_RIGHT_TICK_1094_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "30f752e73493048e05651ca7f397225ac2d73dd686e1f4fa6a546b32a869e18f"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_FULLY_OPEN_RIGHT_TICK_1094_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_FULLY_OPEN_RIGHT_TICK_1094_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "4c4bdad4aac7d20f9900bfb11f553daeebf4fdc393f1f2222d11207749769621"
+        }
+      },
+      {
+        "pose": "glide",
+        "view": "elevated",
+        "tick": 886,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_GLIDE_ELEVATED_TICK_886_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_GLIDE_ELEVATED_TICK_886_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "bf00d64fdcf97b73fe40b509572bc833743184d485026f5f4756ffc483d44e7a"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_GLIDE_ELEVATED_TICK_886_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_GLIDE_ELEVATED_TICK_886_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "88988551d753ac67f49b20342da083153b14f7c0f341c8553d19d68560f63f55"
+        }
+      },
+      {
+        "pose": "glide",
+        "view": "left",
+        "tick": 878,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_GLIDE_LEFT_TICK_878_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_GLIDE_LEFT_TICK_878_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "616bc514eee895fb7745efd70ca63a0ff58dda76223a54dee745a37582798c51"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_GLIDE_LEFT_TICK_878_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_GLIDE_LEFT_TICK_878_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "211a594b36daa360ed4351517b057c65aa0de798d69e162301b9ab25f536aee3"
+        }
+      },
+      {
+        "pose": "glide",
+        "view": "rear",
+        "tick": 870,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_GLIDE_REAR_TICK_870_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_GLIDE_REAR_TICK_870_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "0165488feb0fc80edacb7053a8a67f40d2cdb428c8d9366a9188e131e7f28017"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_GLIDE_REAR_TICK_870_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_GLIDE_REAR_TICK_870_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "ced772c99a0e87b93cc41283008f65019fcacc574042f177ab8624cd9126935a"
+        }
+      },
+      {
+        "pose": "glide",
+        "view": "right",
+        "tick": 894,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_GLIDE_RIGHT_TICK_894_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_GLIDE_RIGHT_TICK_894_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "b1fb00e3cb7fa845667a2add560f38118477cdf214b7ef1d73ae011346ba07ab"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_GLIDE_RIGHT_TICK_894_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_GLIDE_RIGHT_TICK_894_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "b539ab0ecd2daf922954f61e8c74421e2c7847a8f8c24c11c43183ac6e5fcd28"
+        }
+      },
+      {
+        "pose": "half_open",
+        "view": "elevated",
+        "tick": 936,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_HALF_OPEN_ELEVATED_TICK_936_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_HALF_OPEN_ELEVATED_TICK_936_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "c5ebd92e54ff51c426b63e5c415ab53e6e6b033bd568f7f8b161295668da6da9"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_HALF_OPEN_ELEVATED_TICK_936_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_HALF_OPEN_ELEVATED_TICK_936_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "e22a1441a144cef5d8b0bc8a2492cdf8e8e6cc48ad9a82c95c84ef713a504c65"
+        }
+      },
+      {
+        "pose": "half_open",
+        "view": "left",
+        "tick": 928,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_HALF_OPEN_LEFT_TICK_928_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_HALF_OPEN_LEFT_TICK_928_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "4851043b33e5f1513c6dc76b06b09572eeda55fdcfc48a1c14cc89723dfbccb2"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_HALF_OPEN_LEFT_TICK_928_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_HALF_OPEN_LEFT_TICK_928_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "8ca7b3a3ca0230c6135f494e9515aaf1080d5e4cfc19239b8bc903897b158bd5"
+        }
+      },
+      {
+        "pose": "half_open",
+        "view": "rear",
+        "tick": 920,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_HALF_OPEN_REAR_TICK_920_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_HALF_OPEN_REAR_TICK_920_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "594e7d856e2f25955cc6eb99bc4c867abc91641438446189545c9cbda94d72c6"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_HALF_OPEN_REAR_TICK_920_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_HALF_OPEN_REAR_TICK_920_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "da0d423a5da7df79eb374fefa38d2c3fb17ccc10e43460edb56cf0fe9b101f7a"
+        }
+      },
+      {
+        "pose": "half_open",
+        "view": "right",
+        "tick": 944,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_HALF_OPEN_RIGHT_TICK_944_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_HALF_OPEN_RIGHT_TICK_944_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "a05fde5f730d72b2624e0c2067f7ae10552c63076c755e1412c34cef1905be12"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_HALF_OPEN_RIGHT_TICK_944_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_HALF_OPEN_RIGHT_TICK_944_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "6b0e2badb20cd9d897d7b60da3148a63c4a8a3a83e5410b3d6fba3b9ceb87156"
+        }
+      },
+      {
+        "pose": "upstroke",
+        "view": "elevated",
+        "tick": 986,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_ELEVATED_TICK_986_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_ELEVATED_TICK_986_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "e339def8103840286e6bff70916b6e5e915317b5ad7d720f19b964e51b15cc42"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_ELEVATED_TICK_986_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_ELEVATED_TICK_986_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "a38dd6db598525b5b4cddaf45ab9fc58febf7494ed4326271393ccf9c8f3368f"
+        }
+      },
+      {
+        "pose": "upstroke",
+        "view": "left",
+        "tick": 978,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_LEFT_TICK_978_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_LEFT_TICK_978_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "f7be9b410f4f964b56de5ff05bfeabd2f6c9b0d810bd77b4b6afbfa623e809e2"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_LEFT_TICK_978_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_LEFT_TICK_978_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "68c7d3c47066da325a5cc4db7a96247997323fbc81ab8ef5bab82a8171fa8a4b"
+        }
+      },
+      {
+        "pose": "upstroke",
+        "view": "rear",
+        "tick": 970,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_REAR_TICK_970_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_REAR_TICK_970_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "48d58bb8cabc46d00e0bbcf4c8b5a9d055c218a1f8ef8a57b3046c44e106ffde"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_REAR_TICK_970_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_REAR_TICK_970_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "570a08ad657f0852ef68fff3a5cb8e169f74b451446a39fae4b05c2404706940"
+        }
+      },
+      {
+        "pose": "upstroke",
+        "view": "right",
+        "tick": 994,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_RIGHT_TICK_994_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_RIGHT_TICK_994_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "bf8302fad125ed82b0d1f3eecc6e5096448b8bf5c7957e240d47618b0a6b2fc7"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_RIGHT_TICK_994_v22.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_RIGHT_TICK_994_v22.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "7ce2b6b7bd4c521f92db75e707dc36dcf7de926df405132a96ff1eee3b09021b"
+        }
+      },
+      {
+        "pose": "upstroke_sweep_a",
+        "view": "elevated",
+        "tick": 1136,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_A_ELEVATED_TICK_1136_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_A_ELEVATED_TICK_1136_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "091699e5cdc2453287c73f43626d8e6afa5e9d426e9354db9d433c68ef0c393f"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_SWEEP_A_ELEVATED_TICK_1136_v23.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_SWEEP_A_ELEVATED_TICK_1136_v23.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "7630ef39b1387d0ceb1486c7beb343a82f24623b2acca1ab17cad4ccedb997f0"
+        }
+      },
+      {
+        "pose": "upstroke_sweep_a",
+        "view": "left",
+        "tick": 1128,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_A_LEFT_TICK_1128_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_A_LEFT_TICK_1128_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "dfa8648a09cca32644e9f547071149ab34332ccbb637c9f8ec3ffc1244ac5297"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_SWEEP_A_LEFT_TICK_1128_v23.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_SWEEP_A_LEFT_TICK_1128_v23.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "cd3d1adeb0b2c261a5bc94ad5942866f10609749eeb50b0efbe7ad9ed198c8d4"
+        }
+      },
+      {
+        "pose": "upstroke_sweep_a",
+        "view": "rear",
+        "tick": 1120,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_A_REAR_TICK_1120_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_A_REAR_TICK_1120_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "cccd1ae1372e23d01b89a6332cdcf7e85c37363855e89789033401d25fbf7a53"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_SWEEP_A_REAR_TICK_1120_v23.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_SWEEP_A_REAR_TICK_1120_v23.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "7995acc74eab3b7671257e459b7d265f94b29f736398b4100b4cbeb5aa7644ac"
+        }
+      },
+      {
+        "pose": "upstroke_sweep_a",
+        "view": "right",
+        "tick": 1144,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_A_RIGHT_TICK_1144_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_A_RIGHT_TICK_1144_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "9d459bad5a3a2886a8b5131be5f6d0fcfd81402528a84a0f3315220b2b5a8bca"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_SWEEP_A_RIGHT_TICK_1144_v23.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_SWEEP_A_RIGHT_TICK_1144_v23.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "321010b822edb6b1edf84cd50690a22fdda07315b8b678552b515fea54c662fc"
+        }
+      },
+      {
+        "pose": "upstroke_sweep_b",
+        "view": "elevated",
+        "tick": 1186,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_B_ELEVATED_TICK_1186_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_B_ELEVATED_TICK_1186_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "01c470efeaa2f17370449a1b795531c2502555f8aefd753809fca6f8bf87fd8d"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_SWEEP_B_ELEVATED_TICK_1186_v23.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_SWEEP_B_ELEVATED_TICK_1186_v23.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "ab053956d9a218e5d4a03c8c716be5b060e6cb29862b86ad75d9c336046ffa74"
+        }
+      },
+      {
+        "pose": "upstroke_sweep_b",
+        "view": "left",
+        "tick": 1178,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_B_LEFT_TICK_1178_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_B_LEFT_TICK_1178_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "3017651cd23091465a03fd26be170050bbff07253eef26bb457a39ed91e84965"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_SWEEP_B_LEFT_TICK_1178_v23.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_SWEEP_B_LEFT_TICK_1178_v23.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "5867baf83e435348e7872bfc8373cab59f2cd92adace5a1a368be8a601d088e7"
+        }
+      },
+      {
+        "pose": "upstroke_sweep_b",
+        "view": "rear",
+        "tick": 1170,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_B_REAR_TICK_1170_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_B_REAR_TICK_1170_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "ece30680d0cda769811595a2abb02b25a763c0e57c2873651c593e301f8f74cd"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_SWEEP_B_REAR_TICK_1170_v23.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_SWEEP_B_REAR_TICK_1170_v23.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "f663361eaa1cee238dd5dd41c29f33585d466e7023bab3f67373924939ba5adf"
+        }
+      },
+      {
+        "pose": "upstroke_sweep_b",
+        "view": "right",
+        "tick": 1194,
+        "candidate": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_B_RIGHT_TICK_1194_v25.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_CANDIDATE3_UPSTROKE_SWEEP_B_RIGHT_TICK_1194_v25.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "67bc15ad29137eeb05271064b9c0aac319248a82f4fd1bd7e9bce6e6d909a064"
+        },
+        "baseline": {
+          "path_relative": "renders/in_game/ICY_CLEARANCE_UPSTROKE_SWEEP_B_RIGHT_TICK_1194_v23.png",
+          "path_absolute": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\renders\\in_game\\ICY_CLEARANCE_UPSTROKE_SWEEP_B_RIGHT_TICK_1194_v23.png",
+          "resolution_px": [
+            1100,
+            720
+          ],
+          "sha256": "a49da01980c68ae3e55c3b007bee1cfdd44ae5e123c9e58298b19a6c50723aaf"
+        }
+      }
+    ],
+    "visual_comparison_contact_sheet": "renders/in_game/ICY_MOUNTED_CLEARANCE_CANDIDATE3_COMPARISON.png",
+    "capture_log": "local_development/forge_harness/run/logs/latest.log"
+  },
+  "visual_review": {
+    "reviewed": true,
+    "observations": [
+      "The candidate preserves the visible overall wing silhouette in four-view pose comparisons.",
+      "Rider remains visible in all six static poses reviewed from side and elevated angles.",
+      "No screenshot proves 3D separation; the upstroke still approaches the rider shoulder and wing feathers visibly layer across saddle/barding in some poses."
+    ],
+    "next_required": [
+      "Build a mesh-based rider clearance audit using the actual mounted PlayerModel pose and Icy seat transform.",
+      "Resolve candidate SAT contacts against rendered equipment-layer geometry or classify validated intentional shell overlaps.",
+      "Repeat the comparison for Arabian/Small and additional equipment variants before promoting any geometry."
+    ]
+  }
+}

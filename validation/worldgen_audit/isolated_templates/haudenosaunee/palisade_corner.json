@@ -1,0 +1,70 @@
+{
+  "templateId": "tribesofmca:modular/haudenosaunee/palisade_corner",
+  "file": "src/main/resources/data/tribesofmca/structures/modular/haudenosaunee/palisade_corner.nbt",
+  "sha256": "74359f60e8c9e24d41849a62b007be48ffab4b3277b81d9de44cc260587fe153",
+  "culture": "haudenosaunee",
+  "name": "palisade_corner",
+  "origin": "base_or_legacy_modular",
+  "category": "DEFENSIVE",
+  "width": 25,
+  "height": 9,
+  "depth": 25,
+  "nonAirBlocks": 418,
+  "uniqueBlockTypes": 6,
+  "minNonAirY": 0,
+  "maxNonAirY": 8,
+  "topMaterials": "minecraft:dark_oak_log(212); minecraft:coarse_dirt(150); minecraft:spruce_slab(49); minecraft:cobblestone_wall(3); minecraft:lantern(3); minecraft:jigsaw(1)",
+  "doorCount": 0,
+  "inferredEntranceSide": "NONE_DETECTED",
+  "doorCoords": [],
+  "poiCounts": {
+    "lighting": 1,
+    "jigsaw": 1
+  },
+  "entityCount": 0,
+  "entities": [],
+  "dependencies": [],
+  "unregisteredTribesBlocks": [],
+  "usedBy": [
+    "pool:modular/haudenosaunee/palisade_corner_lot.json"
+  ],
+  "isActiveInWorldgen": false,
+  "isActiveInLivingExpansion": false,
+  "validationStatus": "VISUALLY_INSPECTED",
+  "validation": {
+    "templateId": "tribesofmca:modular/haudenosaunee/palisade_corner",
+    "dimensions": [
+      25,
+      9,
+      25
+    ],
+    "nonAirCount": 418,
+    "floorYInferred": 0,
+    "doorCount": 0,
+    "poiCount": 0,
+    "componentCount": 1,
+    "lowHeadroomCells": 0,
+    "roofGaps": 0,
+    "issues": [],
+    "defectCount": 0,
+    "status": "VISUALLY_INSPECTED"
+  },
+  "rendering": {
+    "sheetPng": "validation/worldgen_audit/isolated_templates/haudenosaunee/palisade_corner_sheet.png",
+    "renderedPerspectives": [
+      "1_Fachada_Frontal",
+      "2_Fachada_Traseira",
+      "3_Lateral_Esquerda",
+      "4_Lateral_Direita",
+      "5_Vista_Superior",
+      "6_Iso_Frontal",
+      "7_Iso_Traseira",
+      "8_Interior_Corte_Y2",
+      "9_Corte_Vertical_X12",
+      "10_Fundacao_Y0_2",
+      "11_Acesso_Frontal_Zoom",
+      "12_Equipamentos_POIs"
+    ],
+    "skippedPerspectives": []
+  }
+}

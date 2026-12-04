@@ -1,0 +1,763 @@
+2026-11-24 15:08:44,280 main WARN Advanced terminal features are not available in this environment
+[15:08:44] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.3.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[15:08:44] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[15:08:45] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[15:08:45] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-100/server/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[15:08:45] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\libraries\net\minecraftforge\fmlcore\1.20.1-47.3.0\fmlcore-1.20.1-47.3.0.jar is missing mods.toml file
+[15:08:45] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.3.0\javafmllanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[15:08:45] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.3.0\lowcodelanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[15:08:45] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\libraries\net\minecraftforge\mclanguage\1.20.1-47.3.0\mclanguage-1.20.1-47.3.0.jar is missing mods.toml file
+[15:08:45] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 5 dependencies adding them to mods collection
+[15:08:48] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[15:08:48] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[15:08:51] [main/WARN] [mixin/]: Error loading class: toughasnails/init/ModTags$Items (java.lang.ClassNotFoundException: toughasnails.init.ModTags$Items)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/ExtendedCreature (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.ExtendedCreature)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/player/vampire/VampirePlayer (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.player.vampire.VampirePlayer)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/blockentity/TotemBlockEntity (java.lang.ClassNotFoundException: de.teamlapen.vampirism.blockentity.TotemBlockEntity)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/util/VampirismEventFactory (java.lang.ClassNotFoundException: de.teamlapen.vampirism.util.VampirismEventFactory)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/factions/FactionRegistry (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.factions.FactionRegistry)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/items/StakeItem (java.lang.ClassNotFoundException: de.teamlapen.vampirism.items.StakeItem)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/items/CrossbowArrowItem (java.lang.ClassNotFoundException: de.teamlapen.vampirism.items.CrossbowArrowItem)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: de/teamlapen/vampirism/entity/factions/FactionPredicate (java.lang.ClassNotFoundException: de.teamlapen.vampirism.entity.factions.FactionPredicate)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: dev/otectus/mcacrime/detect/CrimeGate (java.lang.ClassNotFoundException: dev.otectus.mcacrime.detect.CrimeGate)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: toughasnails/thirst/ThirstHandler (java.lang.ClassNotFoundException: toughasnails.thirst.ThirstHandler)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/container/CookingPotResultSlot (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.container.CookingPotResultSlot)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/CookingPotBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.CookingPotBlockEntity)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/entity/SkilletBlockEntity (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.entity.SkilletBlockEntity)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: com/tiviacz/pizzadelight/container/slots/PizzaStationResultSlot (java.lang.ClassNotFoundException: com.tiviacz.pizzadelight.container.slots.PizzaStationResultSlot)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/StoveBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.StoveBlock)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: vectorwing/farmersdelight/common/block/AbstractStoveBlock (java.lang.ClassNotFoundException: vectorwing.farmersdelight.common.block.AbstractStoveBlock)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: top/theillusivec4/curios/common/data/CuriosEntityManager (java.lang.ClassNotFoundException: top.theillusivec4.curios.common.data.CuriosEntityManager)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/QueryProcDayProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.QueryProcDayProcedure)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: net/lunakibby/timekeeper/procedures/QueryProcDayFullProcedure (java.lang.ClassNotFoundException: net.lunakibby.timekeeper.procedures.QueryProcDayFullProcedure)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/server/world/data/RoomWorkflow (java.lang.ClassNotFoundException: forge.net.conczin.mca.server.world.data.RoomWorkflow)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/entity/ai/brain/tasks/SeekIndoorShelterTask (java.lang.ClassNotFoundException: forge.net.conczin.mca.entity.ai.brain.tasks.SeekIndoorShelterTask)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: forge/net/conczin/mca/server/world/data/RoomWorkflow (java.lang.ClassNotFoundException: forge.net.conczin.mca.server.world.data.RoomWorkflow)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/common/capability/temperature/AbstractTempCap (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.common.capability.temperature.AbstractTempCap)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/util/world/WorldHelper (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.util.world.WorldHelper)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/common/blockentity/HearthBlockEntity (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.common.blockentity.HearthBlockEntity)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: com/momosoftworks/coldsweat/api/temperature/modifier/WaterTempModifier (java.lang.ClassNotFoundException: com.momosoftworks.coldsweat.api.temperature.modifier.WaterTempModifier)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/common/temperature/BlockModifier (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.common.temperature.BlockModifier)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/util/internal/TemperatureUtilInternal (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.util.internal.TemperatureUtilInternal)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/common/integration/sereneseasons/SereneSeasonsModifier (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.common.integration.sereneseasons.SereneSeasonsModifier)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: sfiomn/legendarysurvivaloverhaul/util/WorldUtil (java.lang.ClassNotFoundException: sfiomn.legendarysurvivaloverhaul.util.WorldUtil)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: toughasnails/temperature/TemperatureHelperImpl (java.lang.ClassNotFoundException: toughasnails.temperature.TemperatureHelperImpl)
+[15:08:51] [main/WARN] [mixin/]: Error loading class: toughasnails/temperature/TemperatureHelperImpl (java.lang.ClassNotFoundException: toughasnails.temperature.TemperatureHelperImpl)
+[15:08:52] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[15:09:06] [modloading-worker-0/WARN] [mixin/]: Method overwrite conflict for getTranslatable in townstead.mixins.json:MessengerVoiceMixin, previously written by com.majesttyx.mcacapitals.mixin.MessengerCapitalDialogueMixin. Skipping method.
+[15:09:07] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.0, for MC 1.20.1 with MCP 20230612.114412
+[15:09:07] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.3.0 Initialized
+[15:09:07] [modloading-worker-0/WARN] [mixin/]: Method overwrite conflict for resolveEntity in mcacapitals.mixins.json:VillagerExecutionAuthorityMixin, previously written by com.majesttyx.mcacapitals.mixin.VillagerCommandHandlerMixin. Skipping method.
+[15:09:09] [modloading-worker-0/INFO] [de.ot.mc.McaConversations/]: MCA: Conversations initialising (mod id 'mcaconversations')
+[15:09:09] [modloading-worker-0/INFO] [de.ar.ne.fo.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[15:09:11] [modloading-worker-0/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[15:09:11] [modloading-worker-0/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[15:09:11] [modloading-worker-0/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[15:09:11] [modloading-worker-0/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[15:09:11] [modloading-worker-0/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[15:09:11] [modloading-worker-0/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[15:09:11] [modloading-worker-0/ERROR] [ne.mi.fm.lo.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/Minecraft for invalid dist DEDICATED_SERVER
+[15:09:11] [modloading-worker-0/INFO] [townstead/]: Townstead loaded
+[15:09:13] [main/INFO] [townstead/]: Registered scanned profession townstead:witch
+[15:09:13] [main/INFO] [townstead/]: Registered scanned profession townstead:scribe
+[15:09:13] [main/INFO] [townstead/]: Registered scanned profession townstead:beverage_artisan
+[15:09:13] [main/INFO] [townstead/]: Registered scanned profession townstead:baker
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcacapitals-common.toml is not correct. Correcting
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key names was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key names.enabledCultureNameBuckets was corrected from null to its default, [albania, arabia, armenia, austria, azerbaijan, belarus, belgium, bosnia, bulgaria, china, croatia, czechrepublic, denmark, eastfrisia, estonia, finland, france, georgia, germany, greatbritain, greece, hungary, iceland, india, ireland, israel, italy, japan, kazakhstan, korea, kosovo, latvia, lithuania, luxembourg, macedonia, malta, modernusa, moldova, montenegro, norway, poland, portugal, romania, russia, serbia, slovakia, slovenia, spain, sweden, swiss, thenetherlands, turkey, ukraine, usa, vietnam, dragonborn, fae, merfolk, dwarven, elven, folklore, tiefling, aasimar]. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key identity was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key identity.originNameMode was corrected from null to its default, HISTORICAL. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcakingdoms-common.toml is not correct. Correcting
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.defaultSettlementRadius was corrected from null to its default, 64. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.poiSearchRadius was corrected from null to its default, 48. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.poiMinimumCount was corrected from null to its default, 5. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.chunkScansPerTick was corrected from null to its default, 2. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.candidateMergeDistance was corrected from null to its default, 32. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.villageIdentity was corrected from null to its default, STRUCTURE. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.structureMergeMargin was corrected from null to its default, 48. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.autoReconcile was corrected from null to its default, true. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.reconcileOnStartup was corrected from null to its default, true. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.reconcileStartupChunkBudget was corrected from null to its default, 64. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.reconcileChunkReadsPerTick was corrected from null to its default, 4. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.villageStructureTags was corrected from null to its default, [minecraft:village]. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.poiLinkDistance was corrected from null to its default, 40. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.poiRequireHomeOrMeeting was corrected from null to its default, true. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.poiSurfaceOnly was corrected from null to its default, true. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key settlementDiscovery.candidateOverlapFraction was corrected from null to its default, 0.5. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key politics was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key politics.openFounding was corrected from null to its default, true. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key politics.politicalNotices was corrected from null to its default, true. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key politics.officeBadges was corrected from null to its default, true. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key civicIdentity was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key civicIdentity.evidenceInterval was corrected from null to its default, 200. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key civicIdentity.playerRegistration was corrected from null to its default, true. 
+[15:09:14] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key civicIdentity.residenceMoveCooldown was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key migration was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key migration.legacyProgress was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.interop was corrected from null to its default, PER_KINGDOM. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key heraldry was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key heraldry.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.acceptanceTicks was corrected from null to its default, 72000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.mourningTicks was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.claimCooldownTicks was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.announcements was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy.lawWeight was corrected from null to its default, 2. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy.electionWeight was corrected from null to its default, 2. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy.councilWeight was corrected from null to its default, 1. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy.lineageWeight was corrected from null to its default, 1. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy.appointmentWeight was corrected from null to its default, 1. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy.recognitionWeight was corrected from null to its default, 1. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy.governanceWeight was corrected from null to its default, 1. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynasty.legitimacy.contestWeight was corrected from null to its default, 2. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.mode was corrected from null to its default, OFF. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.constructionPaused was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.economyPaused was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.blocksPerPass was corrected from null to its default, 4. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.maxProjects was corrected from null to its default, 64. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.projectsPerSettlement was corrected from null to its default, 4. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.tradeCap was corrected from null to its default, 8. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.homeProtectionRadius was corrected from null to its default, 8. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key development.dimensions was corrected from null to its default, [minecraft:overworld]. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcaconversations-common.toml is not correct. Correcting
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features.hubEntryMode was corrected from null to its default, ADDITIVE. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features.enableTopics was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features.enableStates was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features.enableTemplates was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features.enableGossip was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features.enableQuests was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features.enableCrime was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key features.enableBranching was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gift was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gift.giftMemoryPerPlayerCap was corrected from null to its default, 16. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gift.gratitudeWindowTicks was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key states was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key states.stateGriefWindowTicks was corrected from null to its default, 48000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key states.stateElatedWindowTicks was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key states.stateAnnoyedWindowTicks was corrected from null to its default, 12000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key states.stateSmittenWindowTicks was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key states.stateProudWindowTicks was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key states.stateSmittenMinHearts was corrected from null to its default, 100. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key world was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key world.enableWeatherLines was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key world.enableSeasonLines was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key world.enableHolidayLines was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key world.seasonYearLengthDays was corrected from null to its default, 96. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.gossipScanIntervalTicks was corrected from null to its default, 600. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.gossipRetentionDays was corrected from null to its default, 7. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.maxEventsPerVillage was corrected from null to its default, 32. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.detectMarriage was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.detectDivorce was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.detectDeath was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.detectBirth was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.detectArrival was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key gossip.detectDeparture was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg.enableDispositions was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg.enableChecks was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg.enableCheckTiers was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg.debugRpg was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.debugBranching was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.enableChatMode was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeDefaultOn was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeLookConeDegrees was corrected from null to its default, 25.0. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeMaxResponders was corrected from null to its default, 2. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeMinScore was corrected from null to its default, 0.55. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeAmbientMinScore was corrected from null to its default, 0.75. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeReplyDelayTicks was corrected from null to its default, 15. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeCooldownTicks was corrected from null to its default, 40. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModePublicReplies was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeShowHeartChanges was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeMessageFormat was corrected from null to its default, <%1$s> %2$s. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeMuteTicks was corrected from null to its default, 6000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeInsultDetection was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeLocalChat was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeGreetOnApproach was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeTypingAttention was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.contentEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.contextConditionsEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.contextCheckFitEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.reactionsEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.emotionEffectsEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.scheduleRespectEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.typedChatDialogueTrackingEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.giftNeedObservationEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.gossipEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.customPersonalityProfilesEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.calendarSource was corrected from null to its default, AUTO. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.useLegacyHolidayFallbackWithTownstead was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.maxCheckFit was corrected from null to its default, 8. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.contextCacheTicks was corrected from null to its default, 20. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.needCrisisCooldownDays was corrected from null to its default, 2. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.buildingRemovalConfirmScans was corrected from null to its default, 2. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.debug was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.topicsEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.newsEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.newsPollSeconds was corrected from null to its default, 30. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.newsMaxPerPoll was corrected from null to its default, 3. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.diplomacyTalkEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.roleRemarkEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.roleRemarkDays was corrected from null to its default, 7. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.contextCacheTicks was corrected from null to its default, 200. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key capitals.debug was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.identityEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.episodesEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.socialOpinionsEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.villageCultureEnabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.debugDirector was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key group was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key group.enabled was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key group.maxSpeakers was corrected from null to its default, 3. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key debug was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key debug.debugLogging was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcakingdoms-integrations-common.toml is not correct. Correcting
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key kingdomGating was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key kingdomGating.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key kingdomGating.unknownKingdomPolicy was corrected from null to its default, DENY. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key kingdomGating.cacheBySettlementRevision was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.autoBindNativeVillages was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.autoCreateRealmRecords was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.preserveExistingNames was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.adoptOrdinaryVillagesAutomatically was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.allowAiVsAiWars was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.playerTargetPolicy was corrected from null to its default, PROVIDER_AND_KINGDOMS. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.aiRealmCapitalPolicy was corrected from null to its default, ALLOW_UNLESS_PROTECTED. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.respectExistingCapitalProtection was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.aiTreatyDecisions was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.nativeRelationArbitration was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.minimumTruceTicks was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.persistentResidents was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.mcaResidents was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.automaticRecruitmentOfProtectedResidents was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.constructionInAdoptedVillages was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.protectExternalBuildings was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.companionContext was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.deduplicateNotifications was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.changedRecordsPerBatch was corrected from null to its default, 8. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.batchIntervalTicks was corrected from null to its default, 20. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.reconciliationIntervalTicks was corrected from null to its default, 200. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.matchDistance was corrected from null to its default, 48. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key livingVillages.allowUnprotectedResidents was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcakingdoms-warfare-common.toml is not correct. Correcting
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.militaryActions was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.civilianContracts was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.targetProtection was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.worldContext was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.protectCapitals was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.requireDefenderOnline was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.campaignNoticeTicks was corrected from null to its default, 1200. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.campaignDurationTicks was corrected from null to its default, 168000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.mobilizationTicks was corrected from null to its default, 6000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.unitsPerCommander was corrected from null to its default, 16. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.reconcileInterval was corrected from null to its default, 100. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key political_warfare.claimsPerBatch was corrected from null to its default, 8. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcakingdoms-evolution-common.toml is not correct. Correcting
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key interval was corrected from null to its default, 1200. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regionBudget was corrected from null to its default, 4. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key concurrentScenarios was corrected from null to its default, 8. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key digestInterval was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key autoEligibleRegions was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcakingdoms-civic-common.toml is not correct. Correcting
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regional_civic_network was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regional_civic_network.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regional_civic_network.institutionalServices was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regional_civic_network.introductionRadius was corrected from null to its default, 4096. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regional_civic_network.contactRange was corrected from null to its default, 8. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key regional_civic_network.introductionCooldown was corrected from null to its default, 24000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcakingdoms-factions-common.toml is not correct. Correcting
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync.mode was corrected from null to its default, SHADOW. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync.localDeltaContribution was corrected from null to its default, 0.5. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync.propagateDecay was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync.propagateAdminChanges was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync.factionOverlayMax was corrected from null to its default, 50. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync.receiptRetentionTicks was corrected from null to its default, 12096000. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync.missingMappingCapacity was corrected from null to its default, 2048. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key reputationSync.settlementReassignmentPolicy was corrected from null to its default, FREEZE_HISTORY. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key migration was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key migration.legacyAggregation was corrected from null to its default, MEAN. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file C:\Users\victo\AppData\Local\Temp\tribesofmca-qa-100\server\config\mcakingdoms-townstead-common.toml is not correct. Correcting
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.enabled was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.allowInternalFallback was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.buildingReconcileIntervalTicks was corrected from null to its default, 200. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.maxActiveSettlements was corrected from null to its default, 32. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.enablePoliticalReactions was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.enableBlueprintCivicHeader was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.blueprintRequestRange was corrected from null to its default, 192. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.usePublicApi was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.enableVillageLife was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.villageLifeRefreshTicks was corrected from null to its default, 600. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.welfareMinimumCoverage was corrected from null to its default, 0.5. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.welfareMaximumSampleAgeDays was corrected from null to its default, 3. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.welfareSuggestions was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.careerRequirements was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.politicalOwnership was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.chronicleProjection was corrected from null to its default, true. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.heraldryFallback was corrected from null to its default, false. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.eventQueueCapacity was corrected from null to its default, 512. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.eventBudgetPerTick was corrected from null to its default, 8. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.stockRefreshTicks was corrected from null to its default, 1200. 
+[15:09:15] [main/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key townstead.advisoryStock was corrected from null to its default, [minecraft:bread, minecraft:wheat, #minecraft:logs]. 
+[15:09:16] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[15:09:16] [main/INFO] [de.ot.mc.McaConversations/]: [MCA: Conversations] Bound to Minecraft Comes Alive at 'forge.net.conczin.mca.' (92 members).
+[15:09:16] [main/INFO] [de.ot.mc.McaConversations/]: [MCA: Conversations] Optional MCA members absent in this version (expected on newer builds; a fallback is used): [entity.VillagerEntityMCA#getInventory/0, entity.ai.Traits$Trait#id/0]
+[15:09:16] [main/INFO] [de.ot.mc.McaConversations/]: Registered dialogue conditions conversations_enabled/conversations_disabled/conversations_gossip/conversations_weather/conversations_season/conversations_holiday/conversations_personality/conversations_disposition/conversations_check/conversations_progress/conversations_kingdom/conversations_townstead*/conversations_quest_* and actions conversations_record/conversations_say/conversations_gossip_say/conversations_disposition_apply/conversations_session/conversations_affection_apply/conversations_progress_apply/conversations_quest_open/conversations_civic; reputation conditions conversations_reputation/conversations_reputation_incident/conversations_reputation_profile and action conversations_reputation_signal
+[15:09:16] [main/INFO] [de.ot.mc.McaConversations/]: MCA: Conversations dialogue conditions/actions registered with MCA.
+[15:09:16] [main/INFO] [de.ot.mc.McaConversations/]: MCA: Quests not present; Conversations quest integration disabled.
+[15:09:16] [main/WARN] [co.ae.to.ph.co.ConditionTypes/]: Condition type 'pheno:exists' overwritten (was com.aetherianartificer.townstead.pheno.condition.types.StateConditionType, now com.aetherianartificer.townstead.pheno.condition.types.ExistsConditionType)
+[15:09:16] [main/WARN] [co.ae.to.ph.co.ConditionTypes/]: Condition type 'pheno:hostile' overwritten (was com.aetherianartificer.townstead.pheno.condition.types.StateConditionType, now com.aetherianartificer.townstead.pheno.condition.types.HostileConditionType)
+[15:09:17] [main/INFO] [de.ot.mc.McaConversations/]: [MCA: Conversations] MCA: Reputation is not installed; reputation-aware dialogue, the standing check term, and external gossip are off.
+[15:09:17] [main/INFO] [de.ot.mc.McaConversations/]: MCA: Crime not present; Conversations crime integration disabled.
+[15:09:17] [main/INFO] [de.ot.mc.McaConversations/]: Serene Seasons not present; Conversations uses calendar seasons.
+[15:09:17] [main/INFO] [de.ot.mc.McaConversations/]: Townstead 0.8.0+1.20.1 detected (MCA root: forge.net.conczin.mca); 14 capabilities bound. Needs, schedules, calendar, roots, professions, skills, buildings, village spirit and context tags are now conversation state.
+[15:09:18] [main/INFO] [de.ot.mc.McaConversations/]: MCA Capitals detected; 9 capabilities bound. Courts, titles, houses, diplomacy and the chronicle are now conversation state.
+[15:09:18] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.3.0 Target: 47.4.28
+[15:09:21] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[15:09:22] [main/WARN] [ne.mi.co.ForgeHooks/WP]: The following mods have version differences that were not resolved:
+tribesofmca (version 1.0.0-rc.1 -> 1.0.1-rc.1)
+Things may not work well.
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:royal_scepter Expected: 1488 Got: 1522
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:royal_disinheritance Expected: 1489 Got: 1523
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:legitimization_decree Expected: 1490 Got: 1524
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:declaration_of_abdication Expected: 1491 Got: 1525
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:betrothal_decree Expected: 1492 Got: 1526
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:blank_succession_decree Expected: 1493 Got: 1527
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:royal_charter Expected: 1494 Got: 1528
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:capital_chronicle Expected: 1495 Got: 1529
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:book_of_houses Expected: 1496 Got: 1530
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:sealed_purse Expected: 1497 Got: 1531
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:royal_pardon Expected: 1498 Got: 1532
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:diplomatic_package Expected: 1499 Got: 1533
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:decree_of_the_house Expected: 1500 Got: 1534
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:house_ledger Expected: 1501 Got: 1535
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:red_royal_seal Expected: 1502 Got: 1536
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:black_royal_seal Expected: 1503 Got: 1537
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:blue_royal_seal Expected: 1504 Got: 1538
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:green_royal_seal Expected: 1505 Got: 1539
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:cyan_royal_seal Expected: 1506 Got: 1540
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcacapitals:purple_royal_seal Expected: 1507 Got: 1541
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcakingdoms:village_ledger Expected: 1530 Got: 1542
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcakingdoms:book_of_kingdoms Expected: 1531 Got: 1543
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcakingdoms:kingdom_banner Expected: 1532 Got: 1544
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcakingdoms:heraldic_shield Expected: 1533 Got: 1545
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcakingdoms:court_noticeboard Expected: 1534 Got: 1546
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcakingdoms:seal_press Expected: 1535 Got: 1547
+[15:09:22] [main/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: mcakingdoms:kingdom_charter Expected: 1536 Got: 1548
+[15:09:23] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-100/server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23115!/assets/.mcassetsroot' uses unexpected schema
+[15:09:23] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/victo/AppData/Local/Temp/tribesofmca-qa-100/server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23115!/data/.mcassetsroot' uses unexpected schema
+[15:09:33] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[15:09:33] [main/INFO] [minecraft/AdvancementList]: Loaded 1500 advancements
+[15:09:34] [main/INFO] [de.ot.mc.McaConversations/]: Content reload attempt 1: committed � previous generation 0, published generation 1, 1057 retained question(s), hook observed: true (published)
+[15:09:34] [main/INFO] [co.ma.mc.MCACapitals/]: MCA Capitals enabled 63 of 63 MCA Reborn name culture buckets: [aasimar, albania, arabia, armenia, austria, azerbaijan, belarus, belgium, bosnia, bulgaria, china, croatia, czechrepublic, denmark, dragonborn, dwarven, eastfrisia, elven, estonia, fae, finland, folklore, france, georgia, germany, greatbritain, greece, hungary, iceland, india, ireland, israel, italy, japan, kazakhstan, korea, kosovo, latvia, lithuania, luxembourg, macedonia, malta, merfolk, modernusa, moldova, montenegro, norway, poland, portugal, romania, russia, serbia, slovakia, slovenia, spain, sweden, swiss, thenetherlands, tiefling, turkey, ukraine, usa, vietnam]
+[15:09:34] [main/INFO] [townstead/CatalogDataLoader/]: Catalog reload: groups=25 (townstead:beachparty_cocktail_bars[label='townstead.catalog.group.beachparty_cocktail_bars',prefix='compat/beachparty/beach_cocktail_bar_l',layout=tiered], townstead:herbalbrews_herbal_dryhouses[label='townstead.catalog.group.herbal_dryhouses',prefix='compat/herbalbrews/herbal_dryhouse_l',layout=tiered], townstead:kaleidoscope_tavern_taverns[label='townstead.catalog.group.taverns',prefix='compat/kaleidoscope_tavern/tavern_l',layout=tiered], townstead:brewinandchewin_brewhouses[label='townstead.catalog.group.brewinandchewin_brewhouses',prefix='compat/brewinandchewin/brewhouse_l',layout=tiered], townstead:brewinandchewin_taprooms[label='townstead.catalog.group.taprooms',prefix='compat/brewinandchewin/taproom_l',layout=tiered], townstead:herbalbrews_herb_gardens[label='townstead.catalog.group.herb_gardens',prefix='compat/herbalbrews/herb_garden_l',layout=tiered], townstead:candlelight_restaurants[label='townstead.catalog.group.restaurants',prefix='compat/candlelight/restaurant_l',layout=tiered], townstead:farmersdelight_kitchens[label='townstead.catalog.group.kitchens',prefix='compat/farmersdelight/kitchen_l',layout=tiered], townstead:herbalbrews_witch_huts[label='townstead.catalog.group.witch_huts',prefix='compat/herbalbrews/witch_hut_l',layout=tiered], townstead:herbalbrews_tea_houses[label='townstead.catalog.group.tea_houses',prefix='compat/herbalbrews/tea_house_l',layout=tiered], townstead:butchery_shops[label='townstead.catalog.group.butcher_shops',prefix='compat/butchery/butcher_shop_l',layout=tiered], townstead:pizzadelight_pizzerias[label='townstead.catalog.group.pizzerias',prefix='compat/pizzadelight/pizzeria_l',layout=tiered], townstead:rusticdelight_cafes[label='townstead.catalog.group.rustic_delight_cafes',prefix='compat/rusticdelight/cafe_l',layout=tiered], townstead:brewery_brew_halls[label='townstead.catalog.group.brew_halls',prefix='compat/brewery/brew_hall_l',layout=tiered], townstead:brewery_brewhouses[label='townstead.catalog.group.brewhouses',prefix='compat/brewery/brewhouse_l',layout=tiered], townstead:cozycafe_cafes[label='townstead.catalog.group.cafes',prefix='compat/cozycafe/cafe_l',layout=tiered], townstead:vinery_wineries[label='townstead.catalog.group.wineries',prefix='compat/vinery/winery_l',layout=tiered], townstead:tailors_shops[label='townstead.catalog.group.tailors_shops',prefix='tailors_shop_l',layout=tiered], townstead:bakery_bakeries[label='townstead.catalog.group.bakeries',prefix='compat/bakery/',layout=tiered], townstead:great_halls[label='townstead.catalog.group.great_halls',prefix='great_hall_l',layout=tiered], townstead:docks[label='townstead.catalog.group.docks',prefix='dock_l',layout=tiered], townstead:climate_stores[label='townstead.catalog.group.climate_stores',prefix='compat/toughasnails/climate_',layout=grid], townstead:butchery_facilities[label='townstead.catalog.group.butchery_facilities',prefix='compat/butchery/',layout=grid], townstead:wool_sheds[label='townstead.catalog.group.wool_sheds',prefix='wool_shed',layout=grid], townstead:livestock_pens[label='townstead.catalog.group.livestock_pens',prefix='pen',layout=grid]), building overrides=33, building-spirits=41
+[15:09:34] [main/INFO] [townstead/WheelActions/]: Loaded 0 wheel actions
+[15:09:34] [main/INFO] [townstead/]: Townstead reactions loaded 41 (triggers: damage=1, context_exit=2, context_enter=13, context_present=3, chronicle_learned=1, gesture=5)
+[15:09:34] [main/INFO] [townstead/]: Loaded 0 rituals
+[15:09:34] [main/INFO] [townstead/]: Loaded 0 contracts (0 rejected)
+[15:09:34] [main/INFO] [townstead/]: Loaded 2 story items (0 rejected)
+[15:09:34] [main/INFO] [townstead/ShiftTemplateJsonLoader/]: Loaded 8 built-in shift templates
+[15:09:34] [main/INFO] [townstead/WeekPlanJsonLoader/]: Loaded 3 built-in week plans
+[15:09:34] [main/INFO] [townstead/CalendarProfileJsonLoader/]: Loaded 4 calendar profiles (2824 sidecar lang entries)
+[15:09:34] [main/INFO] [townstead/SpeciesJsonLoader/]: Loaded 1 origin species
+[15:09:34] [main/INFO] [townstead/AncestryJsonLoader/]: Loaded 1 origin ancestries
+[15:09:34] [main/INFO] [townstead/LineageJsonLoader/]: Loaded 0 Roots lineages
+[15:09:34] [main/INFO] [townstead/RootJsonLoader/]: Loaded 1 roots
+[15:09:34] [main/INFO] [townstead/PersonalityJsonLoader/]: Loaded 0 personalities
+[15:09:34] [main/INFO] [townstead/GivenNameJsonLoader/]: Loaded 0 given-name list(s)
+[15:09:34] [main/INFO] [townstead/FamilyNameJsonLoader/]: Loaded 54 family-name list(s)
+[15:09:34] [main/INFO] [townstead/SettlementNames/]: Loaded 0 settlement-name list(s)
+[15:09:34] [main/INFO] [townstead/SettlementNames/]: Loaded 1 settlement-name list(s)
+[15:09:34] [main/INFO] [townstead/NamingTraditionJsonLoader/]: Loaded 55 naming tradition(s)
+[15:09:34] [main/INFO] [townstead/WardrobePolicies/]: Loaded 7 wardrobe policies
+[15:09:34] [main/INFO] [townstead/CultureJsonLoader/]: Loaded 6 culture(s)
+[15:09:34] [main/INFO] [townstead/GiftReactions/]: Loaded 2 gift reaction(s)
+[15:09:34] [main/INFO] [townstead/VillageLayouts/]: Loaded village layouts: 0 maximum(s), 0 minimum(s), 0 group(s), 0 site rule(s), 0 staged type(s)
+[15:09:34] [main/INFO] [townstead/VillagePalettes/]: Loaded 0 village palette(s)
+[15:09:34] [main/INFO] [townstead/SpiritBaseline/]: Loaded the spirit baseline for 7 axis(es)
+[15:09:34] [main/INFO] [townstead/CapitalsSurnameRegisters/]: Indexed 9295 MCA Capitals surnames unique to one naming register (1095 shared across registers, ignored)
+[15:09:34] [main/INFO] [townstead/HeritageJsonLoader/]: Loaded 0 heritage profiles
+[15:09:34] [main/INFO] [townstead/ChronotypeCatalogLoader/]: Loaded 4 chronotype variants
+[15:09:34] [main/INFO] [townstead/GeneJsonLoader/]: Loaded 8 genes (0 pheno diagnostics)
+[15:09:34] [main/INFO] [townstead/RigJsonLoader/]: Loaded 0 rigs
+[15:09:34] [main/INFO] [townstead/Disposition/]: Loaded 1 disposition groups
+[15:09:34] [main/INFO] [townstead/WorkJobs/]: Loaded 2 work job definitions
+[15:09:35] [main/INFO] [townstead/ProfessionDataLoader/]: Loaded 17 professions, 694 skills (0 diagnostics)
+[15:09:35] [main/INFO] [townstead/ProfessionFeedback/]: Loaded 66 profession feedback rules for 13 professions
+[15:09:35] [main/INFO] [townstead/]: Loaded 9 combo skill(s)
+[15:09:35] [main/INFO] [townstead/]: Loaded 8 relationship qualities (0 rejected)
+[15:09:35] [main/INFO] [townstead/]: Loaded 17 social memories (0 rejected)
+[15:09:35] [main/INFO] [townstead/]: Loaded 4 social inclinations (0 rejected)
+[15:09:35] [main/INFO] [townstead/]: Loaded 8 initial impression rules (0 rejected)
+[15:09:35] [main/INFO] [townstead/]: Loaded 4 relationship descriptors (0 rejected)
+[15:09:35] [main/INFO] [townstead/PoliticalDefinitions/]: Loaded 8 bonds and 3 faction kinds
+[15:09:35] [main/INFO] [townstead/FoundingProfiles/]: Loaded 9 founding profile(s)
+[15:09:35] [main/INFO] [townstead/CollectionJsonLoader/]: Loaded 5 gene-less collection declarations
+[15:09:35] [main/INFO] [townstead/EntityStates/]: Loaded 4 open entity-state identities
+[15:09:35] [main/INFO] [townstead/EntityStates/]: Loaded 3 open entity-state backings
+[15:09:35] [main/INFO] [townstead/EntityStates/]: Loaded 3 open entity-state effect contributions
+[15:09:35] [main/INFO] [townstead/ChronicleWorkHistoryLoader/]: Loaded 8 Chronicle work-history profiles
+[15:09:35] [main/INFO] [townstead/Consumables/]: Loaded 2 consumable definitions
+[15:09:35] [main/INFO] [townstead/Diets/]: Loaded 3 diets
+[15:09:35] [main/INFO] [townstead/MobReplacements/]: Loaded 0 mob replacements
+[15:09:35] [main/INFO] [townstead/RestSpots/]: Loaded 1 rest spots
+[15:09:35] [main/INFO] [townstead/BehaviorProfiles/]: Loaded 0 behavior profiles
+[15:09:35] [main/INFO] [townstead/Amenities/]: Loaded 2 amenity definitions
+[15:09:35] [main/INFO] [townstead/]: [Climate] Loaded 11 climate zones, 63 biome profiles, 3 dimension climates and 42 derivation rules
+[15:09:35] [main/INFO] [townstead/Hangouts/]: Loaded 7 hangout venues, 9 spots, 5 activities, and 1 policies
+[15:09:35] [main/INFO] [townstead/PerformanceMappings/]: Loaded 44 semantic performance mappings
+[15:09:35] [main/INFO] [townstead/]: Loaded 16 expression cues
+[15:09:35] [main/INFO] [townstead/]: Loaded 2 contextual dialogue palettes
+[15:09:35] [main/INFO] [townstead/]: Loaded 25 conversation topics (0 rejected)
+[15:09:35] [main/INFO] [townstead/Conversation/]: Loaded 37 moves, 13 subjects, 2 encounters, 73 frames, 2688 parts in 77 pools, 1 voices (0 diagnostics)
+[15:09:35] [main/INFO] [townstead/ServingSurfaces/]: Loaded 1 serving plate block selectors
+[15:09:35] [main/INFO] [townstead/Workstations/]: Loaded 10 V1 and 0 V2 workstation defs
+[15:09:35] [main/INFO] [townstead/WorkstationRecipeTypes/]: Loaded recipe type associations for 48 workstation blocks
+[15:09:35] [main/INFO] [townstead/]: Loaded 18 recipe projections covering 19 recipe-type aliases
+[15:09:35] [main/INFO] [townstead/StorageRoles/]: Loaded 9 storage role defs
+[15:09:35] [main/INFO] [townstead/ResourceColorThemes/]: Loaded 18 custom resource color themes
+[15:09:35] [main/INFO] [townstead/ResourceFrames/]: Loaded 16 custom resource frames
+[15:09:36] [main/INFO] [townstead/BaselinePowers/]: Loaded 28 baseline powers
+[15:09:36] [main/INFO] [townstead/TraitJsonLoader/]: Loaded 1 traits
+[15:09:36] [main/INFO] [townstead/]: Loaded 0 attachment definitions, 10 points, 0 blobs (0 diagnostics)
+[15:09:36] [main/INFO] [townstead/ChronicleEventJsonLoader/]: Loaded 73 chronicle event templates
+[15:09:36] [main/WARN] [Townstead/Stories/]: Story townstead:costume_hunter: warning: not loaded, because mod 'vampirism' is not installed
+[15:09:36] [main/WARN] [Townstead/Stories/]: Story townstead:costume_vampire: warning: not loaded, because mod 'vampirism' is not installed
+[15:09:36] [main/WARN] [Townstead/Stories/]: Story townstead:costume_werewolf: warning: not loaded, because mod 'werewolves' is not installed
+[15:09:36] [main/WARN] [Townstead/Stories/]: Story townstead:huntmaster: warning: not loaded, because mod 'vampirism' is not installed
+[15:09:37] [main/WARN] [Townstead/Stories/]: Story townstead:persona/dhampir_founder: warning: not loaded, because mod 'vampirism' is not installed
+[15:09:37] [main/WARN] [Townstead/Stories/]: Story townstead:persona/midwife: warning: not loaded, because mod 'vampirism' is not installed
+[15:09:37] [main/INFO] [Townstead/Stories/]: Loaded 2 Personas
+[15:09:37] [main/INFO] [Townstead/Stories/]: Loaded 4 stories
+[15:09:37] [main/INFO] [townstead/Decorations/]: Loaded 9 decoration definitions
+[15:09:38] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[15:09:38] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[15:09:38] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[15:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[15:09:39] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25576
+[15:09:39] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using default channel type
+[15:09:39] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:09:39] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[15:09:39] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:09:39] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file .\qa-base\serverconfig\mcaconversations-server.toml is not correct. Correcting
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeRadius was corrected from null to its default, 12.0. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeAddressedRadius was corrected from null to its default, 24.0. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeStickinessTicks was corrected from null to its default, 600. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeGreetChance was corrected from null to its default, 0.35. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key chat.chatModeAttentionTicks was corrected from null to its default, 600. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.conversationHeartMultiplier was corrected from null to its default, 1.0. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.conversationDailyPositiveCap was corrected from null to its default, 8. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.conversationDailyNegativeCap was corrected from null to its default, 10. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.strongerNegativeOutcomes was corrected from null to its default, false. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.conversationSessionTimeoutTicks was corrected from null to its default, 1200. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.continueDistance was corrected from null to its default, 16.0. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.immediateCloseDistance was corrected from null to its default, 24.0. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.distanceGraceTicks was corrected from null to its default, 20. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.guiLeaseTicks was corrected from null to its default, 100. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.holdVillagerDuringInteraction was corrected from null to its default, true. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.attackReopenDelayTicks was corrected from null to its default, 100. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.attackedBehavior was corrected from null to its default, NATIVE_COMBAT. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key conversation.interruptOnImmediateDanger was corrected from null to its default, true. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.relationshipAwareDialogue was corrected from null to its default, true. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.legacyRelationshipMigration was corrected from null to its default, true. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.acquaintanceFamiliarity was corrected from null to its default, 8. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.acquaintanceDays was corrected from null to its default, 2. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.friendHearts was corrected from null to its default, 60. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.friendFamiliarity was corrected from null to its default, 20. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.friendDays was corrected from null to its default, 4. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.confidantHearts was corrected from null to its default, 80. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.confidantFamiliarity was corrected from null to its default, 40. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.confidantDays was corrected from null to its default, 8. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.confidantTrustMargin was corrected from null to its default, 10. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key social.ambientPlayerCooldownTicks was corrected from null to its default, 200. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg.dispositionGainMultiplier was corrected from null to its default, 1.0. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg.dispositionDecayMultiplier was corrected from null to its default, 1.0. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg.dispositionDailyAxisCap was corrected from null to its default, 8. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key rpg.dispositionStaleDays was corrected from null to its default, 0. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.maxInitiativesPerVillagerPlayerDay was corrected from null to its default, 1. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.initiativeCooldownTicks was corrected from null to its default, 300. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key dynamic.dynamicTopicSlots was corrected from null to its default, 3. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topics was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key topics.hideExhaustedTopics was corrected from null to its default, true. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history was corrected from null to its default, SimpleCommentedConfig:{}. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.episodeRetentionDays was corrected from null to its default, 32. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.activeEpisodeCap was corrected from null to its default, 6. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.resolvedEpisodeCap was corrected from null to its default, 24. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.openThreadCapPerPair was corrected from null to its default, 8. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.commitmentCapPerPair was corrected from null to its default, 8. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.playerClaimCapPerPair was corrected from null to its default, 16. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.socialEdgeCapPerVillager was corrected from null to its default, 16. 
+[15:09:39] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key history.topicRecencyCapPerPair was corrected from null to its default, 32. 
+[15:09:39] [Server thread/INFO] [de.ot.mc.da.ReloadReport/]: [MCA: Kingdoms] Definition reload 1: Reload complete. Definitions in use: 1 organizations, 0 skipped, 0 career rules, 6 suggestions, 3 institution rules, 0 culture hints, 3 chronicle triggers, 6 livery, 0 succession laws, 4 court ranks, 6 kingdoms, 6 structure styles, 6 name pools, 14 biome rules, 16 world structure selectors, 2 encounter rules, 4 world event templates, 31 political definitions, 0 kingdom gates, 6 evolution scenarios, 8 development templates, 1 civic rule sets.
+[15:09:39] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "qa-base"
+[15:09:40] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[15:09:43] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:09:43] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:09:43] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:09:43] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:09:43] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:09:43] [Worker-Main-15/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:09:43] [Worker-Main-12/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:09:43] [Worker-Main-9/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 5%
+[15:09:44] [Worker-Main-8/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 6%
+[15:09:44] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 4652 ms
+[15:09:44] [Server thread/INFO] [minecraft/DedicatedServer]: Done (5.162s)! For help, type "help"
+[15:09:45] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[TribesOfMCA] Politics loaded (Forge 1.20.1, data isolated from other addons)
+[15:09:45] [Server thread/INFO] [de.ot.mc.co.to.TownsteadRuntime/]: [MCA: Kingdoms] Townstead 0.8.0+1.20.1 backend v1 (Townstead api.v1 generation 1 revision 2); buildings from v1; capabilities: [READ_CHRONICLES, READ_WORK_ORDERS, READ_BUILDING, READ_NEEDS, READ_CAREERS, READ_VILLAGE, READ_BUILDINGS, READ_ORIGIN, READ_POLITICS, READ_CALENDAR, DISPATCH_REACTION, READ_GENE, READ_VILLAGER, READ_HANGOUTS, READ_SPIRIT, READ_NEEDS_SUMMARY, READ_SCHEDULE, EMIT_CHRONICLE, READ_BUILDING_COMPLETION, READ_STORAGE, SUBSCRIBE_EVENTS, READ_RESIDENT_RECORD, READ_SETTINGS]
+[15:09:45] [Server thread/INFO] [de.ot.mc.co.mc.McaCompat/]: [MCA: Kingdoms] Attached MCA 7.7.1-beta.5+1.20.1 integration through package root forge.net.conczin.mca (detection=true, civicEvidence=true)
+[15:09:45] [Server thread/INFO] [de.ot.mc.co.cr.JurisdictionPolicyBridge/]: MCA: Crime jurisdiction extension unavailable: ClassNotFoundException
+[15:09:45] [Server thread/INFO] [de.ot.mc.McaConversations/]: Chat mode is ON: players are opted IN by default; villager replies are public (nearby players see them); radius-local player chat is disabled (vanilla chat untouched). Knobs: enableChatMode, chatModeDefaultOn, chatModePublicReplies, chatModeLocalChat.
+[15:09:45] [Server thread/INFO] [townstead/]: [Chronicles] MVStore archive opened at .\qa-base\.\data\townstead_chronicles.mv
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms] Provider matrix (installed, tested, probed capabilities, effects on, owner):
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   minecraft        installed 1.20.1         tested [1.20.1,1.21)                capabilities [] effects [] owner: Mojang
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   forge            installed 47.3.0         tested [47,48)                      capabilities [] effects [] owner: Forge
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   mca              installed 7.7.1-beta.5+1.20.1 tested [7.6,8)                      capabilities [family records, villages, life stages] effects [civic identity, dynasty lineage (read only)] owner: MCA Reborn owns people, families, villages
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   townstead        installed 0.8.0+1.20.1   tested [0.7.6,0.9)                  capabilities [DISPATCH_REACTION, EMIT_CHRONICLE, READ_BUILDING, READ_BUILDINGS, READ_BUILDING_COMPLETION, READ_CALENDAR, READ_CAREERS, READ_CHRONICLES, READ_GENE, READ_HANGOUTS, READ_NEEDS, READ_NEEDS_SUMMARY, READ_ORIGIN, READ_POLITICS, READ_RESIDENT_RECORD, READ_SCHEDULE, READ_SETTINGS, READ_SPIRIT, READ_STORAGE, READ_VILLAGE, READ_VILLAGER, READ_WORK_ORDERS, SUBSCRIBE_EVENTS] effects [life stages, buildings (read only)] owner: Townstead owns schedules, needs, buildings
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   mcaquests        installed absent         tested [1.6.5,)                     capabilities [completion receipts: absent] effects [guild credit, paid workshop jobs] owner: MCA Quests owns objectives and rewards
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   mcareputation    installed absent         tested [0.6.0,)                     capabilities [] effects [institutional standing outbox] owner: MCA Reputation owns personal opinions
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   mcacrime         installed absent         tested [0.7.5,)                     capabilities [institutional legality: false] effects [workshop legality checks] owner: MCA Crime owns cases and enforcement
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   recruits         installed absent         tested exactly 1.15.2               capabilities [] effects [off] owner: Recruits owns units and combat
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   recruitsvillages installed absent         tested exactly 1.1.0 (audited jar) with Recruits 1.15.2 capabilities [] effects [off] owner: Living Villages owns its villages, economy, armies and combat
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   mcaconversations installed 1.8.0          tested optional                     capabilities [] effects [kingdom gates for dialogue] owner: MCA Conversations owns dialogue
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   mcacapitals      installed 1.3.7          tested 1.1.1 or 1.3.7               capabilities [read capitals] effects [interop per_kingdom] owner: MCA Capitals owns the crowns of its governing capitals (never written)
+[15:09:45] [Server thread/INFO] [de.ot.mc.in.ProviderMatrix/]: [MCA: Kingdoms]   mcakingdoms      installed 0.3.0          tested                              capabilities [] effects [dynasty true, heraldry true, development off, warfare true] owner: MCA: Kingdoms owns settlements, governments, records
+[15:09:45] [Server thread/INFO] [de.ot.mc.co.KingdomsServiceImpl/]: [MCA: Kingdoms] Village reconciliation (startup): merged 0 split record(s) into 0 village(s); 0 refused
+[15:11:13] [Server thread/INFO] [minecraft/ServerLoginPacketListenerImpl]: com.mojang.authlib.GameProfile@42097e60[id=<null>,name=TribesQA,properties={},legacy=false] (/127.0.0.1:54586) lost connection: Disconnected
+[16:34:05] [Server thread/INFO] [minecraft/MinecraftServer]: There are 0 of a max of 2 players online: 
+[16:35:48] [Server thread/INFO] [minecraft/PlayerList]: TribesQA[/127.0.0.1:52941] logged in with entity id 97 at (0.8483124733089156, -60.0, 1.1126276846672305)
+[16:35:50] [Server thread/INFO] [minecraft/MinecraftServer]: TribesQA joined the game
+[16:35:52] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 7153ms or 143 ticks behind
+[16:36:02] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Toth has the following entity data: [{}, {}, {}, {id: "tribesofmca:pirates_naval_hat", Count: 1b, tag: {Damage: 0}}]
+[16:36:03] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 100.500000, -60.000000, 0.500000
+[16:36:03] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Lamberti
+[16:36:03] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Lamberti has the following entity data: "tribesofmca:skins/clothing/normal/neutral/nordic/a.png"
+[16:36:04] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 130.500000, -60.000000, 0.500000
+[16:36:04] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Zappa
+[16:36:04] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Zappa has the following entity data: "tribesofmca:skins/clothing/normal/neutral/guarani/a.png"
+[16:36:06] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 160.500000, -60.000000, 0.500000
+[16:36:06] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Gatti
+[16:36:06] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Gatti has the following entity data: "tribesofmca:skins/clothing/normal/neutral/maya/a.png"
+[16:36:08] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 190.500000, -60.000000, 0.500000
+[16:36:08] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Bassi
+[16:36:10] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 220.500000, -60.000000, 0.500000
+[16:36:10] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Campana
+[16:36:11] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4236ms or 84 ticks behind
+[16:36:12] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 1.500000, -60.000000, -0.500000
+[16:36:12] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[16:36:12] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (qa-base): All chunks are saved
+[16:36:12] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:36:12] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:36:12] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:36:12] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[16:36:37] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 100.500000, -60.000000, 0.500000
+[16:36:42] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Lamberti has the following entity data: "tribesofmca:skins/clothing/normal/neutral/nordic/a.png"
+[16:36:42] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 130.500000, -60.000000, 0.500000
+[16:36:47] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Zappa has the following entity data: "tribesofmca:skins/clothing/normal/neutral/guarani/a.png"
+[16:36:47] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 160.500000, -60.000000, 0.500000
+[16:36:48] [Server thread/INFO] [fo.ne.co.mc.MCA/]: translation{key='entity.minecraft.villager.mca.none', args=[]} has been infected
+[16:36:51] [Server thread/INFO] [fo.ne.co.mc.MCA/]: translation{key='entity.minecraft.villager.mca.none', args=[]} has been infected
+[16:36:51] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Jobless'/101, l='ServerLevel[qa-base]', x=60.38, y=-60.00, z=18.97] died, message: 'Jobless Lamberti was slain by Zombie'
+[16:36:52] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Gatti has the following entity data: "tribesofmca:skins/clothing/normal/neutral/maya/a.png"
+[16:36:52] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 190.500000, -60.000000, 0.500000
+[16:36:58] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Bassi has the following entity data: "tribesofmca:skins/clothing/normal/neutral/hausa/b.png"
+[16:36:58] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 220.500000, -60.000000, 0.500000
+[16:37:03] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Campana has the following entity data: "tribesofmca:skins/clothing/normal/neutral/haudenosaunee/b.png"
+[16:37:03] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 1.500000, -60.000000, -0.500000
+[16:37:03] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -219.0,0.0,-1.0
+[16:37:28] [Server thread/INFO] [minecraft/MinecraftServer]: The difficulty has been set to Peaceful
+[16:37:28] [Server thread/INFO] [minecraft/MinecraftServer]: Gamerule doMobSpawning is now set to: false
+[16:37:28] [Server thread/INFO] [minecraft/MinecraftServer]: Gamerule doDaylightCycle is now set to: false
+[16:37:28] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 1000
+[16:37:30] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 100.500000, -60.000000, 0.500000
+[16:37:30] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 99.0,0.0,1.0
+[16:37:36] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 130.500000, -60.000000, 0.500000
+[16:37:36] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:36] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:39] [Server thread/INFO] [minecraft/MinecraftServer]: Modified entity data of Jobless Zappa
+[16:37:40] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Zappa to 133.500000, -60.000000, 0.500000
+[16:37:42] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Zappa has the following entity data: "tribesofmca:skins/clothing/normal/neutral/guarani/a.png"
+[16:37:42] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Zappa has the following entity data: 5
+[16:37:43] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 160.500000, -60.000000, 0.500000
+[16:37:43] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:43] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:46] [Server thread/INFO] [minecraft/MinecraftServer]: Modified entity data of Jobless Gatti
+[16:37:47] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Gatti to 163.500000, -60.000000, 0.500000
+[16:37:48] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Gatti has the following entity data: "tribesofmca:skins/clothing/normal/neutral/maya/a.png"
+[16:37:49] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Gatti has the following entity data: 5
+[16:37:49] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 190.500000, -60.000000, 0.500000
+[16:37:49] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:49] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:49] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:52] [Server thread/INFO] [minecraft/MinecraftServer]: Modified entity data of Jobless Bassi
+[16:37:53] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Bassi to 193.500000, -60.000000, 0.500000
+[16:37:55] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Bassi has the following entity data: "tribesofmca:skins/clothing/normal/neutral/hausa/a.png"
+[16:37:55] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Bassi has the following entity data: 5
+[16:37:56] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 220.500000, -60.000000, 0.500000
+[16:37:56] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:56] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:56] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:56] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 30.0,0.0,0.0
+[16:37:59] [Server thread/INFO] [minecraft/MinecraftServer]: Modified entity data of Jobless Campana
+[16:38:00] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Campana to 223.500000, -60.000000, 0.500000
+[16:38:01] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Campana has the following entity data: "tribesofmca:skins/clothing/normal/neutral/haudenosaunee/a.png"
+[16:38:02] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Campana has the following entity data: 5
+[16:38:02] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 1.500000, -60.000000, -0.500000
+[16:38:02] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -218.92742681709785,0.0,-1.0
+[16:38:02] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -218.92742681709785,0.0,-1.0
+[16:38:02] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -218.92742681709785,0.0,-1.0
+[16:38:02] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -218.92742681709785,0.0,-1.0
+[16:38:02] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -218.92742681709785,0.0,-1.0
+[16:38:37] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 500.500000, -60.000000, 0.500000
+[16:38:37] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! 499.0,0.0,1.0
+[16:38:40] [Server thread/INFO] [minecraft/MinecraftServer]: No entity was found
+[16:38:41] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Bllaca
+[16:38:44] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Bllaca has the following entity data: "tribesofmca:skins/clothing/normal/neutral/nordic/a.png"
+[16:38:45] [Server thread/INFO] [minecraft/MinecraftServer]: Modified entity data of Jobless Bllaca
+[16:38:46] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Bllaca has the following entity data: "tribesofmca:skins/clothing/normal/neutral/nordic/b.png"
+[16:38:47] [Server thread/INFO] [minecraft/MinecraftServer]: Replaced a slot on Jobless Bllaca with [Hall Helm]
+[16:38:48] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Bllaca has the following entity data: [{}, {}, {}, {id: "tribesofmca:nordic_hall_helm", Count: 1b, tag: {Damage: 0}}]
+[16:38:50] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Jobless'/428, l='ServerLevel[qa-base]', x=505.50, y=-60.00, z=-7.92] died, message: 'Jobless Bllaca was killed'
+[16:38:50] [Server thread/INFO] [minecraft/MinecraftServer]: Killed Jobless Bllaca
+[16:38:51] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Morina
+[16:38:54] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Morina has the following entity data: "tribesofmca:skins/clothing/normal/neutral/guarani/a.png"
+[16:38:55] [Server thread/INFO] [minecraft/MinecraftServer]: Nothing changed. The specified properties already have these values
+[16:38:56] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Morina has the following entity data: "tribesofmca:skins/clothing/normal/neutral/guarani/a.png"
+[16:38:56] [Server thread/INFO] [minecraft/MinecraftServer]: Replaced a slot on Jobless Morina with [Gathering Headband]
+[16:38:57] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Morina has the following entity data: [{}, {}, {}, {id: "tribesofmca:guarani_ceremonial_headband", Count: 1b, tag: {Damage: 0}}]
+[16:39:00] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Jobless'/429, l='ServerLevel[qa-base]', x=509.52, y=-60.00, z=7.31] died, message: 'Jobless Morina was killed'
+[16:39:00] [Server thread/INFO] [minecraft/MinecraftServer]: Killed Jobless Morina
+[16:39:01] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Ndreca
+[16:39:04] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Ndreca has the following entity data: "tribesofmca:skins/clothing/normal/neutral/maya/a.png"
+[16:39:04] [Server thread/INFO] [minecraft/MinecraftServer]: Nothing changed. The specified properties already have these values
+[16:39:05] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Ndreca has the following entity data: "tribesofmca:skins/clothing/normal/neutral/maya/b.png"
+[16:39:06] [Server thread/INFO] [minecraft/MinecraftServer]: Replaced a slot on Jobless Ndreca with [Study Headdress]
+[16:39:06] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Ndreca has the following entity data: [{}, {}, {}, {id: "tribesofmca:maya_study_headdress", Count: 1b, tag: {Damage: 0}}]
+[16:39:08] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Jobless'/430, l='ServerLevel[qa-base]', x=495.08, y=-60.00, z=-7.29] died, message: 'Jobless Ndreca was killed'
+[16:39:08] [Server thread/INFO] [minecraft/MinecraftServer]: Killed Jobless Ndreca
+[16:39:09] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Noka
+[16:39:13] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Noka has the following entity data: "tribesofmca:skins/clothing/normal/neutral/hausa/a.png"
+[16:39:13] [Server thread/INFO] [minecraft/MinecraftServer]: Nothing changed. The specified properties already have these values
+[16:39:14] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Noka has the following entity data: "tribesofmca:skins/clothing/normal/neutral/hausa/b.png"
+[16:39:15] [Server thread/INFO] [minecraft/MinecraftServer]: Replaced a slot on Jobless Noka with [Market Turban]
+[16:39:15] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Noka has the following entity data: [{}, {}, {}, {id: "tribesofmca:hausa_market_turban", Count: 1b, tag: {Damage: 0}}]
+[16:39:17] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Jobless'/431, l='ServerLevel[qa-base]', x=502.69, y=-60.00, z=0.50] died, message: 'Jobless Noka was killed'
+[16:39:17] [Server thread/INFO] [minecraft/MinecraftServer]: Killed Jobless Noka
+[16:39:18] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Smajli
+[16:39:20] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Toth has the following entity data: 5
+[16:39:20] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Toth has the following entity data: {stageDays: [I; 17, 18, 74, 45, 367, 175], carriedVariants: {"townstead_roots:human_chronotype": "standard"}, birthStamped: 0b, currentStageId: "adult", rootId: "townstead_roots:overworlder", fertility: 1.0f, expressedAlleles: ["townstead_roots:omnivore", "townstead_roots:warm_skin", "townstead_roots:human_thermal", "townstead_roots:water_drinker", "townstead_roots:human_chronotype#standard"], heritage: {"townstead_roots:human": 1.0f}, genotype: {"townstead_roots:skin": ["townstead_roots:warm_skin", "townstead_roots:warm_skin"], "pheno:thermal_tolerance": ["townstead_roots:human_thermal", "townstead_roots:human_thermal"], "townstead_roots:hydration": ["townstead_roots:water_drinker", "townstead_roots:water_drinker"], "townstead_roots:chronotypes": ["townstead_roots:human_chronotype#standard", "townstead_roots:human_chronotype#night_owl"], "townstead_roots:diet": ["townstead_roots:omnivore", "townstead_roots:omnivore"]}, namingTradition: "mca:slovakia", familyName: "Toth", nameList: "slovakia", cycleFingerprint: 945027270, birthWorldDay: -180L}
+[16:39:21] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Smajli has the following entity data: "tribesofmca:skins/clothing/normal/neutral/haudenosaunee/a.png"
+[16:39:21] [Server thread/INFO] [minecraft/MinecraftServer]: Nothing changed. The specified properties already have these values
+[16:39:23] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Smajli has the following entity data: "tribesofmca:skins/clothing/normal/neutral/haudenosaunee/b.png"
+[16:39:23] [Server thread/INFO] [minecraft/MinecraftServer]: Replaced a slot on Jobless Smajli with [Council Band]
+[16:39:24] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Smajli has the following entity data: [{}, {}, {}, {id: "tribesofmca:haudenosaunee_council_band", Count: 1b, tag: {Damage: 0}}]
+[16:39:25] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 1.500000, -60.000000, -0.500000
+[16:39:25] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -499.0,0.0,-1.0
+[16:39:25] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -499.0,0.0,-1.0
+[16:39:25] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -499.0,0.0,-1.0
+[16:39:25] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -499.0,0.0,-1.0
+[16:39:25] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -499.0,0.0,-1.0
+[16:39:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[16:39:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (qa-base): All chunks are saved
+[16:39:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:39:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:39:28] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:39:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[16:39:43] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Toth has the following entity data: 5
+[16:39:43] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 4, -59, -1
+[16:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Replaced a slot at 4, -59, -1 with [Wheat]
+[16:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Replaced a slot at 4, -59, -1 with [Oak Log]
+[16:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Replaced a slot at 4, -59, -1 with [Sugar Cane]
+[16:39:55] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 1.500000, -60.000000, -0.500000
+[16:40:05] [Server thread/INFO] [minecraft/MinecraftServer]: 4, -59, -1 has the following block data: [{Slot: 0b, id: "minecraft:wheat", Count: 3b}, {Slot: 1b, id: "minecraft:oak_log", Count: 1b}, {Slot: 2b, id: "minecraft:sugar_cane", Count: 3b}]
+[16:40:53] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 500.500000, -60.000000, 0.500000
+[16:40:55] [Server thread/INFO] [minecraft/Villager]: Villager VillagerEntityMCA['Jobless'/433, l='ServerLevel[qa-base]', x=506.17, y=-60.00, z=-3.17] died, message: 'Jobless Smajli was killed'
+[16:40:56] [Server thread/INFO] [minecraft/MinecraftServer]: Killed Jobless Smajli
+[16:40:56] [Server thread/INFO] [minecraft/MinecraftServer]: Summoned new Jobless Caka
+[16:40:58] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Caka to 503.500000, -60.000000, 0.500000
+[16:40:58] [Server thread/INFO] [minecraft/MinecraftServer]: Nothing changed. The specified properties already have these values
+[16:40:58] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Caka has the following entity data: "tribesofmca:skins/clothing/normal/neutral/guarani/b.png"
+[16:41:00] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported TribesQA to 1.500000, -60.000000, -0.500000
+[16:41:00] [Server thread/WARN] [minecraft/ServerGamePacketListenerImpl]: TribesQA moved too quickly! -499.0,0.0,-1.0
+[16:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: 4, -59, -1 has the following block data: [{Slot: 0b, id: "minecraft:wheat", Count: 3b}, {Slot: 1b, id: "minecraft:oak_log", Count: 1b}, {Slot: 2b, id: "minecraft:sugar_cane", Count: 3b}]
+[16:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[16:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (qa-base): All chunks are saved
+[16:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:41:02] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[16:41:46] [Server thread/INFO] [minecraft/MinecraftServer]: Jobless Toth has the following entity data: [0.3763525633894693d, -60.0d, -30.323015338151823d]
+[16:42:12] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:42:12] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 6000
+[16:42:44] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:42:48] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:42:52] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:42:56] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:00] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:04] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:08] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:13] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:16] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:20] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:24] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:28] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:32] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:36] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:40] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:44] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Jobless Toth to 3.500000, -60.000000, -0.500000
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: 4, -59, -1 has the following block data: [{Slot: 0b, id: "minecraft:bread", Count: 1b}, {Slot: 1b, id: "minecraft:oak_log", Count: 1b}, {Slot: 2b, id: "minecraft:sugar_cane", Count: 3b}]
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (qa-base): All chunks are saved
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: 4, -59, -1 has the following block data: [{Slot: 0b, id: "minecraft:bread", Count: 1b}, {Slot: 1b, id: "minecraft:oak_log", Count: 1b}, {Slot: 2b, id: "minecraft:sugar_cane", Count: 3b}]
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (qa-base): All chunks are saved
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:43:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[16:44:44] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[16:44:44] [Server thread/INFO] [townstead/]: [Chronicles] Archive closed (8 events written, 0 records dropped)
+[16:44:44] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[16:44:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[16:44:44] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: TribesQA lost connection: Disconnected
+[16:44:44] [Server thread/INFO] [minecraft/MinecraftServer]: TribesQA left the game
+[16:44:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[16:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[qa-base]'/minecraft:overworld
+[16:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[qa-base]'/minecraft:the_end
+[16:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[qa-base]'/minecraft:the_nether
+[16:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (qa-base): All chunks are saved
+[16:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:44:45] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

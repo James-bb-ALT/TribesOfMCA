@@ -1,0 +1,110 @@
+{
+  "status": "PASS_NO_WING_EQUIPMENT_CONTACTS",
+  "model": "pegasus_medium",
+  "geometry_path": "F:\\Downloads\\TribesOfMCA-0.7.0-alpha.1-Fontes-Completas-Forge1201\\extras\\mythic-equines\\local_development\\models\\pegasus_medium\\pegasus_medium.geo.json",
+  "geometry_sha256": "9667f1c43b29739bdf823095dee6453fbb6ec06611a7559f12cd2a0b45d7802c",
+  "method": "AABB broad-phase + OBB SAT against Icy's actual Java ModelPart adult Andalusian armor and saddle cuboids; CubeDeformation included for equipment; wing-body coordinates share MediumHorseGeometry's 24-pixel model basis",
+  "scope_limitations": [
+    "Only medium Andalusian equipment layers were audited; Arabian/Small layers, passenger geometry, and equipment inventory combinations require separate checks.",
+    "SAT tests cuboid volumes; small intended wing-root attachments are reported for review rather than auto-exempted.",
+    "Rendered layer offsets/draw order are not included; the source model-part cuboids are used in their authored coordinates."
+  ],
+  "equipment_sources": {
+    "medium_armor": {
+      "relative_source": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\MediumArmorGeometry.java",
+      "sha256": "69654660bf59498d1e32ad6ad0caf858ae986b43509cc8c3a8de98ccf6f890ab",
+      "cube_count": 6,
+      "bones": 13
+    },
+    "medium_saddle": {
+      "relative_source": "src\\main\\java\\icy\\betterhorses\\net\\client\\render\\MediumSaddleGeometry.java",
+      "sha256": "8d8181da585f6a1ad936c8ea3a2b92b5b3058a58489202955ed069010a1c4363",
+      "cube_count": 7,
+      "bones": 14
+    }
+  },
+  "static_poses": {
+    "fully_open": {
+      "medium_armor": {
+        "candidate_count": 0,
+        "pairs": []
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    },
+    "folded": {
+      "medium_armor": {
+        "candidate_count": 0,
+        "pairs": []
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    },
+    "half_open": {
+      "medium_armor": {
+        "candidate_count": 0,
+        "pairs": []
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    },
+    "upstroke": {
+      "medium_armor": {
+        "candidate_count": 0,
+        "pairs": []
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    },
+    "downstroke": {
+      "medium_armor": {
+        "candidate_count": 0,
+        "pairs": []
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    },
+    "glide": {
+      "medium_armor": {
+        "candidate_count": 0,
+        "pairs": []
+      },
+      "medium_saddle": {
+        "candidate_count": 0,
+        "pairs": []
+      }
+    }
+  },
+  "dynamic_sequences": {
+    "medium_armor": {
+      "sampled_frames": 224,
+      "sample_interval_seconds": 0.05,
+      "pair_frame_hits": 0,
+      "unique_pair_count": 0,
+      "unique_pairs": [],
+      "sequences_with_contacts": {},
+      "first_contact": null
+    },
+    "medium_saddle": {
+      "sampled_frames": 224,
+      "sample_interval_seconds": 0.05,
+      "pair_frame_hits": 0,
+      "unique_pair_count": 0,
+      "unique_pairs": [],
+      "sequences_with_contacts": {},
+      "first_contact": null
+    }
+  },
+  "highlight_renders": [],
+  "overall_dynamic_sample_count": 224
+}
