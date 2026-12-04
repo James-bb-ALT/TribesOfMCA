@@ -25,6 +25,11 @@ horse models and Icy source checkout are only needed to regenerate or audit
 the model. Keep combined Icy assets local as specified in
 [THIRD_PARTY_ASSETS.md](../THIRD_PARTY_ASSETS.md).
 
+## 0.1.3-local
+
+- Increased the compact horn's forward rake so Icy's idle head pose carries
+  the tip toward the muzzle. Horn size and forehead attachment are unchanged.
+
 ## 0.1.2-local
 
 - Added eight short covert feathers on each wing, from the Andalusian's flank

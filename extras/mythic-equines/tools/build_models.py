@@ -150,7 +150,9 @@ def add_horn(bones: dict[str, Bone], body_name: str) -> None:
     skull_front_z = head.pivot[2] - 4.0
     horn_pivot = [head.pivot[0], head.pivot[1] + 6.0,
                   skull_front_z + 0.45]
-    root = add_bone(bones, "horn_root", "head2", horn_pivot, [-27.0, 0, 0])
+    # The idle Icy head and neck tilt back in world space. Give the horn
+    # enough forward rake to remain ahead of its base in that live pose.
+    root = add_bone(bones, "horn_root", "head2", horn_pivot, [-49.0, 0, 0])
     horn = [
         ("horn_00_root", (-1.5, -0.375, -1.5), (3, 2, 3)),
         ("horn_01", (-1.375, 1.5, -1.375), (2.75, 2.125, 2.75)),
