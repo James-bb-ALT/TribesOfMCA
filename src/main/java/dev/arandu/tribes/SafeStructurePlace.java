@@ -53,17 +53,26 @@ final class SafeStructurePlace {
 
     private SafeStructurePlace() {}
 
-    static boolean place(StructureTemplate template, WorldGenLevel level, BlockPos origin,
-                         StructurePlaceSettings settings, RandomSource fallbackRandom, int flags) {
+    static WorldGenLevel wrap(WorldGenLevel level, BlockPos origin) {
         MinecraftServer server = level.getLevel().getServer();
         boolean onWorkerThread = server != null && Thread.currentThread() != server.getRunningThread();
         if (!onWorkerThread) {
-            return template.placeInWorld(level, origin, origin, settings, fallbackRandom, flags);
+            return level;
         }
         RandomSource safeRandom = WORKER_RANDOM.get();
         safeRandom.setSeed(origin.asLong() ^ level.getSeed());
+        return new ThreadSafeWorldGenLevel(level, safeRandom);
+    }
+
+    static boolean place(StructureTemplate template, WorldGenLevel level, BlockPos origin,
+                         StructurePlaceSettings settings, RandomSource fallbackRandom, int flags) {
+        WorldGenLevel target = wrap(level, origin);
+        if (target == level) {
+            return template.placeInWorld(level, origin, origin, settings, fallbackRandom, flags);
+        }
+        RandomSource safeRandom = target.getRandom();
         settings.setRandom(safeRandom);
-        return template.placeInWorld(new ThreadSafeWorldGenLevel(level, safeRandom), origin, origin, settings, safeRandom, flags);
+        return template.placeInWorld(target, origin, origin, settings, safeRandom, flags);
     }
 
     private static final class ThreadSafeWorldGenLevel implements WorldGenLevel {

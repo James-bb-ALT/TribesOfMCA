@@ -243,7 +243,7 @@ final class CatalogIntegrationPostProcessor {
                 Entity g = golemType.create(level.getLevel());
                 if (g instanceof Mob mob) {
                     mob.moveTo(spot.getX() + 0.5, spot.getY(), spot.getZ() + 0.5, random.nextFloat() * 360f, 0f);
-                    mob.finalizeSpawn(level, level.getCurrentDifficultyAt(spot), MobSpawnType.STRUCTURE, null, null);
+                    mob.finalizeSpawn(SafeStructurePlace.wrap(level, spot), level.getCurrentDifficultyAt(spot), MobSpawnType.STRUCTURE, null, null);
                     mob.getPersistentData().putBoolean("tribes_workshop_golem", true);
                     level.addFreshEntity(mob);
                 }

@@ -66,9 +66,12 @@ final class CulturalPostProcessHelper {
                     }
 
                     // 1. Lootr & treasure chest support: ensure chests/barrels carry a loot table
+                    // Avoid container.isEmpty() during worldgen: ProtoChunk BlockEntities have level == null
+                    // and unpackLootTable(null) throws NPE on this.level.getServer().
                     if ((hasLootr || st.is(Blocks.CHEST) || st.is(Blocks.BARREL))
                         && level.getBlockEntity(pos) instanceof RandomizableContainerBlockEntity container) {
-                        if (container.isEmpty() && !container.saveWithoutMetadata().contains("LootTable")) {
+                        var tag = container.saveWithoutMetadata();
+                        if (!tag.contains("LootTable") && (!tag.contains("Items") || tag.getList("Items", 10).isEmpty())) {
                             container.setLootTable(CULTURAL_LOOT, random.nextLong());
                         }
                     }
@@ -131,7 +134,7 @@ final class CulturalPostProcessHelper {
         if (golem != null) {
             golem.setPlayerCreated(false);
             golem.moveTo(spot.getX() + 0.5, spot.getY(), spot.getZ() + 0.5, random.nextFloat() * 360f, 0f);
-            golem.finalizeSpawn(level, level.getCurrentDifficultyAt(spot), net.minecraft.world.entity.MobSpawnType.STRUCTURE, null, null);
+            golem.finalizeSpawn(SafeStructurePlace.wrap(level, spot), level.getCurrentDifficultyAt(spot), net.minecraft.world.entity.MobSpawnType.STRUCTURE, null, null);
             level.addFreshEntity(golem);
         }
     }
