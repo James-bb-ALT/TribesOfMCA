@@ -1,4 +1,12 @@
-# Tribes of MCA 16.0.8 — Minecraft Forge 1.20.1
+# Tribes of MCA 17.0.0 — Minecraft Forge 1.20.1
+
+A arquitetura das seis culturas usa texturas de 16×16, variação de materiais por posição e encaixes revistos em coberturas, troncos e beirais. [Notas da versão](RELEASE_NOTES_1700.md) · [Histórico visual](CHANGELOG_1700.md)
+
+Os recursos finais já estão no projeto. Para reproduzir os novos sprites, execute `node tools/ArchitectureTiles.cjs` com Node 18 ou superior. Para verificar referências, transparência, UV e encaixes, execute `python tools/Verificar-Arquitetura.py` com Pillow. Aceita como argumento opcional o JAR compilado.
+
+A instalação personalizada do Optimized fps tem código local ausente do repositório. Para reconstruí-la, execute `python tools/Aplicar-Arquitetura-1700.py original-16.0.13.jar release-17.0.0.jar novo-17.0.0.jar`. A ferramenta exige o SHA-256 da compilação original específica, preserva classes e dados e escreve um novo arquivo. Use apenas um JAR do Tribes por perfil.
+
+## Recursos das versões anteriores
 
 O porto pirata agora seleciona encostas costeiras com relevo natural, agrupa docas, centro e residências em três níveis de terreno, e liga entradas elevadas por escadas curtas. Praias planas não recebem terraços artificiais. A correção Hausa mantém os edifícios inteiros dentro da muralha e o portão alinhado à abertura.
 

@@ -2,7 +2,7 @@
   "parent": "minecraft:block/block",
   "textures": {
     "bottom": "tribesofmca:block/thatch",
-    "top": "tribesofmca:block/thatch",
+    "top": "tribesofmca:block/thatch_top",
     "side": "tribesofmca:block/thatch",
     "fringe": "tribesofmca:block/thatch_fringe",
     "particle": "tribesofmca:block/thatch"
@@ -21,7 +21,7 @@
       ],
       "faces": {
         "up": {
-          "texture": "#side"
+          "texture": "#top"
         },
         "down": {
           "texture": "#side"
@@ -60,6 +60,15 @@
             16,
             16
           ]
+        },
+        "south": {
+          "texture": "#fringe",
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ]
         }
       }
     },
@@ -81,6 +90,15 @@
             0,
             0,
             16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#fringe",
+          "uv": [
+            16,
+            0,
+            0,
             16
           ]
         }
@@ -106,6 +124,15 @@
             16,
             16
           ]
+        },
+        "west": {
+          "texture": "#fringe",
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ]
         }
       }
     },
@@ -127,6 +154,15 @@
             0,
             0,
             16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#fringe",
+          "uv": [
+            16,
+            0,
+            0,
             16
           ]
         }

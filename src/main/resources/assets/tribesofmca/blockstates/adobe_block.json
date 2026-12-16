@@ -1,7 +1,14 @@
 {
   "variants": {
-    "": {
-      "model": "tribesofmca:block/adobe_block"
-    }
+    "": [
+      {
+        "model": "tribesofmca:block/adobe_block",
+        "weight": 3
+      },
+      {
+        "model": "tribesofmca:block/adobe_block_alt",
+        "weight": 1
+      }
+    ]
   }
 }

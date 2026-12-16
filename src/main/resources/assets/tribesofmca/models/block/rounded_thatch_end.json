@@ -3,7 +3,8 @@
   "textures": {
     "t": "tribesofmca:block/thatch",
     "w": "tribesofmca:block/wooden_roof_beam",
-    "particle": "tribesofmca:block/thatch"
+    "particle": "tribesofmca:block/thatch",
+    "top": "tribesofmca:block/thatch_top"
   },
   "elements": [
     {
@@ -19,7 +20,7 @@
       ],
       "faces": {
         "up": {
-          "texture": "#t"
+          "texture": "#top"
         },
         "down": {
           "texture": "#t"
@@ -51,7 +52,7 @@
       ],
       "faces": {
         "up": {
-          "texture": "#t"
+          "texture": "#top"
         },
         "down": {
           "texture": "#t"
@@ -89,16 +90,40 @@
           "texture": "#w"
         },
         "north": {
-          "texture": "#w"
+          "texture": "#w",
+          "uv": [
+            4,
+            11.97,
+            12,
+            16.0
+          ]
         },
         "south": {
-          "texture": "#w"
+          "texture": "#w",
+          "uv": [
+            4,
+            11.97,
+            12,
+            16.0
+          ]
         },
         "east": {
-          "texture": "#w"
+          "texture": "#w",
+          "uv": [
+            9,
+            11.97,
+            11,
+            16.0
+          ]
         },
         "west": {
-          "texture": "#w"
+          "texture": "#w",
+          "uv": [
+            5,
+            11.97,
+            7,
+            16.0
+          ]
         }
       }
     }
